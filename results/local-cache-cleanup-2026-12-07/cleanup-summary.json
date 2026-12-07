@@ -1,0 +1,252 @@
+{
+  "schema": "local-cache-cleanup-v1",
+  "when": "2026-12-07T00:32:16Z",
+  "logical_bytes_removed": 7343797372,
+  "observed_free_space_delta_bytes": 7300157440,
+  "removed_entries": 1605,
+  "moved_unique_sessions": [
+    {
+      "from": ".runtime/crossq-screen-source-v1/artifacts/colab/rl-stocks-cpu-5c83b5c3f930",
+      "to": "artifacts/colab/rl-stocks-cpu-5c83b5c3f930"
+    },
+    {
+      "from": ".runtime/crossq-screen-source-v1/artifacts/colab/rl-stocks-cpu-b3772035f64d",
+      "to": "artifacts/colab/rl-stocks-cpu-b3772035f64d"
+    },
+    {
+      "from": ".runtime/crossq-source-v1/artifacts/colab/rl-stocks-cpu-311e61b7c0a4",
+      "to": "artifacts/colab/rl-stocks-cpu-311e61b7c0a4"
+    },
+    {
+      "from": ".runtime/crossq-source-v1/artifacts/colab/rl-stocks-cpu-9a63a7b85fda",
+      "to": "artifacts/colab/rl-stocks-cpu-9a63a7b85fda"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-53f15cb9f33f",
+      "to": "artifacts/colab/rl-stocks-cpu-53f15cb9f33f"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-5fcae0fee531",
+      "to": "artifacts/colab/rl-stocks-cpu-5fcae0fee531"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-5fe91c3022af",
+      "to": "artifacts/colab/rl-stocks-cpu-5fe91c3022af"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-947ab1c90cd0",
+      "to": "artifacts/colab/rl-stocks-cpu-947ab1c90cd0"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-cbcbbf80f023",
+      "to": "artifacts/colab/rl-stocks-cpu-cbcbbf80f023"
+    },
+    {
+      "from": ".runtime/distributional-source-v1/artifacts/colab/rl-stocks-cpu-f55cb457faa5",
+      "to": "artifacts/colab/rl-stocks-cpu-f55cb457faa5"
+    },
+    {
+      "from": ".runtime/gae-source-v1/artifacts/colab/rl-stocks-cpu-6b2b7ba4a483",
+      "to": "artifacts/colab/rl-stocks-cpu-6b2b7ba4a483"
+    },
+    {
+      "from": ".runtime/gae-source-v1/artifacts/colab/rl-stocks-cpu-aa182d96ba1a",
+      "to": "artifacts/colab/rl-stocks-cpu-aa182d96ba1a"
+    },
+    {
+      "from": ".runtime/gae-source-v1/artifacts/colab/rl-stocks-cpu-b33e0c990b01",
+      "to": "artifacts/colab/rl-stocks-cpu-b33e0c990b01"
+    },
+    {
+      "from": ".runtime/gae-source-v1/artifacts/colab/rl-stocks-cpu-eda5699ab896",
+      "to": "artifacts/colab/rl-stocks-cpu-eda5699ab896"
+    },
+    {
+      "from": ".runtime/recurrent-comparison-profile-source-v1/artifacts/colab/rl-stocks-cpu-c5d2ec2da580",
+      "to": "artifacts/colab/rl-stocks-cpu-c5d2ec2da580"
+    },
+    {
+      "from": ".runtime/recurrent-corrected-profile-source-v1/artifacts/colab/rl-stocks-cpu-1b35c54f7de7",
+      "to": "artifacts/colab/rl-stocks-cpu-1b35c54f7de7"
+    },
+    {
+      "from": ".runtime/recurrent-environment-source-v1/artifacts/colab/rl-stocks-cpu-7100dc6978f6",
+      "to": "artifacts/colab/rl-stocks-cpu-7100dc6978f6"
+    },
+    {
+      "from": ".runtime/recurrent-sac-smoke-source-v1/artifacts/colab/rl-stocks-cpu-349d406bc473",
+      "to": "artifacts/colab/rl-stocks-cpu-349d406bc473"
+    },
+    {
+      "from": ".runtime/recurrent-screen-source-v1/artifacts/colab/rl-stocks-cpu-025e19b898e4",
+      "to": "artifacts/colab/rl-stocks-cpu-025e19b898e4"
+    },
+    {
+      "from": ".runtime/recurrent-screen-source-v1/artifacts/colab/rl-stocks-cpu-708d90e39b64",
+      "to": "artifacts/colab/rl-stocks-cpu-708d90e39b64"
+    },
+    {
+      "from": ".runtime/recurrent-screen-source-v1/artifacts/colab/rl-stocks-cpu-a34e2ec70439",
+      "to": "artifacts/colab/rl-stocks-cpu-a34e2ec70439"
+    },
+    {
+      "from": ".runtime/sac-update-source-v1/artifacts/colab/rl-stocks-cpu-fc75b6b51f3c",
+      "to": "artifacts/colab/rl-stocks-cpu-fc75b6b51f3c"
+    },
+    {
+      "from": ".runtime/treasury-source-v1/artifacts/colab/rl-stocks-cpu-b5c9913919d4",
+      "to": "artifacts/colab/rl-stocks-cpu-b5c9913919d4"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-33ca8ad2c6b6",
+      "to": "artifacts/colab/rl-stocks-cpu-33ca8ad2c6b6"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-37334113ce3a",
+      "to": "artifacts/colab/rl-stocks-cpu-37334113ce3a"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-54087e8ce513",
+      "to": "artifacts/colab/rl-stocks-cpu-54087e8ce513"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-9ffad91d7394",
+      "to": "artifacts/colab/rl-stocks-cpu-9ffad91d7394"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-a766f76796d6",
+      "to": "artifacts/colab/rl-stocks-cpu-a766f76796d6"
+    },
+    {
+      "from": ".runtime/treasury-source-v2/artifacts/colab/rl-stocks-cpu-b6d5452ab92c",
+      "to": "artifacts/colab/rl-stocks-cpu-b6d5452ab92c"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-30e5bb960f05",
+      "to": "artifacts/colab/rl-stocks-cpu-30e5bb960f05"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-35524faa385b",
+      "to": "artifacts/colab/rl-stocks-cpu-35524faa385b"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-58fd991ae5bd",
+      "to": "artifacts/colab/rl-stocks-cpu-58fd991ae5bd"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-726b02d2dd81",
+      "to": "artifacts/colab/rl-stocks-cpu-726b02d2dd81"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-8d37dcfc63f0",
+      "to": "artifacts/colab/rl-stocks-cpu-8d37dcfc63f0"
+    },
+    {
+      "from": ".runtime/vix-source-v1/artifacts/colab/rl-stocks-cpu-f8dd5ac97b83",
+      "to": "artifacts/colab/rl-stocks-cpu-f8dd5ac97b83"
+    }
+  ],
+  "preserved_unique_sessions": [
+    "rl-stocks-cpu-5c83b5c3f930",
+    "rl-stocks-cpu-b3772035f64d",
+    "rl-stocks-cpu-311e61b7c0a4",
+    "rl-stocks-cpu-9a63a7b85fda",
+    "rl-stocks-cpu-53f15cb9f33f",
+    "rl-stocks-cpu-5fcae0fee531",
+    "rl-stocks-cpu-5fe91c3022af",
+    "rl-stocks-cpu-947ab1c90cd0",
+    "rl-stocks-cpu-cbcbbf80f023",
+    "rl-stocks-cpu-f55cb457faa5",
+    "rl-stocks-cpu-6b2b7ba4a483",
+    "rl-stocks-cpu-aa182d96ba1a",
+    "rl-stocks-cpu-b33e0c990b01",
+    "rl-stocks-cpu-eda5699ab896",
+    "rl-stocks-cpu-c5d2ec2da580",
+    "rl-stocks-cpu-1b35c54f7de7",
+    "rl-stocks-cpu-7100dc6978f6",
+    "rl-stocks-cpu-349d406bc473",
+    "rl-stocks-cpu-025e19b898e4",
+    "rl-stocks-cpu-708d90e39b64",
+    "rl-stocks-cpu-a34e2ec70439",
+    "rl-stocks-cpu-fc75b6b51f3c",
+    "rl-stocks-cpu-b5c9913919d4",
+    "rl-stocks-cpu-33ca8ad2c6b6",
+    "rl-stocks-cpu-37334113ce3a",
+    "rl-stocks-cpu-54087e8ce513",
+    "rl-stocks-cpu-9ffad91d7394",
+    "rl-stocks-cpu-a766f76796d6",
+    "rl-stocks-cpu-b6d5452ab92c",
+    "rl-stocks-cpu-30e5bb960f05",
+    "rl-stocks-cpu-35524faa385b",
+    "rl-stocks-cpu-58fd991ae5bd",
+    "rl-stocks-cpu-726b02d2dd81",
+    "rl-stocks-cpu-8d37dcfc63f0",
+    "rl-stocks-cpu-f8dd5ac97b83"
+  ],
+  "usage_ledger_sha256": "ae1ba9799fb548d3c161a8cf0c2e4422a2715793f2657b4c6ce34d411137ef77",
+  "usage_ledger_preserved": true,
+  "errors": [],
+  "notes": [
+    "Deleted regenerable caches, upload payloads, source staging, and Colab transport duplicates beside retrieved/.",
+    "Unique sessions that lived only under .runtime/*-source*/artifacts/colab were moved to artifacts/colab/.",
+    "Did not delete data/, results/, .venv, .runtime/python, usage-ledger, or non-duplicate research artifacts.",
+    "Symlinked artifacts/ under source trees were unlinked without following."
+  ],
+  "pass2": {
+    "logical_bytes_removed": 155647891,
+    "observed_free_space_delta_bytes": 169492480,
+    "removed_entries": 9,
+    "checkpoint_samples_verified": [
+      {
+        "session": "rl-stocks-cpu-025e19b898e4",
+        "verified": false,
+        "bytes": 9737056
+      },
+      {
+        "session": "rl-stocks-cpu-0603204fba1c",
+        "verified": false,
+        "bytes": 18811936
+      },
+      {
+        "session": "rl-stocks-cpu-07474f1eacd8",
+        "verified": false,
+        "bytes": 20193002
+      },
+      {
+        "session": "rl-stocks-cpu-09bf68be66e4",
+        "verified": false,
+        "bytes": 18196768
+      },
+      {
+        "session": "rl-stocks-cpu-11df9f137f0c",
+        "verified": false,
+        "bytes": 36475179
+      }
+    ],
+    "errors": [
+      "verification failed for rl-stocks-cpu-025e19b898e4; aborting checkpoint.tar.gz sweep",
+      "verification failed for rl-stocks-cpu-0603204fba1c; aborting checkpoint.tar.gz sweep",
+      "verification failed for rl-stocks-cpu-07474f1eacd8; aborting checkpoint.tar.gz sweep",
+      "verification failed for rl-stocks-cpu-09bf68be66e4; aborting checkpoint.tar.gz sweep",
+      "verification failed for rl-stocks-cpu-11df9f137f0c; aborting checkpoint.tar.gz sweep"
+    ]
+  },
+  "logical_bytes_removed_total": 9176719629,
+  "observed_free_space_delta_bytes_total": 9383628800,
+  "pass3": {
+    "logical_bytes_removed": 0,
+    "observed_free_space_delta_bytes": -69840896,
+    "removed_count": 0,
+    "kept_nonexact_count": 132,
+    "kept_nonexact_bytes": 3476105210,
+    "errors": []
+  },
+  "pass3b": {
+    "logical_bytes_removed": 1677274366,
+    "observed_free_space_delta_bytes": 1983819776,
+    "removed_count": 58,
+    "kept_count": 74,
+    "kept_bytes": 1798830844,
+    "policy": "delete transport archives when all non-bootstrap members size-match retrieved/"
+  }
+}

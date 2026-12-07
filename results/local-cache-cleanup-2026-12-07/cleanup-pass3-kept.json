@@ -1,0 +1,662 @@
+[
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-025e19b898e4/checkpoint.tar.gz",
+    "bytes": 9737056,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-0603204fba1c/checkpoint.tar.gz",
+    "bytes": 18811936,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5340"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-07474f1eacd8/checkpoint.tar.gz",
+    "bytes": 20193002,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5149"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-09bf68be66e4/checkpoint.tar.gz",
+    "bytes": 18196768,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5160"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-11df9f137f0c/checkpoint.tar.gz",
+    "bytes": 36475179,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5443"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1374a02a6501/checkpoint.tar.gz",
+    "bytes": 21103550,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5436"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-19a4f7bf537c/checkpoint.tar.gz",
+    "bytes": 30262545,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1b35c54f7de7/checkpoint.tar.gz",
+    "bytes": 37420744,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1bbddf29782a/checkpoint.tar.gz",
+    "bytes": 1155142,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1e0786f8b0bc/checkpoint.tar.gz",
+    "bytes": 24146800,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1fc27c36274d/checkpoint.tar.gz",
+    "bytes": 20222899,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5333"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-221f33d5c62d/checkpoint.tar.gz",
+    "bytes": 23375621,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-227412de05e4/checkpoint.tar.gz",
+    "bytes": 27364609,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-30e5bb960f05/checkpoint.tar.gz",
+    "bytes": 30257959,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-311e61b7c0a4/checkpoint.tar.gz",
+    "bytes": 31376299,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5946"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3165619e32fb/checkpoint.tar.gz",
+    "bytes": 26587777,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5424"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-31c083cdb15e/checkpoint.tar.gz",
+    "bytes": 18511032,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4336!=5343"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-321c048c6e1e/checkpoint.tar.gz",
+    "bytes": 26440866,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5434"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3280b257ff44/checkpoint.tar.gz",
+    "bytes": 19770709,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5142"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-32a6c4c6eda3/checkpoint.tar.gz",
+    "bytes": 21088371,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5427"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3307ca23290a/checkpoint.tar.gz",
+    "bytes": 32622581,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5424"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-33ca8ad2c6b6/checkpoint.tar.gz",
+    "bytes": 23914634,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3503d02a2967/checkpoint.tar.gz",
+    "bytes": 23065917,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-35524faa385b/checkpoint.tar.gz",
+    "bytes": 23118760,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-370b809c9844/checkpoint.tar.gz",
+    "bytes": 28404163,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-37334113ce3a/checkpoint.tar.gz",
+    "bytes": 24689780,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-383bd9c71805/checkpoint.tar.gz",
+    "bytes": 37738593,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5473"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-39004e0f8011/checkpoint.tar.gz",
+    "bytes": 21085868,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5149"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3b449cbebce5/checkpoint.tar.gz",
+    "bytes": 26145082,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5646"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3bd38db9ca3a/checkpoint.tar.gz",
+    "bytes": 37547511,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5432"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3fc37e1f3afc/checkpoint.tar.gz",
+    "bytes": 21626120,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5436"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3fdf0ef53d41/checkpoint.tar.gz",
+    "bytes": 27081704,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-416544138aae/checkpoint.tar.gz",
+    "bytes": 34245347,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5872"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4219d28b748d/checkpoint.tar.gz",
+    "bytes": 26045768,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-44fe1cb7156f/checkpoint.tar.gz",
+    "bytes": 18362213,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5149"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4709348419fa/checkpoint.tar.gz",
+    "bytes": 23376098,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-48627173771d/checkpoint.tar.gz",
+    "bytes": 22964491,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-48dfad256bfe/checkpoint.tar.gz",
+    "bytes": 27363434,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4ca0839689ee/checkpoint.tar.gz",
+    "bytes": 27736750,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4e396a9c6941/checkpoint.tar.gz",
+    "bytes": 26297503,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5838"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-50a56c7759c6/checkpoint.tar.gz",
+    "bytes": 20419438,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4336!=5336"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-53774478becd/checkpoint.tar.gz",
+    "bytes": 21910714,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-54087e8ce513/checkpoint.tar.gz",
+    "bytes": 24106239,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-58fd991ae5bd/checkpoint.tar.gz",
+    "bytes": 25658818,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5bbfa9124799/checkpoint.tar.gz",
+    "bytes": 28110041,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5760"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5c62e865833f/checkpoint.tar.gz",
+    "bytes": 23187816,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4336!=5929"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5deff5a4b01c/checkpoint.tar.gz",
+    "bytes": 26747473,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6225025b50f3/checkpoint.tar.gz",
+    "bytes": 28737685,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5934"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6485cd7f9e9b/checkpoint.tar.gz",
+    "bytes": 20585921,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4150!=4885"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-66cc3335e0c8/checkpoint.tar.gz",
+    "bytes": 25543021,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5762"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-68907f09288c/checkpoint.tar.gz",
+    "bytes": 25379709,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5850"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6a0a5ab37ea7/checkpoint.tar.gz",
+    "bytes": 22368301,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5884"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6b2b7ba4a483/checkpoint.tar.gz",
+    "bytes": 25881276,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5915"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6c7579a7f4ee/checkpoint.tar.gz",
+    "bytes": 27363962,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-70279cd9a52e/checkpoint.tar.gz",
+    "bytes": 21110586,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=4883"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-708d90e39b64/checkpoint.tar.gz",
+    "bytes": 16062786,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7100dc6978f6/checkpoint.tar.gz",
+    "bytes": 6305711,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-726b02d2dd81/checkpoint.tar.gz",
+    "bytes": 30271326,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-72f3f323b000/checkpoint.tar.gz",
+    "bytes": 29613099,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5432"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7493c4c696b2/checkpoint.tar.gz",
+    "bytes": 15321665,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-78a38ac9f0c9/checkpoint.tar.gz",
+    "bytes": 19931250,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5340"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7d238a35c6d3/checkpoint.tar.gz",
+    "bytes": 35933391,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5862"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8286b3cf1ce2/checkpoint.tar.gz",
+    "bytes": 26988851,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5636"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-83ddce576645/checkpoint.tar.gz",
+    "bytes": 20929623,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5142"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8421f33527ca/checkpoint.tar.gz",
+    "bytes": 104104544,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4334!=4402"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8cc5f76b2098/checkpoint.tar.gz",
+    "bytes": 20139851,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=4902"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8d37dcfc63f0/checkpoint.tar.gz",
+    "bytes": 26359260,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8df4aabac315/checkpoint.tar.gz",
+    "bytes": 21033095,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5462"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8fd2f578820c/checkpoint.tar.gz",
+    "bytes": 42382374,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5557"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-91f4c4d23015/checkpoint.tar.gz",
+    "bytes": 28411083,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-962ddd8d14c6/checkpoint.tar.gz",
+    "bytes": 27301847,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5852"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-968c4ec12347/checkpoint.tar.gz",
+    "bytes": 29179202,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5467"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-99ae2bb14dcd/checkpoint.tar.gz",
+    "bytes": 23234356,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9a63a7b85fda/checkpoint.tar.gz",
+    "bytes": 29908939,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5861"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9ad4d8307ef9/checkpoint.tar.gz",
+    "bytes": 29250473,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9b228bd02319/checkpoint.tar.gz",
+    "bytes": 23376070,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9d3d546872fa/checkpoint.tar.gz",
+    "bytes": 27216269,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5434"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9e32bbc5986d/checkpoint.tar.gz",
+    "bytes": 21490361,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5429"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9e926a05e1b1/checkpoint.tar.gz",
+    "bytes": 22829622,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5885"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9ffad91d7394/checkpoint.tar.gz",
+    "bytes": 24151716,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a07e304b8d67/checkpoint.tar.gz",
+    "bytes": 28873049,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5919"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a09d2d3895ad/checkpoint.tar.gz",
+    "bytes": 23886471,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5850"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a19bdbe30572/checkpoint.tar.gz",
+    "bytes": 28488272,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a34e2ec70439/checkpoint.tar.gz",
+    "bytes": 28915055,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a72519eb088b/checkpoint.tar.gz",
+    "bytes": 28399611,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5842"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a766f76796d6/checkpoint.tar.gz",
+    "bytes": 30259919,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a955a37f2481/checkpoint.tar.gz",
+    "bytes": 21014161,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5333"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-aa182d96ba1a/checkpoint.tar.gz",
+    "bytes": 27611459,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-aa5fd4f48c34/checkpoint.tar.gz",
+    "bytes": 35644606,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5443"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-ac8029b65e2a/checkpoint.tar.gz",
+    "bytes": 22354724,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5468"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-af5560d99ff9/checkpoint.tar.gz",
+    "bytes": 28409943,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5840"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b017ab92a021/checkpoint.tar.gz",
+    "bytes": 23373006,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b1a50659f481/checkpoint.tar.gz",
+    "bytes": 25119748,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5852"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b1ae44231418/checkpoint.tar.gz",
+    "bytes": 23376965,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5926"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b2eeb563be7c/checkpoint.tar.gz",
+    "bytes": 25652220,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5875"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b33e0c990b01/checkpoint.tar.gz",
+    "bytes": 30273053,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b35abc4b5e62/checkpoint.tar.gz",
+    "bytes": 21628378,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5535"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b5d295a6d3a4/checkpoint.tar.gz",
+    "bytes": 21702879,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5419"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b6d5452ab92c/checkpoint.tar.gz",
+    "bytes": 24788277,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bae935b513c7/checkpoint.tar.gz",
+    "bytes": 21789671,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5427"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bd2a0ab8b270/checkpoint.tar.gz",
+    "bytes": 28399419,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5842"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bf3f86798a17/checkpoint.tar.gz",
+    "bytes": 109226880,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c091ae12faf0/checkpoint.tar.gz",
+    "bytes": 27720302,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5848"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c27d43099f65/checkpoint.tar.gz",
+    "bytes": 10635875,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5874"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c4d7b85c99ed/checkpoint.tar.gz",
+    "bytes": 15107220,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4401"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c4f5b2b61157/checkpoint.tar.gz",
+    "bytes": 35959090,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5542"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c9b3167edff5/checkpoint.tar.gz",
+    "bytes": 766776,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=4707"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-cb06fae1bf9c/checkpoint.tar.gz",
+    "bytes": 27524431,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5550"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-cf8459ccba8d/checkpoint.tar.gz",
+    "bytes": 27222904,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-d2d72374b107/checkpoint.tar.gz",
+    "bytes": 22899343,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5929"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-da0cb15202fa/checkpoint.tar.gz",
+    "bytes": 26112076,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5750"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-da217f2b9fde/checkpoint.tar.gz",
+    "bytes": 25659361,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-df4a41d22b8b/checkpoint.tar.gz",
+    "bytes": 28485860,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e0fa367f2e55/checkpoint.tar.gz",
+    "bytes": 30256894,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e116a257a96b/checkpoint.tar.gz",
+    "bytes": 20220612,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5142"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e133e26f007e/checkpoint.tar.gz",
+    "bytes": 26519471,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5752"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e1b8f10a4898/checkpoint.tar.gz",
+    "bytes": 29353510,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e833acc8b6a5/checkpoint.tar.gz",
+    "bytes": 20926254,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5149"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-ecda07316801/checkpoint.tar.gz",
+    "bytes": 21102550,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5429"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-eda5699ab896/checkpoint.tar.gz",
+    "bytes": 29694272,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5925"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-eeab5335ac97/checkpoint.tar.gz",
+    "bytes": 27660470,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4336!=5862"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f1f40c9c660b/checkpoint.tar.gz",
+    "bytes": 21676876,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4334!=5539"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f5034f6185e7/checkpoint.tar.gz",
+    "bytes": 30288950,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f66510ca92f1/checkpoint.tar.gz",
+    "bytes": 24006014,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5944"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f7d0a24d4694/checkpoint.tar.gz",
+    "bytes": 20317192,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4147!=5142"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f7d1aabb35da/checkpoint.tar.gz",
+    "bytes": 25648846,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5869"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f8dd5ac97b83/checkpoint.tar.gz",
+    "bytes": 28728487,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5916"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f99ccf260ea7/checkpoint.tar.gz",
+    "bytes": 21422997,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5419"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fcb9e1751ab3/checkpoint.tar.gz",
+    "bytes": 27632846,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5550"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fcc580e8102e/checkpoint.tar.gz",
+    "bytes": 27366184,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5859"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fd4487a86ee6/checkpoint.tar.gz",
+    "bytes": 42823003,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5557"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fda8fbe57639/checkpoint.tar.gz",
+    "bytes": 28409833,
+    "reason": "size-mismatch:artifacts/bootstrap-log.txt:4333!=5840"
+  }
+]

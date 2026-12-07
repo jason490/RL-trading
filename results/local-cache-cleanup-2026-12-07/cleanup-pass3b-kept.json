@@ -1,0 +1,372 @@
+[
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-025e19b898e4/checkpoint.tar.gz",
+    "bytes": 9737056,
+    "reason": "size-mismatch:artifacts/comparison-cell/learning-curve.csv:2072!=2292;artifacts/comparison-cell/learning-curve.html:4774942!=4775119;artifacts/comparison-cell/learning-curve.jsonl:46780!=51968"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-0603204fba1c/checkpoint.tar.gz",
+    "bytes": 18811936,
+    "reason": "size-mismatch:artifacts/runs/20261020T081721-ppo-11-5211c880/metadata.json:3504!=106731"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-07474f1eacd8/checkpoint.tar.gz",
+    "bytes": 20193002,
+    "reason": "size-mismatch:artifacts/runs/20261020T013355-ppo-11-0614d4bf/best.zip:177199!=177182;artifacts/runs/20261020T013355-ppo-11-0614d4bf/checkpoints.json:35899!=43062;artifacts/runs/20261020T013355-ppo-11-0614d4bf/learning-curve.csv:1175!=1183"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-09bf68be66e4/checkpoint.tar.gz",
+    "bytes": 18196768,
+    "reason": "size-mismatch:artifacts/runs/20261020T010309-ppo-11-178c9e62/checkpoints.json:35775!=42930;artifacts/runs/20261020T010309-ppo-11-178c9e62/learning-curve.csv:1190!=1192;artifacts/runs/20261020T010309-ppo-11-178c9e62/learning-curve.html:4774263!=4774261"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-11df9f137f0c/checkpoint.tar.gz",
+    "bytes": 36475179,
+    "reason": "size-mismatch:artifacts/runs/20261020T192042-sac-11-2b2e56fc/metadata.json:3331!=149655"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1374a02a6501/checkpoint.tar.gz",
+    "bytes": 21103550,
+    "reason": "size-mismatch:artifacts/runs/20261020T155403-sac-11-e6a4fd01/checkpoints.json:14137!=21221;artifacts/runs/20261020T155403-sac-11-e6a4fd01/learning-curve.csv:570!=569;artifacts/runs/20261020T155403-sac-11-e6a4fd01/learning-curve.jsonl:10467!=15717"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1e0786f8b0bc/checkpoint.tar.gz",
+    "bytes": 24146800,
+    "reason": "size-mismatch:artifacts/runs/20261022T211745-recurrent_ppo-11-77b0bcab/metadata.json:5820!=159737"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1fc27c36274d/checkpoint.tar.gz",
+    "bytes": 20222899,
+    "reason": "size-mismatch:artifacts/runs/20261020T081125-ppo-11-afd2cc31/metadata.json:3496!=82632"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-221f33d5c62d/checkpoint.tar.gz",
+    "bytes": 23375621,
+    "reason": "size-mismatch:artifacts/runs/20261023T142618-recurrent_ppo-11-0c055d59/checkpoint-state.json:711!=713;artifacts/runs/20261023T142618-recurrent_ppo-11-0c055d59/checkpoint-validation.json:45324320!=45106611;artifacts/runs/20261023T142618-recurrent_ppo-11-0c055d59/checkpoints.json:71603!=78776"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-227412de05e4/checkpoint.tar.gz",
+    "bytes": 27364609,
+    "reason": "size-mismatch:artifacts/runs/20261022T220454-recurrent_ppo-11-8b762ee9/checkpoint-validation.json:50761657!=50968563;artifacts/runs/20261022T220454-recurrent_ppo-11-8b762ee9/checkpoints.json:14301!=21449;artifacts/runs/20261022T220454-recurrent_ppo-11-8b762ee9/learning-curve.csv:572!=578"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3165619e32fb/checkpoint.tar.gz",
+    "bytes": 26587777,
+    "reason": "size-mismatch:artifacts/runs/20261020T084320-sac-11-5ae0c049/checkpoints.json:35145!=42166;artifacts/runs/20261020T084320-sac-11-5ae0c049/learning-curve.csv:1185!=1188;artifacts/runs/20261020T084320-sac-11-5ae0c049/learning-curve.html:4774264!=4774263"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-31c083cdb15e/checkpoint.tar.gz",
+    "bytes": 18511032,
+    "reason": "size-mismatch:artifacts/runs/20261020T081823-ppo-11-93978a30/best.zip:171571!=172343;artifacts/runs/20261020T081823-ppo-11-93978a30/checkpoints.json:28641!=42952;artifacts/runs/20261020T081823-ppo-11-93978a30/latest-checkpoint.zip:171571!=172360"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-321c048c6e1e/checkpoint.tar.gz",
+    "bytes": 26440866,
+    "reason": "size-mismatch:artifacts/runs/20261020T084512-sac-11-2107c42d/checkpoints.json:35162!=42181;artifacts/runs/20261020T084512-sac-11-2107c42d/learning-curve.csv:1184!=1185;artifacts/runs/20261020T084512-sac-11-2107c42d/learning-curve.html:4774267!=4774266"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3280b257ff44/checkpoint.tar.gz",
+    "bytes": 19770709,
+    "reason": "size-mismatch:artifacts/runs/20261020T012741-ppo-11-b98d598a/best.zip:77477!=77557;artifacts/runs/20261020T012741-ppo-11-b98d598a/checkpoints.json:7193!=21682;artifacts/runs/20261020T012741-ppo-11-b98d598a/latest-checkpoint.zip:77477!=77557"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-32a6c4c6eda3/checkpoint.tar.gz",
+    "bytes": 21088371,
+    "reason": "size-mismatch:artifacts/runs/20261020T083756-sac-11-659882a9/best.zip:131662!=131693;artifacts/runs/20261020T083756-sac-11-659882a9/checkpoints.json:14128!=21212;artifacts/runs/20261020T083756-sac-11-659882a9/learning-curve.csv:572!=579"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-33ca8ad2c6b6/checkpoint.tar.gz",
+    "bytes": 23914634,
+    "reason": "size-mismatch:artifacts/runs/20261026T161403-recurrent_ppo-11-efa74f4d/checkpoint-state.json:712!=715;artifacts/runs/20261026T161403-recurrent_ppo-11-efa74f4d/checkpoint-validation.json:43797478!=43700074;artifacts/runs/20261026T161403-recurrent_ppo-11-efa74f4d/checkpoints.json:71707!=78901"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3503d02a2967/checkpoint.tar.gz",
+    "bytes": 23065917,
+    "reason": "size-mismatch:artifacts/runs/20261024T000948-recurrent_ppo-11-0b98a9ed/best.zip:798526!=798651;artifacts/runs/20261024T000948-recurrent_ppo-11-0b98a9ed/checkpoint-state.json:711!=717;artifacts/runs/20261024T000948-recurrent_ppo-11-0b98a9ed/checkpoint-validation.json:44013635!=43984515"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-35524faa385b/checkpoint.tar.gz",
+    "bytes": 23118760,
+    "reason": "size-mismatch:artifacts/runs/20261025T152549-recurrent_ppo-11-59c5930a/checkpoint-state.json:711!=714;artifacts/runs/20261025T152549-recurrent_ppo-11-59c5930a/checkpoint-validation.json:45043564!=44628951;artifacts/runs/20261025T152549-recurrent_ppo-11-59c5930a/checkpoints.json:71590!=78767"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-39004e0f8011/checkpoint.tar.gz",
+    "bytes": 21085868,
+    "reason": "size-mismatch:artifacts/runs/20261020T013326-ppo-11-84005df0/metadata.json:2363!=103652"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3fdf0ef53d41/checkpoint.tar.gz",
+    "bytes": 27081704,
+    "reason": "size-mismatch:artifacts/runs/20261022T210812-recurrent_ppo-11-f164d3b0/checkpoint-state.json:707!=706;artifacts/runs/20261022T210812-recurrent_ppo-11-f164d3b0/checkpoint-validation.json:51176284!=51141539;artifacts/runs/20261022T210812-recurrent_ppo-11-f164d3b0/checkpoints.json:14323!=21487"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-44fe1cb7156f/checkpoint.tar.gz",
+    "bytes": 18362213,
+    "reason": "size-mismatch:artifacts/runs/20261020T005738-ppo-11-07fe5d43/best.zip:171855!=172455;artifacts/runs/20261020T005738-ppo-11-07fe5d43/checkpoints.json:28685!=42964;artifacts/runs/20261020T005738-ppo-11-07fe5d43/latest-checkpoint.zip:171855!=172472"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4709348419fa/checkpoint.tar.gz",
+    "bytes": 23376098,
+    "reason": "size-mismatch:artifacts/runs/20261023T133039-recurrent_ppo-11-658667c0/checkpoint-state.json:711!=713;artifacts/runs/20261023T133039-recurrent_ppo-11-658667c0/checkpoint-validation.json:45324320!=45106611;artifacts/runs/20261023T133039-recurrent_ppo-11-658667c0/checkpoints.json:71607!=78779"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-48627173771d/checkpoint.tar.gz",
+    "bytes": 22964491,
+    "reason": "size-mismatch:artifacts/runs/20261022T211802-recurrent_ppo-11-4b14ad7b/checkpoint-state.json:711!=714;artifacts/runs/20261022T211802-recurrent_ppo-11-4b14ad7b/checkpoint-validation.json:45089092!=45140353;artifacts/runs/20261022T211802-recurrent_ppo-11-4b14ad7b/checkpoints.json:71517!=78677"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-48dfad256bfe/checkpoint.tar.gz",
+    "bytes": 27363434,
+    "reason": "size-mismatch:artifacts/runs/20261023T132123-recurrent_ppo-11-9b8a97a0/checkpoint-state.json:707!=706;artifacts/runs/20261023T132123-recurrent_ppo-11-9b8a97a0/checkpoint-validation.json:50761350!=50969400;artifacts/runs/20261023T132123-recurrent_ppo-11-9b8a97a0/checkpoints.json:14283!=21423"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4ca0839689ee/checkpoint.tar.gz",
+    "bytes": 27736750,
+    "reason": "size-mismatch:artifacts/runs/20261022T134219-recurrent_ppo-11-f6297615/checkpoint-validation.json:51185147!=51237848;artifacts/runs/20261022T134219-recurrent_ppo-11-f6297615/checkpoints.json:14237!=21376;artifacts/runs/20261022T134219-recurrent_ppo-11-f6297615/learning-curve.html:4773761!=4773763"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4e396a9c6941/checkpoint.tar.gz",
+    "bytes": 26297503,
+    "reason": "size-mismatch:artifacts/runs/20261021T185035-recurrent_ppo-11-474e4446/checkpoint-validation.json:47599060!=47200885;artifacts/runs/20261021T185035-recurrent_ppo-11-474e4446/checkpoints.json:14403!=21604;artifacts/runs/20261021T185035-recurrent_ppo-11-474e4446/learning-curve.csv:574!=578"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-50a56c7759c6/checkpoint.tar.gz",
+    "bytes": 20419438,
+    "reason": "size-mismatch:artifacts/runs/20261020T081044-ppo-11-1313b3f0/checkpoints.json:14437!=21674;artifacts/runs/20261020T081044-ppo-11-1313b3f0/learning-curve.csv:575!=572;artifacts/runs/20261020T081044-ppo-11-1313b3f0/learning-curve.html:4773764!=4773763"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-53774478becd/checkpoint.tar.gz",
+    "bytes": 21910714,
+    "reason": "size-mismatch:artifacts/runs/20261022T135401-recurrent_ppo-11-ec947da8/checkpoint-state.json:711!=714;artifacts/runs/20261022T135401-recurrent_ppo-11-ec947da8/checkpoint-validation.json:43108135!=43084864;artifacts/runs/20261022T135401-recurrent_ppo-11-ec947da8/checkpoints.json:71538!=78703"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-54087e8ce513/checkpoint.tar.gz",
+    "bytes": 24106239,
+    "reason": "size-mismatch:artifacts/runs/20261026T161214-recurrent_ppo-11-4f34eda9/metadata.json:7050!=205207"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5bbfa9124799/checkpoint.tar.gz",
+    "bytes": 28110041,
+    "reason": "size-mismatch:artifacts/runs/20261021T174926-recurrent_ppo-11-76018ec4/checkpoint-state.json:712!=714;artifacts/runs/20261021T174926-recurrent_ppo-11-76018ec4/checkpoint-validation.json:47017992!=46957781;artifacts/runs/20261021T174926-recurrent_ppo-11-76018ec4/checkpoints.json:71977!=79179"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5c62e865833f/checkpoint.tar.gz",
+    "bytes": 23187816,
+    "reason": "size-mismatch:artifacts/runs/20261024T000910-recurrent_ppo-11-62aacf67/checkpoint-state.json:712!=716;artifacts/runs/20261024T000910-recurrent_ppo-11-62aacf67/checkpoint-validation.json:44291820!=44381010;artifacts/runs/20261024T000910-recurrent_ppo-11-62aacf67/checkpoints.json:64541!=78899"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6225025b50f3/checkpoint.tar.gz",
+    "bytes": 28737685,
+    "reason": "size-mismatch:artifacts/runs/20261023T141447-squashed_recurrent_ppo-11-2979432e/metadata.json:6328!=93591"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-66cc3335e0c8/checkpoint.tar.gz",
+    "bytes": 25543021,
+    "reason": "size-mismatch:artifacts/runs/20261021T174623-recurrent_ppo-11-26fb1cc0/checkpoint-state.json:712!=714;artifacts/runs/20261021T174623-recurrent_ppo-11-26fb1cc0/checkpoint-validation.json:44407676!=44438412;artifacts/runs/20261021T174623-recurrent_ppo-11-26fb1cc0/checkpoints.json:71633!=78784"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6a0a5ab37ea7/checkpoint.tar.gz",
+    "bytes": 22368301,
+    "reason": "size-mismatch:artifacts/runs/20261022T045121-hybrid_recurrent_ppo-11-f2b0f612/metadata.json:4385!=154249"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6b2b7ba4a483/checkpoint.tar.gz",
+    "bytes": 25881276,
+    "reason": "size-mismatch:artifacts/runs/20261025T215652-recurrent_ppo-11-0a97da44/best.zip:776171!=776210;artifacts/runs/20261025T215652-recurrent_ppo-11-0a97da44/checkpoint-state.json:707!=711;artifacts/runs/20261025T215652-recurrent_ppo-11-0a97da44/checkpoint-validation.json:47765369!=47043460"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6c7579a7f4ee/checkpoint.tar.gz",
+    "bytes": 27363962,
+    "reason": "size-mismatch:artifacts/runs/20261023T051418-recurrent_ppo-11-820c911f/checkpoint-validation.json:50761657!=50968563;artifacts/runs/20261023T051418-recurrent_ppo-11-820c911f/checkpoints.json:14296!=21444;artifacts/runs/20261023T051418-recurrent_ppo-11-820c911f/learning-curve.csv:567!=579"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-70279cd9a52e/checkpoint.tar.gz",
+    "bytes": 21110586,
+    "reason": "size-mismatch:artifacts/runs/20261016T201238-sac-11-359161c9/checkpoint-1024.zip:118577!=118608;artifacts/runs/20261016T201238-sac-11-359161c9/checkpoints.json:28293!=35380;artifacts/runs/20261016T201238-sac-11-359161c9/learning-curve.csv:982!=986"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-708d90e39b64/checkpoint.tar.gz",
+    "bytes": 16062786,
+    "reason": "size-mismatch:artifacts/comparison-cell/run.json:575!=720;artifacts/comparison-cell/selected-validation.json:27831686!=43916293"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-72f3f323b000/checkpoint.tar.gz",
+    "bytes": 29613099,
+    "reason": "size-mismatch:artifacts/runs/20261020T151411-td3-11-1821348e/metadata.json:3136!=102705"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8cc5f76b2098/checkpoint.tar.gz",
+    "bytes": 20139851,
+    "reason": "size-mismatch:artifacts/runs/20261016T201302-recurrent_ppo-11-9b2dcab2/best.zip:230782!=230901;artifacts/runs/20261016T201302-recurrent_ppo-11-9b2dcab2/checkpoint-512.zip:230862!=230901;artifacts/runs/20261016T201302-recurrent_ppo-11-9b2dcab2/checkpoints.json:14432!=21660"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8df4aabac315/checkpoint.tar.gz",
+    "bytes": 21033095,
+    "reason": "size-mismatch:artifacts/runs/20261020T142523-sac-11-83bc4b0b/best.zip:131501!=131693;artifacts/runs/20261020T142523-sac-11-83bc4b0b/checkpoints.json:7046!=21209;artifacts/runs/20261020T142523-sac-11-83bc4b0b/latest-checkpoint.zip:131472!=131662"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8fd2f578820c/checkpoint.tar.gz",
+    "bytes": 42382374,
+    "reason": "size-mismatch:artifacts/runs/20261021T152454-sac-11-cab38e9c/best.zip:311354!=311337;artifacts/runs/20261021T152454-sac-11-cab38e9c/checkpoint-replay.pkl:19601925!=19601922;artifacts/runs/20261021T152454-sac-11-cab38e9c/checkpoint-state.json:711!=719"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-968c4ec12347/checkpoint.tar.gz",
+    "bytes": 29179202,
+    "reason": "size-mismatch:artifacts/runs/20261020T143210-sac-11-ef926dd8/metadata.json:2733!=102946"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-99ae2bb14dcd/checkpoint.tar.gz",
+    "bytes": 23234356,
+    "reason": "size-mismatch:artifacts/runs/20261023T132922-recurrent_ppo-11-a8c802d4/checkpoint-state.json:711!=714;artifacts/runs/20261023T132922-recurrent_ppo-11-a8c802d4/checkpoint-validation.json:44710903!=44565649;artifacts/runs/20261023T132922-recurrent_ppo-11-a8c802d4/checkpoints.json:71599!=78778"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9b228bd02319/checkpoint.tar.gz",
+    "bytes": 23376070,
+    "reason": "size-mismatch:artifacts/runs/20261023T052517-recurrent_ppo-11-31d477ae/checkpoint-state.json:711!=713;artifacts/runs/20261023T052517-recurrent_ppo-11-31d477ae/checkpoint-validation.json:45324320!=45106611;artifacts/runs/20261023T052517-recurrent_ppo-11-31d477ae/checkpoints.json:71603!=78775"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9d3d546872fa/checkpoint.tar.gz",
+    "bytes": 27216269,
+    "reason": "size-mismatch:artifacts/runs/20261020T151109-td3-11-433446c7/metadata.json:3140!=102642"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9e926a05e1b1/checkpoint.tar.gz",
+    "bytes": 22829622,
+    "reason": "size-mismatch:artifacts/runs/20261022T045049-hybrid_recurrent_ppo-11-a03e27ca/checkpoint-state.json:711!=716;artifacts/runs/20261022T045049-hybrid_recurrent_ppo-11-a03e27ca/checkpoint-validation.json:43905343!=43653329;artifacts/runs/20261022T045049-hybrid_recurrent_ppo-11-a03e27ca/checkpoints.json:71624!=78813"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9ffad91d7394/checkpoint.tar.gz",
+    "bytes": 24151716,
+    "reason": "size-mismatch:artifacts/runs/20261026T161238-recurrent_ppo-11-2d673f09/metadata.json:7068!=205543"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a07e304b8d67/checkpoint.tar.gz",
+    "bytes": 28873049,
+    "reason": "size-mismatch:artifacts/runs/20261023T051458-recurrent_ppo-11-f1e0258c/metadata.json:6050!=92913"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a09d2d3895ad/checkpoint.tar.gz",
+    "bytes": 23886471,
+    "reason": "size-mismatch:artifacts/runs/20261022T045047-recurrent_ppo-11-3a4b1ab4/metadata.json:4119!=153809"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-aa5fd4f48c34/checkpoint.tar.gz",
+    "bytes": 35644606,
+    "reason": "size-mismatch:artifacts/runs/20261020T191801-sac-11-b0913b62/checkpoint-replay.pkl:19601925!=19601922;artifacts/runs/20261020T191801-sac-11-b0913b62/checkpoints.json:70181!=77221;artifacts/runs/20261020T191801-sac-11-b0913b62/learning-curve.csv:2260!=2264"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b017ab92a021/checkpoint.tar.gz",
+    "bytes": 23373006,
+    "reason": "size-mismatch:artifacts/runs/20261022T221626-recurrent_ppo-11-f3ec9cd9/checkpoint-state.json:711!=713;artifacts/runs/20261022T221626-recurrent_ppo-11-f3ec9cd9/checkpoint-validation.json:45324320!=45106611;artifacts/runs/20261022T221626-recurrent_ppo-11-f3ec9cd9/checkpoints.json:71601!=78774"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b1a50659f481/checkpoint.tar.gz",
+    "bytes": 25119748,
+    "reason": "size-mismatch:artifacts/runs/20261022T045131-recurrent_ppo-11-103e7d6e/checkpoint-state.json:711!=713;artifacts/runs/20261022T045131-recurrent_ppo-11-103e7d6e/checkpoint-validation.json:47179511!=47016688;artifacts/runs/20261022T045131-recurrent_ppo-11-103e7d6e/checkpoints.json:71584!=78736"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b1ae44231418/checkpoint.tar.gz",
+    "bytes": 23376965,
+    "reason": "size-mismatch:artifacts/runs/20261024T001029-recurrent_ppo-11-44cb14dc/checkpoint-state.json:711!=713;artifacts/runs/20261024T001029-recurrent_ppo-11-44cb14dc/checkpoint-validation.json:45324320!=45106611;artifacts/runs/20261024T001029-recurrent_ppo-11-44cb14dc/checkpoints.json:71610!=78779"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b2eeb563be7c/checkpoint.tar.gz",
+    "bytes": 25652220,
+    "reason": "size-mismatch:artifacts/runs/20261022T043954-hybrid_recurrent_ppo-11-e45f2380/best.zip:256698!=256737;artifacts/runs/20261022T043954-hybrid_recurrent_ppo-11-e45f2380/checkpoint-state.json:707!=709;artifacts/runs/20261022T043954-hybrid_recurrent_ppo-11-e45f2380/checkpoint-validation.json:45986845!=45773570"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b5d295a6d3a4/checkpoint.tar.gz",
+    "bytes": 21702879,
+    "reason": "size-mismatch:artifacts/runs/20261020T150454-td3-11-da871cb6/checkpoints.json:13827!=20768;artifacts/runs/20261020T150454-td3-11-da871cb6/learning-curve.csv:562!=570;artifacts/runs/20261020T150454-td3-11-da871cb6/learning-curve.html:4773762!=4773761"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c27d43099f65/checkpoint.tar.gz",
+    "bytes": 10635875,
+    "reason": "size-mismatch:artifacts/runs/20261022T044023-hybrid_recurrent_ppo-11-4cf46045/metadata.json:4374!=77708"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c4f5b2b61157/checkpoint.tar.gz",
+    "bytes": 35959090,
+    "reason": "size-mismatch:artifacts/runs/20261020T202759-sac-11-ef1cb73f/checkpoint-replay.pkl:19601925!=19601922;artifacts/runs/20261020T202759-sac-11-ef1cb73f/checkpoints.json:70150!=77165;artifacts/runs/20261020T202759-sac-11-ef1cb73f/learning-curve.csv:2276!=2284"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c9b3167edff5/checkpoint.tar.gz",
+    "bytes": 766776,
+    "reason": "missing:artifacts/runs/20261020T074456-forest-d08b7048/models/full-11.npz"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-cb06fae1bf9c/checkpoint.tar.gz",
+    "bytes": 27524431,
+    "reason": "size-mismatch:artifacts/runs/20261021T151550-sac-11-77c4b291/checkpoint-state.json:710!=711;artifacts/runs/20261021T151550-sac-11-77c4b291/checkpoint-validation.json:48499368!=48530124;artifacts/runs/20261021T151550-sac-11-77c4b291/checkpoints.json:14148!=21236"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-cf8459ccba8d/checkpoint.tar.gz",
+    "bytes": 27222904,
+    "reason": "size-mismatch:artifacts/runs/20261023T132020-recurrent_ppo-11-0c2ab385/checkpoint-validation.json:50768149!=50946732;artifacts/runs/20261023T132020-recurrent_ppo-11-0c2ab385/checkpoints.json:14284!=21427;artifacts/runs/20261023T132020-recurrent_ppo-11-0c2ab385/learning-curve.csv:570!=575"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-d2d72374b107/checkpoint.tar.gz",
+    "bytes": 22899343,
+    "reason": "size-mismatch:artifacts/runs/20261023T052342-recurrent_ppo-11-9cb3270e/checkpoint-state.json:711!=714;artifacts/runs/20261023T052342-recurrent_ppo-11-9cb3270e/checkpoint-validation.json:43926279!=43856824;artifacts/runs/20261023T052342-recurrent_ppo-11-9cb3270e/checkpoints.json:71558!=78732"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-da0cb15202fa/checkpoint.tar.gz",
+    "bytes": 26112076,
+    "reason": "size-mismatch:artifacts/runs/20261021T161156-recurrent_ppo-11-494c13d4/checkpoint-state.json:708!=707;artifacts/runs/20261021T161156-recurrent_ppo-11-494c13d4/checkpoint-validation.json:47391456!=47514356;artifacts/runs/20261021T161156-recurrent_ppo-11-494c13d4/checkpoints.json:14425!=21654"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e116a257a96b/checkpoint.tar.gz",
+    "bytes": 20220612,
+    "reason": "size-mismatch:artifacts/runs/20261020T005103-ppo-11-ea052304/checkpoints.json:14415!=21650;artifacts/runs/20261020T005103-ppo-11-ea052304/learning-curve.csv:571!=576;artifacts/runs/20261020T005103-ppo-11-ea052304/learning-curve.html:4773761!=4773762"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e133e26f007e/checkpoint.tar.gz",
+    "bytes": 26519471,
+    "reason": "size-mismatch:artifacts/runs/20261021T161146-recurrent_ppo-11-ee3e0eb9/metadata.json:3616!=83941"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e1b8f10a4898/checkpoint.tar.gz",
+    "bytes": 29353510,
+    "reason": "size-mismatch:artifacts/runs/20261023T041224-recurrent_ppo-11-79e77aa3/metadata.json:5782!=92128"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-ecda07316801/checkpoint.tar.gz",
+    "bytes": 21102550,
+    "reason": "size-mismatch:artifacts/runs/20261020T150318-td3-11-2cbd0df3/checkpoints.json:13829!=20747;artifacts/runs/20261020T150318-td3-11-2cbd0df3/learning-curve.csv:570!=574;artifacts/runs/20261020T150318-td3-11-2cbd0df3/learning-curve.html:4773766!=4773765"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-eeab5335ac97/checkpoint.tar.gz",
+    "bytes": 27660470,
+    "reason": "size-mismatch:artifacts/runs/20261022T060756-recurrent_ppo-11-748ac6eb/checkpoint-validation.json:51186931!=51238449;artifacts/runs/20261022T060756-recurrent_ppo-11-748ac6eb/checkpoints.json:14240!=21371;artifacts/runs/20261022T060756-recurrent_ppo-11-748ac6eb/learning-curve.csv:568!=571"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f66510ca92f1/checkpoint.tar.gz",
+    "bytes": 24006014,
+    "reason": "size-mismatch:artifacts/runs/20261023T142545-squashed_recurrent_ppo-11-406d6649/metadata.json:6342!=203403"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f7d0a24d4694/checkpoint.tar.gz",
+    "bytes": 20317192,
+    "reason": "size-mismatch:artifacts/runs/20261020T012247-ppo-11-42d22637/checkpoints.json:14365!=21550;artifacts/runs/20261020T012247-ppo-11-42d22637/learning-curve.csv:568!=573;artifacts/runs/20261020T012247-ppo-11-42d22637/learning-curve.html:4773758!=4773759"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f8dd5ac97b83/checkpoint.tar.gz",
+    "bytes": 28728487,
+    "reason": "size-mismatch:artifacts/runs/20261025T151325-recurrent_ppo-11-c4e290cf/metadata.json:6682!=94464"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fcb9e1751ab3/checkpoint.tar.gz",
+    "bytes": 27632846,
+    "reason": "size-mismatch:artifacts/runs/20261021T151603-sac-11-587a64d8/best.zip:131574!=131766;artifacts/runs/20261021T151603-sac-11-587a64d8/checkpoint-state.json:709!=715;artifacts/runs/20261021T151603-sac-11-587a64d8/checkpoint-validation.json:48552953!=48568138"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fcc580e8102e/checkpoint.tar.gz",
+    "bytes": 27366184,
+    "reason": "size-mismatch:artifacts/runs/20261023T041438-recurrent_ppo-11-48cbdfd0/checkpoint-validation.json:50761657!=50968563;artifacts/runs/20261023T041438-recurrent_ppo-11-48cbdfd0/checkpoints.json:14302!=21450;artifacts/runs/20261023T041438-recurrent_ppo-11-48cbdfd0/learning-curve.csv:573!=579"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fd4487a86ee6/checkpoint.tar.gz",
+    "bytes": 42823003,
+    "reason": "size-mismatch:artifacts/runs/20261021T152448-sac-11-f7bf189d/metadata.json:3946!=152234"
+  }
+]

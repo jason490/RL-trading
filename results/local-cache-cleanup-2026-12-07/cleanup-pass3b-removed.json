@@ -1,0 +1,350 @@
+[
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-19a4f7bf537c/checkpoint.tar.gz",
+    "bytes": 30262545,
+    "sha256": "b59749860c895a54176918bb13d322b09b741b3160986efde42aa78c0ed38fa5",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1b35c54f7de7/checkpoint.tar.gz",
+    "bytes": 37420744,
+    "sha256": "47f8207ab73aa61dedf29581d724f0548d8a510e6ef868ccf5ab803ff379d855",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-1bbddf29782a/checkpoint.tar.gz",
+    "bytes": 1155142,
+    "sha256": "d12a47d4bb253f5a385c18937568bce746408f595cf333d2e2fe14532b6e93eb",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-30e5bb960f05/checkpoint.tar.gz",
+    "bytes": 30257959,
+    "sha256": "b7439d096c1f18637ca870b5b93e630892fbc0b4cecfcbd022798ce6941e74f1",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-311e61b7c0a4/checkpoint.tar.gz",
+    "bytes": 31376299,
+    "sha256": "7dc6a4ae2378bd4e8c4172dbcd0bc51bd3252d8e449824d0521c2dc9b51dc63c",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3307ca23290a/checkpoint.tar.gz",
+    "bytes": 32622581,
+    "sha256": "dd42013d6655a8c3ab4d3d44b5ee6b563c07a4ab83523e13b37b1bdc14bd114c",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-370b809c9844/checkpoint.tar.gz",
+    "bytes": 28404163,
+    "sha256": "0cc6e41bb6625a3080bbfcf6f2ac1b095afdb6ec59076fa55b8e2a72ddba0326",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-37334113ce3a/checkpoint.tar.gz",
+    "bytes": 24689780,
+    "sha256": "d4138840012349bd195fe4305332875344a973bb8cdc6a3db80298ce482c7d49",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-383bd9c71805/checkpoint.tar.gz",
+    "bytes": 37738593,
+    "sha256": "08a95d594a55b48a5cef437a1d5942fcaa440b26f65b2a2c219133fe02303bf5",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3b449cbebce5/checkpoint.tar.gz",
+    "bytes": 26145082,
+    "sha256": "3e92fff6c6adb1daac52f8868eeb0fdca27a6c00fa7ecc95a310e7ce2320df85",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3bd38db9ca3a/checkpoint.tar.gz",
+    "bytes": 37547511,
+    "sha256": "2df660f6a244468b53037a768b3c21301db4b923c96de2c89c5e254f1ea61fd3",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-3fc37e1f3afc/checkpoint.tar.gz",
+    "bytes": 21626120,
+    "sha256": "c856ab735f3a8bd7d54b47ab2bf7deeeaec2c37ac9e460f94a489102d9278b8f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-416544138aae/checkpoint.tar.gz",
+    "bytes": 34245347,
+    "sha256": "9e2ed65fa159d3f7eac478b87542b4a9cd0206a94e2ee88c8ee4cfc5437a0a27",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-4219d28b748d/checkpoint.tar.gz",
+    "bytes": 26045768,
+    "sha256": "09a87a49b2be083cab9039fa41dbe66d466a76820f9831768efecc52e6339947",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-58fd991ae5bd/checkpoint.tar.gz",
+    "bytes": 25658818,
+    "sha256": "f098781e76a397d4dce8e05276e39cde3eae062e353dd820948427b44360d824",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-5deff5a4b01c/checkpoint.tar.gz",
+    "bytes": 26747473,
+    "sha256": "884804c11ab2f61bab5992f9c5beab33534641b97177910f5ca68bd4f9e5be88",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-6485cd7f9e9b/checkpoint.tar.gz",
+    "bytes": 20585921,
+    "sha256": "c8db61780a28ce7029e446ce56aaddc00b2a7b6a6792868a4bafcfeee3bfc9b9",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-68907f09288c/checkpoint.tar.gz",
+    "bytes": 25379709,
+    "sha256": "2de2106b5573284a85515b2c1c8c5a7fcb03603aa9403a163728d6d059e055b6",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7100dc6978f6/checkpoint.tar.gz",
+    "bytes": 6305711,
+    "sha256": "70dcf803415d63214c85466db058584cf62a6b12a0a85f7ac38f64b3d348d719",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-726b02d2dd81/checkpoint.tar.gz",
+    "bytes": 30271326,
+    "sha256": "8fe95d70e90a768533e45e98a961e72f7d668dc0c8c360e3823169bd7ab5c64f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7493c4c696b2/checkpoint.tar.gz",
+    "bytes": 15321665,
+    "sha256": "de8133543ec0d64defc52e362c2e667e9505301b35de73faf146ef194d6a39d7",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-78a38ac9f0c9/checkpoint.tar.gz",
+    "bytes": 19931250,
+    "sha256": "bc30c565cc1eeb4b18090d65cb5397769ae17d4411202e6dd32ca477e43ec59f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-7d238a35c6d3/checkpoint.tar.gz",
+    "bytes": 35933391,
+    "sha256": "9ba02cfc2c3386d2711f539a96b3015d209da9441dfa2cdc2f0ac89e9a713aae",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8286b3cf1ce2/checkpoint.tar.gz",
+    "bytes": 26988851,
+    "sha256": "46e48f3b3d8b07d7eb2d6bc785c3c9e7b079c6a6157ae5928db6abfe5dcfd958",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-83ddce576645/checkpoint.tar.gz",
+    "bytes": 20929623,
+    "sha256": "a283b7b1c2403b05dd32e98f69f37f3787c551cf8469602d61e8d7e95846bee5",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8421f33527ca/checkpoint.tar.gz",
+    "bytes": 104104544,
+    "sha256": "f7b511c2166268bb4006a21da647126f816b8d6d7857959118d81d1924916bf7",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-8d37dcfc63f0/checkpoint.tar.gz",
+    "bytes": 26359260,
+    "sha256": "2ffbdcea060d1bc0fb8bb47801b6a2e0cc02b35aee885f35f59837da70074cab",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-91f4c4d23015/checkpoint.tar.gz",
+    "bytes": 28411083,
+    "sha256": "c76fbb72ff477871900822d7de9b54294b5eab360020368d5dcb7bb37c6951ad",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-962ddd8d14c6/checkpoint.tar.gz",
+    "bytes": 27301847,
+    "sha256": "ac701c5d5d9273ba242092132e4b6cb786a42fd1292c9adebb65539edad58bb4",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9a63a7b85fda/checkpoint.tar.gz",
+    "bytes": 29908939,
+    "sha256": "0a1ed6723f1c287e49e7d8df9073b5487324ab9bd79e8c2c7469b6477d03d690",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9ad4d8307ef9/checkpoint.tar.gz",
+    "bytes": 29250473,
+    "sha256": "316a368abe62075b8e0f008a0a2c97ccbaf5b08a2e155d9e3a4f00bdc8dd541b",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-9e32bbc5986d/checkpoint.tar.gz",
+    "bytes": 21490361,
+    "sha256": "0e0fefc472ef85622b333c7c7a987f399556d4f9add2dc9dd33a154e743f98e5",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a19bdbe30572/checkpoint.tar.gz",
+    "bytes": 28488272,
+    "sha256": "6c7c37749b51825cec7835314e46e9a0c46b737ffedf7d021d8c855aca441c95",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a34e2ec70439/checkpoint.tar.gz",
+    "bytes": 28915055,
+    "sha256": "5d3f977bd3f14c1f8a299a62be24402ab09d6e3e60aa520688afcab924b5944e",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a72519eb088b/checkpoint.tar.gz",
+    "bytes": 28399611,
+    "sha256": "371cb643d5b8ef330a5b8476c88782d29984967b8f20a1bb6e22312ae28f9586",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a766f76796d6/checkpoint.tar.gz",
+    "bytes": 30259919,
+    "sha256": "98794dd03aa7c879cfc47853ee01a686e8be149af8983d54e82d56e42a684363",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-a955a37f2481/checkpoint.tar.gz",
+    "bytes": 21014161,
+    "sha256": "58ac41d3d58eeb147187fc84a61f7f1498f0bef47e3d7a5df73bee3c8eeff757",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-aa182d96ba1a/checkpoint.tar.gz",
+    "bytes": 27611459,
+    "sha256": "58899afcb286accc48edf89ac01cdeee8c3756615ffeac3051334f4aa982a407",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-ac8029b65e2a/checkpoint.tar.gz",
+    "bytes": 22354724,
+    "sha256": "747bbed547f024a261d88eb864bee096849ccd1f12e59c571b8d74df0799be03",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-af5560d99ff9/checkpoint.tar.gz",
+    "bytes": 28409943,
+    "sha256": "4b57089794d9445cc57c7a6fee70a0ae2cbc08938a1a8a3be617403c5d07da72",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b33e0c990b01/checkpoint.tar.gz",
+    "bytes": 30273053,
+    "sha256": "61b0d1f45b079b6659e4a36dd2d5b52b1184aa04edd4778aad9c734bf28707e7",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b35abc4b5e62/checkpoint.tar.gz",
+    "bytes": 21628378,
+    "sha256": "bbaec17ab2ae69c60182778489bd221d269095740b038d0d33417b517af7456e",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-b6d5452ab92c/checkpoint.tar.gz",
+    "bytes": 24788277,
+    "sha256": "7caa0932311b9fd64933bc8983d25603b6c911336aae29426ded204f0bf26ed1",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bae935b513c7/checkpoint.tar.gz",
+    "bytes": 21789671,
+    "sha256": "75986792df59474c82cd11eef8883b18d90cde5d2613deac06e548e10818a396",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bd2a0ab8b270/checkpoint.tar.gz",
+    "bytes": 28399419,
+    "sha256": "3cfa1545f4dcbe55cc4d5c53d3c13eb22b9abd33348a61ba1d6395c4f5fefe6f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-bf3f86798a17/checkpoint.tar.gz",
+    "bytes": 109226880,
+    "sha256": "3aaa431a1d909a9a67eb072403589450740dd7535913aec9539b6f01d20601a6",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c091ae12faf0/checkpoint.tar.gz",
+    "bytes": 27720302,
+    "sha256": "b05551c0b32b571349d66846911a49a77caea6da916118e03ef2fb54c0966f87",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-c4d7b85c99ed/checkpoint.tar.gz",
+    "bytes": 15107220,
+    "sha256": "7449b8cad9133f54209c499efce2fd5c853ede58da36eccd2d9dac5fc9dbec6f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-da217f2b9fde/checkpoint.tar.gz",
+    "bytes": 25659361,
+    "sha256": "1dbdd4eb8457de7175ccfd62bc84f657a3daad32fd02af35c82617848fefc339",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-df4a41d22b8b/checkpoint.tar.gz",
+    "bytes": 28485860,
+    "sha256": "c90847992eaf59b670c3db5f83d786615a4bf747483b143b1aeb3adb84ab9e52",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e0fa367f2e55/checkpoint.tar.gz",
+    "bytes": 30256894,
+    "sha256": "23e4a8330abff47cdea9cf07d4b771b6c30868a8f40a113e4e1481bc96641a9f",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-e833acc8b6a5/checkpoint.tar.gz",
+    "bytes": 20926254,
+    "sha256": "fe4855b96bfbf18bd6295767b260efb69adc79f2445fce9524513065039095a6",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-eda5699ab896/checkpoint.tar.gz",
+    "bytes": 29694272,
+    "sha256": "d9b68cce702d17e78704b311f705c55c8cbcf9992375704d0886fc9e543abcde",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f1f40c9c660b/checkpoint.tar.gz",
+    "bytes": 21676876,
+    "sha256": "358c8e3608f102b2d04c5f7ad2bcb3987b41b0fb89ae515818774d3f84c1230d",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f5034f6185e7/checkpoint.tar.gz",
+    "bytes": 30288950,
+    "sha256": "10af1b7c9c7d4262d992af233e439e5ed22d49cb22425db20073fef19428245b",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f7d1aabb35da/checkpoint.tar.gz",
+    "bytes": 25648846,
+    "sha256": "c3b67c5f80f27fc477c642279a4d663dcab8c93a9952433d4912dde1f1fc9a84",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-f99ccf260ea7/checkpoint.tar.gz",
+    "bytes": 21422997,
+    "sha256": "76928ece4af1b6e8cd90c501dfec690374d7a8d57d84506b9636a3247273d39d",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  },
+  {
+    "path": "artifacts/colab/rl-stocks-cpu-fda8fbe57639/checkpoint.tar.gz",
+    "bytes": 28409833,
+    "sha256": "13d1afe2ebde39ff7e86a33c6f66b4b82c6369a5d83077d00acf76a58e406ebb",
+    "reason": "substantial-members-covered-ignoring-bootstrap-log"
+  }
+]
