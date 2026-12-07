@@ -231,8 +231,8 @@
       "verification failed for rl-stocks-cpu-11df9f137f0c; aborting checkpoint.tar.gz sweep"
     ]
   },
-  "logical_bytes_removed_total": 9176719629,
-  "observed_free_space_delta_bytes_total": 9383628800,
+  "logical_bytes_removed_total": 54149188849,
+  "observed_free_space_delta_bytes_total": 54391439360,
   "pass3": {
     "logical_bytes_removed": 0,
     "observed_free_space_delta_bytes": -69840896,
@@ -248,5 +248,29 @@
     "kept_count": 74,
     "kept_bytes": 1798830844,
     "policy": "delete transport archives when all non-bootstrap members size-match retrieved/"
+  },
+  "pass4_aggressive": {
+    "when": "2026-12-07T00:37:27Z",
+    "logical_bytes_removed": 44972469220,
+    "observed_free_space_delta_bytes": 45007810560,
+    "removed_count": 2631,
+    "by_reason_bytes": {
+      "derived-html-report": 7928545775,
+      "derived-episode-json": 359906210,
+      "intermediate-checkpoint-zip": 95984193,
+      "derived-validation-json": 27544919532,
+      "derived-training-json": 2087129082,
+      "replay-buffer": 3729110692,
+      "colab-transport-archive-with-extracted-tree": 1861420516,
+      "public-release-mirror": 1365453220
+    },
+    "errors": [],
+    "policy": [
+      "Remove regenerable validation/training/episode JSON and HTML reports under artifacts/.",
+      "Remove replay buffers and Colab transport archives when an extracted tree exists.",
+      "Remove artifacts/public GitHub release mirrors.",
+      "Remove intermediate checkpoint-*.zip when selected weights/frozen exist.",
+      "Preserve frozen bundles, best/latest/model weights, compact curves/metadata, data/, ledger, .venv."
+    ]
   }
 }

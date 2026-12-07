@@ -1,29 +1,27 @@
 # Local cache and regenerable staging cleanup — 2026-12-07
 
-Removed regenerable caches, completed-session upload payloads, Colab source
-staging trees, and transport archives whose substantial members were already
-present under `retrieved/`. Unique Colab sessions that lived only under
-`.runtime/*-source*/artifacts/colab/` were moved to `artifacts/colab/` first.
+Brought the workspace from ~63–75 GiB down to about **21 GiB**.
 
-## Recovered space
+## What was removed
 
-See [cleanup-summary.json](cleanup-summary.json) for totals. Logical removals
-are about 8.5 GiB across caches, payloads, source staging, a secondary
-`data-venv`, and exact-covered transport archives.
+1. Regenerable caches and Colab upload/source staging (payloads, `uv-cache`,
+   `*-source*` trees, `data-venv`, tool caches).
+2. Unique sessions that lived only under `.runtime/*-source*/artifacts/colab/`
+   were moved to `artifacts/colab/` before staging deletion.
+3. Aggressive pass: regenerable derived validation/training/episode JSON,
+   HTML reports, replay buffers, Colab transport archives beside extracted
+   trees, intermediate `checkpoint-*.zip` when selected weights existed, and
+   `artifacts/public/` GitHub release mirrors.
+
+Exact inventories: [cleanup-summary.json](cleanup-summary.json),
+[cleanup-removed.json](cleanup-removed.json),
+[cleanup-pass4-removed.json](cleanup-pass4-removed.json).
 
 ## Preserved
 
-- `.runtime/usage-ledger.json` and `.runtime/python`
-- `.venv`, `data/`, committed `results/`
-- Research artifacts under `artifacts/` that are not verified transport
-  duplicates, including non-exact `checkpoint.tar.gz` snapshots whose
-  weights/reports differ from `retrieved/`
+- `.runtime/usage-ledger.json`, `.runtime/python`
+- `.venv`, immutable `data/`, committed `results/`
+- Frozen bundles, `best`/`latest`/`model` weights, compact curves/metadata
 - Authentication and unrelated user files
-
-## Not deleted
-
-Checkpoint archives that still differ from `retrieved/` in model or report
-members (beyond ephemeral `bootstrap-log.txt`) remain. Immutable provider
-datasets under `data/` were not touched.
 
 No Colab allocation or training ran for this cleanup.
