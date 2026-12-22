@@ -104,5 +104,16 @@ revision before later transport/checker additions; calculation code was unchange
 
 [Local path cleanup](local-path-cleanup.json) removes five superseded progress
 summaries after reconciling them against complete retained results. Every protected
-path/proof/source/ledger/plan hash remains unchanged. Full remote replay is next,
-under the already fixed single-claim CPU inference runtime and shared budgets.
+path/proof/source/ledger/plan hash remains unchanged.
+
+## Remote replay stopped on 2026-11-08
+
+The [partial replay record](remote-partial.json) covers a separate inference run.
+The last retrieved snapshot contained 90 distinct episode files. On 2026-12-22
+each SHA-256 matched its entry in the verified local result. The snapshot lacks
+14 profile TRPO episodes. Full cross-machine acceptance remains incomplete.
+Shutdown was verified and the shared ledger records a budget stop. No automatic retry.
+
+Cleanup removed one byte-identical download, `checkpoint-004.tar.gz` (8,917,389
+logical bytes). The retained `checkpoint-003.tar.gz` passed a second hash check.
+The original retrieval list still records both downloads. The ledger was unchanged.

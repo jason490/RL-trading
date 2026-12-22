@@ -1,0 +1,38 @@
+{
+  "session": "rl-stocks-cpu-5cf97c89f1b7",
+  "stopped_utc": "2026-11-08T23:32:05Z",
+  "review_date": "2026-12-22",
+  "source_revision": "6ed3c29f172e54fc3e289c5f7067e9f8b3acb434",
+  "summary_sha256": "7ec7bfc551808b35ebc1a1f8b7f73e8c1ed346ba1a883ead24fcff5423294740",
+  "training_performed": false,
+  "cleanup_verified": true,
+  "budget_stopped": true,
+  "automatic_retry": false,
+  "full_remote_acceptance": false,
+  "last_snapshot": "checkpoint-018.tar.gz",
+  "snapshot_sha256": "323317e04ceda0a5815a0e18e8c4108d87c455c466d4c800a2c0323bcc857727",
+  "local_result_sha256": "01a364f515d54920ce0042a76e5c06aa2d87165f4ab06dea0159c75e3613c5d4",
+  "required_episodes": 104,
+  "distinct_paths_matching_local_sha256": 90,
+  "matching_by_case": {
+    "smoke-ppo": 26,
+    "smoke-trpo": 26,
+    "profile-ppo": 26,
+    "profile-trpo": 12
+  },
+  "units": {
+    "measured_units": 0.13999999999998636,
+    "estimated_units": 0.15727415619691212,
+    "charged_units": 0.15727415619691212,
+    "project_units": 40.38418018372856,
+    "remaining_project_units": 109.61581981627144
+  },
+  "duplicate_cleanup": {
+    "removed": "checkpoint-004.tar.gz",
+    "retained": "checkpoint-003.tar.gz",
+    "logical_bytes_removed": 8917389,
+    "sha256": "9853912d306f3f92e5f1cf6c449076891b999f3d2fe8505cc7d54b9cce8c0b68",
+    "retained_reverified": true,
+    "ledger_sha256_before_and_after": "ae1ba9799fb548d3c161a8cf0c2e4422a2715793f2657b4c6ce34d411137ef77"
+  }
+}

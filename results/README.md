@@ -1,13 +1,16 @@
 # Research results index
 
+Start with [latest statistics, run status and cleanup](latest.md). The dated
+entries below preserve earlier findings and the status at the time of each study.
+
 Returns below are mean net total returns from separate matched symbol episodes
 on repeatedly reused2021–2023 development data. They are not annualized returns,
 a combined portfolio, or independent prospective evidence. No model has passed
 the full required multi-seed and prospective acceptance process.
 
-## Current research status
+## Historical research status
 
-Latest engineering result (2026-11-08): [TRPO/PPO smoke/profile](trpo-smoke-2026-11-08/README.md)
+Engineering result (2026-11-08): [TRPO/PPO smoke/profile](trpo-smoke-2026-11-08/README.md)
 completes four ColabCPU cases with independent saved-update/optimizer/reference
 acceptance and verified owned shutdown. No economic performance scored. Original
 failed setup preserved; total0.013209022 units, project40.226906028/150, account

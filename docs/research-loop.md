@@ -1,5 +1,46 @@
 # Bounded autonomous research
 
+## Research goal
+
+Seek sustained net returns comparable to or better than matched stock and ETF
+buy-and-hold. Keep [the latest statistics](../results/latest.md) current, remove
+unused research outputs and guard against overfitting. Work within the existing
+Colab limits, verify owned shutdown, and commit and push verified changes.
+
+1. **Record every outcome.** Read the snapshot before starting. Update it in the
+   same commit as each completed, failed or interrupted study. Date the last
+   attempt and last completed comparison separately. Link the dated machine-readable
+   evidence, dataset, protocol and checkpoint curves. Include every arm and seed,
+   selected and final steps, net returns versus holding, stock and ETF results,
+   drawdown, short-side diagnostics, gate decision, usage, cleanup and next action.
+   Mark missing metrics unavailable. Keep the last complete comparison visible
+   through engineering runs and interruptions. Preserve dated negative results.
+2. **Limit overfitting before selection.** Fix the hypothesis, trial count,
+   temporal splits, costs, baselines, checkpoint rule and stopping criteria before
+   fitting. Compare alternatives on chronological walk-forward folds within
+   training history. Fit transforms on each fold's past only, purge overlapping
+   reward and label horizons, and use only features available at decision time.
+   Track per-fold performance, dispersion across seeds and deterioration from
+   selected to final weights. Report all trials, including unsuccessful ones.
+3. **Require independent evidence.** Apply the [development targets](#development-targets)
+   to both phases. Repeated 2021–2023 comparisons are exploratory. Close a failed
+   hypothesis without extending runs, changing thresholds or cherry-picking
+   symbols or seeds. Keep the retired test closed. Freeze the candidate,
+   preprocessing, evaluation period and pass criteria before collecting fresh
+   prospective evidence. Any retuning requires a new unseen confirmation period.
+4. **Clean up after verification.** Follow [artifact retention](artifact-retention.md#cleanup-order).
+   After retrieval and shutdown checks, remove verified duplicates, stale staging
+   and regenerable outputs no longer needed for audit or recovery. Record removed
+   counts, bytes and retained evidence, or why cleanup was deferred. Preserve
+   unique models, raw data, compact curves, protocols, failures and the shared
+   ledger. Keep superseded studies out of the current snapshot.
+
+Use the [operating sequence](#efficient-order-of-work) and
+[token guidance](#token-efficient-operation) below. Dated notes describe what
+was known at the time. The latest snapshot supersedes their pending actions.
+
+## Historical engineering notes
+
 Latest local engineering acceptance (2026-11-08): all four frozen PPO/TRPO actors
 pass104 complete training-window episodes/76,544 exact paired decisions, with
 independent saved-path/accounting/metric restoration and114 original numerical
