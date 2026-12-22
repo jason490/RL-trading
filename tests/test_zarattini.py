@@ -87,10 +87,13 @@ def test_forward_filter_symmetry_neutral_and_one_year_window():
     with pytest.raises(ValueError):
         m.action()
     for _ in range(251):
-        m.update(-.001)
+        m.update(3.)
+    m.update(2.)
     assert m.action()[0] == 1
-    m.update(-.001)
+    m.update(1.)
     assert m.action()[0] == -1
+    m.update(3.)
+    assert m.action()[0] == 0.
     assert protocol()["training_performed"] is False
 
 

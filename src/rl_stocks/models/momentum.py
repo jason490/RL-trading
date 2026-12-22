@@ -1,4 +1,4 @@
-"""Fixed time-series momentum predictor on split-continuous log returns."""
+"""Sign of 252-session momentum using exact split-adjusted price endpoints."""
 
 from collections import deque
 import math
@@ -6,15 +6,15 @@ import math
 
 class TimeSeriesMomentum:
     def __init__(self):
-        self.returns = deque(maxlen=252)
+        self.prices = deque(maxlen=253)
 
-    def update(self, log_return):
-        if not math.isfinite(log_return):
-            raise ValueError("finite log return required")
-        self.returns.append(log_return)
+    def update(self, adjusted_close):
+        if not math.isfinite(adjusted_close) or adjusted_close <= 0:
+            raise ValueError("positive split-adjusted close required")
+        self.prices.append(adjusted_close)
 
     def action(self):
-        if len(self.returns) < 252:
+        if len(self.prices) < 253:
             raise ValueError("one trading year of causal history required")
-        trend = math.fsum(self.returns)
+        trend = self.prices[-1] - self.prices[0]
         return (float((trend > 0) - (trend < 0)), 1., 1., 1.)

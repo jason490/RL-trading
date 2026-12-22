@@ -71,7 +71,9 @@ def replay(arm, source, episode, daily):
         bar = source["bars"][i]
         move, vol = source["features"][i][:2]
         if arm == "momentum_252":
-            model.update(move)
+            if bar["adjustments"] != "split_adjusted_with_dividends" or bar["split"] != 1:
+                raise ValueError("split-adjusted price endpoints required")
+            model.update(bar["close"])
         else:
             context_row = daily_inputs(daily, bar["session"], bar["available_time"],
                                        masked=arm == "gaussian")

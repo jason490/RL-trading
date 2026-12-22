@@ -18,7 +18,7 @@ compares three predictors with no fitted weights, seeds or checkpoint selection.
 
 | Model | Information at the daily decision |
 | --- | --- |
-| Time-series momentum | Sign of the last 252 split-continuous daily log returns summed through today's close |
+| Time-series momentum | Compare split-adjusted closes 252 sessions apart, mathematically equivalent to the sign of cumulative log return with exact zero on ties |
 | Gaussian hidden Markov filter | Forward probability of an up state, with symmetric 95% persistence and standardized daily return emissions centered at ±0.10 |
 | Filter with Zarattini context | Same filter plus a fixed shift of ±0.20 in log odds for an up or down SPY breakout |
 
