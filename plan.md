@@ -68,8 +68,7 @@ src/rl_stocks/
     execution/                     # simulated orders, stops, target-zone fills
     rewards/                       # independently configurable reward components
   models/                          # predictors outside reinforcement learning
-    momentum.py                    # time-series momentum
-    regime/                        # forward-only latent state filters
+    classifiers.py                 # logistic regression and Extra Trees probabilities
   rl/
     registry/                      # RL model factory
     ppo/
@@ -104,7 +103,8 @@ docs/                              # schemas, provider audits, experiment decisi
 
 Do not create every provider or feature module immediately. Add each implementation when its milestone needs it. Keep dependencies optional where possible so a price-only experiment does not require sentiment/options packages.
 
-The causal dataset feeds both RL policies and [non-RL models](docs/non-rl-models.md).
+The causal dataset feeds both RL policies and [supervised models](docs/non-rl-models.md).
+Indicators only supply input features. Learned predictions drive trading decisions.
 They share execution, accounting and benchmark reporting. Keep training and
 model-specific preprocessing separate from the common simulator.
 

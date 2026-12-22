@@ -1,6 +1,6 @@
 # rl-stocks
 
-A Python toolkit for comparing reinforcement learning, statistical models and momentum strategies on historical stock and ETF data. Build reproducible datasets and compare simulated trading against matched buy-and-hold baselines.
+A Python toolkit for comparing reinforcement learning and supervised machine learning models on historical stock and ETF data. Build reproducible datasets and compare simulated trading against matched buy-and-hold baselines.
 
 **Research only:** no model has established robust, prospective benchmark-beating performance. Broker-order execution is not enabled. See [research results](results/README.md) for measured outcomes and limitations.
 
@@ -73,7 +73,7 @@ Use [training](docs/training.md) and [evaluation](docs/evaluation.md) to design 
 
 ## Documentation
 
-- [Latest statistics](results/latest.md) and [non-RL comparisons](docs/non-rl-models.md).
+- [Latest statistics](results/latest.md) and [supervised models](docs/non-rl-models.md).
 - [Documentation index](docs/README.md): category guides and operating procedures.
 - [Capability overview](docs/capabilities.md): implemented components and pending work.
 - [Verification](docs/verification.md): checks actually performed and artifact evidence.

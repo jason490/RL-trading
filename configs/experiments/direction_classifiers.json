@@ -1,0 +1,24 @@
+{
+  "schema": "direction-classifiers-v1",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "source_context": "75da51531e01d294b3847db2ffa95ccef266512fe9efbca6883624f33627ac7a",
+  "training_start": "2016-01-04",
+  "evaluation_years": [2018, 2019, 2020],
+  "features": ["baseline", "zarattini"],
+  "models": {
+    "logistic": {"seeds": [11], "params": {"C": 0.1, "max_iter": 500, "solver": "lbfgs"}},
+    "extra_trees": {"seeds": [11, 23, 37], "params": {"n_estimators": 64, "min_samples_leaf": 100, "max_depth": 6, "n_jobs": 1, "max_features": 1.0}}
+  },
+  "label": "Best of flat, short or long from cash at next open, using the simulator and liquidation at that close, with costs. Ties go to cash. No future label or indicator directly controls exposure.",
+  "folds": "Original 26-symbol training panel. Fit only completed labels published before first probe decision per year. Fit normalization separately per fold. One fixed fit per year, arm and seed, no checkpoint search.",
+  "decision": "Argmax class probability, ties flat. Daily action [side,1,1,1] on continuous original training window. Unchanged execution and costs, matched holding.",
+  "gate": "Require >=1% pooled multiclass Brier improvement vs fold training priors and improvement in at least two years. Require mean stock, ETF and median stock excess >=-2pp, drawdown worsening <=2pp. Indicator must additionally improve Brier and return over matched baseline. Require at least 2/3 Extra Trees seeds, one deterministic logistic. No promotion, development or retired test.",
+  "maximum_units": 0.25,
+  "deadline_seconds": 7200,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "claim": ".runtime/direction-classifiers-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false
+}

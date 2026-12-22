@@ -30,14 +30,6 @@ class Checkpoint:
             return 0
         return int(self.close > self.noise_upper) - int(self.close < self.noise_lower)
 
-    @property
-    def exit_long(self):
-        return self.close < max(self.noise_upper, self.vwap)
-
-    @property
-    def exit_short(self):
-        return self.close > min(self.noise_lower, self.vwap)
-
 
 def zarattini_beat_the_market(sessions, bars):
     """Yield half-hour checkpoints using a complete XNYS schedule and SPY SIP bars.

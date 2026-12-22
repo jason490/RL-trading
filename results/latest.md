@@ -4,7 +4,7 @@ Reviewed 2026-12-22. **No model has passed multi-seed and prospective confirmati
 The last Colab attempt stopped. The shared ledger records a budget stop and all
 owned sessions as stopped. Do not restart automatically.
 
-## Latest non-RL diagnostic · 2026-12-22
+## Archived fixed-rule diagnostic · 2026-12-22
 
 On the [2018–2020 training window](zarattini-2026-12-22/README.md), momentum
 returned −6.13%, the Gaussian regime model −21.34% and the same model with

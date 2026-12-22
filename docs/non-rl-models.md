@@ -1,74 +1,74 @@
-# Models outside reinforcement learning
+# Supervised trading models
 
-The daily RL agents jointly learn direction, exposure and three protective
-parameters. This makes it hard to tell whether a poor return comes from the
-forecast, sizing or the exits. In the [saved comparison](../results/recurrent-offpolicy-fit-2026-10-31/README.md),
-the final SAC model did better on the fitted period and worse on development
-than its earlier checkpoint. That pattern is consistent with overfitting.
-The changing market period and execution choices also matter. Even a
-[constant long request](../results/feasible-references-2026-10-31/README.md)
-lagged passive holding by 13.17 percentage points on the fitted period.
+The project compares models that learn from labeled outcomes with RL policies
+that learn through simulated interaction. **Indicators are inputs only.**
+They never place trades, set exposure, override model probabilities or close
+positions. Fixed rules are historical diagnostics or benchmarks only.
 
-## Separate predictors from execution
+## Why separate direction from execution
 
-Use `src/rl_stocks/models/` for statistical and supervised predictors. Existing
-RL policies stay in `rl/`. Keep data, execution, directional accounting and
-reports shared. The [fixed diagnostic](../configs/experiments/zarattini_regime.json)
-compares three predictors with no fitted weights, seeds or checkpoint selection.
+The RL policy learns signed exposure, stop distance and two take-profit
+parameters together. The [saved SAC comparison](../results/recurrent-offpolicy-fit-2026-10-31/README.md)
+shows higher fitted returns and weaker development returns at the final
+checkpoint. This is consistent with overfitting, although market differences
+and execution also matter. Supervised models let us measure forecast quality
+separately from the simulated trading results.
 
-| Model | Information at the daily decision |
+| Model | What it learns |
 | --- | --- |
-| Time-series momentum | Compare split-adjusted closes 252 sessions apart, mathematically equivalent to the sign of cumulative log return with exact zero on ties |
-| Gaussian hidden Markov filter | Forward probability of an up state, with symmetric 95% persistence and standardized daily return emissions centered at ±0.10 |
-| Filter with Zarattini context | Same filter plus a fixed shift of ±0.20 in log odds for an up or down SPY breakout |
+| Multinomial logistic regression | Regularized weights for each feature and class, with a deterministic solver |
+| Extremely randomized trees (Extra Trees) | Nonlinear feature combinations from 64 trees using randomized split thresholds, evaluated with seeds 11, 23 and 37 |
 
-The probabilities express model assumptions. They have no empirical calibration.
-Start each symbol independently with 252 prior observations. Use raw causal
-features, skipping the pooled normalizer. Every arm requests a signed unit
-exposure with the same wide protective geometry. The simulator enforces
-next-open fills, fees, impact, borrow, gaps, whole shares and the 20-session
-limit. The long, short and cash diagnostics supply fixed references. Calendar
-years slice a single continuous equity path, so they are correlated.
+The [fixed protocol](../configs/experiments/direction_classifiers.json)
+uses the same 26 symbols, dates and execution rules for both. Each classifier
+learns which of short, cash and long would have yielded the most net cash
+from a flat account at the next open through that session's close. Labels
+include protective fills, entry and liquidation costs and short borrow.
+Ties favor cash. The only label inputs are completed simulated outcomes.
+The model never sees the future winner or the eventual declining-stock cohort.
 
-## Zarattini indicator
+For trading evaluation the highest predicted probability chooses direction,
+with ties flat. Protective coordinates are fixed across classifiers. A
+continuous account can carry positions for up to 20 sessions. As a result,
+single-session classification quality and multi-session returns can differ.
+The study measures both. There is no threshold tuning or checkpoint selection.
 
-[Zarattini, Aziz and Barbon](https://concretumgroup.com/wp-content/uploads/2026/02/Beat-the-Market.pdf)
-study intraday SPY momentum. The project uses five-minute bars, half-hour
-checkpoints and a volume-weighted typical-price approximation to VWAP. The
-indicator compares the completed bar with the prior 14 sessions' mean absolute
-move from the open at that same time. The upper band uses the higher of the
-open and prior close, the lower band the lower of the two. Volatility uses
-14 completed close-to-close returns. The long exit threshold is the higher of
-the upper band and VWAP, the short exit threshold the lower of the lower band
-and VWAP. These flags are available for separate intraday research.
+## Feature comparison
 
-The daily adaptation uses only the 15:30 New York signal, assumed available
-at 15:45. It tests persistence into the next session. It cannot reproduce
-intraday entries, closing-auction exits or leveraged results from the paper.
-Alpaca SIP split-adjusted bars supply context only. The original Yahoo bars
-still determine every fill, corporate action and holding return. Historical
-publication times and revision vintages are unverified.
+Both model families use the same seven daily features. The second arm adds
+five SPY context fields from [Zarattini, Aziz and Barbon's intraday research](https://concretumgroup.com/wp-content/uploads/2026/02/Beat-the-Market.pdf).
+They are readiness, signed breakout, same-time noise magnitude, relative VWAP
+distance and realized volatility. None receives a hand-assigned trading weight.
+The existing RL model schemas stay frozen.
 
-The feature module exposes readiness, signed breakout, band width parameter,
-relative distance to VWAP and realized volatility. Only direction enters this
-comparison. A missing bar invalidates subsequent VWAP checkpoints that day.
-Missing historical slots, short days and late readings cause explicit
-unavailability. No earlier value is carried forward. An unavailable signal
-adds zero evidence to the filter. Existing RL input dimensions remain frozen.
+The feature module uses regular-session five-minute Alpaca SIP bars with
+split adjustment. At 15:30 New York time it measures absolute movement from
+the open over the prior 14 sessions at that same time. Gap-adjusted anchors
+use the higher and lower of the opening price and prior close. VWAP uses
+volume-weighted typical prices. Volatility uses 14 completed daily returns.
+The daily join assumes 15 minutes of publication lag. A missing VWAP prefix,
+missing historical slot, late publication or short day produces an explicit
+unavailable vector. No stale data is carried forward. Historical vintages
+are unverified. Yahoo bars alone determine daily fills and corporate actions.
 
-## Reproduce
+## Reproduction and controls
 
-With the original dataset specified in the protocol and Alpaca credentials
-for any uncached months, run from the repository root with a fresh output path.
+1. Run `PYTHONPATH=src .venv/bin/python scripts/prepare_direction_classifiers.py`
+   with the pinned original dataset. Missing months require Alpaca credentials.
+   The historical downloader uses the shared request pacer. Source changes
+   invalidate the comparison. The resulting training-only payload has 32,188 rows.
+2. The Colab CPU worker fits each year using labels available strictly before
+   the first decision of that year. Fit rows start in 2016. Probe executions span
+   2018, 2019 and 2020 through December 2. Normalize each fold independently.
+   The last unresolved label is purged. Preprocessing never uses the probe.
+3. The reviewed controller `rl_stocks.runtime.colab.direction` uses the shared
+   ledger, a single-use claim and a 0.25-unit study cap. It checks the kernel,
+   retains model parameters and probabilities, verifies shutdown and compares
+   portable predictions with native probabilities. It cannot restart a stopped job.
+4. Compare multiclass Brier scores with historical class frequencies and report
+   net stock and ETF returns, median stock excess, drawdowns and short-side P&L.
+   These are internal training folds. Development and retired history stay closed.
 
-```bash
-PYTHONPATH=src .venv/bin/python scripts/compare_zarattini.py --output artifacts/zarattini-v1
-```
-
-Monthly SPY chunks live in `data/raw/zarattini/`. The downloader uses the
-shared historical request pacer. Changed source bars fail the pinned comparison.
-The training-era diagnostic covers the original 22 stocks and four ETFs from
-January 2018 through December 2, 2020. It requires the original buy-and-hold
-paths. See `summary.json` for all arms, coverage, decision criteria and
-short-side results. Each arm also saves one complete JSON path per symbol.
-Reused training history cannot establish future performance.
+The earlier [fixed-rule diagnostic](../results/zarattini-2026-12-22/README.md)
+is archived. Its code is available at revision `de2d847`. Its losses do not
+answer whether a learned classifier benefits from those inputs.

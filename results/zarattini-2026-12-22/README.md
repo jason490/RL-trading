@@ -1,4 +1,8 @@
-# Non-RL momentum and regime models
+# Archived fixed-rule diagnostic
+
+This comparison used no fitted machine learning models. The original code is
+retained in Git at revision `de2d847`. Current experiments use indicators only
+as [model inputs](../../docs/non-rl-models.md).
 
 **All three models failed the preregistered comparison.** Adding the 15:30
 Zarattini SPY breakout reduced mean return by 0.53 percentage points. The

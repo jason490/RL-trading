@@ -75,6 +75,9 @@ class TrpoSmokeJob(ColabJob):
     def admission_record(self):
         return None
 
+    def validate_input(self, payload):
+        return validate_dataset(payload)
+
     def preflight(self, payload):
         """Specialized inference jobs may require additional completed evidence."""
 
@@ -120,7 +123,7 @@ class TrpoSmokeJob(ColabJob):
         if self.accelerator != "CPU":
             raise ValueError("fixed CPU smoke allocation required")
         dataset = Path(dataset)
-        payload = validate_dataset(json.loads(dataset.read_text()))
+        payload = self.validate_input(json.loads(dataset.read_text()))
         source = repository_state(self.root)
         if not source["revision"] or source["dirty"]:
             raise ValueError("clean committed smoke source required")
@@ -140,6 +143,11 @@ class TrpoSmokeJob(ColabJob):
         for command in ("usage", "new", "exec", "upload", "download", "stop", "sessions", "status"):
             self.short([command, "--help"])
         version, usage = self.short(["version"]), self.meter()
+        if (self.ledger.value["budget_stopped"] or usage.assignments or usage.rate
+                or usage.balance <= self.ledger.account_teardown_balance
+                or self.ledger.value["consumed"] >= self.ledger.value["working_limit"]
+                or any(a["status"] != "stopped" for a in self.ledger.value["attempts"])):
+            raise BudgetStop("reviewed ledger and healthy idle account required before claim")
         self.output = self.root / "artifacts/colab" / self.session
         self.output.mkdir(parents=True, exist_ok=False)
         upload = self.prepare_input(dataset, self.output / "upload.tar.gz", source)
