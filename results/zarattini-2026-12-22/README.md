@@ -4,13 +4,13 @@ This comparison used no fitted machine learning models. The original code is
 retained in Git at revision `de2d847`. Current experiments use indicators only
 as [model inputs](../../docs/non-rl-models.md).
 
-**All three models failed the preregistered comparison.** Adding the 15:30
+**All three fixed rules failed the preregistered comparison.** Adding the 15:30
 Zarattini SPY breakout reduced mean return by 0.53 percentage points. The
 effect differed across groups. Stocks gained 1.95 points relative to the
 unmodified filter while ETFs lost 14.17 points. Two of three annual slices
-improved, but the full-period criterion failed. No model advances.
+improved, but the full-period criterion failed. The comparison is closed.
 
-The [protocol](../../configs/experiments/zarattini_regime.json) fixes the
+The [protocol](protocol.json) fixes the
 2017-12-29 decision anchor and 2018-01-02 through 2020-12-02 executions.
 Returns are net total returns averaged across separate accounts on the original
 22 stocks and four ETFs. Each path starts with $100,000. These are reused
@@ -65,13 +65,15 @@ all 22 unaffected momentum files byte for byte. All 78 corrected paths and
 57,408 decisions passed saved metric, holding path, fee and side reconciliation.
 We checked all momentum requests against the split-adjusted endpoints.
 
-Local outputs are under `artifacts/zarattini-v2/`. The original summary and
-four changed paths remain under `artifacts/zarattini-v1/`. The
+All 85 remaining files from `artifacts/zarattini-v1/` and
+`artifacts/zarattini-v2/` are preserved under their original paths inside
+`artifacts/archive/zarattini-rules-2026-12-22.tar.gz`. We checked each file
+byte for byte before removing loose copies. See the
+[archive checksum](../direction-classifiers-2026-12-22/cleanup.json). The
 [verification record](verification.json) identifies the duplicate removal
 and protected ledger. No training, fitting, order submission, Colab allocation,
 development scoring or retired-test evaluation occurred.
 
-Close this fixed comparison. A distinct follow-up should test whether a
-supervised model can estimate the net advantage of short versus cash and
-long after execution costs, with an explicit option to abstain. Use chronological
-training folds and measure probability calibration before any trading screen.
+The [supervised follow-up](../direction-classifiers-2026-12-22/README.md)
+tested the indicator as a model input only. The archived rule implementations
+and their launcher have been removed from the active project.

@@ -69,6 +69,27 @@ are unverified. Yahoo bars alone determine daily fills and corporate actions.
    net stock and ETF returns, median stock excess, drawdowns and short-side P&L.
    These are internal training folds. Development and retired history stay closed.
 
+## Replay the completed study
+
+With the original immutable datasets and retrieved session folder present, run
+the offline evaluator from the repository root. This command verifies the
+downloaded archive, fold identities, normalization, model hashes, prediction
+parity and matched holding paths. It performs no fitting or allocation.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_direction_classifiers.py \
+  artifacts/colab/rl-stocks-cpu-cec8304baa48 \
+  --output artifacts/direction-classifiers-v1/verified.json
+```
+
+The [study report](../results/direction-classifiers-2026-12-22/README.md)
+includes all eight comparisons. Each cell in the JSON records monthly cumulative
+returns in `history.monthly_cumulative` and mean annual account returns in
+`history.annual_mean_returns`. Each pair follows `history.columns`. Returns
+are fractions. The final December observation ends on December 2, 2020.
+The 24 portable model files are in `retrieved/artifacts/classifiers/` inside
+the local session folder. Git contains the metrics and checksums only.
+
 The earlier [fixed-rule diagnostic](../results/zarattini-2026-12-22/README.md)
 is archived. Its code is available at revision `de2d847`. Its losses do not
 answer whether a learned classifier benefits from those inputs.

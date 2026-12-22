@@ -1,19 +1,37 @@
 # Latest research statistics
 
-Reviewed 2026-12-22. **No model has passed multi-seed and prospective confirmation.**
-The last Colab attempt stopped. The shared ledger records a budget stop and all
-owned sessions as stopped. Do not restart automatically.
+Updated December 22, 2026. **No model has passed multi-seed and prospective
+confirmation.** The latest Colab CPU study completed and shutdown was verified.
+No model is approved for trading.
 
-## Archived fixed-rule diagnostic · 2026-12-22
+## Supervised classifiers · December 22, 2026
 
-On the [2018–2020 training window](zarattini-2026-12-22/README.md), momentum
-returned −6.13%, the Gaussian regime model −21.34% and the same model with
-Zarattini context −21.87%, against +56.45% holding. All failed. The indicator
-reduced the overall mean by 0.53 percentage points. No weights were fitted,
-no development or retired data scored and no Colab units spent. The dated
-[results](zarattini-2026-12-22/summary.json) include annual, stock, ETF, risk
-and short-side diagnostics. This comparison tested a daily adaptation of an
-intraday signal. It does not establish an effect on the RL models.
+The [last completed study](direction-classifiers-2026-12-22/README.md)
+compared logistic regression and Extra Trees using three annual forward
+folds within training history, January 2018 through December 2, 2020.
+Each model used seven daily inputs. “+ SPY” adds five Zarattini features.
+All eight comparisons failed. No classifier selected cash. Adding SPY
+features increased short losses and reduced returns for every seed.
+
+| Model | Seed | Overall | Stocks | ETFs | Median stock excess (pp) | Drawdown | Stocks ahead | Decliners |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Buy and hold | — | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
+| Logistic | 11 | 50.65% | 47.33% | 68.90% | −22.06 | −42.46% | 7/22 | 0/2 |
+| Logistic + SPY | 11 | 4.32% | 1.98% | 17.24% | −55.55 | −42.53% | 0/22 | 0/2 |
+| Extra Trees | 11 | 34.09% | 35.51% | 26.25% | −19.76 | −42.16% | 2/22 | 0/2 |
+| Extra Trees | 23 | 41.33% | 40.56% | 45.54% | −16.33 | −40.34% | 7/22 | 0/2 |
+| Extra Trees | 37 | 39.94% | 41.01% | 34.06% | −16.13 | −41.41% | 5/22 | 0/2 |
+| Extra Trees + SPY | 11 | −16.26% | −16.50% | −14.93% | −70.26 | −48.53% | 0/22 | 0/2 |
+| Extra Trees + SPY | 23 | −26.02% | −24.26% | −35.70% | −75.17 | −51.89% | 0/22 | 0/2 |
+| Extra Trees + SPY | 37 | −37.03% | −36.11% | −42.10% | −96.17 | −59.08% | 0/22 | 0/2 |
+
+Returns are mean net totals across separate accounts. Drawdown is the
+mean maximum drawdown. Decliners counts the two losing stocks with both
+positive model return and positive short P&L. The classifiers used one fixed
+fit per fold. No checkpoint selection or development evaluation occurred.
+See the [monthly chart](direction-classifiers-2026-12-22/returns.png),
+[all fold metrics and hashes](direction-classifiers-2026-12-22/evaluation.json)
+and [protocol](../configs/experiments/direction_classifiers.json).
 
 ## Last completed RL development comparison · 2026-10-31
 
@@ -40,23 +58,19 @@ steps. Repeated selection on this period can exaggerate performance. One seed
 cannot establish stability. The [saved comparison](recurrent-offpolicy-2026-10-31/acceptance.json)
 contains the dataset and protocol hashes, all checkpoint curves and group metrics.
 
-## Last Colab attempt · 2026-11-08
+## Compute, cleanup and next action
 
-[PPO/TRPO inference](trpo-smoke-2026-11-08/remote-partial.json) produced
-90 of 104 matching episode files in the last snapshot. The complete local check
-passed. Remote verification remains incomplete and produced no new trading score.
-Shutdown was verified. Measured usage was 0.14 units and the conservative charge
-was 0.157274. Cumulative usage was 40.384180 of 150 units, leaving 109.615820
-before the ceiling. Teardown starts by 130 units. The account floor remains 150
-with teardown by 170. The remaining balance in the project budget does not
-override the recorded stop.
+The latest study showed a 0.00-unit balance change. The ledger charged
+0.002602 estimated units of the approved 0.25. Total project use is
+40.386782 of 150, leaving 109.613218 to the ceiling and 89.613218 to
+the teardown threshold. The account reported 200.00 units, with teardown
+by 170 and a protected floor of 150. No active sessions remained. The
+[interrupted PPO/TRPO replay](trpo-smoke-2026-11-08/remote-partial.json)
+remains stopped.
 
-## Cleanup and next action
-
-The [December 7 cleanup](local-cache-cleanup-2026-12-07/README.md) removed
-caches, staging and derived outputs. On December 22 one duplicate download
-was removed (8,917,389 bytes) and its retained copy reverified. The non-RL
-audit also removed 74 byte-identical paths (65,979,847 bytes). Review the
-stop and the remaining study allowance before considering any further allocation.
-Keep the retired test closed. Follow the [research goal](../docs/research-loop.md#research-goal)
-for the next study.
+The [cleanup record](direction-classifiers-2026-12-22/cleanup.json) covers
+the archived rule outputs, verified duplicate removal and retained classifier
+files. The next hypothesis is to predict net payoffs for holding or switching
+positions, including costs and the option to stay in cash. Define a new
+[protocol](../docs/research-loop.md#research-goal) before fitting. Keep the
+retired test closed.

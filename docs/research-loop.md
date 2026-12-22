@@ -6,6 +6,9 @@ Seek sustained net returns comparable to or better than matched stock and ETF
 buy-and-hold. Keep [the latest statistics](../results/latest.md) current, remove
 unused research outputs and guard against overfitting. Work within the existing
 Colab limits, verify owned shutdown, and commit and push verified changes.
+Compare learned models across reinforcement learning and supervised learning.
+Indicators may supply causal input features only. Keep fixed trading rules in
+historical diagnostics and use matched benchmarks to measure performance.
 
 1. **Record every outcome.** Read the snapshot before starting. Update it in the
    same commit as each completed, failed or interrupted study. Date the last

@@ -13,8 +13,10 @@ flowchart LR
     S --> F[Causal feature families]
     F --> D[Chronological datasets]
     D --> N[Training-only normalizer]
-    D --> M[Supervised classifiers]
-    M --> S1[Shared execution simulator]
+    D --> P[Purged labels and fold-specific normalization]
+    P --> M[Supervised classifiers]
+    M --> C[Class probabilities and direction]
+    C --> S1[Shared execution simulator]
     E --> S1
     S1 --> R
     N --> E[Gymnasium simulator]
@@ -41,7 +43,8 @@ flowchart LR
 | `environment/rewards` | Net-equity reward | Hard exposure constraints |
 | `risk` | Action decoding and executable-price geometry | Reward shaping |
 | `rl/*` | Shared factory and separate algorithm settings | Test-set selection |
-| `models/*` | [Non-RL predictors](non-rl-models.md), learned classifier parameters and probabilities | Simulator fills, provider calls or test-set selection |
+| `models/*` | [Supervised predictors](non-rl-models.md), learned classifier parameters and probabilities | Simulator fills, provider calls or test-set selection |
+| `training/supervised` | Purged labels, fit-only preprocessing and Colab training | Trade execution and development selection |
 | `training` | Seeds, checkers, checkpoints, validation selection, run metadata | Live inference scheduling |
 | `evaluation` | Deterministic validation/test paths and baselines | Training normalization updates |
 | `inference` | Bundle validation and frozen prediction | Learning or replay-buffer mutation |

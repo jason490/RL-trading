@@ -1,0 +1,32 @@
+{
+  "archive": {
+    "archive_bytes": 11729125,
+    "files": 85,
+    "original_bytes": 72932470,
+    "path": "artifacts/archive/zarattini-rules-2026-12-22.tar.gz",
+    "sha256": "e38ec0f64532c7c507d4295c8542d03e240e0cd830aa51c587a752e5bf503260"
+  },
+  "ledger_sha256": "0ab1469221e89dbf4594a936a5b011f3247d5038afe6217bc772d01150294359",
+  "net_logical_bytes_saved": 73308996,
+  "retained_archive_sha256": "3d10fd958b7e4cdea21271798cecf2ddb2a17047693b4847d166a8fe5ff4596a",
+  "retained_model_files": 24,
+  "staging": [
+    {
+      "bytes": 12069525,
+      "path": "artifacts/colab/rl-stocks-cpu-cec8304baa48/upload.tar.gz",
+      "sha256": "f5bb96108e58ff991d58de2beddab5d8ebacf6ead0c62eb4aea4ab6ff92af197"
+    },
+    {
+      "bytes": 5227,
+      "path": ".runtime/rl-stocks-cpu-cec8304baa48/bootstrap-progress.txt",
+      "sha256": "1db61fc13842cb518cf0f65e32f1ce57462840c45b334552b9a42532aaddb19e"
+    },
+    {
+      "bytes": 30899,
+      "path": "artifacts/direction-classifiers-v1/evaluation.json",
+      "sha256": "7410a26181c23ebec686005ceb24bc0b1ec43e2a85572396481cb83bc55fac7b"
+    }
+  ],
+  "temporary_checkout_removed": true,
+  "upload_members_verified": 855
+}

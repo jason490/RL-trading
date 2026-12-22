@@ -68,3 +68,32 @@ def test_budget_stop_does_not_consume_new_claim(tmp_path, monkeypatch):
     with pytest.raises(BudgetStop, match="before claim"):
         job.run_smoke(dataset)
     assert not job.calls and not (tmp_path / job.spec["claim"]).exists()
+
+
+def test_scoring_uses_fit_prior_and_correct_short_flat_long_columns():
+    from rl_stocks.evaluation.direction_classifiers import scores
+    labels = np.array([-1, 0, 1])
+    result = scores(np.array([-1, -1, -1, 1]), labels, np.eye(3))
+    assert result["brier"] == 0 and result["accuracy"] == 1
+    assert result["prior_brier"] == pytest.approx((.125 + 1.625 + 1.125) / 3)
+    assert result["prior_accuracy"] == pytest.approx(1 / 3)
+    assert result["label_counts"] == [1, 1, 1]
+
+
+def test_monthly_history_carries_accounts_and_matches_each_holding_date():
+    from rl_stocks.evaluation.direction_classifiers import return_history
+
+    def rows(a, b):
+        return [dict(session="2018-12-28", equity=90000), dict(session="2018-12-31", equity=a),
+                dict(session="2019-01-02", equity=b)]
+
+    runs = {s: dict(symbol=s, rows=rows(a, b),
+                    baselines={"buy_hold": {"rows": rows(100000, 90000)}})
+            for s, a, b in [("SPY", 150000, 180000), ("QQQ", 50000, 50000)]}
+    history = return_history(runs)
+    assert history["monthly_cumulative"]["2018-12"] == pytest.approx([0, 0])
+    assert history["monthly_cumulative"]["2019-01"] == pytest.approx([.15, -.1])
+    assert history["annual_mean_returns"]["2019"] == pytest.approx([.10, -.1])
+    runs["SPY"]["rows"][0]["session"] = "2018-12-27"
+    with pytest.raises(ValueError, match="unmatched holding date"):
+        return_history(runs)

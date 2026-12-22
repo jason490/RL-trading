@@ -15,6 +15,14 @@ The default schema is `daily-indicators-v1`; adding completed weekly context pro
 
 EMA starts from the first causal close and masks values until its stated window; it is not seeded from a future-window mean. RSI initializes from the first 14 gains/losses, then applies Wilder smoothing. A flat price series has RSI 50; positive gains with zero losses give 100. ATR uses max(high-low, abs(high-previous close), abs(low-previous close)), initializes with the first 14 ranges and applies Wilder smoothing thereafter. These explicit conventions can differ from library implementations; they are versioned assumptions.
 
+## Optional SPY intraday context
+
+The [supervised study](non-rl-models.md#feature-comparison) compares the seven
+daily inputs above with the same inputs plus five SPY fields computed by
+`features/market/zarattini_beat_the_market.py`. The field named
+`spy_zarattini_signal` records a signed breakout. It is a feature, never an
+order or a target position. No default RL bundle includes these fields.
+
 ## Splits and price units
 
 For raw prices, a cumulative split factor is built forward using only effective splits observed by that row. OHLC are multiplied by that factor and volume divided by it for split-continuous indicators. No future split factor is needed. Ratios/returns remain dimensionless. ATR is divided back by the current factor before the simulator decodes price levels. Already split-adjusted Yahoo/Alpaca series carry split=1 so the adjustment is not applied twice.

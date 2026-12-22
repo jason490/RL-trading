@@ -6,7 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
-## Current recurrent-profile evidence — 2026-10-30
+## Supervised classifiers — 2026-12-22
+
+All 24 Colab CPU fits on Python 3.13.18 passed parameter, preprocessing and
+prediction restoration. Replaying 153,088 decisions reproduced the matched
+holding paths. Shutdown was verified. No classifier passed the predictive or
+economic criteria. See the [dated comparison](../results/direction-classifiers-2026-12-22/README.md)
+and [latest statistics](../results/latest.md) for outcomes and limits.
+
+## Recurrent-profile evidence — 2026-10-30
 
 The user-approved corrected CPU engineering profile from clean738a573 ran on
 Colab Python3.13.18.64 GRU-SAC updates,64 native SAC updates and3,000 PPO
