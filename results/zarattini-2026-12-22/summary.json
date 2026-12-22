@@ -1,0 +1,391 @@
+{
+  "arms": {
+    "gaussian": {
+      "annual": {
+        "2018": -0.11081830186561409,
+        "2019": -0.010666132987187271,
+        "2020": -0.11452371953873461
+      },
+      "comparable": false,
+      "decliners": {
+        "cohort": "ex-post-negative-buy-hold-stocks-reporting-only",
+        "count": 2,
+        "positive_policy_and_short_pnl_count": 0,
+        "records": [
+          {
+            "buy_hold_return": -0.17074780922193677,
+            "episode": "CVX-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 393,
+            "long_costs": 3146.537015570296,
+            "long_net_pnl": -14930.444031866762,
+            "long_return_contribution": -0.14930444031866763,
+            "max_equity_reconciliation_error": 3.346940502524376e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": -0.006189755277423714,
+            "positive_policy_and_short_pnl": false,
+            "sessions": 736,
+            "short_active_sessions": 428,
+            "short_costs": 7845.072508818658,
+            "short_net_pnl": 14311.468504124088,
+            "short_return_contribution": 0.1431146850412409,
+            "symbol": "CVX"
+          },
+          {
+            "buy_hold_return": -0.40248057303353013,
+            "episode": "XOM-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 374,
+            "long_costs": 3429.634407186916,
+            "long_net_pnl": -31479.201047145805,
+            "long_return_contribution": -0.31479201047145805,
+            "max_equity_reconciliation_error": 3.7834979593753815e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": -0.18031850330874122,
+            "positive_policy_and_short_pnl": false,
+            "sessions": 736,
+            "short_active_sessions": 456,
+            "short_costs": 9780.146769560464,
+            "short_net_pnl": 13447.35071627138,
+            "short_return_contribution": 0.1344735071627138,
+            "symbol": "XOM"
+          }
+        ]
+      },
+      "groups": {
+        "etf": {
+          "buy_hold_max_drawdown": -0.34073494920756275,
+          "buy_hold_return": 0.4714601263306348,
+          "count": 4,
+          "excess_return": -0.3789620710180056,
+          "max_drawdown": -0.3276707892933752,
+          "median_excess_return": -0.3301102303272317,
+          "net_return": 0.0924980553126292
+        },
+        "stock": {
+          "buy_hold_max_drawdown": -0.3640432336062538,
+          "buy_hold_return": 0.5814593877458677,
+          "count": 22,
+          "excess_return": -0.850478194187861,
+          "max_drawdown": -0.5084075662840039,
+          "median_excess_return": -0.8329785942686586,
+          "net_return": -0.2690188064419933
+        }
+      },
+      "holding_annual": {
+        "2018": -0.0036061269571575497,
+        "2019": 0.334467647535555,
+        "2020": 0.15089257388096342
+      },
+      "mean_costs": 9459.388607947654,
+      "mean_max_drawdown": -0.4806019082854456,
+      "mean_sharpe": -0.21993698038178727,
+      "mean_turnover": 213.22415135395843,
+      "mean_volatility": 0.2955457194392516,
+      "paths_sha256": "7f22fabf9946d70578cb522b85be970f5ef991e95eb5c49aea9c8345fa2c3787",
+      "score": -0.2134008277105129,
+      "stock_excess_by_symbol": {
+        "AAPL": -1.0065991560398853,
+        "AMT": -1.1551244274329522,
+        "AMZN": -2.1635167051313537,
+        "APD": -1.0482007757455056,
+        "BAC": -0.38871828068991954,
+        "CAT": -0.636109240782763,
+        "CVX": 0.16455805394451306,
+        "DIS": -0.6723613657508721,
+        "DUK": -0.61216433193262,
+        "GOOGL": -0.982043757421852,
+        "HD": -0.23854248462079664,
+        "HON": -0.33555397717830004,
+        "JNJ": -0.5684104770230269,
+        "JPM": -0.6925779242758637,
+        "KO": -0.619189732777677,
+        "LIN": -1.010738116489292,
+        "MSFT": -2.1598059017104982,
+        "NEE": -1.5456657034234313,
+        "PG": -0.9733792642614535,
+        "PLD": -1.1037545177133394,
+        "UNH": -1.184784255400841,
+        "XOM": 0.2221620697247889
+      }
+    },
+    "gaussian_zarattini": {
+      "annual": {
+        "2018": -0.130460627577145,
+        "2019": -0.003924881979844521,
+        "2020": -0.0849799856141071
+      },
+      "comparable": false,
+      "decliners": {
+        "cohort": "ex-post-negative-buy-hold-stocks-reporting-only",
+        "count": 2,
+        "positive_policy_and_short_pnl_count": 0,
+        "records": [
+          {
+            "buy_hold_return": -0.17074780922193677,
+            "episode": "CVX-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 432,
+            "long_costs": 2960.3840336306625,
+            "long_net_pnl": 489.2738709959085,
+            "long_return_contribution": 0.004892738709959085,
+            "max_equity_reconciliation_error": 2.473825588822365e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": -0.07839306218778275,
+            "positive_policy_and_short_pnl": false,
+            "sessions": 736,
+            "short_active_sessions": 410,
+            "short_costs": 7100.107493903615,
+            "short_net_pnl": -8328.580089774245,
+            "short_return_contribution": -0.08328580089774244,
+            "symbol": "CVX"
+          },
+          {
+            "buy_hold_return": -0.40248057303353013,
+            "episode": "XOM-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 408,
+            "long_costs": 4236.1820961449275,
+            "long_net_pnl": -34520.948821553,
+            "long_return_contribution": -0.34520948821553,
+            "max_equity_reconciliation_error": 2.6193447411060333e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": -0.2884514745499601,
+            "positive_policy_and_short_pnl": false,
+            "sessions": 736,
+            "short_active_sessions": 448,
+            "short_costs": 9834.36687452587,
+            "short_net_pnl": 5675.80136655696,
+            "short_return_contribution": 0.056758013665569595,
+            "symbol": "XOM"
+          }
+        ]
+      },
+      "groups": {
+        "etf": {
+          "buy_hold_max_drawdown": -0.34073494920756275,
+          "buy_hold_return": 0.4714601263306348,
+          "count": 4,
+          "excess_return": -0.5206392942324861,
+          "max_drawdown": -0.32174655384556655,
+          "median_excess_return": -0.4439764153249435,
+          "net_return": -0.04917916790185131
+        },
+        "stock": {
+          "buy_hold_max_drawdown": -0.3640432336062538,
+          "buy_hold_return": 0.5814593877458677,
+          "count": 22,
+          "excess_return": -0.8309706570374531,
+          "max_drawdown": -0.47437179269949,
+          "median_excess_return": -0.8658630269136627,
+          "net_return": -0.24951126929158546
+        }
+      },
+      "holding_annual": {
+        "2018": -0.0036061269571575497,
+        "2019": 0.334467647535555,
+        "2020": 0.15089257388096342
+      },
+      "mean_costs": 9167.138686657076,
+      "mean_max_drawdown": -0.4508909867219633,
+      "mean_sharpe": -0.18493486039092805,
+      "mean_turnover": 207.11207580403828,
+      "mean_volatility": 0.2972860825703882,
+      "paths_sha256": "3dae1f340d4bf87d7f3e4620a66246e49c3dadd99542b49457bd50fb9bc53cd1",
+      "score": -0.21869094600085712,
+      "stock_excess_by_symbol": {
+        "AAPL": -1.5026213319805783,
+        "AMT": -0.8930363604212775,
+        "AMZN": -1.728983716978958,
+        "APD": -0.9102017951427526,
+        "BAC": -0.24053073052639606,
+        "CAT": -0.3404628973630267,
+        "CVX": 0.09235474703415403,
+        "DIS": -0.8386896934060477,
+        "DUK": -0.7161273010819781,
+        "GOOGL": -1.0184090937661288,
+        "HD": -0.7925370329744869,
+        "HON": -0.4438985397198325,
+        "JNJ": -0.4457336388455475,
+        "JPM": -0.5427476929805929,
+        "KO": -0.6648645714187487,
+        "LIN": -1.1651774892189317,
+        "MSFT": -1.9274295652849318,
+        "NEE": -1.1173835765440348,
+        "PG": -0.9255839529968092,
+        "PLD": -1.1351377158523515,
+        "UNH": -1.138181603838282,
+        "XOM": 0.11402909848357001
+      }
+    },
+    "momentum_252": {
+      "annual": {
+        "2018": -0.07734678763461608,
+        "2019": 0.0638446519505003,
+        "2020": -0.08569660531107383
+      },
+      "comparable": false,
+      "decliners": {
+        "cohort": "ex-post-negative-buy-hold-stocks-reporting-only",
+        "count": 2,
+        "positive_policy_and_short_pnl_count": 1,
+        "records": [
+          {
+            "buy_hold_return": -0.17074780922193677,
+            "episode": "CVX-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 354,
+            "long_costs": 1391.4791845464479,
+            "long_net_pnl": -22273.572971949667,
+            "long_return_contribution": -0.22273572971949668,
+            "max_equity_reconciliation_error": 4.511093720793724e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": -0.4503080781720352,
+            "positive_policy_and_short_pnl": false,
+            "sessions": 736,
+            "short_active_sessions": 421,
+            "short_costs": 4698.785140289285,
+            "short_net_pnl": -22757.234845253515,
+            "short_return_contribution": -0.22757234845253516,
+            "symbol": "CVX"
+          },
+          {
+            "buy_hold_return": -0.40248057303353013,
+            "episode": "XOM-train-0",
+            "includes_open_position_mark": true,
+            "long_active_sessions": 170,
+            "long_costs": 694.6320591075834,
+            "long_net_pnl": -4692.170451252547,
+            "long_return_contribution": -0.04692170451252547,
+            "max_equity_reconciliation_error": 3.4924596548080444e-10,
+            "method": "signed-cash-flows-plus-final-mark-v1",
+            "policy_return": 0.14715315807178286,
+            "positive_policy_and_short_pnl": true,
+            "sessions": 736,
+            "short_active_sessions": 582,
+            "short_costs": 9130.588958753446,
+            "short_net_pnl": 19407.486258430552,
+            "short_return_contribution": 0.1940748625843055,
+            "symbol": "XOM"
+          }
+        ]
+      },
+      "groups": {
+        "etf": {
+          "buy_hold_max_drawdown": -0.34073494920756275,
+          "buy_hold_return": 0.4714601263306348,
+          "count": 4,
+          "excess_return": -0.6386098050371661,
+          "max_drawdown": -0.4319936611288566,
+          "median_excess_return": -0.6162548163237449,
+          "net_return": -0.16714967870653138
+        },
+        "stock": {
+          "buy_hold_max_drawdown": -0.3640432336062538,
+          "buy_hold_return": 0.5814593877458677,
+          "count": 22,
+          "excess_return": -0.623492078853982,
+          "max_drawdown": -0.4940249221010841,
+          "median_excess_return": -0.7248215519922099,
+          "net_return": -0.04203269110811428
+        }
+      },
+      "holding_annual": {
+        "2018": -0.0036061269571575497,
+        "2019": 0.334467647535555,
+        "2020": 0.15089257388096342
+      },
+      "mean_costs": 4724.298241390069,
+      "mean_max_drawdown": -0.4844816511822799,
+      "mean_sharpe": -0.11259553901461064,
+      "mean_turnover": 102.5471188597335,
+      "mean_volatility": 0.29382729204818314,
+      "paths_sha256": "d6515b2db9e643ed5beb718e19306f25a6d545634e1feccfd99028e0330d1119",
+      "score": -0.061281458430947684,
+      "stock_excess_by_symbol": {
+        "AAPL": -1.8336412982898267,
+        "AMT": -0.18573214464399768,
+        "AMZN": 0.302316252815122,
+        "APD": -0.8402824197969037,
+        "BAC": -0.6833168340219608,
+        "CAT": -0.5663515710854526,
+        "CVX": -0.27956026895009845,
+        "DIS": -0.9335347180543376,
+        "DUK": -0.7805376221863971,
+        "GOOGL": -1.083258382548974,
+        "HD": -0.9743257659929005,
+        "HON": -0.8910058236343216,
+        "JNJ": -0.6255433108175369,
+        "JPM": -0.8142606135944164,
+        "KO": -0.7663262699624591,
+        "LIN": -0.8008509814434346,
+        "MSFT": -0.5452327952171134,
+        "NEE": -0.12874970618833403,
+        "PG": -0.3364915098350225,
+        "PLD": -0.5249397411704624,
+        "UNH": -0.974833941274088,
+        "XOM": 0.549633731105313
+      }
+    }
+  },
+  "colab_units": 0,
+  "coverage": {
+    "checkpoints": 13933,
+    "checkpoints_sha256": "65b0d8fe0a6759a3536906bbf38489c44cdfb14e79af43a0c4a86d992208b2d8",
+    "chunks_sha256": "3fccd6a6b6f2c38d9f3ae00cd4fab5ce67de97b22561c9f42388fae13794ba12",
+    "daily_points": 1080,
+    "missing_regular_bars": [
+      "2016-02-02T16:20:00+00:00",
+      "2020-03-09T13:35:00+00:00",
+      "2020-03-09T13:40:00+00:00",
+      "2020-03-12T13:40:00+00:00",
+      "2020-03-12T13:45:00+00:00",
+      "2020-03-16T13:35:00+00:00",
+      "2020-03-16T13:40:00+00:00",
+      "2020-03-18T17:00:00+00:00",
+      "2020-03-18T17:05:00+00:00"
+    ],
+    "regular_bars": 96273,
+    "sessions": 1239,
+    "total_bars": 222236
+  },
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "development_evaluated": false,
+  "indicator_gain_pp": -0.5290118290344203,
+  "indicator_passed": false,
+  "package_sha256": "4db46f172995fbe19b4b3e2cb7adedc2d3f629f97be45aec59b34e49017f8e14",
+  "performance_promotion": false,
+  "protocol_sha256": "b6d48feff3fbc7c1c5e655175524670c5bc908b11541110fa0ca6d69cc89d2f0",
+  "ready": 639,
+  "retired_test_access": false,
+  "revision": "de2d847b6a519d7ea8658ff81af9602fbc38d473",
+  "sessions": 736,
+  "signals": {
+    "-1": 90,
+    "0": 449,
+    "1": 100
+  },
+  "simulation": {
+    "allow_short": true,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "initial_equity": 100000.0,
+    "max_holding": 20
+  },
+  "source": {
+    "adjustment": "split",
+    "end_exclusive": "2020-12-03",
+    "executable": false,
+    "feed": "sip",
+    "provider": "alpaca",
+    "publication_lag_minutes": 15,
+    "start": "2016-01-01",
+    "symbol": "SPY",
+    "timeframe": "5Min",
+    "timestamp": "bar_start_utc"
+  },
+  "training_performed": false,
+  "years_improved": 2
+}

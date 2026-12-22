@@ -4,7 +4,18 @@ Reviewed 2026-12-22. **No model has passed multi-seed and prospective confirmati
 The last Colab attempt stopped. The shared ledger records a budget stop and all
 owned sessions as stopped. Do not restart automatically.
 
-## Last completed trading comparison · 2026-10-31
+## Latest non-RL diagnostic · 2026-12-22
+
+On the [2018–2020 training window](zarattini-2026-12-22/README.md), momentum
+returned −6.13%, the Gaussian regime model −21.34% and the same model with
+Zarattini context −21.87%, against +56.45% holding. All failed. The indicator
+reduced the overall mean by 0.53 percentage points. No weights were fitted,
+no development or retired data scored and no Colab units spent. The dated
+[results](zarattini-2026-12-22/summary.json) include annual, stock, ETF, risk
+and short-side diagnostics. This comparison tested a daily adaptation of an
+intraday signal. It does not establish an effect on the RL models.
+
+## Last completed RL development comparison · 2026-10-31
 
 Seed 11, reused 2021–2023 development history. Each return is the mean net total
 return after modeled costs across 22 stock and four ETF simulations, each run
@@ -44,7 +55,8 @@ override the recorded stop.
 
 The [December 7 cleanup](local-cache-cleanup-2026-12-07/README.md) removed
 caches, staging and derived outputs. On December 22 one duplicate download
-was removed (8,917,389 bytes) and its retained copy reverified. Review the
+was removed (8,917,389 bytes) and its retained copy reverified. The non-RL
+audit also removed 74 byte-identical paths (65,979,847 bytes). Review the
 stop and the remaining study allowance before considering any further allocation.
 Keep the retired test closed. Follow the [research goal](../docs/research-loop.md#research-goal)
 for the next study.

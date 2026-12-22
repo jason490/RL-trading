@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 22 non-RL comparison](zarattini-2026-12-22/README.md) covers fixed
+momentum and regime models with and without SPY intraday context. It uses
+training history only and is separate from the development figures below.
+
 Returns below are mean net total returns from separate matched symbol episodes
 on repeatedly reused2021–2023 development data. They are not annualized returns,
 a combined portfolio, or independent prospective evidence. No model has passed

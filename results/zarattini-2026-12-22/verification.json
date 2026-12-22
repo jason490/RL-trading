@@ -1,0 +1,40 @@
+{
+  "diagnostics": {
+    "gaussian": {
+      "long_contribution_pp": 10.69671788052919,
+      "mean_costs_pp": 9.459388607947654,
+      "mean_negative_request_fraction": 0.396686872909699,
+      "mean_requested_direction_changes": 104.73076923076923,
+      "short_contribution_pp": -32.03680065158046
+    },
+    "gaussian_zarattini": {
+      "long_contribution_pp": 11.730540726527979,
+      "mean_costs_pp": 9.167138686657076,
+      "mean_negative_request_fraction": 0.38827341137123744,
+      "mean_requested_direction_changes": 102.5,
+      "short_contribution_pp": -33.599635326613615
+    },
+    "momentum_252": {
+      "long_contribution_pp": 16.055723533469322,
+      "mean_costs_pp": 4.724298241390069,
+      "mean_negative_request_fraction": 0.25323996655518394,
+      "mean_requested_direction_changes": 20.384615384615383,
+      "short_contribution_pp": -22.183869376564065
+    }
+  },
+  "ledger_sha256": "ae1ba9799fb548d3c161a8cf0c2e4422a2715793f2657b4c6ce34d411137ef77",
+  "logical_bytes_removed": 65979847,
+  "original_momentum_return": -0.061067053465676674,
+  "original_revision": "089a555ab9fc7fea31f7f4e7cfe4458f6e6928d9",
+  "original_summary_sha256": "e67fee822d723c4c044f8cd0df72187828a67feb7966b616e62159e622af693e",
+  "removed_duplicate_count": 74,
+  "retained_original_tie_paths": [
+    "DIS-train-0",
+    "IWM-train-0",
+    "KO-train-0",
+    "SPY-train-0"
+  ],
+  "summary_sha256": "12ea548ace0e751a36b8a7d9489027c15898c2f93be786db01bc91add010ef83",
+  "verified_decisions": 57408,
+  "verified_episodes": 78
+}
