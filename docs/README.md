@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Non-RL models | [Statistical and momentum comparisons](non-rl-models.md) | Model ownership, forward filtering, SPY intraday features, fixed trading diagnostic |
 | Reference task performance execution | [task-reference-execution.md](task-reference-execution.md) | Reusing physical controls, native training-only selection, reference performance gates and pending candidate admission |
 | Reference inference arithmetic | [canonical-inference.md](canonical-inference.md) | Reference arithmetic, frozen actor bundles, training-only episode integration and timing |
 | Historical instrument types | [instrument-type-evidence.md](instrument-type-evidence.md) | Original SEC type/ticker evidence, context exclusions, immutable cache audit and admission gaps |

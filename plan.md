@@ -1,4 +1,4 @@
-# Modular swing-trading RL project plan
+# Modular swing-trading research plan
 
 Follow the [research goal](docs/research-loop.md#research-goal) and start with
 [current statistics and run status](results/latest.md). Each study includes a
@@ -67,8 +67,11 @@ src/rl_stocks/
     accounting/                    # equity, cash, holdings, borrowing, dividends
     execution/                     # simulated orders, stops, target-zone fills
     rewards/                       # independently configurable reward components
+  models/                          # predictors outside reinforcement learning
+    momentum.py                    # time-series momentum
+    regime/                        # forward-only latent state filters
   rl/
-    registry/                      # common model factory
+    registry/                      # RL model factory
     ppo/
     sac/
     td3/
@@ -101,7 +104,9 @@ docs/                              # schemas, provider audits, experiment decisi
 
 Do not create every provider or feature module immediately. Add each implementation when its milestone needs it. Keep dependencies optional where possible so a price-only experiment does not require sentiment/options packages.
 
-Planned flow: provider adapters → accumulator → normalized records → causal feature registry → dataset generator → environment → RL factory/training → validation/reporting → frozen bundle → inference → risk → paper broker adapter.
+The causal dataset feeds both RL policies and [non-RL models](docs/non-rl-models.md).
+They share execution, accounting and benchmark reporting. Keep training and
+model-specific preprocessing separate from the common simulator.
 
 ## 3. Modular data accumulator and dataset generator
 

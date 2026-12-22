@@ -1,0 +1,19 @@
+{
+  "schema": "zarattini-regime-diagnostic-v1",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "spy_sip_chunks_sha256": "75da51531e01d294b3847db2ffa95ccef266512fe9efbca6883624f33627ac7a",
+  "holding_path_sha256": "4e4e4bcd110710107c265599df56c970461fb62b6b3427db09418b3e1f74ebe9",
+  "scope": "Training only, 26 original symbols, 2017-12-29 anchor and 2018-01-02 through 2020-12-02 executions. One continuous path and three calendar-year slices. No fitting, model selection, seed search, validation or test.",
+  "arms": [
+    "momentum_252",
+    "gaussian",
+    "gaussian_zarattini"
+  ],
+  "hypothesis": "Does the completed 15:30 ET SPY noise breakout improve a two-state direction filter after identical next-open execution costs?",
+  "indicator": "Alpaca SIP SPY split-adjusted 5Min, 14 same-slot prior XNYS sessions, HLC3 volume-weighted VWAP, prior 14 daily returns, 15-minute assumed delay. Missing input means no additional evidence in the filter.",
+  "filter": "Symmetric state persistence 0.95, prior 0.5, emissions N(+/-0.10,1), log return scaled by 20-session volatility with 1e-8 floor, clipped at +/-5. Signed breakout contributes +/-0.20 log odds. Update forward for 252 prior observations then daily.",
+  "execution": "Direction by sign, neutral ties. Default Simulator, action [side,1,1,1], 100% cap, 20-session maximum, $100000, 1bp fee, 2bp impact, 3% annual borrow. Same holding benchmark, cash and historical fixed long reference.",
+  "gate": "For each arm require stock and ETF mean excess and median stock excess >= -2pp, mean max drawdown worsening <=2pp. Indicator also requires >=2pp overall improvement over plain Gaussian and positive gain in at least two of three annual slices. No tuning or promotion on these results.",
+  "training_performed": false,
+  "retired_test_access": false
+}

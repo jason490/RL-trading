@@ -13,6 +13,10 @@ flowchart LR
     S --> F[Causal feature families]
     F --> D[Chronological datasets]
     D --> N[Training-only normalizer]
+    D --> M[Non-RL models]
+    M --> S1[Shared execution simulator]
+    E --> S1
+    S1 --> R
     N --> E[Gymnasium simulator]
     E --> T[PPO / SAC / TD3 training]
     T --> V[Validation checkpoint selection]
@@ -37,6 +41,7 @@ flowchart LR
 | `environment/rewards` | Net-equity reward | Hard exposure constraints |
 | `risk` | Action decoding and executable-price geometry | Reward shaping |
 | `rl/*` | Shared factory and separate algorithm settings | Test-set selection |
+| `models/*` | [Non-RL predictors](non-rl-models.md), state filters and fixed signal rules | Simulator fills, provider calls or test-set selection |
 | `training` | Seeds, checkers, checkpoints, validation selection, run metadata | Live inference scheduling |
 | `evaluation` | Deterministic validation/test paths and baselines | Training normalization updates |
 | `inference` | Bundle validation and frozen prediction | Learning or replay-buffer mutation |
