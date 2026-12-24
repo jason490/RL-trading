@@ -13,8 +13,7 @@ from rl_stocks.training.supervised.downside_spec import PAYLOAD, PROTOCOL, ROOT,
 from rl_stocks.training.supervised.payoff_data import validate as validate_parent
 
 
-def build(parent):
-    spec = protocol()
+def flat_rows(parent, spec):
     if digest(validate_parent(parent)) != spec["parent"]:
         raise ValueError("original training-only payoff rows required")
     rows = []
@@ -23,9 +22,16 @@ def build(parent):
             continue
         if any(features[len(NAMES):]):
             raise ValueError("flat inventory required")
-        rows.append([key, start, first, end, features[:len(NAMES)],
-                     [int(x <= -spec["loss"]) for x in payoffs]])
+        rows.append([key, start, first, end, features[:len(NAMES)], payoffs])
     rows.sort(key=lambda r: (r[1], r[0]))
+    return rows
+
+
+def build(parent):
+    spec = protocol()
+    rows = flat_rows(parent, spec)
+    for row in rows:
+        row[5] = [int(x <= -spec["loss"]) for x in row[5]]
     return dict(protocol=PROTOCOL, fields=list(NAMES), rows=rows)
 
 
@@ -64,7 +70,7 @@ def panel(rows, size=26):
         previous = timestamp(end)
 
 
-def split(rows, year, arm):
+def panel_split(rows, year, arm):
     if year not in protocol()["years"]:
         raise ValueError("fixed risk fold required")
     probe = [r for r in rows if int(r[2][:4]) == year]
@@ -76,11 +82,18 @@ def split(rows, year, arm):
     def arrays(part):
         x = np.asarray([norm.transform(select(r[4], arm), names) for r in part])
         y = np.asarray([r[5] for r in part])
-        if y.shape != (len(part), 2) or not np.isin(y, [0, 1]).all():
-            raise ValueError("paired binary loss labels required")
+        if y.shape != (len(part), 2) or not np.isfinite(y).all():
+            raise ValueError("paired finite targets required")
         return x, y
 
     return arrays(fit), arrays(probe), [r[:4] for r in probe], asdict(norm)
+
+
+def split(rows, year, arm):
+    fit, probe, keys, norm = panel_split(rows, year, arm)
+    if any(not np.isin(y, [0, 1]).all() for _, y in (fit, probe)):
+        raise ValueError("paired binary loss labels required")
+    return fit, probe, keys, norm
 
 
 def draws(count, seed, repeats, size=26):

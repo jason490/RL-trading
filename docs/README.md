@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Payoff distributions | [Gains and losses](payoff-distribution.md) | Multinomial probabilities, class values, date resampling and exposure decisions |
 | Downside risk | [Loss probabilities](downside-risk.md) | Paired long and short loss models, date resampling and volatility benchmark |
 | Supervised regression | [Position payoffs](position-payoffs.md) | Simulated switching costs, inventory, five-session forecasts and matched controls |
 | Supervised classification | [Direction classifiers](non-rl-models.md) | Logistic regression, Extra Trees, feature ablations and chronological evaluation |
