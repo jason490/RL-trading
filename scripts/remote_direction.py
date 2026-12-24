@@ -1,4 +1,4 @@
-"""Execute the locked direction classifier worker in the inspected Colab kernel."""
+"""Execute the locked supervised learning worker in the inspected Colab kernel."""
 
 import os
 from pathlib import Path
@@ -26,8 +26,13 @@ def main():
         env = bootstrap_environment(os.environ, root)
         env.update(OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
         commands = bootstrap_commands(shutil.which("uv"), root, sys.executable)
+        import hashlib
+        from rl_stocks.training.supervised.payoff_spec import PAYLOAD
+        with (root / "dataset.json").open("rb") as stream:
+            payload = hashlib.file_digest(stream, "sha256").hexdigest()
+        worker = "payoff_runner" if payload == PAYLOAD else "direction_runner"
         commands[-1] = [str(root / ".venv/bin/python"), "-m",
-                        "rl_stocks.training.supervised.direction_runner"]
+                        "rl_stocks.training.supervised." + worker]
         for command in commands:
             with (output / "bootstrap-log.txt").open("a") as log:
                 subprocess.run(command, cwd=root, env=env, stdout=log,

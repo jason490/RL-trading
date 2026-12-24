@@ -5,6 +5,8 @@ that learn through simulated interaction. **Indicators are inputs only.**
 They never place trades, set exposure, override model probabilities or close
 positions. Fixed rules are historical diagnostics or benchmarks only.
 
+See also [position-aware regression](position-payoffs.md) for the separate study of payoff size and switching costs.
+
 ## Why separate direction from execution
 
 The RL policy learns signed exposure, stop distance and two take-profit

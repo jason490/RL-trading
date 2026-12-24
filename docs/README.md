@@ -6,7 +6,8 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
-| Supervised ML | [Direction classifiers](non-rl-models.md) | Logistic regression, Extra Trees, feature ablations and chronological evaluation |
+| Supervised regression | [Position payoffs](position-payoffs.md) | Simulated switching costs, inventory, five-session forecasts and matched controls |
+| Supervised classification | [Direction classifiers](non-rl-models.md) | Logistic regression, Extra Trees, feature ablations and chronological evaluation |
 | Reference task performance execution | [task-reference-execution.md](task-reference-execution.md) | Reusing physical controls, native training-only selection, reference performance gates and pending candidate admission |
 | Reference inference arithmetic | [canonical-inference.md](canonical-inference.md) | Reference arithmetic, frozen actor bundles, training-only episode integration and timing |
 | Historical instrument types | [instrument-type-evidence.md](instrument-type-evidence.md) | Original SEC type/ticker evidence, context exclusions, immutable cache audit and admission gaps |
