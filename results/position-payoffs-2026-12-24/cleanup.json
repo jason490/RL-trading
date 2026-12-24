@@ -1,0 +1,44 @@
+{
+  "archive_sha256": "507e9831a42bb41179aabffb0dfff4fd55cb4e5299f212ae9e6dc0ad878b4519",
+  "attempts": [
+    {
+      "charged": 0.0008325939032766554,
+      "cleanup_verified": true,
+      "estimated": 0.0008325939032766554,
+      "measured": 0.0,
+      "members_verified": 862,
+      "session": "rl-stocks-cpu-2f30acfeac75",
+      "source": "f8bc6def8a2cc6f2c8de2515de0c8b95b09dc78c"
+    },
+    {
+      "charged": 0.004566338107320997,
+      "cleanup_verified": true,
+      "estimated": 0.004566338107320997,
+      "measured": 0.0,
+      "members_verified": 862,
+      "session": "rl-stocks-cpu-8d6527a5bb21",
+      "source": "fb13cc823fab0ffc71f322dc01704025ef2890fe"
+    }
+  ],
+  "ledger_sha256": "a74ffc49e737719abd7632b4efff6728e7dfa7a7e1d8e0699fe1aed6281dee60",
+  "logical_bytes_removed": 20443076,
+  "removed": [
+    {
+      "bytes": 10219046,
+      "path": "artifacts/colab/rl-stocks-cpu-2f30acfeac75/upload.tar.gz",
+      "sha256": "e09c4248216a290ccdc869db962e2ef14a69d13845c8b8a2b06e346d8292caf2"
+    },
+    {
+      "bytes": 10219565,
+      "path": "artifacts/colab/rl-stocks-cpu-8d6527a5bb21/upload.tar.gz",
+      "sha256": "74466151bdda5327f4209916bdbbb6c50c1588d26195d741e276a462a2c68a5d"
+    },
+    {
+      "bytes": 4465,
+      "path": ".runtime/rl-stocks-cpu-8d6527a5bb21/bootstrap-progress.txt",
+      "sha256": "b575d48e5eba0442ba73074fbecb0a2ff9de0de9833984f14459a344da78cf78"
+    }
+  ],
+  "retained_models": 9,
+  "temporary_checkout_removed": true
+}

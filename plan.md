@@ -8,9 +8,9 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 
 The [supervised comparison](results/direction-classifiers-2026-12-22/README.md)
 completed on December 22. Logistic regression and Extra Trees used indicators
-only as model inputs. Neither passed the internal walk-forward criteria. The
-next research question is whether predicting net payoffs can better account
-for loss size and the cost of changing positions.
+only as model inputs. Neither passed the internal walk-forward criteria. The [December 24 regression study](results/position-payoffs-2026-12-24/README.md)
+modeled net payoffs after switching costs. All three seeds failed. Diagnose
+the saved forecast errors before considering another model.
 
 Historical status (2026-11-02): research-only; no robust multi-seed/prospective winner or trading promotion. The completed2021–2023 comparison has final SAC30.01% versus matched holding30.60%. The separate reference-inference path passes640 exact Colab/host actor predictions and a fixed local training-window replay (26 symbols/19,136 decisions,50.27% versus56.45% holding); one fixed full simulator replay now reproduces exactly across Colab/local execution, with separately preserved CLI reply-timeout status. Original native numerical rejections remain unchanged. Fixed reference controls are complete (selected/final masked40.52/27.61%, tagged50.27/46.03%, training holding56.45%); the routed candidate remains unallocated pending runtime integration and admission. Project40.126736274/150; corrected setup and complete replay are verified remotely, artifacts retrieved and owned termination verified. Original setup failure and reviewed transport failure are retained. Current category evidence is in `docs/canonical-inference.md`, `docs/research-loop.md` and `results/README.md`. `plan.html` remains preserved.
 

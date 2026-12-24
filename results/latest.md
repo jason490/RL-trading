@@ -1,46 +1,36 @@
 # Latest research statistics
 
 Updated December 24, 2026. **No model has passed multi-seed and prospective
-confirmation.** The latest Colab CPU setup stopped before fitting. Shutdown was verified.
-No model is approved for trading.
+confirmation.** The latest Colab study completed and both owned sessions
+were verified stopped. No model is approved for trading.
 
 ## Position payoff regression · December 24, 2026
 
-The first [setup attempt](position-payoffs-2026-12-24/setup-failure.json)
-stopped when the kernel connection closed during bootstrap. No training
-worker was submitted. The controller confirmed termination and recorded
-0.000833 estimated units, zero measured debit and 40.387614 cumulative
-units. The [protocol](../configs/experiments/position_payoffs.json) remains
-unchanged. Only idempotent setup commands can retry a closed connection.
+The [three-seed comparison](position-payoffs-2026-12-24/README.md) tested
+five-session predictions on forward folds within training history from
+January 2018 through December 2, 2020. All seeds failed. Average return
+trailed holding by 11.31 percentage points. Forecast error exceeded the
+position-only control by 0.94%. The model requested cash on 4.54% of days.
+Short positions lost an average of 3.26 points per account.
 
-## Supervised classifiers · December 22, 2026
+| Model | Net return | Stocks | ETFs | Median stock excess (pp) | Drawdown | Stocks ahead | Decliners |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Buy and hold | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
+| Position mean | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 | 0/2 |
+| Forest 11 | 46.53% | 48.47% | 35.86% | −14.22 | −32.34% | 8/22 | 0/2 |
+| Forest 23 | 47.65% | 50.47% | 32.14% | −13.66 | −32.63% | 9/22 | 0/2 |
+| Forest 37 | 41.25% | 45.85% | 15.99% | −23.45 | −36.33% | 8/22 | 0/2 |
+| Forest mean | 45.14% | 48.26% | 28.00% | −17.11 | −33.77% | — | — |
 
-The [last completed study](direction-classifiers-2026-12-22/README.md)
-compared logistic regression and Extra Trees using three annual forward
-folds within training history, January 2018 through December 2, 2020.
-Each model used seven daily inputs. “+ SPY” adds five Zarattini features.
-All eight comparisons failed. No classifier selected cash. Adding SPY
-features increased short losses and reduced returns for every seed.
+Returns are net cumulative averages across separate accounts. Decliners
+counts the losing stocks with positive model return and positive short P&L.
+Each seed used one fixed fit per year. There was no checkpoint selection or
+development scoring. See the [monthly chart](position-payoffs-2026-12-24/returns.png),
+[full metrics](position-payoffs-2026-12-24/evaluation.json) and
+[protocol](../configs/experiments/position_payoffs.json).
 
-| Model | Seed | Overall | Stocks | ETFs | Median stock excess (pp) | Drawdown | Stocks ahead | Decliners |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Buy and hold | — | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
-| Logistic | 11 | 50.65% | 47.33% | 68.90% | −22.06 | −42.46% | 7/22 | 0/2 |
-| Logistic + SPY | 11 | 4.32% | 1.98% | 17.24% | −55.55 | −42.53% | 0/22 | 0/2 |
-| Extra Trees | 11 | 34.09% | 35.51% | 26.25% | −19.76 | −42.16% | 2/22 | 0/2 |
-| Extra Trees | 23 | 41.33% | 40.56% | 45.54% | −16.33 | −40.34% | 7/22 | 0/2 |
-| Extra Trees | 37 | 39.94% | 41.01% | 34.06% | −16.13 | −41.41% | 5/22 | 0/2 |
-| Extra Trees + SPY | 11 | −16.26% | −16.50% | −14.93% | −70.26 | −48.53% | 0/22 | 0/2 |
-| Extra Trees + SPY | 23 | −26.02% | −24.26% | −35.70% | −75.17 | −51.89% | 0/22 | 0/2 |
-| Extra Trees + SPY | 37 | −37.03% | −36.11% | −42.10% | −96.17 | −59.08% | 0/22 | 0/2 |
-
-Returns are mean net totals across separate accounts. Drawdown is the
-mean maximum drawdown. Decliners counts the two losing stocks with both
-positive model return and positive short P&L. The classifiers used one fixed
-fit per fold. No checkpoint selection or development evaluation occurred.
-See the [monthly chart](direction-classifiers-2026-12-22/returns.png),
-[all fold metrics and hashes](direction-classifiers-2026-12-22/evaluation.json)
-and [protocol](../configs/experiments/direction_classifiers.json).
+The [earlier classifiers](direction-classifiers-2026-12-22/README.md) also
+failed on these dates. Adding SPY intraday inputs reduced their returns.
 
 ## Last completed RL development comparison · 2026-10-31
 
@@ -69,17 +59,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-The latest study showed a 0.00-unit balance change. The ledger charged
-0.002602 estimated units of the approved 0.25. Cumulative usage was
-40.386782 units. On December 24 the ledger switched to [Colab account
-limits](../docs/colab.md#compute-ledger-and-deadline) under standing user
-authorization. The account reported 200.00 units and no active sessions.
-The [interrupted PPO/TRPO replay](trpo-smoke-2026-11-08/remote-partial.json)
-remains stopped.
+The [first bootstrap](position-payoffs-2026-12-24/setup-failure.json)
+stopped before training. The replacement completed all nine fits. Together
+they used 0.005399 estimated units and 0.00 measured units at display
+precision. Cumulative recorded usage is 40.392181. The account reported
+200.00 units and no active sessions under [Colab limits](../docs/colab.md#compute-ledger-and-deadline).
+The interrupted PPO/TRPO replay remains stopped.
 
-The [cleanup record](direction-classifiers-2026-12-22/cleanup.json) covers
-the archived rule outputs, verified duplicate removal and retained classifier
-files. The next hypothesis is to predict net payoffs for holding or switching
-positions, including costs and the option to stay in cash. Define a new
-[protocol](../docs/research-loop.md#research-goal) before fitting. Keep the
-retired test closed.
+[Verified cleanup](position-payoffs-2026-12-24/cleanup.json) saved 20,443,076
+logical bytes plus the temporary checkout. Retain the nine models and
+failed study. Next separate common market errors from within-date errors
+using the saved forecasts. Keep the retired test closed.

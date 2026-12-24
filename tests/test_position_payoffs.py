@@ -79,3 +79,40 @@ def test_fitting_requires_remote_cpu(tmp_path):
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path)
     assert not list(tmp_path.iterdir())
+
+
+def test_gate_requires_two_seeds_and_mean_without_using_decliners():
+    from rl_stocks.evaluation.position_payoffs import gate
+
+    cell = dict(score=.5, holding_drawdown=-.25, mean_max_drawdown=-.25,
+                groups={"stock": {"excess_return": 0., "median_excess_return": 0.},
+                        "etf": {"excess_return": 0.}},
+                yearly={str(y): dict(sse=90., control_sse=100.) for y in (2018, 2019, 2020)})
+    results = {str(s): deepcopy(cell) for s in (11, 23, 37)}
+    control = {"score": .25}
+    assert gate(results, control)["passed"]
+    results["11"]["score"] = .2
+    assert gate(results, control)["passed"]
+    results["11"]["groups"]["etf"]["excess_return"] = -.1
+    check = gate(results, control)
+    assert check["passing_seeds"] == 2 and not check["passed"]
+    results["11"]["groups"]["etf"]["excess_return"] = 0.
+    for year in ("2018", "2019"):
+        results["23"]["yearly"][year]["sse"] = 101.
+    check = gate(results, control)
+    assert check["seed_mean"]["passed"] and not check["passed"]
+    with pytest.raises(ValueError):
+        gate({"11": cell}, control)
+
+
+def test_diagnostic_branches_do_not_mutate_account_or_protection():
+    from rl_stocks.evaluation.position_payoffs import realized_advantage
+
+    bars = [bar(str(date(2020, 1, 2) + timedelta(days=i))) for i in range(11)]
+    atr = [2.] * len(bars)
+    sim = Simulator()
+    advance(sim, bars, atr, 0, -1)
+    before = deepcopy(vars(sim))
+    assert realized_advantage(sim, bars, atr, 5, 0) == 0.
+    assert realized_advantage(sim, bars, atr, 5, 1) == targets(sim, bars, atr, 5)[1]
+    assert vars(sim) == before

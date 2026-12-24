@@ -67,3 +67,24 @@ The controller `python -m rl_stocks.runtime.colab.payoffs --cli-python PATH`
 uses the installed CLI interpreter, a clean source revision and the shared
 ledger. It claims the study once and verifies the downloaded predictions
 after owned shutdown. Preserve that claim and the original run artifacts.
+
+See the [completed comparison](../results/position-payoffs-2026-12-24/README.md) for results and limitations.
+
+## Offline evaluation
+
+Run the following with the accepted session folder and original datasets.
+The evaluator rechecks model hashes, seed identities, normalization, native
+prediction parity and the original holding paths. It never fits a model.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_position_payoffs.py \
+  artifacts/colab/rl-stocks-cpu-8d6527a5bb21 --output artifacts/position-payoffs-v1/verified.json
+```
+
+The output stores each account group's return, median stock excess, drawdown,
+long and short contributions, turnover, costs and monthly cumulative returns.
+The annual forecast error includes both payoff columns for every completed
+scenario. A separate diagnostic measures the chosen action against moving to
+cash from a copy of the actual trading account. It reports older positions
+separately because their ages exceed the constructed five-session histories.
+These outcomes never enter the features, decision rule or acceptance criteria.

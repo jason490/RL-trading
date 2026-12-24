@@ -3,6 +3,11 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 24 position payoff regression](position-payoffs-2026-12-24/README.md)
+failed its predictive and economic criteria across three seeds. The
+[monthly chart](position-payoffs-2026-12-24/returns.png) compares all seeds
+with the position-only control and matched holding.
+
 [December 22 supervised classifiers](direction-classifiers-2026-12-22/README.md)
 compares logistic regression and Extra Trees on three forward training folds.
 Neither passed. The [archived fixed rules](zarattini-2026-12-22/README.md)
