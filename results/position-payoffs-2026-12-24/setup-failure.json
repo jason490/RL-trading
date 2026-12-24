@@ -1,0 +1,40 @@
+{
+  "binding": {
+    "admission": {
+      "prior_units": 40.38678169273008,
+      "provider_limits": true,
+      "training_only": true
+    },
+    "automatic_retry": false,
+    "dataset": "f3103eeef303e1fc29df311c5b0ae6b2b284f1185aeef18111e69b3573b2f109",
+    "execution_review": null,
+    "performance_allocation": false,
+    "runtime_sha256": "cd8eb27d18ca9624c05787bd261aa509cf57ea6c3abd405c432e75b55bc43b72",
+    "session": "rl-stocks-cpu-2f30acfeac75",
+    "source": {
+      "dirty": "",
+      "revision": "f8bc6def8a2cc6f2c8de2515de0c8b95b09dc78c"
+    },
+    "source_hash": "49b09bf05562ea9a1887a2628b677b0078da9bf8769fa53055a28dfff222db0d",
+    "training": true,
+    "upload_sha256": "e09c4248216a290ccdc869db962e2ef14a69d13845c8b8a2b06e346d8292caf2"
+  },
+  "charged_units": 0.0008325939032766554,
+  "cleanup_verified": true,
+  "development_evaluated": false,
+  "error": "WebSocketConnectionClosedException during execute_request send",
+  "estimated_units": 0.0008325939032766554,
+  "kernel": [
+    3,
+    13,
+    18
+  ],
+  "measured_units": 0.0,
+  "models": 0,
+  "phase": "default kernel bootstrap, before worker submission",
+  "project_units": 40.38761428663336,
+  "remaining_project_units": null,
+  "retired_test_access": false,
+  "session": "rl-stocks-cpu-2f30acfeac75",
+  "training_verified": false
+}

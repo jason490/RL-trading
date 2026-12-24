@@ -1,8 +1,17 @@
 # Latest research statistics
 
-Updated December 22, 2026. **No model has passed multi-seed and prospective
-confirmation.** The latest Colab CPU study completed and shutdown was verified.
+Updated December 24, 2026. **No model has passed multi-seed and prospective
+confirmation.** The latest Colab CPU setup stopped before fitting. Shutdown was verified.
 No model is approved for trading.
+
+## Position payoff regression · December 24, 2026
+
+The first [setup attempt](position-payoffs-2026-12-24/setup-failure.json)
+stopped when the kernel connection closed during bootstrap. No training
+worker was submitted. The controller confirmed termination and recorded
+0.000833 estimated units, zero measured debit and 40.387614 cumulative
+units. The [protocol](../configs/experiments/position_payoffs.json) remains
+unchanged. Only idempotent setup commands can retry a closed connection.
 
 ## Supervised classifiers · December 22, 2026
 

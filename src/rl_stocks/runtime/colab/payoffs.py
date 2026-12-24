@@ -40,7 +40,18 @@ class PayoffJob(TrpoSmokeJob):
     validate_input = staticmethod(validate)
 
     def configuration(self):
-        return protocol()
+        spec = protocol()
+        previous = self.root / spec["claim"]
+        if previous.exists():
+            prior = "rl-stocks-cpu-2f30acfeac75"
+            summary = self.root / "artifacts/colab" / prior / "summary.json"
+            if (checksum(previous) != "1bd1210ab297a55b770c469493f3d1a982986f564985744f94dd926c600f8b38"
+                    or checksum(summary) != "6fb462b91db047bd7cfb62aec3e76570b51a6d5799410ec30341dcea599c05ef"
+                    or self.ledger.active["session"] != prior or self.ledger.active["status"] != "stopped"
+                    or self.ledger.active.get("training_verified")):
+                raise ValueError("only the reviewed stopped pre-worker failure may resume")
+            spec["claim"] = ".runtime/position-payoffs-setup-recovery-v1-claim.json"
+        return spec
 
     def preflight(self, payload):
         verify_forest_environment()

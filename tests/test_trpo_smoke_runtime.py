@@ -209,3 +209,30 @@ def test_explicit_inference_assets_are_bounded_and_preserve_destinations(tmp_pat
     for name in ('../escape', '/absolute', '.env', 'results/.env', 'src/collision.py'):
         with pytest.raises(ValueError, match='inference assets'):
             runtime.prepare_upload(root, dataset, output, {}, extra_files=[(asset, name)])
+
+
+def test_closed_socket_retries_only_idempotent_setup_once(tmp_path, monkeypatch):
+    from rl_stocks.runtime.colab.transport import TransportLost, connection_lost
+
+    job, dataset = setup(tmp_path, monkeypatch)
+    job.ledger.begin(job.session, Usage(500, 0, 0))
+    job.spec = fixed()
+    folder = job.state / job.session
+    folder.mkdir()
+    log = folder / "exec-output.txt"
+    log.write_text("WebSocketConnectionClosedException: Connection is already closed.\n")
+    assert connection_lost(log)
+    calls = []
+
+    def lost(args, timeout):
+        calls.append(args)
+        raise TransportLost("closed")
+
+    job.operation = lost
+    with pytest.raises(ValueError):
+        job.setup_operation("remote_direction.py", 180)
+    with pytest.raises(TransportLost):
+        job.setup_operation("install_colab_bootstrap.py", 180)
+    assert len(calls) == 2 and calls[0] == calls[1]
+    assert job.ledger.active["setup_retries"] == ["install_colab_bootstrap.py"]
+    assert (folder / "install_colab_bootstrap.py.transport-failure.txt").is_file()

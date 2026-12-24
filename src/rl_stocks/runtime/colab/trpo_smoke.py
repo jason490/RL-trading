@@ -118,6 +118,22 @@ class TrpoSmokeJob(ColabJob):
         self.guard_allowance(timeout + self.spec["reserve_seconds"])
         return super().operation(args, timeout)
 
+    def setup_operation(self, script, timeout):
+        """Retry only idempotent kernel inspection or pinned package setup."""
+        if script not in ("check_colab_kernel.py", "install_colab_bootstrap.py"):
+            raise ValueError("only idempotent pre-worker setup may retry")
+        args = ["exec", "-s", self.session, "--timeout", str(timeout), "-f",
+                str(self.root / "scripts" / script)]
+        try:
+            self.operation(args, timeout)
+        except TransportLost:
+            log = self.state / self.session / "exec-output.txt"
+            log.rename(log.with_name(script + ".transport-failure.txt"))
+            self.ledger.active.setdefault("setup_retries", []).append(script)
+            self.ledger.save()
+            self.tick()
+            self.operation(args, timeout)
+
     def run_smoke(self, dataset, *, reviewed_bootstrap_fix=False):
         self.spec = self.configuration()
         if self.accelerator != "CPU":
@@ -190,8 +206,7 @@ class TrpoSmokeJob(ColabJob):
             self.tick()
             if "CPU" not in self.short(["status", "-s", self.session]).upper():
                 raise RuntimeError("owned CPU allocation not verified")
-            self.operation(["exec", "-s", self.session, "--timeout", "60", "-f",
-                            str(self.root / "scripts/check_colab_kernel.py")], 60)
+            self.setup_operation("check_colab_kernel.py", 60)
             kernel = self.output / "kernel.json"
             if not self.retrieve("/content/task-reference-kernel.json", kernel):
                 raise RuntimeError("default kernel inspection retrieval failed")
@@ -199,8 +214,7 @@ class TrpoSmokeJob(ColabJob):
                 raise RuntimeError("actual Colab Python changed; align project before installation")
             self.operation(["upload", "-s", self.session, str(upload),
                             "/content/research-upload.tar.gz"], 120)
-            self.operation(["exec", "-s", self.session, "--timeout", "180", "-f",
-                            str(self.root / "scripts/install_colab_bootstrap.py")], 180)
+            self.setup_operation("install_colab_bootstrap.py", 180)
             window = execution_window(active["deadline"] - self.ledger.clock(),
                                       self.spec["preferred_execution_seconds"],
                                       self.spec["reserve_seconds"] + 10)

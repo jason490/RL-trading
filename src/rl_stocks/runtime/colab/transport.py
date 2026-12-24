@@ -29,7 +29,9 @@ def connection_lost(path):
             tail=stream.read().decode(errors='replace')
     except OSError:return False
     tail=re.sub(r'\x1b\[[0-?]*[ -/]*[@-~]','',tail)
-    return any(line.strip()=='RuntimeError: Connection was lost.' for line in tail.splitlines())
+    return any(line.strip() in {"RuntimeError: Connection was lost.",
+                                "WebSocketConnectionClosedException: Connection is already closed."}
+               for line in tail.splitlines())
 
 
 def worker_not_started(root,session,get=None):
