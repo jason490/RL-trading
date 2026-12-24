@@ -37,7 +37,9 @@ def summarize(state_path, artifact_root, ledger_path):
                 remote_liveness_verified=False, cleanup_verified=state.get('cleanup_verified'),
                 completed_tasks=sorted(state.get('completed', {})),
                 conservative_project_units=ledger['consumed'],
-                remaining_project_units=ledger['ceiling'] - ledger['consumed'],
+                usage_policy=ledger.get("usage_policy", "legacy"),
+                remaining_project_units=(None if ledger.get("usage_policy") == "colab"
+                                         else ledger['ceiling'] - ledger['consumed']),
                 budget_stopped=ledger['budget_stopped'], sessions=rows)
 
 

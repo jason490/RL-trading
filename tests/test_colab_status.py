@@ -35,6 +35,9 @@ def test_recorded_status_does_not_prove_liveness_or_write_ledger(tmp_path):
     result = summarize(state, tmp_path, ledger)
     assert result['recorded_status'] == 'running' and not result['remote_liveness_verified']
     assert result['remaining_project_units'] == 111 and ledger.read_bytes() == before
+    ledger.write_text(json.dumps(dict(consumed=151, ceiling=150, usage_policy="colab", budget_stopped=False)))
+    result = summarize(state, tmp_path, ledger)
+    assert result["remaining_project_units"] is None and result["usage_policy"] == "colab"
     state.write_text(json.dumps(dict(sessions={'../escape': dict(task='full', phase='exec')})))
     with pytest.raises(ValueError):
         summarize(state, tmp_path, ledger)

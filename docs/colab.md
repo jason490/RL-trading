@@ -144,7 +144,7 @@ Seeds 23/37 and final-test auditing remain separate experiments.
 
 ## Compute ledger and deadline
 
-`.runtime/usage-ledger.json` persists all attempts. On December 24, 2026 the user authorized Colab sessions without additional approval and removed project spending limits. When `usage_policy` is `colab`, the provider controls account availability. The earlier 150/130 project limits and 150/170 account thresholds remain as historical fields only. Remaining project units are reported as null. This authorization excludes credit purchases and subscription changes.
+`.runtime/usage-ledger.json` persists all attempts. On December 24, 2026 the user authorized Colab sessions without additional approval and removed project spending limits. When `usage_policy` is `colab`, the provider controls account availability. The earlier 150/130 project limits and 150/170 account thresholds remain as historical fields only. Runner summaries and the read-only fleet status report remaining project units as null. This authorization excludes credit purchases and subscription changes.
 
 The project ledger records the transition under the allocation lock via `Ledger.use_colab_limits` with an idle usage reading. It preserves past reviews, charges and attempts. New or unmigrated ledgers retain the conservative legacy defaults until their owner chooses a policy. Setup, idle allocation, installation, failed runs, retries and downloads count. The charge estimate uses the larger of measured balance loss and conservative rate integration; rate integration uses the larger adjacent rate plus a small rounding allowance. Account credits cannot erase already recorded usage.
 
