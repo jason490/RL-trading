@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Downside risk | [Loss probabilities](downside-risk.md) | Paired long and short loss models, date resampling and volatility benchmark |
 | Supervised regression | [Position payoffs](position-payoffs.md) | Simulated switching costs, inventory, five-session forecasts and matched controls |
 | Supervised classification | [Direction classifiers](non-rl-models.md) | Logistic regression, Extra Trees, feature ablations and chronological evaluation |
 | Reference task performance execution | [task-reference-execution.md](task-reference-execution.md) | Reusing physical controls, native training-only selection, reference performance gates and pending candidate admission |
