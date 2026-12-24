@@ -1,36 +1,43 @@
 # Latest research statistics
 
 Updated December 24, 2026. **No model has passed multi-seed and prospective
-confirmation.** The latest Colab study completed and both owned sessions
-were verified stopped. No model is approved for trading.
+confirmation.** The latest Colab CPU study completed and shutdown was
+verified. No model is approved for trading.
 
-## Position payoff regression · December 24, 2026
+## Downside risk · December 24, 2026
 
-The [three-seed comparison](position-payoffs-2026-12-24/README.md) tested
-five-session predictions on forward folds within training history from
-January 2018 through December 2, 2020. All seeds failed. Average return
-trailed holding by 11.31 percentage points. Forecast error exceeded the
-position-only control by 0.94%. The model requested cash on 4.54% of days.
-Short positions lost an average of 3.26 points per account.
+The [three-seed study](downside-risk-2026-12-24/README.md) returned **31.98%
+versus 56.45% for holding** on forward folds within training history from
+January 2, 2018 through December 2, 2020. Mean maximum drawdown improved
+3.70 points. All seeds failed both forecast and return criteria. The daily
+model reduced probability error by 0.53% versus volatility alone, below
+the 1% minimum. Each year had one fixed fit per seed and approach.
+No checkpoint selection, development scoring or retired-test access occurred.
 
-| Model | Net return | Stocks | ETFs | Median stock excess (pp) | Drawdown | Stocks ahead | Decliners |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Buy and hold | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
-| Position mean | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 | 0/2 |
-| Forest 11 | 46.53% | 48.47% | 35.86% | −14.22 | −32.34% | 8/22 | 0/2 |
-| Forest 23 | 47.65% | 50.47% | 32.14% | −13.66 | −32.63% | 9/22 | 0/2 |
-| Forest 37 | 41.25% | 45.85% | 15.99% | −23.45 | −36.33% | 8/22 | 0/2 |
-| Forest mean | 45.14% | 48.26% | 28.00% | −17.11 | −33.77% | — | — |
+| Approach | Overall | Stocks | ETFs | Stock excess (pp) | Drawdown | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — |
+| Always long | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
+| Volatility 11 | 25.93% | 27.59% | 16.84% | −27.98 | −35.99% | 2/22 |
+| Volatility 23 | 25.30% | 26.98% | 16.02% | −27.98 | −35.34% | 0/22 |
+| Volatility 37 | 25.11% | 26.62% | 16.84% | −27.98 | −35.47% | 1/22 |
+| Volatility mean | 25.45% | 27.06% | 16.57% | −27.98 | −35.60% | — |
+| Daily 11 | 30.33% | 32.72% | 17.21% | −24.59 | −33.74% | 2/22 |
+| Daily 23 | 33.55% | 31.84% | 42.99% | −20.57 | −31.00% | 1/22 |
+| Daily 37 | 32.06% | 34.98% | 16.02% | −20.57 | −32.32% | 2/22 |
+| Daily mean | 31.98% | 33.18% | 25.40% | −21.91 | −32.35% | — |
 
-Returns are net cumulative averages across separate accounts. Decliners
-counts the losing stocks with positive model return and positive short P&L.
-Each seed used one fixed fit per year. There was no checkpoint selection or
-development scoring. See the [monthly chart](position-payoffs-2026-12-24/returns.png),
-[full metrics](position-payoffs-2026-12-24/evaluation.json) and
-[protocol](../configs/experiments/position_payoffs.json).
+These are mean cumulative net returns across separate accounts. Stock excess
+is the median difference from holding each stock. The daily model requested
+shorts on 10, 5 and 0 of 19,136 symbol sessions per seed. The volatility
+model requested none. Neither declining stock produced both positive total
+return and positive short P&L for any seed.
 
-The [earlier classifiers](direction-classifiers-2026-12-22/README.md) also
-failed on these dates. Adding SPY intraday inputs reduced their returns.
+The [monthly chart](downside-risk-2026-12-24/returns.png) shows a large
+gap during the 2020 rebound. The [decision audit](downside-risk-2026-12-24/long-alternative.json)
+found that staying long did better in 60.76% of the daily model's flagged
+blocks. See [all metrics](downside-risk-2026-12-24/evaluation.json) and
+[fixed criteria](../configs/experiments/downside_risk.json).
 
 ## Last completed RL development comparison · 2026-10-31
 
@@ -59,17 +66,13 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-The [first bootstrap](position-payoffs-2026-12-24/setup-failure.json)
-stopped before training. The replacement completed all nine fits. Together
-they used 0.005399 estimated units and 0.00 measured units at display
-precision. Cumulative recorded usage is 40.392181. The account reported
-200.00 units and no active sessions under [Colab limits](../docs/colab.md#compute-ledger-and-deadline).
-The interrupted PPO/TRPO replay remains stopped.
+The completed CPU run used 0.004239 estimated units and 0.01 measured units.
+Cumulative recorded use reached 40.402181. Colab reported 199.99 units
+remaining and zero active assignments under [Colab limits](../docs/colab.md#compute-ledger-and-deadline).
+The [cleanup receipt](downside-risk-2026-12-24/cleanup.json) records two
+verified duplicates removed, saving 9,008,677 bytes. The temporary checkout
+was also removed. All 18 ensembles and their archive are retained.
 
-[Verified cleanup](position-payoffs-2026-12-24/cleanup.json) saved 20,443,076
-logical bytes plus the temporary checkout. Retain the nine models and
-failed study. The [error breakdown](position-payoffs-2026-12-24/error-components.json)
-shows that differences between instruments accounted for 67.54% of the
-additional squared error versus the control. All nine fits were worse on
-that component. Close this family. Next assess a distinct downside-risk
-forecast against a volatility baseline while keeping the retired test closed.
+Close this hypothesis. Before another fit, assess whether a joint forecast
+of gains and losses can address missed upside while accounting for costs.
+Keep the interrupted PPO/TRPO replay stopped and the retired test closed.

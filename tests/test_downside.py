@@ -61,3 +61,50 @@ def test_risk_worker_refuses_local_fits(tmp_path):
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path)
     assert not list(tmp_path.iterdir())
+
+
+def test_score_counts_flagged_long_losses_and_short_outcomes_separately():
+    from rl_stocks.evaluation.downside import score
+
+    y = np.array([[1, 0], [0, 1], [0, 1]])
+    p = np.array([[.05, .4], [.2, .3], [.2, .01]])
+    v = score(y, p, np.array([.5, .5]))
+    assert v["high_risk"] == 2 and v["flagged_losses"] == 1
+    assert v["short_requests"] == v["short_losses"] == 1
+    assert v["prior_sse"] == 1.5 and v["sse"] == pytest.approx(sum(v["side_sse"]))
+
+
+def test_daily_gate_requires_both_controls_two_years_and_seed_mean():
+    from rl_stocks.evaluation.downside import gate
+
+    cells = {}
+    for seed in (11, 23, 37):
+        for arm in ("daily", "volatility"):
+            daily = arm == "daily"
+            yearly = {str(y): dict(sse=90 if daily else 100, prior_sse=100) for y in (2018, 2019, 2020)}
+            cells[f"{arm}-{seed}"] = dict(yearly=yearly, score=.5 if daily else .46,
+                                           groups={"stock": dict(excess_return=0, median_excess_return=0),
+                                                   "etf": dict(excess_return=0)},
+                                           mean_max_drawdown=-.3, holding_drawdown=-.3)
+    long = dict(score=.42)
+    assert gate(cells, long)["passed"]
+    assert not gate(cells, dict(score=.51))["passed"]
+    for year in ("2018", "2019"):
+        cells["volatility-11"]["yearly"][year]["sse"] = 89
+    result = gate(cells, long)
+    assert result["passing_seeds"] == 2 and result["passed"]
+    cells["daily-11"]["groups"]["stock"]["median_excess_return"] = -.10
+    assert not gate(cells, long)["passed"]
+    del cells["volatility-37"]
+    with pytest.raises(ValueError):
+        gate(cells, long)
+
+
+def test_counterfactual_audit_uses_long_minus_actual_and_includes_zero():
+    from rl_stocks.evaluation.downside_audit import outcomes
+
+    report = outcomes([-.03, -.01, .0, .06], .03)
+    assert report["blocks"] == 4
+    assert report["missed_gains"] == report["avoided_large_losses"] == 1
+    assert report["mean_long_advantage"] == pytest.approx(.005)
+    assert outcomes([], .03)["mean_long_advantage"] is None

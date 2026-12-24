@@ -1,5 +1,26 @@
 # Research artifacts and retention
 
+## Completed supervised jobs
+
+Run the following from the project root after acceptance and offline replay.
+Replace STUDY with the dated directory. The first invocation only audits files.
+Review the listed paths and retained model count before requesting deletion.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup results/STUDY/evaluation.json
+PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup results/STUDY/evaluation.json --remove
+```
+
+The command checks the stopped session against the shared ledger, accepted
+archive, model hashes and published evaluation. It compares every staged
+upload member with its retained dataset, source record or Git blob. It can
+remove only that session's verified upload and an optional progress log
+that is a prefix of the retained setup log. It writes an inventory under
+the private runtime directory before deletion and a dated cleanup receipt
+afterward. Keep the private inventory if deletion is interrupted. Check
+each remaining path and hash before recovery. An existing receipt closes
+the operation. See the [downside receipt](../results/downside-risk-2026-12-24/cleanup.json).
+
 ## Universe expansion cleanup — 2026-10-17
 
 All seven owned allocations stopped and all six research bundles passed frozen

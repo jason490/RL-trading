@@ -3,6 +3,12 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 24 downside risk](downside-risk-2026-12-24/README.md) compares
+paired logistic ensembles with volatility-only forecasts. All seeds failed.
+The [chart](downside-risk-2026-12-24/returns.png) and
+[decision audit](downside-risk-2026-12-24/long-alternative.json) show the
+cost of missed upside during the rebound.
+
 [December 24 position payoff regression](position-payoffs-2026-12-24/README.md)
 failed its predictive and economic criteria across three seeds. The
 [monthly chart](position-payoffs-2026-12-24/returns.png) compares all seeds

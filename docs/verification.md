@@ -6,6 +6,16 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Supervised downside risk — 2026-12-24
+
+Colab CPU training on Python 3.13.18 completed 18 ensembles. All 45,864
+probabilities matched within 1e−12 and each direction matched exactly.
+Two offline runs agreed on all 133,952 account decisions across six fitted
+policies and one control, including the original holding paths. The separate
+long alternative audit reproduced every fitted policy's terminal mean.
+All three seeds failed. See [results](../results/downside-risk-2026-12-24/README.md)
+and [reproduction](downside-risk.md#completed-study-and-replay).
+
 ## Supervised classifiers — 2026-12-22
 
 All 24 Colab CPU fits on Python 3.13.18 passed parameter, preprocessing and

@@ -1,0 +1,447 @@
+{
+  "cells": {
+    "daily-11": {
+      "by_entry_month": {
+        "2018-10": {
+          "avoided_large_losses": 0,
+          "blocks": 4,
+          "mean_long_advantage": 0.03310188395283013,
+          "missed_gains": 3
+        },
+        "2018-11": {
+          "avoided_large_losses": 1,
+          "blocks": 5,
+          "mean_long_advantage": -0.002879251199976666,
+          "missed_gains": 3
+        },
+        "2018-12": {
+          "avoided_large_losses": 1,
+          "blocks": 4,
+          "mean_long_advantage": -0.0019484034756040926,
+          "missed_gains": 2
+        },
+        "2019-01": {
+          "avoided_large_losses": 0,
+          "blocks": 5,
+          "mean_long_advantage": 0.0051217112576630195,
+          "missed_gains": 3
+        },
+        "2020-03": {
+          "avoided_large_losses": 22,
+          "blocks": 68,
+          "mean_long_advantage": 0.008287191077185972,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 15,
+          "blocks": 106,
+          "mean_long_advantage": 0.028351810841534594,
+          "missed_gains": 71
+        },
+        "2020-05": {
+          "avoided_large_losses": 6,
+          "blocks": 20,
+          "mean_long_advantage": 0.032942765795392535,
+          "missed_gains": 11
+        },
+        "2020-06": {
+          "avoided_large_losses": 3,
+          "blocks": 12,
+          "mean_long_advantage": -0.03271327521367493,
+          "missed_gains": 2
+        },
+        "2020-07": {
+          "avoided_large_losses": 2,
+          "blocks": 3,
+          "mean_long_advantage": -0.028280432372833317,
+          "missed_gains": 1
+        },
+        "2020-09": {
+          "avoided_large_losses": 1,
+          "blocks": 4,
+          "mean_long_advantage": -0.00541862300706287,
+          "missed_gains": 3
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 10,
+          "mean_long_advantage": 0.01896994889808043,
+          "missed_gains": 8
+        }
+      },
+      "total": {
+        "avoided_large_losses": 53,
+        "blocks": 241,
+        "mean_long_advantage": 0.01682210322749566,
+        "missed_gains": 149
+      }
+    },
+    "daily-23": {
+      "by_entry_month": {
+        "2018-10": {
+          "avoided_large_losses": 0,
+          "blocks": 4,
+          "mean_long_advantage": 0.03310188395283013,
+          "missed_gains": 3
+        },
+        "2018-11": {
+          "avoided_large_losses": 1,
+          "blocks": 4,
+          "mean_long_advantage": -0.007131190598943212,
+          "missed_gains": 2
+        },
+        "2018-12": {
+          "avoided_large_losses": 1,
+          "blocks": 2,
+          "mean_long_advantage": 0.022633244461761643,
+          "missed_gains": 1
+        },
+        "2019-01": {
+          "avoided_large_losses": 0,
+          "blocks": 5,
+          "mean_long_advantage": 0.00524852823298582,
+          "missed_gains": 3
+        },
+        "2019-04": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.062471520486181806,
+          "missed_gains": 1
+        },
+        "2020-03": {
+          "avoided_large_losses": 28,
+          "blocks": 74,
+          "mean_long_advantage": -0.0013036400832748796,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 16,
+          "blocks": 110,
+          "mean_long_advantage": 0.02788570236109595,
+          "missed_gains": 74
+        },
+        "2020-05": {
+          "avoided_large_losses": 7,
+          "blocks": 24,
+          "mean_long_advantage": 0.03870905454742252,
+          "missed_gains": 14
+        },
+        "2020-06": {
+          "avoided_large_losses": 4,
+          "blocks": 12,
+          "mean_long_advantage": -0.03849818959556645,
+          "missed_gains": 1
+        },
+        "2020-07": {
+          "avoided_large_losses": 2,
+          "blocks": 4,
+          "mean_long_advantage": -0.01641843686847527,
+          "missed_gains": 2
+        },
+        "2020-08": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.0578458359207103,
+          "missed_gains": 1
+        },
+        "2020-09": {
+          "avoided_large_losses": 1,
+          "blocks": 4,
+          "mean_long_advantage": -0.005718975665871649,
+          "missed_gains": 3
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 12,
+          "mean_long_advantage": 0.01926761726843739,
+          "missed_gains": 9
+        }
+      },
+      "total": {
+        "avoided_large_losses": 62,
+        "blocks": 257,
+        "mean_long_advantage": 0.0150831437530907,
+        "missed_gains": 156
+      }
+    },
+    "daily-37": {
+      "by_entry_month": {
+        "2018-10": {
+          "avoided_large_losses": 0,
+          "blocks": 4,
+          "mean_long_advantage": 0.027675604712459813,
+          "missed_gains": 3
+        },
+        "2018-11": {
+          "avoided_large_losses": 4,
+          "blocks": 9,
+          "mean_long_advantage": -0.014831903619104672,
+          "missed_gains": 4
+        },
+        "2018-12": {
+          "avoided_large_losses": 2,
+          "blocks": 9,
+          "mean_long_advantage": -0.014085430628847727,
+          "missed_gains": 3
+        },
+        "2019-01": {
+          "avoided_large_losses": 0,
+          "blocks": 5,
+          "mean_long_advantage": 0.004999291098258988,
+          "missed_gains": 3
+        },
+        "2019-04": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.062471520486181806,
+          "missed_gains": 1
+        },
+        "2020-03": {
+          "avoided_large_losses": 24,
+          "blocks": 70,
+          "mean_long_advantage": 0.006885383998379534,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 16,
+          "blocks": 110,
+          "mean_long_advantage": 0.02758697024756528,
+          "missed_gains": 73
+        },
+        "2020-05": {
+          "avoided_large_losses": 7,
+          "blocks": 22,
+          "mean_long_advantage": 0.035146310319173375,
+          "missed_gains": 12
+        },
+        "2020-06": {
+          "avoided_large_losses": 4,
+          "blocks": 14,
+          "mean_long_advantage": -0.029946512194082953,
+          "missed_gains": 3
+        },
+        "2020-07": {
+          "avoided_large_losses": 2,
+          "blocks": 5,
+          "mean_long_advantage": -0.006314314259165457,
+          "missed_gains": 3
+        },
+        "2020-09": {
+          "avoided_large_losses": 1,
+          "blocks": 4,
+          "mean_long_advantage": -0.005345566536203621,
+          "missed_gains": 3
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 11,
+          "mean_long_advantage": 0.01727956814350869,
+          "missed_gains": 8
+        }
+      },
+      "total": {
+        "avoided_large_losses": 62,
+        "blocks": 264,
+        "mean_long_advantage": 0.014945254023322346,
+        "missed_gains": 158
+      }
+    },
+    "volatility-11": {
+      "by_entry_month": {
+        "2018-11": {
+          "avoided_large_losses": 1,
+          "blocks": 3,
+          "mean_long_advantage": -0.0076889387028259894,
+          "missed_gains": 1
+        },
+        "2019-01": {
+          "avoided_large_losses": 1,
+          "blocks": 6,
+          "mean_long_advantage": -0.006751304857759689,
+          "missed_gains": 3
+        },
+        "2020-03": {
+          "avoided_large_losses": 15,
+          "blocks": 61,
+          "mean_long_advantage": 0.021923659513343855,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 11,
+          "blocks": 99,
+          "mean_long_advantage": 0.03234690914709431,
+          "missed_gains": 68
+        },
+        "2020-05": {
+          "avoided_large_losses": 3,
+          "blocks": 6,
+          "mean_long_advantage": -0.0019282104110906959,
+          "missed_gains": 2
+        },
+        "2020-06": {
+          "avoided_large_losses": 2,
+          "blocks": 8,
+          "mean_long_advantage": -0.039991406514989294,
+          "missed_gains": 1
+        },
+        "2020-07": {
+          "avoided_large_losses": 1,
+          "blocks": 2,
+          "mean_long_advantage": -0.018695974103584725,
+          "missed_gains": 1
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 4,
+          "mean_long_advantage": -0.017575688474714538,
+          "missed_gains": 2
+        }
+      },
+      "total": {
+        "avoided_large_losses": 36,
+        "blocks": 189,
+        "mean_long_advantage": 0.02135935118480841,
+        "missed_gains": 120
+      }
+    },
+    "volatility-23": {
+      "by_entry_month": {
+        "2019-01": {
+          "avoided_large_losses": 1,
+          "blocks": 6,
+          "mean_long_advantage": -0.005000752506922331,
+          "missed_gains": 3
+        },
+        "2020-03": {
+          "avoided_large_losses": 16,
+          "blocks": 62,
+          "mean_long_advantage": 0.020852446199769937,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 13,
+          "blocks": 103,
+          "mean_long_advantage": 0.03179016569369678,
+          "missed_gains": 70
+        },
+        "2020-05": {
+          "avoided_large_losses": 3,
+          "blocks": 7,
+          "mean_long_advantage": 0.01650925921646631,
+          "missed_gains": 3
+        },
+        "2020-06": {
+          "avoided_large_losses": 3,
+          "blocks": 9,
+          "mean_long_advantage": -0.042663105667810924,
+          "missed_gains": 1
+        },
+        "2020-07": {
+          "avoided_large_losses": 1,
+          "blocks": 2,
+          "mean_long_advantage": -0.018679496651526944,
+          "missed_gains": 1
+        },
+        "2020-09": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.017248011639786186,
+          "missed_gains": 1
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 8,
+          "mean_long_advantage": 0.006742243958047398,
+          "missed_gains": 6
+        }
+      },
+      "total": {
+        "avoided_large_losses": 39,
+        "blocks": 198,
+        "mean_long_advantage": 0.021730596208591153,
+        "missed_gains": 127
+      }
+    },
+    "volatility-37": {
+      "by_entry_month": {
+        "2018-10": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.04784906996537063,
+          "missed_gains": 1
+        },
+        "2018-11": {
+          "avoided_large_losses": 1,
+          "blocks": 3,
+          "mean_long_advantage": -0.011887178113817239,
+          "missed_gains": 1
+        },
+        "2018-12": {
+          "avoided_large_losses": 0,
+          "blocks": 2,
+          "mean_long_advantage": 0.026706363766321295,
+          "missed_gains": 1
+        },
+        "2019-01": {
+          "avoided_large_losses": 1,
+          "blocks": 6,
+          "mean_long_advantage": -0.006745370109408983,
+          "missed_gains": 3
+        },
+        "2020-03": {
+          "avoided_large_losses": 16,
+          "blocks": 62,
+          "mean_long_advantage": 0.020852188950243614,
+          "missed_gains": 42
+        },
+        "2020-04": {
+          "avoided_large_losses": 12,
+          "blocks": 101,
+          "mean_long_advantage": 0.03198044685443904,
+          "missed_gains": 69
+        },
+        "2020-05": {
+          "avoided_large_losses": 3,
+          "blocks": 7,
+          "mean_long_advantage": 0.01650925921646631,
+          "missed_gains": 3
+        },
+        "2020-06": {
+          "avoided_large_losses": 3,
+          "blocks": 9,
+          "mean_long_advantage": -0.042663105667810924,
+          "missed_gains": 1
+        },
+        "2020-07": {
+          "avoided_large_losses": 1,
+          "blocks": 2,
+          "mean_long_advantage": -0.018679496651526944,
+          "missed_gains": 1
+        },
+        "2020-09": {
+          "avoided_large_losses": 0,
+          "blocks": 1,
+          "mean_long_advantage": 0.017248011639786186,
+          "missed_gains": 1
+        },
+        "2020-11": {
+          "avoided_large_losses": 2,
+          "blocks": 6,
+          "mean_long_advantage": -0.006458104593792963,
+          "missed_gains": 4
+        }
+      },
+      "total": {
+        "avoided_large_losses": 39,
+        "blocks": 200,
+        "mean_long_advantage": 0.021103630719962477,
+        "missed_gains": 127
+      }
+    }
+  },
+  "development_evaluated": false,
+  "evaluation_sha256": "2270d8c3c1b16ee2991a98d8b7ba7df2216cde7baf9541385c7bc30363b4cc6c",
+  "fitting": false,
+  "prediction_changes": false,
+  "retired_test_access": false
+}

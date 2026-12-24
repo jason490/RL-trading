@@ -53,3 +53,41 @@ checkout, a kernel check, a one-hour job timeout and the shared usage ledger.
 The worker exports numeric coefficients, intercepts, preprocessing and native
 predictions after each ensemble. Accept only after verified shutdown,
 restoration of all 18 ensembles and agreement on every decision.
+
+## Completed study and replay
+
+[Results and monthly chart](../results/downside-risk-2026-12-24/README.md)
+show why this study closed. Restore the retained session directory and both
+immutable datasets identified in the evaluation before running the offline
+check from the project root. No Colab allocation or fitting is needed.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_downside.py \
+  artifacts/colab/rl-stocks-cpu-0bc1478c567a \
+  --output artifacts/downside-risk-v1/verified.json
+```
+
+The command checks the downloaded archive, accepted model files, prediction
+parity, fold identities and matched buy-and-hold paths. An existing output
+must match byte for byte. The published evaluation uses expanded JSON
+formatting and contains the same values.
+
+To verify what happened when the model declined a long position, compare
+the saved audit with fresh branches of each simulated account. This
+diagnostic needs only the original saved fits, payload and daily dataset.
+
+```bash
+PYTHONPATH=src .venv/bin/python - <<'PY'
+import json
+from pathlib import Path
+from rl_stocks.evaluation.downside_audit import diagnose
+
+study = Path("results/downside-risk-2026-12-24")
+session = Path("artifacts/colab/rl-stocks-cpu-0bc1478c567a")
+assert diagnose(study, session) == json.loads((study / "long-alternative.json").read_bytes())
+PY
+```
+
+A positive long advantage means requesting long for five sessions would
+have left more equity than the original request. Counts cover complete
+blocks only. These values are diagnostic and never enter model selection.
