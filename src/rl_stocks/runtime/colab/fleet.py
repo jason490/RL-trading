@@ -733,7 +733,7 @@ class Fleet:
             if self.state_path.exists():raise RuntimeError('existing fleet state requires recovery review')
             if self.budget.ledger.value['budget_stopped'] or any(a['status']!='stopped' for a in self.budget.ledger.value['attempts']):
                 raise BudgetStop('project stop or unresolved ownership requires manual review')
-            if any(t['plan'].get('version') in (21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,47,48,49,50,51) for t in self.tasks) and self.budget.ledger.account_teardown_balance<170:
+            if any(t['plan'].get('version') in (21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,47,48,49,50,51) for t in self.tasks) and not self.budget.ledger.provider_limits and self.budget.ledger.account_teardown_balance<170:
                 raise BudgetStop('study requires account floor150/teardown170')
             if not (self.root/'requirements.lock').is_file():raise RuntimeError('dependency lock missing')
             if any(t['plan'].get('version') == 44 for t in self.tasks) or any(not j['smoke'] for t in self.tasks for j in t['plan']['jobs']):
@@ -856,7 +856,7 @@ class Fleet:
                 for s,handler in previous.items():signal.signal(s,handler)
                 summary={'fleet':self.name,'completed_cells':len(self.state['completed']),
                     'conservative_project_units':self.budget.ledger.value['consumed'],
-                    'remaining_project_units':150-self.budget.ledger.value['consumed'],'cleanup_verified':clean,
+                    'remaining_project_units':self.budget.ledger.remaining_project_units,'cleanup_verified':clean,
                     'budget_stopped':self.budget.ledger.value['budget_stopped'],
                     'metering_unreliable':self.budget.active.get('metering_unreliable',False)}
                 print(json.dumps(summary),flush=True)

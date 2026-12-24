@@ -33,9 +33,7 @@ Per-child records report ownership, deadlines, artifacts and cleanup; they do no
 pretend to allocate an exact portion of the shared account debit to each GPU.
 Historical serial attempts keep their original records and charges.
 
-Every runtime shares the **150-unit cumulative project ceiling** and **130-unit
-working stop**. Guards project the larger of the next operation and the 360-second fleet
-cleanup window using the whole active account rate, check remaining account balance, and enforce each child's two-hour deadline
+Under the [current policy](colab.md#compute-ledger-and-deadline), Colab sets account limits. The coordinator meters the whole pool and enforces each child’s declared timeout
 including allocation, installation, execution and retrieval. Long execution
 leaves 600 seconds for final downloads and shutdown. A campaign can contain
 successive waves; this does not extend an individual allocation's deadline.

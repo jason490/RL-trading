@@ -61,11 +61,11 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 ## Compute, cleanup and next action
 
 The latest study showed a 0.00-unit balance change. The ledger charged
-0.002602 estimated units of the approved 0.25. Total project use is
-40.386782 of 150, leaving 109.613218 to the ceiling and 89.613218 to
-the teardown threshold. The account reported 200.00 units, with teardown
-by 170 and a protected floor of 150. No active sessions remained. The
-[interrupted PPO/TRPO replay](trpo-smoke-2026-11-08/remote-partial.json)
+0.002602 estimated units of the approved 0.25. Cumulative usage was
+40.386782 units. On December 24 the ledger switched to [Colab account
+limits](../docs/colab.md#compute-ledger-and-deadline) under standing user
+authorization. The account reported 200.00 units and no active sessions.
+The [interrupted PPO/TRPO replay](trpo-smoke-2026-11-08/remote-partial.json)
 remains stopped.
 
 The [cleanup record](direction-classifiers-2026-12-22/cleanup.json) covers

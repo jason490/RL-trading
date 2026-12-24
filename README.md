@@ -67,7 +67,7 @@ Use the existing official Colab CLI installation, authenticate it, and check its
   data/datasets/DATASET_HASH --cli-python /path/to/CLI_PYTHON --accelerator CPU
 ```
 
-This allocates a metered remote session. The runner records usage, retrieves artifacts and verifies owned-session shutdown. Project limits are a cumulative 150 compute units, teardown by 130 units, and an initial allocation deadline of at most two hours. The shared ledger also protects a minimum account balance of 150 units, with teardown by 170. Do not reset the ledger or restart after a budget stop.
+This allocates a metered remote session. The runner records usage, retrieves artifacts and verifies owned-session shutdown. Colab sets account limits. Check the [active ledger policy](docs/colab.md#compute-ledger-and-deadline) before running a study. Do not reset the ledger or restart after a budget stop.
 
 Use [training](docs/training.md) and [evaluation](docs/evaluation.md) to design longer matched experiments after smoke acceptance. Open downloaded HTML reports using the [reporting guide](docs/reporting.md); frozen model artifacts and checksums stay with each run. Smoke checks establish software wiring, not profitability.
 

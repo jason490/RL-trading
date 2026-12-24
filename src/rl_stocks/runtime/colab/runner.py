@@ -290,7 +290,7 @@ class ColabJob:
             clean=self.cleanup()
             for s,handler in previous.items():signal.signal(s,handler)
             print(json.dumps({"session":self.session,"estimated_units":self.ledger.value["consumed"],
-                "remaining_project_budget":150-self.ledger.value["consumed"],
+                "remaining_project_budget":self.ledger.remaining_project_units,
                 "measured_attempt":self.ledger.active["measured"],"retrieved":self.ledger.active["retrieved"],
                 "metering_unreliable":self.ledger.active.get("metering_unreliable",False),
                 "training_verified":self.ledger.active.get("training_verified",False),

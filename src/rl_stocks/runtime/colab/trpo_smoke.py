@@ -91,7 +91,7 @@ class TrpoSmokeJob(ColabJob):
         active = self.ledger.active
         projected = self.ledger.value["consumed"] - getattr(self, "study_base", active["base_consumed"]) + (
             self.ledger.clock() - active["last_time"] + seconds) * (active["rate"] + .01) / 3600
-        if projected >= self.spec["maximum_units"]:
+        if "maximum_units" in self.spec and projected >= self.spec["maximum_units"]:
             self.ledger.value["budget_stopped"] = True
             self.ledger.save()
             raise BudgetStop("TRPO smoke allowance reached; no automatic retry")
@@ -128,7 +128,7 @@ class TrpoSmokeJob(ColabJob):
         if not source["revision"] or source["dirty"]:
             raise ValueError("clean committed smoke source required")
         source_hash = source_identity()
-        if self.ledger.value.get("minimum_account_balance", 0) < 150:
+        if not self.ledger.provider_limits and self.ledger.value.get("minimum_account_balance", 0) < 150:
             raise BudgetStop("persisted account floor150 required")
         if type(reviewed_bootstrap_fix) is not bool:
             raise ValueError("explicit bootstrap review flag required")
@@ -144,8 +144,8 @@ class TrpoSmokeJob(ColabJob):
             self.short([command, "--help"])
         version, usage = self.short(["version"]), self.meter()
         if (self.ledger.value["budget_stopped"] or usage.assignments or usage.rate
-                or usage.balance <= self.ledger.account_teardown_balance
-                or self.ledger.value["consumed"] >= self.ledger.value["working_limit"]
+                or (not self.ledger.provider_limits and (usage.balance <= self.ledger.account_teardown_balance
+                or self.ledger.value["consumed"] >= self.ledger.value["working_limit"]))
                 or any(a["status"] != "stopped" for a in self.ledger.value["attempts"])):
             raise BudgetStop("reviewed ledger and healthy idle account required before claim")
         self.output = self.root / "artifacts/colab" / self.session
@@ -158,7 +158,7 @@ class TrpoSmokeJob(ColabJob):
                    "automatic_retry": False, "performance_allocation": False}
         with claim.open("x") as stream:
             json.dump(binding, stream, sort_keys=True)
-        active = self.ledger.begin(self.session, usage)
+        active = self.ledger.begin(self.session, usage, timeout_seconds=self.spec.get("timeout_seconds", 7200))
         self.study_base = reviewed["original_study_base"] if reviewed else active["base_consumed"]
         active.update(accelerator="CPU", kind=self.kind, protocol=binding,
                       cli_version=version.strip())
@@ -243,7 +243,7 @@ class TrpoSmokeJob(ColabJob):
                            "training_verified": False, "measured_units": active["measured"],
                            "estimated_units": active["estimated"], "charged_units": active["charged"],
                            "project_units": self.ledger.value["consumed"],
-                           "remaining_project_units": 150 - self.ledger.value["consumed"],
+                           "remaining_project_units": self.ledger.remaining_project_units,
                            "retrieved": active["retrieved"], "binding": binding}
                 (self.output / "summary.json").write_bytes(canonical(summary))
                 print(json.dumps(summary), flush=True)

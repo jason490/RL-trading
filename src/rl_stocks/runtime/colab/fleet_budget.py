@@ -25,7 +25,7 @@ class FleetBudget:
                     or any(type(s) is not int or not 1<=s<=self.allocation_limit_seconds for s in allocation_plan_seconds)):
                 raise ValueError('one bounded integer duration per registered task required')
             campaign_seconds=sum(allocation_plan_seconds)
-        if self.allocation_limit_seconds>7200 and self.ledger.account_teardown_balance<170:
+        if self.allocation_limit_seconds>7200 and not self.ledger.provider_limits and self.ledger.account_teardown_balance<170:
             raise BudgetStop('longer allocations require persisted account floor150/teardown170')
         record=self.ledger.begin(name,usage)
         record.update(kind='fleet',children={},status='active',task_count=task_count,

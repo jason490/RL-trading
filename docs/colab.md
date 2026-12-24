@@ -2,7 +2,7 @@
 
 Remote execution is explicitly authorized for the current training task. Actual run results and cleanup status belong in [verification.md](verification.md); this guide describes the launch and recovery procedure.
 
-Use Google's official `google-colab-cli` executable `colab`. The installed release inspected here is 0.7.4. Its usage command prints exact labelled account balance, hourly consumption and active assignment count. Do not assume a fixed conversion between 150 compute units and wall hours. [Official CLI](https://github.com/googlecolab/google-colab-cli)
+Use Google's official `google-colab-cli` executable `colab`. Check the installed version before launch. Its usage command prints exact labelled account balance, hourly consumption and active assignment count. Do not assume a fixed conversion between 150 compute units and wall hours. [Official CLI](https://github.com/googlecolab/google-colab-cli)
 
 ## Runtime selection: profile before choosing hardware
 
@@ -27,9 +27,7 @@ Read the account balance before allocation and the reported consumption rate
 afterward. Hardware names do not establish a fixed credit rate. Record the
 runtime, rate, elapsed time and measured/estimated units for each attempt. Keep
 the legacy single-session runner serially; retrieve artifacts and verify shutdown before
-changing runtimes. The existing 150-unit ceiling, 130-unit teardown threshold,
-cumulative ledger and initial two-hour allocation limit apply across all
-stages, including setup, allocated idle time, downloads, failures and retries.
+changing runtimes. Meter all stages including setup, allocated idle time, downloads, failures and retries.
 
 The runner defaults to **CPU preflight**, supports **T4 GPU preflight**, and
 supports full CPU/T4/A100 research with `--research` or `--study`.
@@ -102,7 +100,7 @@ The automatic runner uses Colab's own interpreter for a standard isolated
 dependency environment before research package installation. Its worker checks the version before importing PyTorch/training;
 the downloaded completion manifest must also report Python 3.13. If Colab changes its default Python minor version, align and verify the
 project before training. Older-interpreter workarounds are prohibited. All diagnosis performed while allocated remains subject to metering
-and the two-hour deadline.
+and the job timeout.
 
 ### Launch prerequisites
 
@@ -141,16 +139,18 @@ To follow successful smoke acceptance with one initial research model in the sam
 owned session, add `--research ppo` (or `sac` / `td3`). This appends exactly 50,000
 transitions with seed 11; PPO uses rollout 1000 / batch 50. The uploaded, recorded
 job plan is validated remotely. A failed smoke job prevents research training.
-Research does not extend the two-hour allocation deadline or compute budget.
+Each experiment has a declared workload and timeout.
 Seeds 23/37 and final-test auditing remain separate experiments.
 
 ## Compute ledger and deadline
 
-`.runtime/usage-ledger.json` persists all attempts. The total ceiling is **150 units**; working operations stop at **130**, leaving 20 for metering lag and shutdown. Setup, idle allocation, installation, failed runs, retries and downloads count. The charge estimate uses the larger of measured balance loss and conservative rate integration; rate integration uses the larger adjacent rate plus a small rounding allowance. Account credits cannot erase already recorded usage.
+`.runtime/usage-ledger.json` persists all attempts. On December 24, 2026 the user authorized Colab sessions without additional approval and removed project spending limits. When `usage_policy` is `colab`, the provider controls account availability. The earlier 150/130 project limits and 150/170 account thresholds remain as historical fields only. Remaining project units are reported as null. This authorization excludes credit purchases and subscription changes.
 
-The watchdog requests usage every minute while long commands run, estimates between readings and projects the next minute/bounded operation before proceeding. Another account assignment, unparseable/missing meter, insufficient balance or projected working-limit violation enters teardown. It never automatically restarts after a budget stop.
+The project ledger records the transition under the allocation lock via `Ledger.use_colab_limits` with an idle usage reading. It preserves past reviews, charges and attempts. New or unmigrated ledgers retain the conservative legacy defaults until their owner chooses a policy. Setup, idle allocation, installation, failed runs, retries and downloads count. The charge estimate uses the larger of measured balance loss and conservative rate integration; rate integration uses the larger adjacent rate plus a small rounding allowance. Account credits cannot erase already recorded usage.
 
-The initial allocation deadline is at most two hours, including provisioning, installation and artifact retrieval. Rate/balance guards can stop it sooner. Individual operations have bounded waits; the watchdog can terminate their local process group while still proceeding to remote `stop`. Installing or downloading is not exempt from the budget.
+The watchdog requests usage every minute while long commands run, estimates between readings and projects the next minute/bounded operation before proceeding. An unrelated assignment or unreliable meter triggers teardown. Legacy ledgers also enforce balance and spending limits. It never automatically restarts after a budget stop.
+
+Each study specifies a finite operational timeout including provisioning and retrieval. Legacy jobs default to two hours. Individual operations have bounded waits; the watchdog can terminate their local process group while still proceeding to remote `stop`. Installing or downloading is not exempt from the budget.
 
 ## Durable retrieval and teardown
 
@@ -158,7 +158,7 @@ Validation checkpoints save model/report/history and an atomic remote checkpoint
 
 On success, failure, timeout or handled SIGINT/SIGTERM, `finally` stops the owned session with bounded attempts and queries the backend to verify absence. It never stops unrelated sessions. An ambiguous allocation failure with no known endpoint and a remaining unknown assignment is **not** declared safe. Failed cleanup remains in the ledger and blocks subsequent allocation.
 
-Output summarizes session identity, measured attempt debit, conservative cumulative charge, remaining 150-unit project budget, retrieved paths and verified cleanup. Local runtime state is private and ignored by Git because official session state can contain tokens; only non-secret session/endpoint identifiers enter the usage ledger.
+Output summarizes session identity, measured attempt debit, conservative cumulative charge, remaining project budget when applicable, retrieved paths and verified cleanup. Local runtime state is private and ignored by Git because official session state can contain tokens; only non-secret session/endpoint identifiers enter the usage ledger.
 
 ## Recovery
 
@@ -206,7 +206,7 @@ Usage rate: .../hr
 Active assignments: ...
 ```
 
-A zero usage rate can be normal **before** allocation; this runner requires a positive rate after allocating a GPU; a verified CPU runtime may report zero. Its preflight also requires zero existing assignments and more than 20 units of account balance. The 150-unit project ceiling is separate from the account's available balance. [Official usage/authentication documentation](https://github.com/googlecolab/google-colab-cli/blob/main/docs/04_automation_and_utility.md)
+A zero usage rate can be normal **before** allocation; this runner requires a positive rate after allocating a GPU; a verified CPU runtime may report zero. Its preflight also requires zero existing assignments and reliable metering. [Official usage/authentication documentation](https://github.com/googlecolab/google-colab-cli/blob/main/docs/04_automation_and_utility.md)
 
 The automated runner uses noninteractive stdin, so complete authorization beforehand. An interactive sign-in that has never been completed cannot be repaired by blindly retrying automated provisioning.
 
@@ -364,9 +364,7 @@ supersedes the previous one-session operating rule. CPU remains the current
 small-network workload preference; profiling and cost determine hardware.
 Account availability can still limit allocations.
 
-Concurrency must share the existing cumulative **150-unit project ceiling**,
-start teardown by **130 units**, include setup/idle/download/failure costs,
-and preserve each allocation's two-hour deadline. A single coordinator must
+Concurrency must include setup, idle time, downloads and failures in usage and preserve each job timeout. A single coordinator must
 meter aggregate account consumption, count overlapping debits once, project
 all outstanding work, and stop/verify every owned session on handled failure
 or interruption. Persist all recovery IDs and commands; never stop unrelated
@@ -376,7 +374,9 @@ The legacy `ColabJob` runner is serial and must not be launched in parallel
 against its single-active-attempt ledger. Use the [concurrent coordinator](colab-concurrency.md) for a pool; its
 accounting and failure/cleanup acceptance are separate from remote preflight.
 
-## Account balance floor and reviewed resumption
+## Historical account floor and review procedure
+
+This section documents the former limits for unmigrated ledgers. The December 24 policy above supersedes them for current research.
 
 User direction2026-10-21 adds a150-unit minimum account balance, independent of
 the cumulative150-unit project ceiling. Begin teardown by170 account units,

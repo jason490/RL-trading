@@ -105,7 +105,7 @@ class ReferenceProbeJob(ColabJob):
         git = repository_state(self.root)
         if git['dirty']:
             raise ValueError('clean committed probe source required')
-        if self.ledger.value.get('minimum_account_balance', 0) < 150:
+        if not self.ledger.provider_limits and self.ledger.value.get('minimum_account_balance', 0) < 150:
             raise BudgetStop('persisted account floor150 required')
         for command in ('usage', 'new', 'exec', 'upload', 'download', 'stop', 'sessions', 'status'):
             self.short([command, '--help'])
@@ -184,7 +184,7 @@ class ReferenceProbeJob(ColabJob):
                            'reference_verified': active.get('reference_verified', False),
                            'project_units': self.ledger.value['consumed'],
                            'measured_units': active['measured'], 'estimated_units': active['estimated'],
-                           'remaining_project_units': 150-self.ledger.value['consumed'],
+                           'remaining_project_units': self.ledger.remaining_project_units,
                            'retrieved': active['retrieved'], 'training': False}
                 (output / 'summary.json').write_bytes(canonical(summary))
                 print(json.dumps(summary))

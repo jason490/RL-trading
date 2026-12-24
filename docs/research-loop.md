@@ -388,9 +388,10 @@ Read this frontier and its compact protocol before the historical chronology bel
 The user authorized continuing research toward returns comparable to or better
 than holding the same stocks and ETFs, including causal indicators, different
 models, more data, training and carefully tested reward changes. This is a
-research objective, not a profitability guarantee. The total project ceiling
-remains 150 Colab units, with teardown beginning by 130; authorization does not
-reset the ledger or permit broker orders.
+research objective, not a profitability guarantee. The December 24, 2026 instruction authorizes Colab allocations without
+additional approval under provider limits. Preserve the ledger and ownership
+checks. Historical spending limits below apply to dated studies only. Broker
+orders remain outside this authorization.
 
 ## Efficient order of work
 
