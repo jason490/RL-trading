@@ -94,6 +94,30 @@ checkout was removed. The accepted archive, nine portable models, kernel
 record and original claims remain under the local artifact and runtime roots.
 Use `artifacts/colab/rl-stocks-cpu-8d6527a5bb21` for offline replay.
 
-Close this forest comparison. Before further training, decompose the saved
-payoff errors by common market movement and within-date differences. Report
-each seed and year without changing forecasts, trading rules or gates.
+## Where the extra forecast error came from
+
+The [saved-forecast decomposition](error-components.json) compares errors
+for the same decision date, five-session starting history and requested
+side. For each group of 26 instruments, the average forecast error is the
+common component. Each instrument's deviation from that average is the
+within-date component. The two squared-error totals add back to the saved
+scores for every year and seed.
+
+| Year | Common error change by seed 11 / 23 / 37 | Within-date error change by seed 11 / 23 / 37 |
+| --- | --- | --- |
+| 2018 | +5.93% / +6.43% / +5.69% | +2.60% / +2.39% / +2.43% |
+| 2019 | −1.62% / −1.92% / −1.26% | +1.22% / +1.04% / +1.07% |
+| 2020 | −0.39% / −0.31% / −0.05% | +0.40% / +0.55% / +0.60% |
+
+Compared with the position-only mean, the forest increased within-date
+squared error in all nine comparisons. This accounted for 67.54% of the
+extra error across the full panel. Common error was 0.69% worse overall
+despite improving in 2019 and 2020. A common error can include shared model
+bias or trading assumptions as well as market movement.
+
+This diagnostic used frozen outputs only. No parameters, thresholds, returns,
+selection decisions or account charges changed. Close this forest family.
+A separate study could test whether a model trained to estimate downside
+risk can recognize large losses before trading. Use a fixed risk target,
+compare with a causal volatility baseline and require economic improvement
+after costs before opening development evaluation.

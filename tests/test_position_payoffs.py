@@ -116,3 +116,15 @@ def test_diagnostic_branches_do_not_mutate_account_or_protection():
     assert realized_advantage(sim, bars, atr, 5, 0) == 0.
     assert realized_advantage(sim, bars, atr, 5, 1) == targets(sim, bars, atr, 5)[1]
     assert vars(sim) == before
+
+
+def test_payoff_error_components_separate_histories_and_require_matched_symbols():
+    from rl_stocks.evaluation.payoff_errors import components
+
+    keys = [(s, "decision", "open", "end", h) for h in (-1, 1) for s in ("A", "B")]
+    errors = np.array([[2., 2.], [2., 2.], [-1., 1.], [1., -1.]])
+    assert components(keys, errors, 2) == dict(common=16., within=4., total=20.)
+    with pytest.raises(ValueError, match="complete"):
+        components(keys[:-1], errors[:-1], 2)
+    with pytest.raises(ValueError, match="complete"):
+        components(keys[:-1] + [keys[-2]], errors, 2)

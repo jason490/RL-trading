@@ -68,5 +68,8 @@ The interrupted PPO/TRPO replay remains stopped.
 
 [Verified cleanup](position-payoffs-2026-12-24/cleanup.json) saved 20,443,076
 logical bytes plus the temporary checkout. Retain the nine models and
-failed study. Next separate common market errors from within-date errors
-using the saved forecasts. Keep the retired test closed.
+failed study. The [error breakdown](position-payoffs-2026-12-24/error-components.json)
+shows that differences between instruments accounted for 67.54% of the
+additional squared error versus the control. All nine fits were worse on
+that component. Close this family. Next assess a distinct downside-risk
+forecast against a volatility baseline while keeping the retired test closed.
