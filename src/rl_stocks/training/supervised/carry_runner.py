@@ -27,29 +27,35 @@ def check_record(record, meta, xp):
     return forecast, decisions
 
 
-def run(root):
+def run(root, *, peer_study=False):
     from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.linear_model import Ridge
     from threadpoolctl import threadpool_limits
 
-    spec = protocol()
+    if peer_study:
+        from rl_stocks.training.supervised import peer
+        spec, payload, study, batches, directory = peer.protocol(), peer.PAYLOAD, peer.PROTOCOL, peer.folds, "peer"
+    else:
+        spec, payload, study, batches, directory = protocol(), PAYLOAD, PROTOCOL, folds, "carry"
     versions = verify_forest_environment()
     data = json.loads((root / "dataset.json").read_bytes())
     output = root / "artifacts"
-    models = output / "carry"
+    models = output / directory
     models.mkdir()
     deadline = float(os.environ["RL_ALLOCATION_DEADLINE"])
     files = {}
     with threadpool_limits(limits=1):
-        for key, meta, (x, y), (xp, _), samples in folds(data):
+        for key, meta, (x, y), (xp, _), samples in batches(data):
             if time.time() + 960 >= deadline:
                 raise TimeoutError("retrieval reserve reached")
             weights, native = [], []
-            for sample in samples:
+            for i, sample in enumerate(samples):
                 model = Ridge(alpha=spec["ridge"] * len(sample), solver="cholesky")
                 model.fit(x[sample], y[sample])
+                if peer_study and meta["arm"] == "peer":
+                    model.intercept_ += np.asarray(meta["offsets"][i])
                 weights.append(np.column_stack((model.intercept_, model.coef_)).tolist())
                 native.append(model.predict(xp))
             forecast, decisions = summarize(np.asarray(native))
@@ -60,7 +66,7 @@ def run(root):
             files[path.name] = checksum(path)
             export_artifacts(output)
             print(key, "verified", len(xp), flush=True)
-    complete = dict(files=files, dataset=PAYLOAD, protocol=PROTOCOL, source=repository_state(root),
+    complete = dict(files=files, dataset=payload, protocol=study, source=repository_state(root),
                     source_hash=source_identity(), python=list(sys.version_info[:3]),
                     execution="Colab CPU", versions=versions, development_evaluated=False,
                     retired_test_access=False)
@@ -69,4 +75,6 @@ def run(root):
 
 
 if __name__ == "__main__":
-    run(Path.cwd())
+    if sys.argv[1:] not in ([], ["--peer"]):
+        raise ValueError("unexpected ridge study")
+    run(Path.cwd(), peer_study=sys.argv[1:] == ["--peer"])

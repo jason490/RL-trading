@@ -69,7 +69,7 @@ def audit(root, report_path):
             or accepted["archive_sha256"] != checksum(folder / "artifacts.tar.gz")
             or accepted["completion"]["files"] != report["model_files"] or not report["model_files"]):
         raise ValueError("verified training, replay, download and shutdown required")
-    subdir = {"eligible-carry": "carry", "position-payoffs": "payoffs", "downside-risk": "downside",
+    subdir = {"peer-payoffs": "peer", "eligible-carry": "carry", "position-payoffs": "payoffs", "downside-risk": "downside",
               "payoff-distribution": "distribution", "direction-classifiers": "classifiers"}[rows[0]["kind"]]
     retained = folder / "retrieved/artifacts"
     for name, value in report["model_files"].items():
