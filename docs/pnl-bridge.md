@@ -114,3 +114,20 @@ beside the study's evaluation. It never fits a model or changes a gate.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.exposure_attribution
 ```
+
+## Sensitivity to entry dates
+
+Use the exact always-long control and its matched holding reference from
+the December 24 study. Fix all 20 offsets from 0 to 19 before examining
+results. Shift the first decision, both first executions and all aligned
+inputs by the same number of sessions. Start each account flat at $100,000
+and keep the common December 2, 2020 end. Keep costs and all rules active.
+Require offset zero to reproduce the original paths and attribution. Use
+all symbols and report all offsets, including negative results, separate
+stock and ETF means, median stock excess and overnight components. The
+date windows overlap heavily. This is a sensitivity check, with no
+optimization, checkpoint selection, new forecasts or deployment decision.
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.entry_schedule`
+from the project root. The output is an immutable `entry-schedule.json`
+beside the December 24 study.

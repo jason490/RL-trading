@@ -123,3 +123,22 @@ def test_attribution_pairs_intraday_effects_and_lags_only_previous_features(monk
     sides = audit.requests(episodes, {2018: "early", 2019: "late"})
     assert observed == [("early", 1), ("late", -1)]
     assert list(sides.values()) == [1] * 5 + [-1]
+
+
+def test_shifted_start_reanchors_bars_features_and_atr_together():
+    from rl_stocks.evaluation.entry_schedule import shifted, summarize
+
+    episode = dict(split="train", bars=list(range(737)), features=list(range(737)), atr=list(range(737)))
+    for offset in range(20):
+        view = shifted(episode, offset)
+        assert all(view[k][0] == offset and view[k][-1] == 736 for k in ("bars", "features", "atr"))
+    for offset in (True, -1, 20):
+        with pytest.raises(ValueError):
+            shifted(episode, offset)
+    with pytest.raises(ValueError):
+        shifted(dict(episode, split="validation"), 1)
+    with pytest.raises(ValueError):
+        summarize([0.] * 19)
+    assert summarize(list(range(-10, 10)))["negative"] == 10
+    with pytest.raises(ValueError, match="only training"):
+        bridge(*fixture(), start_offset=1)

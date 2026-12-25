@@ -41,10 +41,10 @@ def classify(components):
                 costs=components["fees"] + components["impact"] + components["borrow"])
 
 
-def reconcile(episode, run):
+def reconcile(episode, run, *, start_offset=0):
     cfg = SimulationConfig()
-    actual = bridge(episode, run["rows"], run["events"], cfg.initial_equity, training=True)
-    holding = holding_bridge(episode, run["baselines"]["buy_hold"], cfg, training=True)
+    actual = bridge(episode, run["rows"], run["events"], cfg.initial_equity, training=True, start_offset=start_offset)
+    holding = holding_bridge(episode, run["baselines"]["buy_hold"], cfg, training=True, start_offset=start_offset)
     partition = overnight_partition(actual, holding, run["events"], cfg.initial_equity)
     parts = classify({k: v - holding["components_pp"][k] for k, v in actual["components_pp"].items()})
     excess = actual["net_return_pp"] - holding["net_return_pp"]

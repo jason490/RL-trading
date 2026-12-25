@@ -36,7 +36,7 @@ def overnight_partition(policy, holding, events, initial=100000.):
     return out
 
 
-def holding_bridge(episode, saved, config, *, training=False):
+def holding_bridge(episode, saved, config, *, training=False, start_offset=0):
     """Reconstruct only the declared holding baseline, never a policy or orders."""
     from rl_stocks.environment.accounting.portfolio import Portfolio
     p=Portfolio(cash=config.initial_equity);rows=[];previous=config.initial_equity
@@ -50,20 +50,23 @@ def holding_bridge(episode, saved, config, *, training=False):
         previous=equity
     if len(rows)!=len(saved['rows']) or any(a['session']!=b['session'] or a['equity']!=b['equity'] for a,b in zip(rows,saved['rows'],strict=True)):
         raise ValueError('reconstructed holding path differs from saved baseline')
-    return bridge(episode, rows, p.events, config.initial_equity, training=training)
+    return bridge(episode, rows, p.events, config.initial_equity, training=training, start_offset=start_offset)
 
 
-def bridge(episode, rows, events, initial=100000., *, training=False):
+def bridge(episode, rows, events, initial=100000., *, training=False, start_offset=0):
     """Bridge each close using corporate actions and actual ordered fills.
 
     Inherited intraday is a bookkeeping term; fill_to_close offsets inventory
     changes. Neither is the isolated causal value of an exit or a signal.
     """
     bars=episode['bars']
+    if type(start_offset) is not int or not 0 <= start_offset < 20 or (start_offset and training is not True):
+        raise ValueError('only training starts within the first holding cycle allowed')
     if training is True:
         split, first, last = 'train', '2017-12-29', '2020-12-02'
-        if (len(bars) != 737 or bars[0]['session'] != first or bars[1]['session'] != '2018-01-02'
-                or bars[-1]['session'] != last):
+        if (len(bars) != 737 - start_offset or bars[-1]['session'] != last
+                or (not start_offset and (bars[0]['session'] != first or bars[1]['session'] != '2018-01-02'))
+                or (start_offset and not '2018-01-02' <= bars[0]['session'] < bars[1]['session'] <= '2018-01-30')):
             raise ValueError('fixed training panel required')
     elif training is False:
         split, first, last = 'validation', '2021-01-01', '2023-12-31'
