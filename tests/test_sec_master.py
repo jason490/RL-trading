@@ -60,3 +60,12 @@ def test_fund_forms_require_explicit_scope_and_preserve_stock_default(tmp_path):
     assert explicit['retired_selected_rows_excluded'] == 1
     with pytest.raises(ValueError, match='scope'):
         read_master(path, sha, {'1'}, forms={'UNKNOWN'})
+
+
+def test_current_reports_opt_in_only(tmp_path):
+    rows = ['1|Parent|8-K|2019-02-01|edgar/data/1/0000000001-19-000001.txt',
+            '1|Parent|8-K/A|2019-02-02|edgar/data/1/0000000001-19-000002.txt']
+    path, sha = archive(tmp_path, rows)
+    assert not read_master(path, sha, {'1'})['records']
+    result = read_master(path, sha, {'1'}, forms={'8-K'})
+    assert [r['form'] for r in result['records']] == ['8-K']

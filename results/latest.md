@@ -4,6 +4,14 @@ Updated December 25, 2026. **No model has passed multi-seed and prospective
 confirmation.** The latest Colab CPU study completed and shutdown was
 verified. No model is approved for trading.
 
+## Sentiment source check · December 25, 2026
+
+The [coverage audit](sentiment-coverage-2026-12-25/README.md) returned no
+articles in 14 Alpaca probes. Cached SEC indexes contained 1,588 potential
+8-K filings for 21 of 22 current stock issuer candidates. Filing content,
+timing and historical mappings remain unverified. No features or trading
+results changed. The check used no Colab credits and retained only compact receipts.
+
 ## Execution audit · December 25, 2026
 
 The [accounting audit](payoff-distribution-2026-12-24/README.md#where-the-return-gap-arose--december-25)

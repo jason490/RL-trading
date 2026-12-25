@@ -7,12 +7,13 @@ from pathlib import Path
 from zipfile import ZipFile
 
 FORMS = frozenset({'10-K', '10-Q', '10-K/A', '10-Q/A'})
+CURRENT_REPORT_FORMS = frozenset({'8-K'})
 TYPE_EVIDENCE_FORMS = frozenset({'485BPOS', '497', 'N-CSR', 'N-CSRS', '424B2'})
 
 
 def read_master(path, expected_sha256, candidate_ciks, *, forms=None):
     selected_forms = FORMS if forms is None else frozenset(forms)
-    if not selected_forms or not selected_forms <= FORMS | TYPE_EVIDENCE_FORMS:
+    if not selected_forms or not selected_forms <= FORMS | TYPE_EVIDENCE_FORMS | CURRENT_REPORT_FORMS:
         raise ValueError('explicit supported master form scope required')
     path = Path(path)
     if path.stat().st_size > 10_000_000:

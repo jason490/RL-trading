@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 25 sentiment coverage](sentiment-coverage-2026-12-25/README.md)
+found empty Alpaca news responses and candidate SEC filing indexes.
+Sentiment remains disabled pending usable historical text.
+
 [December 24 payoff distributions](payoff-distribution-2026-12-24/README.md)
 compared three-class forecasts of gains and losses with matched controls.
 All three seeds failed. The [monthly chart](payoff-distribution-2026-12-24/returns.png)

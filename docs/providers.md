@@ -4,6 +4,8 @@ The implemented request is SPY/QQQ/IWM/DIA, 2010-01-01 through September 2026. A
 
 Yahoo is an unofficial personal-use research adapter, not a production service guarantee. It requests original daily OHLC with cash dividends and records split-adjusted-price semantics. Its reconstructed close+15-minute availability and revised historical data require explicit interpretation; it does not supply historical public-availability vintages. Alpaca requires account credentials and explicit entitlement; IEX and SIP volumes differ. Its earliest capability is declared as 2016; the requested pre-2016 range may be unsupported/empty and must be reported rather than substituted. Bar-only Alpaca snapshots are not accepted by the default dataset gate until dividends are independently verified.
 
+The [sentiment coverage probe](sentiment.md) checks news access separately from the historical bar adapter.
+
 Current sectors, financials, options/OI, sentiment, trades/quotes and order-book data remain disabled. The typed capability registry rejects unsupported families independently. No current snapshot is inserted into historical observations.
 
 Dependency pins target Python 3.13, torch 2.8.0, Gymnasium 1.2.0, SB3 2.7.0 and optional alpaca-py 0.42.0/yfinance 0.2.65. SB3 release metadata permits Gymnasium >=0.29.1,<1.3, NumPy >=1.20,<3 and torch >=2.3,<3, so the direct pins satisfy those declared bounds. `requirements.lock` now contains hash-pinned transitive dependencies. See [verification.md](verification.md) for actual native imports and training acceptance.

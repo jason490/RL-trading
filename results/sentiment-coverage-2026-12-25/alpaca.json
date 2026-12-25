@@ -1,0 +1,209 @@
+{
+  "endpoint": "https://data.alpaca.markets/v1beta1/news",
+  "first_pages_only": true,
+  "model_input_enabled": false,
+  "queries": [
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2016-12-31T23:59:59Z",
+        "include_content": "false",
+        "limit": 50,
+        "sort": "asc",
+        "start": "2016-01-01T00:00:00Z",
+        "symbols": "AAPL,AMT,AMZN,APD,BAC,CAT,CVX,DIA,DIS,DUK,GOOGL,HD,HON,IWM,JNJ,JPM,KO,LIN,MSFT,NEE,PG,PLD,QQQ,SPY,UNH,XOM"
+      },
+      "received_at": "2026-12-25T03:35:20.760101+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2017-12-31T23:59:59Z",
+        "include_content": "false",
+        "limit": 50,
+        "sort": "asc",
+        "start": "2017-01-01T00:00:00Z",
+        "symbols": "AAPL,AMT,AMZN,APD,BAC,CAT,CVX,DIA,DIS,DUK,GOOGL,HD,HON,IWM,JNJ,JPM,KO,LIN,MSFT,NEE,PG,PLD,QQQ,SPY,UNH,XOM"
+      },
+      "received_at": "2026-12-25T03:35:21.046183+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2018-12-31T23:59:59Z",
+        "include_content": "false",
+        "limit": 50,
+        "sort": "asc",
+        "start": "2018-01-01T00:00:00Z",
+        "symbols": "AAPL,AMT,AMZN,APD,BAC,CAT,CVX,DIA,DIS,DUK,GOOGL,HD,HON,IWM,JNJ,JPM,KO,LIN,MSFT,NEE,PG,PLD,QQQ,SPY,UNH,XOM"
+      },
+      "received_at": "2026-12-25T03:35:21.385809+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2019-12-31T23:59:59Z",
+        "include_content": "false",
+        "limit": 50,
+        "sort": "asc",
+        "start": "2019-01-01T00:00:00Z",
+        "symbols": "AAPL,AMT,AMZN,APD,BAC,CAT,CVX,DIA,DIS,DUK,GOOGL,HD,HON,IWM,JNJ,JPM,KO,LIN,MSFT,NEE,PG,PLD,QQQ,SPY,UNH,XOM"
+      },
+      "received_at": "2026-12-25T03:35:21.723843+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-12-02T23:59:59Z",
+        "include_content": "false",
+        "limit": 50,
+        "sort": "asc",
+        "start": "2020-01-01T00:00:00Z",
+        "symbols": "AAPL,AMT,AMZN,APD,BAC,CAT,CVX,DIA,DIS,DUK,GOOGL,HD,HON,IWM,JNJ,JPM,KO,LIN,MSFT,NEE,PG,PLD,QQQ,SPY,UNH,XOM"
+      },
+      "received_at": "2026-12-25T03:35:22.065270+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2018-01-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2018-01-01"
+      },
+      "received_at": "2026-12-25T03:35:22.406791+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2018-01-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2018-01-01",
+        "symbols": "AAPL"
+      },
+      "received_at": "2026-12-25T03:35:22.742443+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2018-01-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2018-01-01",
+        "symbols": "SPY"
+      },
+      "received_at": "2026-12-25T03:35:23.086522+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-03-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-03-01"
+      },
+      "received_at": "2026-12-25T03:35:23.425987+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-03-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-03-01",
+        "symbols": "AAPL"
+      },
+      "received_at": "2026-12-25T03:35:23.764659+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-03-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-03-01",
+        "symbols": "SPY"
+      },
+      "received_at": "2026-12-25T03:35:24.104689+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-11-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-11-01"
+      },
+      "received_at": "2026-12-25T03:35:24.444433+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-11-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-11-01",
+        "symbols": "AAPL"
+      },
+      "received_at": "2026-12-25T03:35:24.805216+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    },
+    {
+      "count": 0,
+      "more": false,
+      "query": {
+        "end": "2020-11-28",
+        "limit": 5,
+        "sort": "desc",
+        "start": "2020-11-01",
+        "symbols": "SPY"
+      },
+      "received_at": "2026-12-25T03:35:25.125063+00:00",
+      "response_sha256": "fd2922d04324c5f4cf46253dbb251be9171d70f71cdffa6ccc1f0b056e31ef25",
+      "timestamp_pairs": 0
+    }
+  ],
+  "retired_test_access": false,
+  "returned_rows": 0,
+  "training_performed": false,
+  "universe_source_sha256": "79dce90ec6dd75cadfce3d91abf41bc0c9e6c546c1969b29eb75a5722fb8a29f"
+}
