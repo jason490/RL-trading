@@ -4,6 +4,14 @@ Updated December 25, 2026. **No model has passed multi-seed and prospective
 confirmation.** The latest Colab CPU study completed and shutdown was
 verified. No model is approved for trading.
 
+## Start-date sensitivity · December 25, 2026
+
+The always-long control trailed holding on both stocks and ETFs for
+[all 20 starting dates](payoff-distribution-2026-12-24/README.md#start-date-sensitivity).
+The mean gap was 11.82 points, including 9.73 overnight. These overlapping
+training windows measure sensitivity to execution dates. No additional
+training or Colab use occurred.
+
 ## Sentiment source check · December 25, 2026
 
 The [coverage audit](sentiment-coverage-2026-12-25/README.md) returned no
@@ -89,6 +97,8 @@ remaining and no active sessions. [Cleanup](payoff-distribution-2026-12-24/clean
 removed 9,149,019 verified duplicate bytes and the temporary checkout.
 All 18 ensembles and the archive remain available.
 
-The distribution hypothesis is closed. Check sensitivity to starting dates
-across one full holding cycle before another fit. Keep the interrupted PPO/TRPO replay stopped
-and the retired test closed.
+The distribution hypothesis is closed. Next assess whether information
+available at the decision can predict the net value of carrying exposure
+over the next *eligible* overnight period. Preserve the mandatory exits.
+Require credible historical publication timing before using sentiment.
+Keep the interrupted PPO/TRPO replay stopped and the retired test closed.

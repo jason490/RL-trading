@@ -129,3 +129,28 @@ Those figures measure what happened on a single starting schedule. Removing
 a trading rule would also change later inventory and equity. Before fitting
 another model, check whether the shortfall persists when matched simulations
 begin on different sessions within the first 20-session holding cycle.
+
+## Start-date sensitivity
+
+The [20 matched starts](entry-schedule.json) moved both accounts' first
+execution through January 2–30, 2018. Each simulation ran through December
+2, 2020. The [method](../../docs/pnl-bridge.md#sensitivity-to-entry-dates)
+was fixed at `a42b581`. The original control reproduced exactly, and 377,780
+symbol sessions reconciled to within $0.000001 each.
+
+| Group | Always long | Holding | Mean gap (pp) | Range of gaps (pp) | Overnight (pp) | Starts behind |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| All | 40.42% | 52.24% | −11.82 | −13.47 to −9.36 | −9.73 | 20/20 |
+| Stocks | 41.71% | 54.16% | −12.46 | −14.53 to −9.33 | −10.08 | 20/20 |
+| ETFs | 33.32% | 41.67% | −8.34 | −11.28 to −5.71 | −7.75 | 20/20 |
+
+On average, the overnight gap included −4.14 points while flat after a
+holding-limit exit and −4.26 after protective fills. Both categories were
+negative in every start for both groups. The simultaneous-exit category
+contributed +0.06 points overall. Extra costs accounted for −2.64 points,
+dividends −0.35 and intraday differences +0.89.
+
+This sensitivity check only covers the always-long diagnostic. Its windows
+share most sessions. It cannot establish how an alternative policy would
+perform or whether those missed moves were predictable. The original
+three-seed result remains unchanged.

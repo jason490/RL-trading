@@ -1,0 +1,1230 @@
+{
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "development_evaluated": false,
+  "retired_test_access": false,
+  "source_sha256": "5873294b951a025c229006e8def859ad190398790d833d459fe3126cfd75de26",
+  "starts": [
+    {
+      "first_execution": "2018-01-02",
+      "groups": {
+        "all": {
+          "costs": -2.744422317874644,
+          "dividends": -0.3852771906153847,
+          "excess": -13.175017625894185,
+          "holding": 56.453642445121645,
+          "intraday": 0.5910815025786371,
+          "max_error": 4.9823256631498225e-11,
+          "median_excess": -10.945829248777951,
+          "net": 43.27862481922746,
+          "overnight": -10.636399619982795,
+          "overnight_flat_both": 0.07079679635854869,
+          "overnight_flat_holding": -4.5063664109156685,
+          "overnight_flat_protection": -4.60449129647475
+        },
+        "etf": {
+          "costs": -2.7902689433372334,
+          "dividends": 0.06960649999999968,
+          "excess": -7.002505828616748,
+          "holding": 47.14601263306348,
+          "intraday": 3.9968241905566986,
+          "max_error": 3.637978807091713e-11,
+          "median_excess": -4.2582409386925235,
+          "net": 40.14350680444673,
+          "overnight": -8.278667575836181,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -6.1362621612548836,
+          "overnight_flat_protection": -2.405692310333252
+        },
+        "stock": {
+          "costs": -2.7360865677905366,
+          "dividends": -0.4679833161818182,
+          "excess": -14.297292498126446,
+          "holding": 58.14593877458677,
+          "intraday": -0.02814444069010141,
+          "max_error": 4.9823256631498225e-11,
+          "median_excess": -11.294487125384947,
+          "net": 43.84864627646032,
+          "overnight": -11.065078173463997,
+          "overnight_flat_both": 0.08366894115101207,
+          "overnight_flat_holding": -4.210021729035811,
+          "overnight_flat_protection": -5.004272930318659
+        }
+      },
+      "offset": 0,
+      "sessions": 736
+    },
+    {
+      "first_execution": "2018-01-03",
+      "groups": {
+        "all": {
+          "costs": -2.7352459878053477,
+          "dividends": -0.39981400569230774,
+          "excess": -13.4735538068787,
+          "holding": 56.140368624466966,
+          "intraday": 0.5563858952024828,
+          "max_error": 3.979039320256561e-11,
+          "median_excess": -8.761824936189395,
+          "net": 42.66681481758827,
+          "overnight": -10.894879708583538,
+          "overnight_flat_both": 0.0115014098240779,
+          "overnight_flat_holding": -4.675496909875136,
+          "overnight_flat_protection": -4.084734199230487
+        },
+        "etf": {
+          "costs": -2.769831826153935,
+          "dividends": -0.0031042500000004747,
+          "excess": -8.676598369217174,
+          "holding": 46.222493094521234,
+          "intraday": 1.6023325494659946,
+          "max_error": 2.432898327242583e-11,
+          "median_excess": -7.16194874977398,
+          "net": 37.54589472530406,
+          "overnight": -7.505994842529296,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.682071268081666,
+          "overnight_flat_protection": -1.770041948318482
+        },
+        "stock": {
+          "costs": -2.7289576535601503,
+          "dividends": -0.4719430521818182,
+          "excess": -14.34572752281716,
+          "holding": 57.94361872082074,
+          "intraday": 0.36621377624548074,
+          "max_error": 3.979039320256561e-11,
+          "median_excess": -10.33176927518667,
+          "net": 43.59789119800357,
+          "overnight": -11.511040593320672,
+          "overnight_flat_both": 0.013592575246637519,
+          "overnight_flat_holding": -4.492483390201222,
+          "overnight_flat_protection": -4.505587335759943
+        }
+      },
+      "offset": 1,
+      "sessions": 735
+    },
+    {
+      "first_execution": "2018-01-04",
+      "groups": {
+        "all": {
+          "costs": -2.7350275291890216,
+          "dividends": -0.37019144323076925,
+          "excess": -12.481098249518409,
+          "holding": 55.19290389636433,
+          "intraday": 0.5659749864271293,
+          "max_error": 4.4991566028329544e-11,
+          "median_excess": -9.815736499027818,
+          "net": 42.71180564684592,
+          "overnight": -9.941854263525743,
+          "overnight_flat_both": 0.011517564186683068,
+          "overnight_flat_holding": -4.266777185366704,
+          "overnight_flat_protection": -4.094035680917593
+        },
+        "etf": {
+          "costs": -2.741691111554849,
+          "dividends": 0.03117174999999983,
+          "excess": -8.060457671258177,
+          "holding": 44.90649698060438,
+          "intraday": 2.055986281361101,
+          "max_error": 2.4101609596982598e-11,
+          "median_excess": -5.418866290792037,
+          "net": 36.846039309346196,
+          "overnight": -7.405924591064452,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.569167024612427,
+          "overnight_flat_protection": -1.9930515079498292
+        },
+        "stock": {
+          "costs": -2.733815968758871,
+          "dividends": -0.44316656927272724,
+          "excess": -13.284851081929359,
+          "holding": 57.06315969922977,
+          "intraday": 0.29506384189367985,
+          "max_error": 4.4991566028329544e-11,
+          "median_excess": -11.738350919152985,
+          "net": 43.77830861730041,
+          "overnight": -10.402932385791432,
+          "overnight_flat_both": 0.013611666766079989,
+          "overnight_flat_holding": -4.0299790327765725,
+          "overnight_flat_protection": -4.476032803275368
+        }
+      },
+      "offset": 2,
+      "sessions": 734
+    },
+    {
+      "first_execution": "2018-01-05",
+      "groups": {
+        "all": {
+          "costs": -2.700684284994556,
+          "dividends": -0.26021742892307703,
+          "excess": -12.079422944680285,
+          "holding": 54.47767499660615,
+          "intraday": 0.8916310692650625,
+          "max_error": 4.774847184307873e-11,
+          "median_excess": -9.907354997517603,
+          "net": 42.398252051925866,
+          "overnight": -10.010152300027702,
+          "overnight_flat_both": 0.06943035991375263,
+          "overnight_flat_holding": -3.2262437927539533,
+          "overnight_flat_protection": -5.214219809898963
+        },
+        "etf": {
+          "costs": -2.6533253847482428,
+          "dividends": -0.13265625000000025,
+          "excess": -11.200408139095646,
+          "holding": 44.42276354029821,
+          "intraday": -0.6160632288194443,
+          "max_error": 2.637534635141492e-11,
+          "median_excess": -7.450454777309767,
+          "net": 33.22235540120257,
+          "overnight": -7.798363275527955,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -3.968062078475952,
+          "overnight_flat_protection": -2.933697389602661
+        },
+        "stock": {
+          "costs": -2.7092949941302495,
+          "dividends": -0.28341037054545465,
+          "excess": -12.239243818422946,
+          "holding": 56.30584071593486,
+          "intraday": 1.1657573052804275,
+          "max_error": 4.774847184307873e-11,
+          "median_excess": -11.466235998373417,
+          "net": 44.06659689751192,
+          "overnight": -10.412295759027655,
+          "overnight_flat_both": 0.08205406171625311,
+          "overnight_flat_holding": -3.091367740804499,
+          "overnight_flat_protection": -5.628860249952837
+        }
+      },
+      "offset": 3,
+      "sessions": 733
+    },
+    {
+      "first_execution": "2018-01-08",
+      "groups": {
+        "all": {
+          "costs": -2.6848534791348104,
+          "dividends": -0.26751956869230775,
+          "excess": -10.527719231266799,
+          "holding": 54.069060290767645,
+          "intraday": 1.4390448297057783,
+          "max_error": 4.3655745685100555e-11,
+          "median_excess": -9.622480848295721,
+          "net": 43.541341059500844,
+          "overnight": -9.014391013145447,
+          "overnight_flat_both": 0.0691430555490347,
+          "overnight_flat_holding": -3.4275770298884467,
+          "overnight_flat_protection": -4.363826492749728
+        },
+        "etf": {
+          "costs": -2.6064328427566705,
+          "dividends": -0.025500250000001223,
+          "excess": -9.701462899345907,
+          "holding": 43.94668575115946,
+          "intraday": 1.349927230382799,
+          "max_error": 2.7284841053187847e-11,
+          "median_excess": -7.276365796945429,
+          "net": 34.24522285181355,
+          "overnight": -8.419457036972045,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.146065937042237,
+          "overnight_flat_protection": -3.0103409042358393
+        },
+        "stock": {
+          "costs": -2.6991117766581083,
+          "dividends": -0.311523081181818,
+          "excess": -10.677947655252416,
+          "holding": 55.90949202524186,
+          "intraday": 1.4552480295826835,
+          "max_error": 4.3655745685100555e-11,
+          "median_excess": -11.035296292603906,
+          "net": 45.23154436998944,
+          "overnight": -9.122560826995157,
+          "overnight_flat_both": 0.08171452019431374,
+          "overnight_flat_holding": -3.11512450131503,
+          "overnight_flat_protection": -4.609914781570435
+        }
+      },
+      "offset": 4,
+      "sessions": 732
+    },
+    {
+      "first_execution": "2018-01-09",
+      "groups": {
+        "all": {
+          "costs": -2.648685612299545,
+          "dividends": -0.3336730268461541,
+          "excess": -11.965074513476427,
+          "holding": 53.326484058052685,
+          "intraday": 1.2387795524341247,
+          "max_error": 4.934008757118136e-11,
+          "median_excess": -10.094044488352349,
+          "net": 41.36140954457626,
+          "overnight": -10.221495426764854,
+          "overnight_flat_both": 0.06907180639413688,
+          "overnight_flat_holding": -3.6316667850200948,
+          "overnight_flat_protection": -5.035560328997098
+        },
+        "etf": {
+          "costs": -2.5642701365776452,
+          "dividends": -0.12866125000000017,
+          "excess": -11.284088427911025,
+          "holding": 43.361962291146305,
+          "intraday": 0.08601654074363985,
+          "max_error": 3.092281986027956e-11,
+          "median_excess": -7.01283810838401,
+          "net": 32.07787386323528,
+          "overnight": -8.677173582077026,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -4.801515859603882,
+          "overnight_flat_protection": -2.905330011367798
+        },
+        "stock": {
+          "costs": -2.6640338806126174,
+          "dividends": -0.37094789536363665,
+          "excess": -12.08889016539741,
+          "holding": 55.1382152883993,
+          "intraday": 1.44837282728694,
+          "max_error": 4.934008757118136e-11,
+          "median_excess": -10.983633651714324,
+          "net": 43.04932512300189,
+          "overnight": -10.502281216708095,
+          "overnight_flat_both": 0.0816303166476163,
+          "overnight_flat_holding": -3.418966953277588,
+          "overnight_flat_protection": -5.422874932202426
+        }
+      },
+      "offset": 5,
+      "sessions": 731
+    },
+    {
+      "first_execution": "2018-01-10",
+      "groups": {
+        "all": {
+          "costs": -2.6458280956948004,
+          "dividends": -0.3941398557692304,
+          "excess": -12.729869222532393,
+          "holding": 54.03617165734078,
+          "intraday": 0.9097360919986655,
+          "max_error": 3.8198777474462986e-11,
+          "median_excess": -10.771444540266458,
+          "net": 41.30630243480839,
+          "overnight": -10.59963736306704,
+          "overnight_flat_both": 0.06953766676095816,
+          "overnight_flat_holding": -4.080752493271461,
+          "overnight_flat_protection": -4.800988871574402
+        },
+        "etf": {
+          "costs": -2.579217750408317,
+          "dividends": -0.1187372499999998,
+          "excess": -11.0594715471567,
+          "holding": 43.9186566540741,
+          "intraday": 0.2561687426345216,
+          "max_error": 2.467004378559068e-11,
+          "median_excess": -6.439922340480585,
+          "net": 32.859185106917394,
+          "overnight": -8.617685289382935,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -4.827288351058961,
+          "overnight_flat_protection": -2.9129774608612062
+        },
+        "stock": {
+          "costs": -2.6579390675650703,
+          "dividends": -0.4442130568181814,
+          "excess": -13.033577890782519,
+          "holding": 55.875719839752904,
+          "intraday": 1.0285665191557827,
+          "max_error": 3.8198777474462986e-11,
+          "median_excess": -11.114209915889539,
+          "net": 42.84214194897038,
+          "overnight": -10.959992285555058,
+          "overnight_flat_both": 0.08218087889931418,
+          "overnight_flat_holding": -3.945018700946461,
+          "overnight_flat_protection": -5.144263673522256
+        }
+      },
+      "offset": 6,
+      "sessions": 730
+    },
+    {
+      "first_execution": "2018-01-11",
+      "groups": {
+        "all": {
+          "costs": -2.6425181371062223,
+          "dividends": -0.3825070643846155,
+          "excess": -12.544206171379306,
+          "holding": 53.84429275642919,
+          "intraday": 1.0954507377431524,
+          "max_error": 5.3432813729159534e-11,
+          "median_excess": -10.278525119905801,
+          "net": 41.30008658504988,
+          "overnight": -10.614631707631624,
+          "overnight_flat_both": 0.056425309988168575,
+          "overnight_flat_holding": -4.353400464571439,
+          "overnight_flat_protection": -4.707724224090576
+        },
+        "etf": {
+          "costs": -2.580964798673348,
+          "dividends": -0.0290590000000005,
+          "excess": -10.487789104187696,
+          "holding": 43.380266369955166,
+          "intraday": 0.5090764646577618,
+          "max_error": 2.3533175408374518e-11,
+          "median_excess": -6.646150957532505,
+          "net": 32.89247726576747,
+          "overnight": -8.386841770172115,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.3138391456604,
+          "overnight_flat_protection": -2.5316454086303706
+        },
+        "stock": {
+          "costs": -2.6537096531849267,
+          "dividends": -0.44677034881818184,
+          "excess": -12.918100183595964,
+          "holding": 55.74684300851538,
+          "intraday": 1.202064241940496,
+          "max_error": 5.3432813729159534e-11,
+          "median_excess": -11.349073750517395,
+          "net": 42.828742824919416,
+          "overnight": -11.019684423533354,
+          "overnight_flat_both": 0.06668445725874468,
+          "overnight_flat_holding": -4.178775249827992,
+          "overnight_flat_protection": -5.103374917810614
+        }
+      },
+      "offset": 7,
+      "sessions": 729
+    },
+    {
+      "first_execution": "2018-01-12",
+      "groups": {
+        "all": {
+          "costs": -2.66483487812855,
+          "dividends": -0.3315766483076922,
+          "excess": -9.357085916979218,
+          "holding": 52.99196360345114,
+          "intraday": 0.6345900506537547,
+          "max_error": 5.547917680814862e-11,
+          "median_excess": -7.814265733741463,
+          "net": 43.63487768647192,
+          "overnight": -6.995264441196736,
+          "overnight_flat_both": 0.06833998005206769,
+          "overnight_flat_holding": -3.0911613617676954,
+          "overnight_flat_protection": -3.7097029809951785
+        },
+        "etf": {
+          "costs": -2.561282765128877,
+          "dividends": 0.004848500000000477,
+          "excess": -9.490160796304009,
+          "holding": 42.147632286220485,
+          "intraday": 1.1452132175888976,
+          "max_error": 2.637534635141492e-11,
+          "median_excess": -5.650891249761125,
+          "net": 32.65747148991648,
+          "overnight": -8.078939748764038,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.272414241790772,
+          "overnight_flat_protection": -2.521853015899658
+        },
+        "stock": {
+          "costs": -2.6836625350375813,
+          "dividends": -0.392744857090909,
+          "excess": -9.33289048437471,
+          "holding": 54.96366020658398,
+          "intraday": 0.5417494748473651,
+          "max_error": 5.547917680814862e-11,
+          "median_excess": -9.80540621547705,
+          "net": 45.63076972220927,
+          "overnight": -6.7982325670935895,
+          "overnight_flat_both": 0.08076543097062545,
+          "overnight_flat_holding": -2.694569929036227,
+          "overnight_flat_protection": -3.9256757019216364
+        }
+      },
+      "offset": 8,
+      "sessions": 728
+    },
+    {
+      "first_execution": "2018-01-16",
+      "groups": {
+        "all": {
+          "costs": -2.6117460485044544,
+          "dividends": -0.4895773325384613,
+          "excess": -12.169415228149122,
+          "holding": 51.330974925404426,
+          "intraday": 0.5429228807063159,
+          "max_error": 4.8203219193965197e-11,
+          "median_excess": -9.89094568932666,
+          "net": 39.161559697255306,
+          "overnight": -9.611014727812547,
+          "overnight_flat_both": 0.06754671082129846,
+          "overnight_flat_holding": -3.77902406670497,
+          "overnight_flat_protection": -4.446815839327298
+        },
+        "etf": {
+          "costs": -2.5425102255895125,
+          "dividends": 0.029379249999999746,
+          "excess": -8.779040054495008,
+          "holding": 40.44268057617076,
+          "intraday": 1.5209134384895182,
+          "max_error": 2.4101609596982598e-11,
+          "median_excess": -4.730676711385108,
+          "net": 31.663640521675752,
+          "overnight": -7.786822517395017,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.205539373397827,
+          "overnight_flat_protection": -2.4836007022857673
+        },
+        "stock": {
+          "costs": -2.624334379943535,
+          "dividends": -0.5839330748181816,
+          "excess": -12.785847077904414,
+          "holding": 53.31066480708328,
+          "intraday": 0.3651064156548245,
+          "max_error": 4.8203219193965197e-11,
+          "median_excess": -12.617701091316974,
+          "net": 40.524817729178864,
+          "overnight": -9.942686038797552,
+          "overnight_flat_both": 0.07982793097062545,
+          "overnight_flat_holding": -3.5196576473062686,
+          "overnight_flat_protection": -4.803764046062122
+        }
+      },
+      "offset": 9,
+      "sessions": 727
+    },
+    {
+      "first_execution": "2018-01-17",
+      "groups": {
+        "all": {
+          "costs": -2.628056846607754,
+          "dividends": -0.3657634268461538,
+          "excess": -11.959046851745148,
+          "holding": 52.00841922747444,
+          "intraday": 0.6502454184562918,
+          "max_error": 4.18367562815547e-11,
+          "median_excess": -7.396723595583495,
+          "net": 40.04937237572929,
+          "overnight": -9.615471996747532,
+          "overnight_flat_both": 0.09515595069298377,
+          "overnight_flat_holding": -4.473059493871835,
+          "overnight_flat_protection": -4.155512840417716
+        },
+        "etf": {
+          "costs": -2.541252838220899,
+          "dividends": -0.0008919999999997819,
+          "excess": -9.734759524653269,
+          "holding": 41.33495424304277,
+          "intraday": 0.9687727246852063,
+          "max_error": 3.54702933691442e-11,
+          "median_excess": -5.452547633491077,
+          "net": 31.600194718389503,
+          "overnight": -8.161387411117556,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.239386850357056,
+          "overnight_flat_protection": -2.4862631359100344
+        },
+        "stock": {
+          "costs": -2.6438393935871827,
+          "dividends": -0.43210368627272727,
+          "excess": -12.363462729398217,
+          "holding": 53.94904922464384,
+          "intraday": 0.5923313627783073,
+          "max_error": 4.18367562815547e-11,
+          "median_excess": -8.272003616839203,
+          "net": 41.585586495245614,
+          "overnight": -9.879851012316617,
+          "overnight_flat_both": 0.11245703263716264,
+          "overnight_flat_holding": -4.333727247238159,
+          "overnight_flat_protection": -4.459012786691839
+        }
+      },
+      "offset": 10,
+      "sessions": 726
+    },
+    {
+      "first_execution": "2018-01-18",
+      "groups": {
+        "all": {
+          "costs": -2.6090058524410136,
+          "dividends": -0.27688336253846113,
+          "excess": -11.413705953990215,
+          "holding": 51.30130789731602,
+          "intraday": 1.3741116949943977,
+          "max_error": 3.5697667044587433e-11,
+          "median_excess": -7.20800649439213,
+          "net": 39.887601943325805,
+          "overnight": -9.901928434005152,
+          "overnight_flat_both": 0.02279327157827524,
+          "overnight_flat_holding": -5.172108890826886,
+          "overnight_flat_protection": -3.4567626818143404
+        },
+        "etf": {
+          "costs": -2.5671399107709383,
+          "dividends": 0.054961750000000364,
+          "excess": -7.639774144479074,
+          "holding": 40.622900532850885,
+          "intraday": 2.5791246965286665,
+          "max_error": 2.1827872842550278e-11,
+          "median_excess": -4.236490680535921,
+          "net": 32.98312638837181,
+          "overnight": -7.706720680236816,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.756473455429076,
+          "overnight_flat_protection": -2.1982992343902588
+        },
+        "stock": {
+          "costs": -2.6166178418355726,
+          "dividends": -0.3372188375454541,
+          "excess": -12.099875373901332,
+          "holding": 53.242836509036955,
+          "intraday": 1.155018421988167,
+          "max_error": 3.5697667044587433e-11,
+          "median_excess": -7.822803749248433,
+          "net": 41.14296113513562,
+          "overnight": -10.301057116508485,
+          "overnight_flat_both": 0.026937502774325283,
+          "overnight_flat_holding": -5.065860788171942,
+          "overnight_flat_protection": -3.685574217709628
+        }
+      },
+      "offset": 11,
+      "sessions": 725
+    },
+    {
+      "first_execution": "2018-01-19",
+      "groups": {
+        "all": {
+          "costs": -2.6153559327243157,
+          "dividends": -0.3394247926153844,
+          "excess": -11.835458478933946,
+          "holding": 51.35307040914001,
+          "intraday": 0.9982669604384458,
+          "max_error": 3.7061909097246826e-11,
+          "median_excess": -8.000598715471845,
+          "net": 39.51761193020606,
+          "overnight": -9.878944714032686,
+          "overnight_flat_both": 0.022797885748056267,
+          "overnight_flat_holding": -5.0712567581763635,
+          "overnight_flat_protection": -3.56435514494089
+        },
+        "etf": {
+          "costs": -2.5609340060600987,
+          "dividends": 0.038670749999999865,
+          "excess": -7.999793354943474,
+          "holding": 40.62719540723428,
+          "intraday": 2.3944154920895198,
+          "max_error": 2.546585164964199e-11,
+          "median_excess": -4.602554139878836,
+          "net": 32.627402052290805,
+          "overnight": -7.8719455909729,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.750823419570923,
+          "overnight_flat_protection": -2.1984292201995856
+        },
+        "stock": {
+          "costs": -2.625250828481446,
+          "dividends": -0.4081694367272724,
+          "excess": -12.532852137841305,
+          "holding": 53.303229500395595,
+          "intraday": 0.7444217728655232,
+          "max_error": 3.7061909097246826e-11,
+          "median_excess": -10.068479985986308,
+          "net": 40.77037736255429,
+          "overnight": -10.243853645498103,
+          "overnight_flat_both": 0.026942955884066495,
+          "overnight_flat_holding": -4.9476991833773525,
+          "overnight_flat_protection": -3.8127053130756723
+        }
+      },
+      "offset": 12,
+      "sessions": 724
+    },
+    {
+      "first_execution": "2018-01-22",
+      "groups": {
+        "all": {
+          "costs": -2.622518753982035,
+          "dividends": -0.27592466846153885,
+          "excess": -11.382442273075368,
+          "holding": 51.38933890464408,
+          "intraday": 0.8519665009131027,
+          "max_error": 3.9108272176235914e-11,
+          "median_excess": -6.69228077067362,
+          "net": 40.006896631568715,
+          "overnight": -9.335965351544894,
+          "overnight_flat_both": 0.06777747873159555,
+          "overnight_flat_holding": -4.413115963715773,
+          "overnight_flat_protection": -3.913510877902691
+        },
+        "etf": {
+          "costs": -2.5706618710520543,
+          "dividends": 0.06645550000000044,
+          "excess": -7.156281919003203,
+          "holding": 40.29612366032396,
+          "intraday": 2.9198651068034804,
+          "max_error": 2.2282620193436742e-11,
+          "median_excess": -4.032260466267045,
+          "net": 33.13984174132075,
+          "overnight": -7.571940654754638,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.738515920639038,
+          "overnight_flat_protection": -2.205101736068726
+        },
+        "stock": {
+          "costs": -2.6319472781511224,
+          "dividends": -0.3381756081818187,
+          "excess": -12.150835064724852,
+          "holding": 53.4062871308841,
+          "intraday": 0.47598493620576127,
+          "max_error": 3.9108272176235914e-11,
+          "median_excess": -9.721834622423536,
+          "net": 41.25545206615925,
+          "overnight": -9.656697114597668,
+          "overnight_flat_both": 0.08010065668279474,
+          "overnight_flat_holding": -4.1721341533660885,
+          "overnight_flat_protection": -4.224130721872503
+        }
+      },
+      "offset": 13,
+      "sessions": 723
+    },
+    {
+      "first_execution": "2018-01-23",
+      "groups": {
+        "all": {
+          "costs": -2.597120616799561,
+          "dividends": -0.38019510900000014,
+          "excess": -11.547227992418293,
+          "holding": 50.189034298816566,
+          "intraday": 0.7523930937351803,
+          "max_error": 3.2741809263825417e-11,
+          "median_excess": -10.004254709137332,
+          "net": 38.64180630639827,
+          "overnight": -9.32230536035391,
+          "overnight_flat_both": 0.04019517003572904,
+          "overnight_flat_holding": -3.706702910423279,
+          "overnight_flat_protection": -4.291488068947425
+        },
+        "etf": {
+          "costs": -2.563235265749805,
+          "dividends": 0.08979599999999943,
+          "excess": -6.18251354709333,
+          "holding": 38.919742527638896,
+          "intraday": 3.491316885343485,
+          "max_error": 2.864908310584724e-11,
+          "median_excess": -3.470500680689069,
+          "net": 32.73722898054557,
+          "overnight": -7.200391166687011,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.66942107963562,
+          "overnight_flat_protection": -2.178204370498657
+        },
+        "stock": {
+          "costs": -2.6032815897176986,
+          "dividends": -0.465648037909091,
+          "excess": -12.522630618841012,
+          "holding": 52.23799643903069,
+          "intraday": 0.25440694980639766,
+          "max_error": 3.2741809263825417e-11,
+          "median_excess": -12.430998381208557,
+          "net": 39.715365820189675,
+          "overnight": -9.708107941020618,
+          "overnight_flat_both": 0.047503382769497955,
+          "overnight_flat_holding": -3.349845061475581,
+          "overnight_flat_protection": -4.675721468665383
+        }
+      },
+      "offset": 14,
+      "sessions": 722
+    },
+    {
+      "first_execution": "2018-01-24",
+      "groups": {
+        "all": {
+          "costs": -2.5700108626471163,
+          "dividends": -0.35703630561538424,
+          "excess": -12.007382274357651,
+          "holding": 49.253498906751304,
+          "intraday": 0.8964948896470699,
+          "max_error": 4.729372449219227e-11,
+          "median_excess": -8.581190724707607,
+          "net": 37.24611663239365,
+          "overnight": -9.97682999574221,
+          "overnight_flat_both": 0.06772814985421988,
+          "overnight_flat_holding": -4.32456381555704,
+          "overnight_flat_protection": -4.391975295286913
+        },
+        "etf": {
+          "costs": -2.55615694044163,
+          "dividends": 0.09477225000000034,
+          "excess": -5.711035051194009,
+          "holding": 38.1101397818139,
+          "intraday": 3.776208466838555,
+          "max_error": 2.000888343900442e-11,
+          "median_excess": -3.4305162459636556,
+          "net": 32.39910473061989,
+          "overnight": -7.025858827590942,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.6341686458587645,
+          "overnight_flat_protection": -2.1692194347381593
+        },
+        "stock": {
+          "costs": -2.572529757593568,
+          "dividends": -0.43918331572727237,
+          "excess": -13.152172678569224,
+          "holding": 51.279564202194464,
+          "intraday": 0.3729106028849818,
+          "max_error": 4.729372449219227e-11,
+          "median_excess": -11.41416740141878,
+          "net": 38.12739152362524,
+          "overnight": -10.51337020813335,
+          "overnight_flat_both": 0.08004235891862349,
+          "overnight_flat_holding": -4.086453846411271,
+          "overnight_flat_protection": -4.796112724477595
+        }
+      },
+      "offset": 15,
+      "sessions": 721
+    },
+    {
+      "first_execution": "2018-01-25",
+      "groups": {
+        "all": {
+          "costs": -2.5826727070052504,
+          "dividends": -0.3528976513076922,
+          "excess": -10.692631190497426,
+          "holding": 49.1371067650143,
+          "intraday": 0.8865114597032443,
+          "max_error": 4.001776687800884e-11,
+          "median_excess": -6.344415107991496,
+          "net": 38.44447557451688,
+          "overnight": -8.643572291887724,
+          "overnight_flat_both": 0.06861400662935697,
+          "overnight_flat_holding": -3.5280047475374663,
+          "overnight_flat_protection": -4.097832312070406
+        },
+        "etf": {
+          "costs": -2.54673951168464,
+          "dividends": 0.08304550000000055,
+          "excess": -6.33848433610106,
+          "holding": 38.242059953525,
+          "intraday": 3.3684033267829214,
+          "max_error": 2.637534635141492e-11,
+          "median_excess": -3.3887456751413367,
+          "net": 31.90357561742394,
+          "overnight": -7.243193651199343,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.644243671417236,
+          "overnight_flat_protection": -2.163314437866211
+        },
+        "stock": {
+          "costs": -2.5892060152453613,
+          "dividends": -0.43216004245454537,
+          "excess": -11.484294254933129,
+          "holding": 51.11802436710327,
+          "intraday": 0.4352583929614848,
+          "max_error": 4.001776687800884e-11,
+          "median_excess": -9.619137454638182,
+          "net": 39.63373011217014,
+          "overnight": -8.898186590194701,
+          "overnight_flat_both": 0.08108928056196733,
+          "overnight_flat_holding": -3.143234034104781,
+          "overnight_flat_protection": -4.449562834652987
+        }
+      },
+      "offset": 16,
+      "sessions": 720
+    },
+    {
+      "first_execution": "2018-01-26",
+      "groups": {
+        "all": {
+          "costs": -2.592427802368885,
+          "dividends": -0.35976806761538443,
+          "excess": -11.40301964948143,
+          "holding": 49.17848662113428,
+          "intraday": 1.0457198637940204,
+          "max_error": 5.547917680814862e-11,
+          "median_excess": -7.0860884930931185,
+          "net": 37.775466971652854,
+          "overnight": -9.49654364329118,
+          "overnight_flat_both": 0.06952928880544809,
+          "overnight_flat_holding": -4.370295222282409,
+          "overnight_flat_protection": -4.162962085430439
+        },
+        "etf": {
+          "costs": -2.546385578882748,
+          "dividends": 0.08285225000000074,
+          "excess": -6.350598500066223,
+          "holding": 38.24432023536235,
+          "intraday": 3.3468135271655544,
+          "max_error": 2.5693225325085223e-11,
+          "median_excess": -3.393390192198207,
+          "net": 31.893721735296126,
+          "overnight": -7.233878698348996,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.648881191253661,
+          "overnight_flat_protection": -2.1617894439697265
+        },
+        "stock": {
+          "costs": -2.6007991157300006,
+          "dividends": -0.4402444889999999,
+          "excess": -12.321641676647832,
+          "holding": 51.16651687309282,
+          "intraday": 0.6273391977264688,
+          "max_error": 5.547917680814862e-11,
+          "median_excess": -9.120789717575807,
+          "net": 38.84487519644498,
+          "overnight": -9.907937269644304,
+          "overnight_flat_both": 0.08217097767916592,
+          "overnight_flat_holding": -4.137825046105818,
+          "overnight_flat_protection": -4.526811656605114
+        }
+      },
+      "offset": 17,
+      "sessions": 719
+    },
+    {
+      "first_execution": "2018-01-29",
+      "groups": {
+        "all": {
+          "costs": -2.5781542941284985,
+          "dividends": -0.3041129789999997,
+          "excess": -10.389373356110049,
+          "holding": 48.363687667030455,
+          "intraday": 1.4775288119763095,
+          "max_error": 5.4569682106375694e-11,
+          "median_excess": -6.268685578255662,
+          "net": 37.974314310920406,
+          "overnight": -8.98463489495791,
+          "overnight_flat_both": 0.07019447488051195,
+          "overnight_flat_holding": -3.6806018480887777,
+          "overnight_flat_protection": -4.100444020931537
+        },
+        "etf": {
+          "costs": -2.5471270295029615,
+          "dividends": 0.025451999999999142,
+          "excess": -7.120501400624186,
+          "holding": 37.66929699962523,
+          "intraday": 2.327943987918056,
+          "max_error": 2.546585164964199e-11,
+          "median_excess": -6.381139597250707,
+          "net": 30.548795599001043,
+          "overnight": -6.92677035903931,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.623186294555664,
+          "overnight_flat_protection": -1.7114553184509276
+        },
+        "stock": {
+          "costs": -2.5837956149695054,
+          "dividends": -0.36403388427272676,
+          "excess": -10.983713711652934,
+          "holding": 50.308122333831406,
+          "intraday": 1.322907870895992,
+          "max_error": 5.4569682106375694e-11,
+          "median_excess": -5.741144945922837,
+          "net": 39.32440862217847,
+          "overnight": -9.358792083306746,
+          "overnight_flat_both": 0.08295710667696866,
+          "overnight_flat_holding": -3.3274046760038893,
+          "overnight_flat_protection": -4.534805603200739
+        }
+      },
+      "offset": 18,
+      "sessions": 718
+    },
+    {
+      "first_execution": "2018-01-30",
+      "groups": {
+        "all": {
+          "costs": -2.569334046470382,
+          "dividends": -0.34255826192307665,
+          "excess": -13.353524892972343,
+          "holding": 50.789148049548714,
+          "intraday": 0.3597345443801896,
+          "max_error": 4.6554760047001764e-11,
+          "median_excess": -10.92112215432353,
+          "net": 37.43562315657637,
+          "overnight": -10.801367128959068,
+          "overnight_flat_both": 0.02393788587130033,
+          "overnight_flat_holding": -4.954033604255089,
+          "overnight_flat_protection": -4.037117595819327
+        },
+        "etf": {
+          "costs": -2.570016646179333,
+          "dividends": 0.04302375000000036,
+          "excess": -6.882868238849564,
+          "holding": 39.3282565122499,
+          "intraday": 2.78315840977116,
+          "max_error": 2.5011104298755527e-11,
+          "median_excess": -5.172004129205841,
+          "net": 32.44538827340034,
+          "overnight": -7.139033752441404,
+          "overnight_flat_both": 0.0,
+          "overnight_flat_holding": -5.689381061553955,
+          "overnight_flat_protection": -1.9143551597595216
+        },
+        "stock": {
+          "costs": -2.5692099374323916,
+          "dividends": -0.412664082272727,
+          "excess": -14.530007920994667,
+          "holding": 52.87294651087577,
+          "intraday": -0.0808879765999868,
+          "max_error": 4.6554760047001764e-11,
+          "median_excess": -14.897808558991738,
+          "net": 38.3429385898811,
+          "overnight": -11.467245924689554,
+          "overnight_flat_both": 0.0282902287569913,
+          "overnight_flat_holding": -4.820334066564387,
+          "overnight_flat_protection": -4.423074402375654
+        }
+      },
+      "offset": 19,
+      "sessions": 717
+    }
+  ],
+  "summary": {
+    "all": {
+      "costs": {
+        "maximum": -2.569334046470382,
+        "mean": -2.638925204295338,
+        "median": -2.6252878002948945,
+        "minimum": -2.744422317874644,
+        "negative": 20
+      },
+      "dividends": {
+        "maximum": -0.26021742892307703,
+        "mean": -0.34845290949615376,
+        "median": -0.35496697846153824,
+        "minimum": -0.4895773325384613,
+        "negative": 20
+      },
+      "excess": {
+        "maximum": -9.357085916979218,
+        "mean": -11.824313791216836,
+        "median": -11.962060682610787,
+        "minimum": -13.4735538068787,
+        "negative": 20
+      },
+      "holding": {
+        "maximum": 56.453642445121645,
+        "mean": 52.24133180004375,
+        "median": 51.69887906605926,
+        "minimum": 48.363687667030455,
+        "negative": 0
+      },
+      "intraday": {
+        "maximum": 1.4775288119763095,
+        "mean": 0.8879285417376678,
+        "median": 0.8890712644841534,
+        "minimum": 0.3597345443801896,
+        "negative": 0
+      },
+      "median_excess": {
+        "maximum": -6.268685578255662,
+        "mean": -8.820290922251553,
+        "median": -9.192152892242557,
+        "minimum": -10.945829248777951,
+        "negative": 20
+      },
+      "net": {
+        "maximum": 43.63487768647192,
+        "mean": 40.41701800882692,
+        "median": 40.028134503649,
+        "minimum": 37.24611663239365,
+        "negative": 0
+      },
+      "overnight": {
+        "maximum": -6.995264441196736,
+        "mean": -9.724864219163015,
+        "median": -9.890436574018919,
+        "minimum": -10.894879708583538,
+        "negative": 20
+      },
+      "overnight_flat_both": {
+        "maximum": 0.09515595069298377,
+        "mean": 0.05560171113381019,
+        "median": 0.06805872939183162,
+        "minimum": 0.0115014098240779,
+        "negative": 0
+      },
+      "overnight_flat_holding": {
+        "maximum": -3.0911613617676954,
+        "mean": -4.136610487743525,
+        "median": -4.295670500461872,
+        "minimum": -5.172108890826886,
+        "negative": 20
+      },
+      "overnight_flat_protection": {
+        "maximum": -3.4567626818143404,
+        "mean": -4.261703032390888,
+        "median": -4.159237462924077,
+        "minimum": -5.214219809898963,
+        "negative": 20
+      }
+    },
+    "etf": {
+      "costs": {
+        "maximum": -2.541252838220899,
+        "mean": -2.597972269173687,
+        "median": -2.5657050236742918,
+        "minimum": -2.7902689433372334,
+        "negative": 20
+      },
+      "dividends": {
+        "maximum": 0.09477225000000034,
+        "mean": 0.013771274999999939,
+        "median": 0.03027549999999979,
+        "minimum": -0.13265625000000025,
+        "negative": 7
+      },
+      "excess": {
+        "maximum": -5.711035051194009,
+        "mean": -8.342929642729775,
+        "median": -8.030125513100826,
+        "minimum": -11.284088427911025,
+        "negative": 20
+      },
+      "holding": {
+        "maximum": 47.14601263306348,
+        "mean": 41.66453200154404,
+        "median": 40.98107482513853,
+        "minimum": 37.66929699962523,
+        "negative": 0
+      },
+      "intraday": {
+        "maximum": 3.9968241905566986,
+        "mean": 1.9931209025494045,
+        "median": 2.1919651346395783,
+        "minimum": -0.6160632288194443,
+        "negative": 1
+      },
+      "median_excess": {
+        "maximum": -3.3887456751413367,
+        "mean": -5.2803252680839385,
+        "median": -5.295435209998939,
+        "minimum": -7.450454777309767,
+        "negative": 20
+      },
+      "net": {
+        "maximum": 40.14350680444673,
+        "mean": 33.32160235881426,
+        "median": 32.69735023523103,
+        "minimum": 30.548795599001043,
+        "negative": 0
+      },
+      "overnight": {
+        "maximum": -6.92677035903931,
+        "mean": -7.751849551105499,
+        "median": -7.746771598815917,
+        "minimum": -8.677173582077026,
+        "negative": 20
+      },
+      "overnight_flat_both": {
+        "maximum": 0.0,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "negative": 0
+      },
+      "overnight_flat_holding": {
+        "maximum": -3.968062078475952,
+        "mean": -5.4158353515625,
+        "median": -5.628677470207214,
+        "minimum": -6.1362621612548836,
+        "negative": 20
+      },
+      "overnight_flat_protection": {
+        "maximum": -1.7114553184509276,
+        "mean": -2.3427331075668336,
+        "median": -2.201765478134156,
+        "minimum": -3.0103409042358393,
+        "negative": 20
+      }
+    },
+    "stock": {
+      "costs": {
+        "maximum": -2.5692099374323916,
+        "mean": -2.6463711924992745,
+        "median": -2.6378933358691525,
+        "minimum": -2.7360865677905366,
+        "negative": 20
+      },
+      "dividends": {
+        "maximum": -0.28341037054545465,
+        "mean": -0.4143118521318181,
+        "median": -0.4321318643636363,
+        "minimum": -0.5839330748181816,
+        "negative": 20
+      },
+      "excess": {
+        "maximum": -9.33289048437471,
+        "mean": -12.457292727305392,
+        "median": -12.443046674119614,
+        "minimum": -14.530007920994667,
+        "negative": 20
+      },
+      "holding": {
+        "maximum": 58.14593877458677,
+        "mean": 54.164386308861886,
+        "median": 53.67766817776397,
+        "minimum": 50.308122333831406,
+        "negative": 0
+      },
+      "intraday": {
+        "maximum": 1.4552480295826835,
+        "mean": 0.6869844761355338,
+        "median": 0.5670404188128362,
+        "minimum": -0.0808879765999868,
+        "negative": 2
+      },
+      "median_excess": {
+        "maximum": -5.741144945922837,
+        "mean": -10.54226663349353,
+        "median": -11.009464972159115,
+        "minimum": -14.897808558991738,
+        "negative": 20
+      },
+      "net": {
+        "maximum": 45.63076972220927,
+        "mean": 41.70709358155649,
+        "median": 41.420519280702436,
+        "minimum": 38.12739152362524,
+        "negative": 0
+      },
+      "overnight": {
+        "maximum": -6.7982325670935895,
+        "mean": -10.083594158809836,
+        "median": -10.272455381003294,
+        "minimum": -11.511040593320672,
+        "negative": 20
+      },
+      "overnight_flat_both": {
+        "maximum": 0.11245703263716264,
+        "mean": 0.06571111315813932,
+        "median": 0.0804330438267101,
+        "minimum": 0.013592575246637519,
+        "negative": 0
+      },
+      "overnight_flat_holding": {
+        "maximum": -2.694569929036227,
+        "mean": -3.904024148867347,
+        "median": -4.058216439593922,
+        "minimum": -5.065860788171942,
+        "negative": 20
+      },
+      "overnight_flat_protection": {
+        "maximum": -3.685574217709628,
+        "mean": -4.610606655086171,
+        "median": -4.530808629902927,
+        "minimum": -5.628860249952837,
+        "negative": 20
+      }
+    }
+  },
+  "through": "2020-12-02",
+  "training_performed": false,
+  "unit": "percentage points of initial capital, max_error in dollars"
+}
