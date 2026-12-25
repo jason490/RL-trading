@@ -27,13 +27,14 @@ def main():
         env.update(OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
         commands = bootstrap_commands(shutil.which("uv"), root, sys.executable)
         import hashlib
+        from rl_stocks.training.supervised.carry_spec import PAYLOAD as CARRY_PAYLOAD
         from rl_stocks.training.supervised.distribution_spec import PAYLOAD as DISTRIBUTION_PAYLOAD
         from rl_stocks.training.supervised.downside_spec import PAYLOAD as RISK_PAYLOAD
         from rl_stocks.training.supervised.payoff_spec import PAYLOAD
         with (root / "dataset.json").open("rb") as stream:
             payload = hashlib.file_digest(stream, "sha256").hexdigest()
         worker = {PAYLOAD: "payoff_runner", RISK_PAYLOAD: "downside_runner",
-                  DISTRIBUTION_PAYLOAD: "distribution_runner"}.get(payload, "direction_runner")
+                  DISTRIBUTION_PAYLOAD: "distribution_runner", CARRY_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
         commands[-1] = [str(root / ".venv/bin/python"), "-m",
                         "rl_stocks.training.supervised." + worker]
         for command in commands:

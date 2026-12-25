@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Overnight exposure | [First tradable overnight return](eligible-carry.md) | Open-to-open labels, paired resampling and forecast comparisons |
 | Sentiment | [News and filing tone](sentiment.md) | Historical source coverage, publication timing and proposed feature comparisons |
 | Payoff distributions | [Gains and losses](payoff-distribution.md) | Multinomial probabilities, class values, date resampling and exposure decisions |
 | Downside risk | [Loss probabilities](downside-risk.md) | Paired long and short loss models, date resampling and volatility benchmark |
