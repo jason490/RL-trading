@@ -100,3 +100,32 @@ The measured debit rounded to 0.00 units. The ledger counted 0.003060
 estimated units, reaching 40.405241 cumulative. [Cleanup](cleanup.json)
 removed the verified 9,149,019-byte upload. The temporary checkout was
 removed separately. Keep the archive, all ensembles, data and audit records.
+
+## Where the return gap arose · December 25
+
+The [accounting audit](exposure-attribution.json) independently reproduced
+the daily-model and always-long paths. All 76,544 account sessions and
+their holding comparisons reconciled to within $0.000001 each. Volatility
+used the identical always-long paths. The [method](../../docs/pnl-bridge.md#attribution-for-the-frozen-payoff-distribution-study)
+was committed as `a35edbd` before running the diagnostic.
+
+| Difference from holding (points) | Overnight | Intraday including fills | Dividends | Extra costs | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Always long, stocks | −11.07 | −0.03 | −0.47 | −2.74 | −14.30 |
+| Always long, ETFs | −8.28 | +4.00 | +0.07 | −2.79 | −7.00 |
+| Always long, all | −10.64 | +0.59 | −0.39 | −2.74 | −13.18 |
+| Daily 11 | −11.29 | +1.08 | −0.40 | −2.77 | −13.38 |
+| Daily 23 | −11.32 | +0.99 | −0.44 | −2.79 | −13.55 |
+| Daily 37 | −10.40 | +0.56 | −0.39 | −2.75 | −12.98 |
+| Daily mean | −11.00 | +0.88 | −0.41 | −2.77 | −13.30 |
+
+For the always-long control, cash overnight after a holding-limit exit
+accounted for −4.51 points and cash after protective fills for −4.60.
+Days with both flags contributed +0.07 points separately. Differences in
+overnight exposure while still long accounted for the balance. The 2020
+portion through December 2 contributed −8.38 points to the total shortfall.
+
+Those figures measure what happened on a single starting schedule. Removing
+a trading rule would also change later inventory and equity. Before fitting
+another model, check whether the shortfall persists when matched simulations
+begin on different sessions within the first 20-session holding cycle.

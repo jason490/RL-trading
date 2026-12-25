@@ -1,8 +1,17 @@
 # Latest research statistics
 
-Updated December 24, 2026. **No model has passed multi-seed and prospective
+Updated December 25, 2026. **No model has passed multi-seed and prospective
 confirmation.** The latest Colab CPU study completed and shutdown was
 verified. No model is approved for trading.
+
+## Execution audit · December 25, 2026
+
+The [accounting audit](payoff-distribution-2026-12-24/README.md#where-the-return-gap-arose--december-25)
+reproduced all 76,544 daily-model and always-long account sessions. Overnight
+exposure accounted for 11.00 points of the daily model's 13.30-point deficit
+to holding. Extra trading and borrow costs accounted for 2.77 points.
+Overnight differences were the largest component in all three seeds.
+This was a local replay of frozen models. No new training or Colab use occurred.
 
 ## Payoff distributions · December 24, 2026
 
@@ -72,6 +81,6 @@ remaining and no active sessions. [Cleanup](payoff-distribution-2026-12-24/clean
 removed 9,149,019 verified duplicate bytes and the temporary checkout.
 All 18 ensembles and the archive remain available.
 
-Close this hypothesis. Examine the always-long control's return gap against
-holding before another fit. Keep the interrupted PPO/TRPO replay stopped
+The distribution hypothesis is closed. Check sensitivity to starting dates
+across one full holding cycle before another fit. Keep the interrupted PPO/TRPO replay stopped
 and the retired test closed.
