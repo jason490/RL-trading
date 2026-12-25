@@ -123,3 +123,45 @@ The cumulative ledger reached 40.409375 units. Colab reported 199.99 left.
 [Verified cleanup](cleanup.json) removed the 21,058,839-byte upload.
 The temporary checkout was also removed. The archive, restored models,
 ledger, input data and verified replay remain local.
+
+## Concentration of the improvement
+
+The [paired audit](concentration.json) found that **one trading date more
+than explains the 6.83-point net gain over the daily model**. The separated
+model improved on daily across 15 of 26 accounts when averaging the seeds.
+The difference was positive in only 18 of 36 months.
+
+| Separated minus daily, points | All dates | Excluding June 11, 2020 | Excluding June 2020 | Excluding five largest absolute daily differences |
+| --- | ---: | ---: | ---: | ---: |
+| Net, seed 11 | +5.10 | −4.15 | −3.03 | −4.88 |
+| Net, seed 23 | +9.04 | −0.10 | −2.78 | −7.83 |
+| Net, seed 37 | +6.34 | −5.56 | −9.25 | −14.39 |
+| Net, seed mean | +6.83 | −3.27 | −5.02 | −5.44 |
+| Intraday, seed mean | +8.54 | +2.32 | +0.04 | −6.98 |
+
+The June 11 net difference was +10.10 points. Across 78 symbol and seed
+pairs the separated model entered the day with 41 shorts and 37 flat
+accounts. Daily had 61 longs and 17 flat. The separated model did better
+in 68 pairs. The gap between the models was +3.88 points overnight and
++6.22 intraday before dividends and costs. All three seeds saw the same
+market event, so agreement across seeds offers limited evidence here.
+
+Over the full period, on the 554 occasions when daily requested long and
+separated requested short, the net difference summed to +10.33 points.
+On the 15,926 occasions when daily requested long and separated requested
+cash it summed to −11.07 points. A request can follow different prior
+positions, capital and stops. These sums include inherited exposure and
+do not measure the isolated effect of switching directions.
+
+The two biggest symbol differences were BAC and JPM. Averaging the other
+24 symbols gave +0.84 points net. Averaging the other 20 stocks alone
+gave −0.45 points. No observations were dropped from the study. Date
+sensitivity subtracts observed contributions on initial capital and keeps
+every later fill unchanged. Symbol sensitivity reweights the remaining
+accounts equally. These are after-the-fact diagnostics, not simulated
+strategies or selection rules.
+
+Two replays reproduced the same audit. All six account path digests and
+the holding digest matched the published evaluation. No training, Colab
+use, new selection or evaluation outside training history occurred. The
+74,455-byte duplicate draft was removed after checking all shared fields.

@@ -88,3 +88,15 @@ includes monthly returns, forecast errors and realized overnight and intraday
 contributions. Both overnight comparisons failed in every year. The full
 payoff forecasts determine requests. The incremental predictions evaluate
 the hypothesis independently.
+
+## Checking concentration
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.carry_concentration`
+with the original datasets, evaluation and extracted models. The audit
+checks decision ordering and all account and holding digests, then reconciles
+daily fills to observed equity. It partitions paired net and intraday changes
+by month, symbol and requests. A request key of `1/-1` means daily requested
+long and separated requested short. Matched requests can have different
+cash flows due to prior exposure. The [sensitivity report](../results/eligible-carry-2026-12-25/README.md#concentration-of-the-improvement)
+explains the fixed-denominator date sums and reweighted symbol means.
+Do not feed the identified dates, symbols or future outcomes into a model.

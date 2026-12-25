@@ -24,7 +24,7 @@ No seed passed. Account for the control's gap to holding before another fit.
 The [December 25 study](results/eligible-carry-2026-12-25/README.md)
 followed the overnight exposure audit. Separating daytime and overnight
 history improved net returns, but overnight errors rose and no seed passed.
-Check concentration of daytime gains before further training. The
+The [concentration audit](results/eligible-carry-2026-12-25/README.md#concentration-of-the-improvement) found the gain depended on one trading date. The
 [sentiment audit](results/sentiment-coverage-2026-12-25/README.md) leaves
 news and filings disabled pending point-in-time source verification.
 

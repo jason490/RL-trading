@@ -4,6 +4,15 @@ Updated December 25, 2026. Last attempt and completed comparison on
 December 25. **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Colab shutdown verified.
 
+## Concentration audit · December 25, 2026
+
+The [paired replay](eligible-carry-2026-12-25/README.md#concentration-of-the-improvement)
+found a 10.10-point advantage on June 11, 2020 alone. Subtracting that
+date's observed net difference leaves **−3.27 points** versus daily,
+negative in every seed. Subtracting June's intraday contribution leaves
+only 0.04 points of intraday improvement. These diagnostics preserve the
+original fills. No new training or Colab usage occurred.
+
 ## Forecasting the first tradable overnight return · December 25, 2026
 
 Separating overnight and intraday price history improved the mean return
@@ -87,8 +96,9 @@ remaining and no active assignments. [Cleanup](eligible-carry-2026-12-25/cleanup
 removed the 21,058,839-byte duplicate upload. The temporary checkout was
 removed. All 18 ensembles and the archive remain available.
 
-Close the overnight hypothesis. Before further fitting, check whether the
-daytime gain is concentrated in a few dates or symbols. For sentiment,
+The overnight hypothesis is closed. Next investigate whether a learned
+stock-specific forecast can improve decisions without depending on the
+same market-wide move across many accounts. For sentiment,
 verify original earnings releases, historical issuer links and publication
 times before comparing event presence with text tone. Keep the interrupted
 PPO/TRPO replay stopped and the retired test closed.
