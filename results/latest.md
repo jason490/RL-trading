@@ -4,6 +4,15 @@ Updated December 25, 2026. Last attempt and completed comparison on
 December 25. **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Colab shutdown verified.
 
+## Earnings source pilot · December 25, 2026
+
+The [document audit](sentiment-coverage-2026-12-25/README.md#earnings-exhibit-pilot)
+found four earnings exhibits among 12 original filings for AAPL, AMT,
+AMZN and APD in 2018 Q1. All six clock mentions concerned calls or
+replays. First publication and historical listing links remain unverified.
+All 16 documents reproduced offline. Sentiment remains disabled and no
+new model or Colab session ran.
+
 ## Cross-stock forecast audit · December 25, 2026
 
 The [stock rankings](eligible-carry-2026-12-25/README.md#cross-stock-forecasts)
@@ -67,8 +76,8 @@ found an overnight shortfall across 20 starting dates.
 
 The [coverage audit](sentiment-coverage-2026-12-25/README.md) returned no
 articles in 14 Alpaca probes. Cached SEC indexes contained 1,588 potential
-8-K filings for 21 of 22 current stock issuer candidates. Filing content,
-timing and historical mappings remain unverified. No features or trading
+8-K filings for 21 of 22 current stock issuer candidates. Only the four-company
+pilot above has been checked at the document level. No features or trading
 results changed. The check used no Colab credits and retained only compact receipts.
 
 ## Last completed RL development comparison · 2026-10-31
@@ -104,7 +113,9 @@ remaining and no active assignments. [Cleanup](eligible-carry-2026-12-25/cleanup
 removed the 21,058,839-byte duplicate upload. The temporary checkout was
 removed. All 18 ensembles and the archive remain available.
 
-The overnight hypothesis is closed. Next check whether original earnings
-releases have usable issuer, document and time evidence before testing
-their contribution to stock-specific forecasts. Keep the interrupted
+The overnight hypothesis is closed. For earnings, verify historical
+listing links before expanding collection. For the next price-only study,
+compare a model trained on within-date stock differences with a matched
+absolute-payoff control. Require consistent improvements beyond a single
+date and keep all existing return and drawdown criteria. Keep the interrupted
 PPO/TRPO replay stopped and the retired test closed.

@@ -1,0 +1,329 @@
+{
+  "cases": [
+    {
+      "accepted_source": "2018-02-01 16:30:17",
+      "accession": "0000320193-18-000005",
+      "availability_reconstructed": true,
+      "available_time": "2018-02-05T14:30:00Z",
+      "cik": "320193",
+      "exact_first_publication_verified": false,
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000005/a8-kexhibit991q12018123020.htm",
+      "filed": "2018-02-01",
+      "index": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000005/0000320193-18-000005-index.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "review": {
+        "clock_mentions": 1,
+        "clock_mentions_after_call_language": 1,
+        "financial_language": true,
+        "results_language": true,
+        "text_sha256": "b21de98b244f5a749bc9a43384c3edba2fb181dc6c5558240999199b6bad39a8",
+        "ticker_mention": false,
+        "words": 1842
+      },
+      "symbol": "AAPL"
+    },
+    {
+      "accepted_source": "2018-02-14 16:54:21",
+      "accession": "0001193125-18-045761",
+      "availability_reconstructed": true,
+      "available_time": "2018-02-16T14:30:00Z",
+      "cik": "320193",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-02-14",
+      "index": "https://www.sec.gov/Archives/edgar/data/320193/000119312518045761/0001193125-18-045761-index.htm",
+      "items": [
+        "5.07",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AAPL"
+    },
+    {
+      "accepted_source": "2018-01-23 16:39:59",
+      "accession": "0001053507-18-000002",
+      "availability_reconstructed": true,
+      "available_time": "2018-01-25T14:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-01-23",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000002/0001053507-18-000002-index.htm",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-02-27 07:05:13",
+      "accession": "0001053507-18-000004",
+      "availability_reconstructed": true,
+      "available_time": "2018-03-01T14:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000004/pressreleaseq42017.htm",
+      "filed": "2018-02-27",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000004/0001053507-18-000004-index.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "review": {
+        "clock_mentions": 2,
+        "clock_mentions_after_call_language": 2,
+        "financial_language": true,
+        "results_language": true,
+        "text_sha256": "4da706dbf7024d6a8e6cb282b8695275652eefa677cf27f28afcc76c5f264a53",
+        "ticker_mention": true,
+        "words": 9707
+      },
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-03-05 16:23:01",
+      "accession": "0001053507-18-000008",
+      "availability_reconstructed": true,
+      "available_time": "2018-03-07T14:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-03-05",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000008/0001053507-18-000008-index.htm",
+      "items": [
+        "5.02"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-03-08 16:36:27",
+      "accession": "0001053507-18-000010",
+      "availability_reconstructed": true,
+      "available_time": "2018-03-12T13:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-03-08",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000010/0001053507-18-000010-index.htm",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-03-28 06:56:52",
+      "accession": "0001053507-18-000012",
+      "availability_reconstructed": true,
+      "available_time": "2018-04-02T13:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-03-28",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000012/0001053507-18-000012-index.htm",
+      "items": [
+        "8.01",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-03-29 16:31:17",
+      "accession": "0001053507-18-000014",
+      "availability_reconstructed": true,
+      "available_time": "2018-04-03T13:30:00Z",
+      "cik": "1053507",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-03-29",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000014/0001053507-18-000014-index.htm",
+      "items": [
+        "1.01",
+        "2.03"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2018-02-01 16:15:34",
+      "accession": "0001018724-18-000002",
+      "availability_reconstructed": true,
+      "available_time": "2018-02-05T14:30:00Z",
+      "cik": "1018724",
+      "exact_first_publication_verified": false,
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000002/amzn-20171231xex991.htm",
+      "filed": "2018-02-01",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000002/0001018724-18-000002-index.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "review": {
+        "clock_mentions": 2,
+        "clock_mentions_after_call_language": 2,
+        "financial_language": true,
+        "results_language": true,
+        "text_sha256": "f773069af0f512052a3a9501317982752772526c0f2ef2d048c35c8f733f5859",
+        "ticker_mention": true,
+        "words": 7364
+      },
+      "symbol": "AMZN"
+    },
+    {
+      "accepted_source": "2018-01-25 17:05:55",
+      "accession": "0001193125-18-019886",
+      "availability_reconstructed": true,
+      "available_time": "2018-01-29T14:30:00Z",
+      "cik": "2969",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-01-25",
+      "index": "https://www.sec.gov/Archives/edgar/data/2969/000119312518019886/0001193125-18-019886-index.htm",
+      "items": [
+        "5.07"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "APD"
+    },
+    {
+      "accepted_source": "2018-01-25 17:43:57",
+      "accession": "0000002969-18-000009",
+      "availability_reconstructed": true,
+      "available_time": "2018-01-30T14:30:00Z",
+      "cik": "2969",
+      "exact_first_publication_verified": false,
+      "exhibit": null,
+      "filed": "2018-01-26",
+      "index": "https://www.sec.gov/Archives/edgar/data/2969/000000296918000009/0000002969-18-000009-index.htm",
+      "items": [
+        "7.01",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "symbol": "APD"
+    },
+    {
+      "accepted_source": "2018-01-26 08:31:48",
+      "accession": "0000002969-18-000011",
+      "availability_reconstructed": true,
+      "available_time": "2018-01-30T14:30:00Z",
+      "cik": "2969",
+      "exact_first_publication_verified": false,
+      "exhibit": "https://www.sec.gov/Archives/edgar/data/2969/000000296918000011/exhibit99131dec2017.htm",
+      "filed": "2018-01-26",
+      "index": "https://www.sec.gov/Archives/edgar/data/2969/000000296918000011/0000002969-18-000011-index.htm",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "review": {
+        "clock_mentions": 1,
+        "clock_mentions_after_call_language": 1,
+        "financial_language": true,
+        "results_language": true,
+        "text_sha256": "7723826eff4111dbb8d22f283f9a83e009289307e2e21bb4fcc35f0b80ecc94b",
+        "ticker_mention": true,
+        "words": 6300
+      },
+      "symbol": "APD"
+    }
+  ],
+  "coverage_sha256": "1755e13097d024c1b0773ea417f4e9d12850eae9a515250dbd1869b37cc73e3a",
+  "historical_identity_verified": false,
+  "model_inputs_enabled": false,
+  "retired_test_access": false,
+  "sources": {
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000002/0001018724-18-000002-index.htm": {
+      "bytes": 8085,
+      "retrieved_utc": "2026-12-25T04:00:12.139683+00:00",
+      "sha256": "1a7a59bff4ab133da55a4aad6ea128b520cd95be0e697d4c28696058df474859"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000002/amzn-20171231xex991.htm": {
+      "bytes": 795963,
+      "retrieved_utc": "2026-12-25T04:00:14.522589+00:00",
+      "sha256": "ba92420d1ecea26a0fe0f77eab203b3522451b75964b8c7ffe57fb23848cbd43"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000002/0001053507-18-000002-index.htm": {
+      "bytes": 8088,
+      "retrieved_utc": "2026-12-25T03:59:55.107661+00:00",
+      "sha256": "5b0133b3b8e266886a0c4fafc04261ffe23f423ba22f63c0112c8e72e46c6a14"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000004/0001053507-18-000004-index.htm": {
+      "bytes": 7741,
+      "retrieved_utc": "2026-12-25T03:59:57.331871+00:00",
+      "sha256": "7759ab0729ef35be3e3fdd28dd737d94da38d0d491500294d9c67ae69b8ae51b"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000004/pressreleaseq42017.htm": {
+      "bytes": 1373426,
+      "retrieved_utc": "2026-12-25T04:00:00.095272+00:00",
+      "sha256": "72016ca51267ebbf37a9dfb5a248970458191c1ac7a7a7a2073c16d844994175"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000008/0001053507-18-000008-index.htm": {
+      "bytes": 7493,
+      "retrieved_utc": "2026-12-25T04:00:02.416786+00:00",
+      "sha256": "dce02bf5f4d86f033d86e12f4ad149424643c867c54ea1903dd031832a3cf54d"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000010/0001053507-18-000010-index.htm": {
+      "bytes": 8067,
+      "retrieved_utc": "2026-12-25T04:00:04.726657+00:00",
+      "sha256": "6a1f8f5f827cb063f9a549895e1c879ced0d87b991d653a690bce7fa99b07e4e"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000012/0001053507-18-000012-index.htm": {
+      "bytes": 8087,
+      "retrieved_utc": "2026-12-25T04:00:07.471849+00:00",
+      "sha256": "e0062238ddb2657c15b1e09fd8c506a4ee06a6465d893cf0ddc83e56a02bca99"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350718000014/0001053507-18-000014-index.htm": {
+      "bytes": 7540,
+      "retrieved_utc": "2026-12-25T04:00:09.858465+00:00",
+      "sha256": "0e98642e77cc8a8c0d2769c0fbc973a3d20d84243d397743b6ab87a6d8c95b7d"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000000296918000009/0000002969-18-000009-index.htm": {
+      "bytes": 7818,
+      "retrieved_utc": "2026-12-25T04:00:19.403512+00:00",
+      "sha256": "1e8dedf60b32a564e0ffe485f85a90fcf2880b1a31744c5432e0d141456e6432"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000000296918000011/0000002969-18-000011-index.htm": {
+      "bytes": 7797,
+      "retrieved_utc": "2026-12-25T04:00:22.071413+00:00",
+      "sha256": "570510b7958b42a792d904c93290baef3399e5b7565ed11d3932e92012b240bc"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000000296918000011/exhibit99131dec2017.htm": {
+      "bytes": 830330,
+      "retrieved_utc": "2026-12-25T04:00:24.479754+00:00",
+      "sha256": "f1f4d9aeca4ca5c8e9f0430586405b508b87b49547aaf7a892c58b9337db7137"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000119312518019886/0001193125-18-019886-index.htm": {
+      "bytes": 7413,
+      "retrieved_utc": "2026-12-25T04:00:16.877885+00:00",
+      "sha256": "e90c869cdc2427bdda6df859ca5ca2195adab8c791be1374a70dc024dc770f98"
+    },
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019318000005/0000320193-18-000005-index.htm": {
+      "bytes": 8484,
+      "retrieved_utc": "2026-12-25T03:58:34.532401+00:00",
+      "sha256": "b7faf96c43daa4beabd0b692a2e674308a3f30b7b92646586208cec774199aee"
+    },
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019318000005/a8-kexhibit991q12018123020.htm": {
+      "bytes": 175515,
+      "retrieved_utc": "2026-12-25T03:59:52.865963+00:00",
+      "sha256": "717ff9ad71292b18f8a1d6251a8a8928062370a2de97d3dbc7ddf8dc169903ac"
+    },
+    "https://www.sec.gov/Archives/edgar/data/320193/000119312518045761/0001193125-18-045761-index.htm": {
+      "bytes": 8085,
+      "retrieved_utc": "2026-12-25T03:58:36.769391+00:00",
+      "sha256": "8d255febcb35f8c3444e2cb1006fb1eca057b848c45350a28b877e0f5edd284a"
+    }
+  },
+  "training_performed": false
+}

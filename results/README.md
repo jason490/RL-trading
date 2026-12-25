@@ -9,7 +9,9 @@ forecast and stock return targets. See the [chart](eligible-carry-2026-12-25/ret
 
 [December 25 sentiment coverage](sentiment-coverage-2026-12-25/README.md)
 found empty Alpaca news responses and candidate SEC filing indexes.
-Sentiment remains disabled pending usable historical text.
+The [document pilot](sentiment-coverage-2026-12-25/README.md#earnings-exhibit-pilot)
+found four earnings exhibits. Publication timing and historical listing
+links remain unverified.
 
 [December 24 payoff distributions](payoff-distribution-2026-12-24/README.md)
 compared three-class forecasts of gains and losses with matched controls.

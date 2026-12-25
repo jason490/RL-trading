@@ -2,7 +2,8 @@
 
 **Status on December 25, 2026** — [Source checks](../results/sentiment-coverage-2026-12-25/README.md)
 found no usable historical news pages in the tested account and incomplete
-historical issuer evidence for filings. No sentiment features are enabled.
+historical issuer evidence for filings. The pilot recovered four earnings
+exhibits with acceptance times and no verified first-publication times. No sentiment features are enabled.
 No sentiment model has been trained or evaluated.
 
 ## What the signal could address
@@ -67,3 +68,35 @@ only. Use a new destination for a later observation.
 PYTHONPATH=src .venv/bin/python scripts/audit_sentiment_coverage.py sec --output artifacts/sentiment/sec.json
 PYTHONPATH=src .venv/bin/python scripts/audit_sentiment_coverage.py alpaca --output artifacts/sentiment/alpaca.json
 ```
+
+## Verifying original earnings exhibits
+
+The [first document audit](../results/sentiment-coverage-2026-12-25/README.md#earnings-exhibit-pilot)
+uses a fixed pilot of 12 filings across four stocks in 2018 Q1.
+Run the following from the repository root with the retained SEC master
+archive, original HTML documents and receipts.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/audit_earnings_sources.py
+```
+
+The default is offline. It checks the original coverage digest and master
+archive, then verifies every source receipt, document checksum and filing
+identity. The initial collection used `--collect` with the existing SEC
+identity, serialized requests, the shared HTML cache and no automatic
+retries. Collection is disabled once the report exists.
+
+Review only original 8-K forms in the filing directory of the specified
+registrant. Identify Item 2.02 and require a unique EX-99.1 HTML link under
+the same accession for exhibit review. Other naming conventions and non-HTML
+exhibits need separate source review. Parse clock mentions as diagnostics
+only. Report those with call, webcast or replay language in the preceding
+90 characters. A stock symbol in the text is a clue for human review.
+
+Record raw acceptance and retrieval timestamps separately. The existing
+[availability convention](../src/rl_stocks/data/providers/sec/lineage.py)
+uses the second NYSE open strictly after both source dates. Label this
+as reconstructed availability. Any future model study must first verify
+the historical listing and issuer mapping, restrict decisions to times
+after availability, and test sensitivity to additional publication delay.
+The pilot contains too few observations to estimate a trading effect.

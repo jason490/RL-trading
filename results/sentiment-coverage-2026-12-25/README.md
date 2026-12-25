@@ -32,3 +32,34 @@ See [sentiment research](../../docs/sentiment.md) for sources, timing and
 the proposed comparison. No model was fitted, no trading results changed
 and no Colab session was allocated. The two compact receipts retain hashes
 and counts. No article bodies, secrets or temporary downloads were saved.
+
+## Earnings exhibit pilot
+
+A follow-up [document audit](earnings.json) reviewed all 12 original
+8-K filings in 2018 Q1 for the first four candidate tickers alphabetically.
+Four reported Item 2.02 and linked an EX-99.1 HTML exhibit. All four
+exhibits contained results and financial language. Only three mentioned
+the ticker. The eight other filings illustrate why counting all 8-Ks
+would mislabel earnings events.
+
+| SEC exhibit | 8-Ks checked | EDGAR acceptance as displayed | Assumed availability in UTC | Ticker mentioned |
+| --- | ---: | --- | --- | --- |
+| [AAPL](https://www.sec.gov/Archives/edgar/data/320193/000032019318000005/a8-kexhibit991q12018123020.htm) | 2 | Feb 1, 2018 at 16:30:17 | Feb 5 at 14:30 | No |
+| [AMT](https://www.sec.gov/Archives/edgar/data/1053507/000105350718000004/pressreleaseq42017.htm) | 6 | Feb 27, 2018 at 07:05:13 | Mar 1 at 14:30 | Yes |
+| [AMZN](https://www.sec.gov/Archives/edgar/data/1018724/000101872418000002/amzn-20171231xex991.htm) | 1 | Feb 1, 2018 at 16:15:34 | Feb 5 at 14:30 | Yes |
+| [APD](https://www.sec.gov/Archives/edgar/data/2969/000000296918000011/exhibit99131dec2017.htm) | 3 | Jan 26, 2018 at 08:31:48 | Jan 30 at 14:30 | Yes |
+
+The six clock mentions found in the exhibits all concerned conference
+calls, webcasts or replay availability. The [SEC describes a variable
+publication delay](https://www.sec.gov/about/webmaster-frequently-asked-questions).
+Exact first-publication times remain unknown. The assumed dates use the
+second NYSE open strictly after both filing and acceptance dates. That
+convention could support a delayed-information study after identity
+verification. It cannot establish immediate availability.
+
+The filing indexes matched master CIKs, accessions, form and filing dates.
+Ticker mentions alone cannot establish historical share-class continuity.
+No scores or features were generated. We retained 16 unique source documents
+(3,269,932 bytes) and private acquisition receipts locally. Offline replay
+reproduced the compact audit. There were no duplicate downloads to clean up.
+No new model fitting, return evaluation or Colab session occurred.
