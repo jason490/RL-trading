@@ -55,3 +55,21 @@ meters the complete session, reserves retrieval time within a one-hour job
 timeout and verifies shutdown. Each exported ensemble includes coefficients,
 training statistics, forecast probabilities, means and dispersion. Require
 native and portable values within 1e−12 and identical position requests.
+
+## Reproducing the completed comparison
+
+The [report](../results/payoff-distribution-2026-12-24/README.md) includes
+all seeds, the chart and the failed decision criteria. With the accepted
+download and both datasets present, run the following from the project root.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_payoff_distribution.py \
+  artifacts/colab/rl-stocks-cpu-aadf2f85f53c \
+  --output artifacts/payoff-distribution-v1/verified.json
+```
+
+The output must match any existing file exactly. Published JSON uses the
+same values with expanded indentation. The `alternative` field compares
+each non-long request with a five-session long request from an independent
+copy of the same account. It includes only complete blocks. Each copy is
+discarded before the next decision. This calculation is reporting-only.

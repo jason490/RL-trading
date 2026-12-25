@@ -68,3 +68,18 @@ def test_multinomial_worker_refuses_local_fit(tmp_path):
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path)
     assert not list(tmp_path.iterdir())
+
+
+def test_multiclass_score_counts_both_actions_and_all_three_outcomes():
+    from rl_stocks.evaluation.payoff_distribution import score
+
+    labels = np.array([[2, 0], [0, 2], [1, 1]])
+    truth = np.eye(3)[labels]
+    forecasts = {"probabilities": truth, "expected": np.array([[.1, -.1], [-.1, -.1], [0., .1]]),
+                 "sd": np.zeros((3, 2))}
+    result = score(labels, forecasts, np.ones((2, 3)) / 3)
+    assert result["sse"] == 0 and result["prior_sse"] == pytest.approx(4.)
+    assert result["high_risk"] == 2
+    assert result["skipped_long_losses"] == result["skipped_long_gains"] == 1
+    assert result["short_requests"] == result["short_gains"] == 1
+    assert result["short_losses"] == 0

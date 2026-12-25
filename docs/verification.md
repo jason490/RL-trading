@@ -6,6 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Supervised payoff distributions — 2026-12-24
+
+All 18 Colab CPU ensembles passed restoration on Python 3.13.18.
+Two offline replays matched. The earlier downside study reproduced all
+account paths and metrics after sharing the training and replay code.
+All three new seeds failed and verified shutdown left zero assignments.
+See the [dated findings](../results/payoff-distribution-2026-12-24/README.md)
+and [offline replay](payoff-distribution.md#reproducing-the-completed-comparison).
+
 ## Supervised downside risk — 2026-12-24
 
 Colab CPU training on Python 3.13.18 completed 18 ensembles. All 45,864

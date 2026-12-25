@@ -11,10 +11,11 @@ import numpy as np
 from rl_stocks.core.contracts import Bar, digest
 from rl_stocks.data.generation.datasets import normalizer_from, read_dataset
 from rl_stocks.environment.execution.simulator import Simulator
+from rl_stocks.evaluation.downside import final_direction
 from rl_stocks.evaluation.training_fit import training_window
 from rl_stocks.inference.bundle import checksum
-from rl_stocks.models.downside import positions, predict
-from rl_stocks.training.supervised.downside_data import fields, folds, select
+from rl_stocks.models.downside import positions
+from rl_stocks.training.supervised.downside_data import folds
 from rl_stocks.training.supervised.downside_runner import check_record
 from rl_stocks.training.supervised.downside_spec import PAYLOAD, PROTOCOL, ROOT, protocol
 from rl_stocks.training.supervised.payoff_data import advance
@@ -28,19 +29,17 @@ def outcomes(returns, loss):
                 mean_long_advantage=mean(returns) if returns else None)
 
 
-def audit_paths(view, choices, final, cell):
+def audit_paths(view, choices, final, cell, *, decide=final_direction):
     results = defaultdict(list)
     matched = set()
     terminal = []
-    arm, norm, weights = final
     for key, ep in view["episodes"].items():
         bars = [Bar(**b) for b in ep["bars"]]
         sim = Simulator()
         for i in range(0, len(bars) - 1, HORIZON):
             length = min(HORIZON, len(bars) - 1 - i)
             if length < HORIZON:
-                x = norm.transform(select(ep["features"][i], arm), fields(arm))
-                side = int(positions(predict(weights, [x]))[0])
+                side = decide(final, ep["features"][i])
             else:
                 identity = (key, bars[i].available_time, bars[i+1].session, bars[i+length].available_time)
                 side = choices[identity]

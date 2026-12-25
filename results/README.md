@@ -3,6 +3,11 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 24 payoff distributions](payoff-distribution-2026-12-24/README.md)
+compared three-class forecasts of gains and losses with matched controls.
+All three seeds failed. The [monthly chart](payoff-distribution-2026-12-24/returns.png)
+shows how closely returns followed the always-long control.
+
 [December 24 downside risk](downside-risk-2026-12-24/README.md) compares
 paired logistic ensembles with volatility-only forecasts. All seeds failed.
 The [chart](downside-risk-2026-12-24/returns.png) and

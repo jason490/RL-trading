@@ -32,7 +32,13 @@ def score(y, p, prior):
                 short_losses=int(((choices == -1) & (y[:, 0] == 1)).sum()))
 
 
-def replay(view, stocks, forecasts, final_model=None):
+def final_direction(model, features):
+    arm, norm, weights = model
+    x = norm.transform(select(features, arm), fields(arm))
+    return int(positions(predict(weights, [x]))[0])
+
+
+def replay(view, stocks, forecasts, final_model=None, *, decide=final_direction, label="downside"):
     requests, used = {}, set()
     for key, ep in view["episodes"].items():
         bars = ep["bars"]
@@ -45,9 +51,7 @@ def replay(view, stocks, forecasts, final_model=None):
                 side = forecasts[identity]
                 used.add(identity)
             else:
-                arm, norm, weights = final_model
-                x = norm.transform(select(ep["features"][i], arm), fields(arm))
-                side = int(positions(predict(weights, [x]))[0])
+                side = decide(final_model, ep["features"][i])
             for j in range(i, end):
                 requests[key, bars[j]["available_time"], bars[j + 1]["available_time"]] = side
     if used != set(forecasts) or len(requests) != 19136:
@@ -57,7 +61,7 @@ def replay(view, stocks, forecasts, final_model=None):
         raise ValueError("matched holding paths changed")
     result = group_metrics(runs, stocks)
     history = return_history(runs)
-    history["columns"] = ["downside" if final_model else "constant_long", "buy_hold"]
+    history["columns"] = [label if final_model else "constant_long", "buy_hold"]
     result.update(history=history, requests={str(k): v for k, v in Counter(requests.values()).items()},
                   paths_sha256=digest(runs), decliners=declining_stock_summary(runs, stocks),
                   holding_drawdown=mean(r["baselines"]["buy_hold"]["metrics"]["max_drawdown"]
@@ -70,8 +74,8 @@ def replay(view, stocks, forecasts, final_model=None):
     return result
 
 
-def gate(cells, constant):
-    spec = protocol()
+def gate(cells, constant, *, spec=None):
+    spec = protocol() if spec is None else spec
     seeds = [str(s) for s in spec["seeds"]]
     if set(cells) != {f"{arm}-{seed}" for arm in spec["arms"] for seed in seeds}:
         raise ValueError("all paired risk seeds required")
