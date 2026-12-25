@@ -85,3 +85,39 @@ def test_switching_accounts_for_paired_dispersion_and_margin():
 def test_carry_stays_colab_only(tmp_path):
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path)
+
+
+def test_carry_requests_keep_previous_side_and_isolate_symbols():
+    from rl_stocks.evaluation.carry import requests
+
+    bars = [dict(available_time=t) for t in ["2018-12-28", "2018-12-31", "2019-01-02"]]
+    episodes = {s: dict(bars=bars) for s in ("A", "B")}
+    table = {(s, a["available_time"], b["available_time"]): [-1, 0, 1]
+             for s in episodes for a, b in zip(bars, bars[1:])}
+    table["A", "2018-12-28", "2018-12-31"] = [-1, -1, -1]
+    assert list(requests(episodes, table).values()) == [-1, -1, 1, 1]
+    with pytest.raises(ValueError):
+        requests(episodes, {**table, ("C", "x", "y"): [0, 0, 0]})
+
+
+def test_carry_gate_checks_overnight_and_full_targets_independently():
+    from rl_stocks.evaluation.carry import gate, score
+
+    actual = np.array([[1., 2., 3., 4.]])
+    scored = score(np.array([[1., 1., 0., 0.], [99.]*4]), actual, np.zeros(4))
+    assert scored["rows"] == 1 and scored["full_sse"] == 1 and scored["overnight_sse"] == 25
+    cells = {}
+    for seed in (11, 23, 37):
+        for arm in ("separated", "daily"):
+            err = 98 if arm == "separated" else 100
+            yearly = {str(y): dict(prior_full_sse=100, prior_overnight_sse=100,
+                                   overnight_sse=err, full_sse=err) for y in (2018, 2019, 2020)}
+            cells[f"{arm}-{seed}"] = dict(yearly=yearly, score=1/err,
+                                           groups={"stock": dict(excess_return=0, median_excess_return=0),
+                                                   "etf": dict(excess_return=0)},
+                                           mean_max_drawdown=-.3, holding_drawdown=-.3)
+    assert gate(cells, dict(score=0))["passed"]
+    cells["separated-11"]["yearly"]["2018"]["full_sse"] = 106
+    assert gate(cells, dict(score=0))["passing_seeds"] == 2
+    cells["separated-23"]["yearly"]["2019"]["overnight_sse"] = 102
+    assert not gate(cells, dict(score=0))["passed"]

@@ -69,3 +69,22 @@ The single-use CPU controller is `rl_stocks.runtime.colab.carry` with
 checkout and shared ledger. Require the checked kernel, 18 restored
 ensembles, agreement within 1e−12 on all four predictions and exact
 requests for all previous directions. Verify shutdown before acceptance.
+
+## Replaying the completed comparison
+
+With the retained session archive, extracted models and original datasets,
+run the following from the project root. This verifies acceptance, hashes,
+model restoration and matched holding paths before recording results.
+The output is immutable and an identical replay is allowed.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_carry.py \
+  artifacts/colab/rl-stocks-cpu-6788bb0648f9 \
+  --output artifacts/eligible-carry-v1/verified.json
+```
+
+The [December 25 report](../results/eligible-carry-2026-12-25/README.md)
+includes monthly returns, forecast errors and realized overnight and intraday
+contributions. Both overnight comparisons failed in every year. The full
+payoff forecasts determine requests. The incremental predictions evaluate
+the hypothesis independently.

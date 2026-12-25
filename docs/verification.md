@@ -6,6 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## First tradable overnight return — 2026-12-25
+
+The [three-seed comparison](../results/eligible-carry-2026-12-25/README.md)
+restored all 18 Colab CPU ensembles on Python 3.13.18. Two offline
+evaluations agreed. The matched holding paths and always-long results
+reproduced the prior study. No seed passed. Verified teardown left zero
+assignments. All 168 focused tests and the carry evaluator lint checks
+passed. Replay instructions are in [eligible carry](eligible-carry.md).
+
 ## Supervised payoff distributions — 2026-12-24
 
 All 18 Colab CPU ensembles passed restoration on Python 3.13.18.

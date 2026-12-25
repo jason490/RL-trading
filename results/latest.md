@@ -1,16 +1,50 @@
 # Latest research statistics
 
-Updated December 25, 2026. **No model has passed multi-seed and prospective
-confirmation.** The latest Colab CPU study completed and shutdown was
-verified. No model is approved for trading.
+Updated December 25, 2026. Last attempt and completed comparison on
+December 25. **No model has passed multi-seed and prospective confirmation.**
+No trading approval. Colab shutdown verified.
 
-## Start-date sensitivity · December 25, 2026
+## Forecasting the first tradable overnight return · December 25, 2026
 
-The always-long control trailed holding on both stocks and ETFs for
-[all 20 starting dates](payoff-distribution-2026-12-24/README.md#start-date-sensitivity).
-The mean gap was 11.82 points, including 9.73 overnight. These overlapping
-training windows measure sensitivity to execution dates. No additional
-training or Colab use occurred.
+Separating overnight and intraday price history improved the mean return
+from **42.43% to 49.26%**, below **56.45% for holding**. The gain came
+from daytime performance. Overnight prediction error rose 0.71% against
+daily inputs and 1.47% against historical means. All three seeds failed.
+The model beat ETF holding by 2.09 points on average and trailed stock
+holding by 8.88 points.
+
+Each row averages 26 separate $100,000 accounts from January 2, 2018 through
+December 2, 2020. Returns include modeled costs. The four ETFs were SPY,
+QQQ, IWM and DIA. Drawdown is the mean of account maximum drawdowns.
+Median excess measures each stock against its own buy-and-hold return in
+percentage points. Mean rows average the three seed statistics.
+
+| Approach | Overall | 22 stocks | 4 ETFs | Median excess | Drawdown | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — |
+| Always long with mandatory exits | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
+| Daily 11 | 38.19% | 37.01% | 44.64% | −7.41 | −36.95% | 7/22 |
+| Daily 23 | 45.38% | 46.43% | 39.58% | −8.27 | −35.77% | 7/22 |
+| Daily 37 | 43.73% | 44.11% | 41.68% | −9.01 | −36.56% | 6/22 |
+| Daily mean | 42.43% | 42.52% | 41.97% | −8.23 | −36.43% | — |
+| Separated 11 | 43.29% | 42.30% | 48.69% | −19.75 | −36.14% | 10/22 |
+| Separated 23 | 54.42% | 54.23% | 55.46% | +3.17 | −34.85% | 11/22 |
+| Separated 37 | 50.07% | 51.26% | 43.56% | −10.42 | −35.01% | 9/22 |
+| Separated mean | 49.26% | 49.26% | 49.24% | −9.00 | −35.33% | — |
+
+The separated model requested shorts on 257, 251 and 271 of 19,136
+symbol sessions. Net short contributions were +2.28, +3.29 and +6.99
+points respectively. Of two declining stocks, 1, 2 and 1 finished positive
+with profitable shorts. Daily counts were 0, 0 and 0. Reporting only.
+
+See the [study](eligible-carry-2026-12-25/README.md),
+[monthly chart](eligible-carry-2026-12-25/returns.png),
+[dataset and model hashes, curves and gates](eligible-carry-2026-12-25/evaluation.json)
+and [fixed protocol](../configs/experiments/eligible_carry.json).
+Each annual ensemble used only previously available labels. There were
+no training steps to select, development scoring or retired-test access.
+The [previous audit](payoff-distribution-2026-12-24/README.md#start-date-sensitivity)
+found an overnight shortfall across 20 starting dates.
 
 ## Sentiment source check · December 25, 2026
 
@@ -19,50 +53,6 @@ articles in 14 Alpaca probes. Cached SEC indexes contained 1,588 potential
 8-K filings for 21 of 22 current stock issuer candidates. Filing content,
 timing and historical mappings remain unverified. No features or trading
 results changed. The check used no Colab credits and retained only compact receipts.
-
-## Execution audit · December 25, 2026
-
-The [accounting audit](payoff-distribution-2026-12-24/README.md#where-the-return-gap-arose--december-25)
-reproduced all 76,544 daily-model and always-long account sessions. Overnight
-exposure accounted for 11.00 points of the daily model's 13.30-point deficit
-to holding. Extra trading and borrow costs accounted for 2.77 points.
-Overnight differences were the largest component in all three seeds.
-This was a local replay of frozen models. No new training or Colab use occurred.
-
-## Payoff distributions · December 24, 2026
-
-The [three-seed study](payoff-distribution-2026-12-24/README.md) returned
-**43.15% versus 56.45% for holding** over January 2, 2018 through December
-2, 2020. The model requested long exposure 99.80% of the time. It trailed
-the always-long control by 0.13 points and improved on the earlier
-downside-only model by 11.17 points. All three seeds failed the predictive
-and economic criteria. Probability error improved by 0.61% against
-volatility alone, below the 1% requirement.
-
-| Approach | Overall | Stocks | ETFs | Stock excess (pp) | Drawdown | Stocks ahead |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — |
-| Always long | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
-| Volatility 11 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
-| Volatility 23 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
-| Volatility 37 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
-| Daily 11 | 43.07% | 43.60% | 40.14% | −11.29 | −40.10% | 4/22 |
-| Daily 23 | 42.90% | 43.41% | 40.14% | −13.08 | −39.28% | 5/22 |
-| Daily 37 | 43.48% | 44.08% | 40.14% | −11.29 | −40.19% | 4/22 |
-| Daily mean | 43.15% | 43.70% | 40.14% | −11.89 | −39.86% | — |
-
-These are mean cumulative net returns across separate accounts. Stock excess
-is the median difference from holding each stock. Each daily seed requested
-shorts on 20, 40 and 5 of 19,136 symbol sessions respectively. All three
-lost money on shorts. The volatility models requested long every day.
-Neither declining stock had both positive total return and positive net
-short P&L in any seed.
-
-See the [monthly comparison](payoff-distribution-2026-12-24/returns.png),
-[full metrics](payoff-distribution-2026-12-24/evaluation.json) and
-[protocol](../configs/experiments/payoff_distribution.json). One fixed fit
-per year and seed used earlier observations only. No checkpoint selection,
-development evaluation or retired-test access occurred.
 
 ## Last completed RL development comparison · 2026-10-31
 
@@ -91,14 +81,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-The CPU run used 0.003060 estimated units with 0.00 measured at display
-precision. Cumulative usage reached 40.405241. Colab showed 199.99 units
-remaining and no active sessions. [Cleanup](payoff-distribution-2026-12-24/cleanup.json)
-removed 9,149,019 verified duplicate bytes and the temporary checkout.
-All 18 ensembles and the archive remain available.
+The CPU run used 0.004135 estimated units and 0.00 measured at display
+precision. Cumulative usage reached 40.409375. Colab showed 199.99 units
+remaining and no active assignments. [Cleanup](eligible-carry-2026-12-25/cleanup.json)
+removed the 21,058,839-byte duplicate upload. The temporary checkout was
+removed. All 18 ensembles and the archive remain available.
 
-The distribution hypothesis is closed. Next assess whether information
-available at the decision can predict the net value of carrying exposure
-over the next *eligible* overnight period. Preserve the mandatory exits.
-Require credible historical publication timing before using sentiment.
-Keep the interrupted PPO/TRPO replay stopped and the retired test closed.
+Close the overnight hypothesis. Before further fitting, check whether the
+daytime gain is concentrated in a few dates or symbols. For sentiment,
+verify original earnings releases, historical issuer links and publication
+times before comparing event presence with text tone. Keep the interrupted
+PPO/TRPO replay stopped and the retired test closed.
