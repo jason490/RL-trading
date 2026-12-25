@@ -81,3 +81,45 @@ def test_overnight_partition_lags_exit_flags_and_preserves_overlap():
     assert sum(v['excess_pp'] for v in x.values())==pytest.approx(-.5)
     policy['components_pp']['overnight']=1.
     with pytest.raises(ValueError):overnight_partition(policy,base,events)
+
+
+def test_training_bridge_scope_is_explicit_and_disjoint():
+    from datetime import date, timedelta
+
+    episode, rows, events = fixture()
+    with pytest.raises(ValueError, match="training panel"):
+        bridge(episode, rows, events, training=True)
+    with pytest.raises(ValueError, match="explicit"):
+        bridge(episode, rows, events, training=1)
+    days = ["2017-12-29"] + [(date(2018, 1, 2) + timedelta(days=i)).isoformat()
+                            for i in range(735)] + ["2020-12-02"]
+    episode = dict(split="train", bars=[dict(session=d, open=10., close=10.) for d in days])
+    rows = [dict(session=d, previous_equity=100000., equity=100000., quantity=0) for d in days[1:]]
+    assert bridge(episode, rows, [], training=True)["net_return_pp"] == 0.
+    with pytest.raises(ValueError):
+        bridge(episode, rows, [])
+    with pytest.raises(ValueError):
+        bridge(dict(episode, split="test"), rows, [], training=True)
+    episode["bars"][-1]["session"] = "2024-01-02"
+    with pytest.raises(ValueError):
+        bridge(episode, rows, [], training=True)
+
+
+def test_attribution_pairs_intraday_effects_and_lags_only_previous_features(monkeypatch):
+    from rl_stocks.evaluation import exposure_attribution as audit
+
+    parts = audit.classify(dict(overnight=1., inherited_intraday=3., fill_to_close=-2.,
+                                dividends=.5, fees=-.1, impact=-.2, borrow=-.3))
+    assert parts["intraday"] == 1. and parts["costs"] == pytest.approx(-.6)
+    observed = []
+
+    def decide(model, feature):
+        observed.append((model, feature))
+        return feature
+
+    monkeypatch.setattr(audit, "final_direction", decide)
+    bars = [dict(session="2018-12-31" if i < 6 else "2019-01-02", available_time=i) for i in range(7)]
+    episodes = {"A": dict(bars=bars, features=[1, 0, 0, 0, 0, -1, 0])}
+    sides = audit.requests(episodes, {2018: "early", 2019: "late"})
+    assert observed == [("early", 1), ("late", -1)]
+    assert list(sides.values()) == [1] * 5 + [-1]

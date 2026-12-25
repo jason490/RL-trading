@@ -36,7 +36,7 @@ def overnight_partition(policy, holding, events, initial=100000.):
     return out
 
 
-def holding_bridge(episode, saved, config):
+def holding_bridge(episode, saved, config, *, training=False):
     """Reconstruct only the declared holding baseline, never a policy or orders."""
     from rl_stocks.environment.accounting.portfolio import Portfolio
     p=Portfolio(cash=config.initial_equity);rows=[];previous=config.initial_equity
@@ -50,22 +50,31 @@ def holding_bridge(episode, saved, config):
         previous=equity
     if len(rows)!=len(saved['rows']) or any(a['session']!=b['session'] or a['equity']!=b['equity'] for a,b in zip(rows,saved['rows'],strict=True)):
         raise ValueError('reconstructed holding path differs from saved baseline')
-    return bridge(episode,rows,p.events,config.initial_equity)
+    return bridge(episode, rows, p.events, config.initial_equity, training=training)
 
 
-def bridge(episode, rows, events, initial=100000.):
+def bridge(episode, rows, events, initial=100000., *, training=False):
     """Bridge each close using corporate actions and actual ordered fills.
 
     Inherited intraday is a bookkeeping term; fill_to_close offsets inventory
     changes. Neither is the isolated causal value of an exit or a signal.
     """
     bars=episode['bars']
-    if (episode['split']!='validation' or not rows or len(rows)!=len(bars)-1
+    if training is True:
+        split, first, last = 'train', '2017-12-29', '2020-12-02'
+        if (len(bars) != 737 or bars[0]['session'] != first or bars[1]['session'] != '2018-01-02'
+                or bars[-1]['session'] != last):
+            raise ValueError('fixed training panel required')
+    elif training is False:
+        split, first, last = 'validation', '2021-01-01', '2023-12-31'
+    else:
+        raise ValueError('explicit bridge scope required')
+    if (episode['split']!=split or not rows or len(rows)!=len(bars)-1
             or not math.isfinite(initial) or initial<=0
-            or any(not '2021-01-01'<=b['session']<='2023-12-31' for b in bars)
+            or any(not first<=b['session']<=last for b in bars)
             or [r['session'] for r in rows]!=[b['session'] for b in bars[1:]]
             or [b['session'] for b in bars]!=sorted({b['session'] for b in bars})):
-        raise ValueError('complete matched development path required')
+        raise ValueError(f'complete matched {split} path required')
     by_day={r['session']:[] for r in rows}
     for event in events:
         day=event['time'][:10]

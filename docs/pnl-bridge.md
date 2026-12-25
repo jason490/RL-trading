@@ -84,3 +84,33 @@ Diagnostic sequence complete; choose a distinct preregistered learning
 hypothesis before new allocation, preserving short/holding/absolute gates.
 Guard closed, no promotion. Project38.39201565 unchanged, all sessions stopped.
 [Evidence](../results/guard-overnight-2026-10-22/README.md).
+
+## Attribution for the frozen payoff distribution study
+
+The December 25 diagnostic covers the [three daily seeds and always-long
+control](../results/payoff-distribution-2026-12-24/README.md). The volatility
+paths are identical to the control. Use only the original 26 symbols, training
+anchor on December 29, 2017 and 736 executions through December 2, 2020.
+The development-only default remains unchanged. An explicit training scope
+checks the episode label, endpoints and length. The driver verifies the
+dataset checksum and the complete per-arm path digests, including holding,
+against the immutable published evaluation.
+
+Rebuild decisions directly from frozen annual weights and available features
+at each five-session boundary. Preserve all costs, protective orders, partial
+exits, holding limits, overnight gaps and account state. Compare overnight
+moves, intraday returns including all fill effects, dividends and costs
+against holding using the accounting identity above. Group by stock and ETF
+and retain all three seeds and the control. Use only the previous session's
+exit flags to partition overnight effects. Treat near-target partial exits
+and holding-limit overlap as a separate bucket. All contributions are additive
+percentage points of initial capital, including the calendar-year breakdown.
+They do not estimate the effect of removing particular rules.
+
+Run from the repository root with the accepted Colab models and cached
+dataset available. The command writes immutable `exposure-attribution.json`
+beside the study's evaluation. It never fits a model or changes a gate.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.exposure_attribution
+```
