@@ -165,3 +165,32 @@ Two replays reproduced the same audit. All six account path digests and
 the holding digest matched the published evaluation. No training, Colab
 use, new selection or evaluation outside training history occurred. The
 74,455-byte duplicate draft was removed after checking all shared fields.
+
+## Cross-stock forecasts
+
+The [forecast audit](forecast-errors.json) found that separating the inputs
+mainly helped estimate the movement shared across stocks. For the full
+open-to-open target, the separated model slightly underperformed daily
+inputs on the component that distinguishes stocks on the same date.
+
+| Stock-only forecast | Reduction in shared squared error | Reduction in within-date squared error | Mean daily rank correlation |
+| --- | ---: | ---: | ---: |
+| Daily, full | −0.19% | +0.17% | 0.0103 |
+| Separated, full | +0.61% | +0.15% | 0.0023 |
+| Daily, overnight | −1.24% | +0.15% | 0.0410 |
+| Separated, overnight | −2.44% | +0.27% | 0.0460 |
+
+Each reduction compares with the eligible training means. Correlations
+compare predicted and realized long-minus-short payoffs across the 22
+stocks, averaging 735 dates equally and then the three seeds. The overnight
+ranking was positive on average in each of nine seed-year combinations,
+but overnight forecasts correlated −0.0077 with the preceding daytime
+payoff and just +0.0108 with the full trade. Only four of nine seed-year
+averages were positive for that last comparison. An overnight ranking alone
+cannot justify changing the model's actions.
+
+These small correlations are exploratory. The seeds share outcomes.
+The audit reproduced every saved error total for both targets across all
+26 symbols. A second run matched exactly and a 34,270-byte draft was
+removed after its shared fields matched. All labels remained within training
+history. No training, new trades or Colab usage occurred.

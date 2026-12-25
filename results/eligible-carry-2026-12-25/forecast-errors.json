@@ -1,0 +1,1568 @@
+{
+  "cells": {
+    "daily-11": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.021940470753912637,
+            "positive": 114,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.0016849597656803624,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.026399202737328504,
+            "positive": 124,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.3190785608591908,
+              "total": 2.877958283612407,
+              "within": 1.5588797227532165
+            },
+            "stock": {
+              "common": 1.073242634243744,
+              "total": 2.5772246078329264,
+              "within": 1.5039819735891826
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.00968458183077965,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.33008834191931236,
+              "total": 0.7317528269878095,
+              "within": 0.40166448506849717
+            },
+            "stock": {
+              "common": 0.2695471230450901,
+              "total": 0.6611965406535317,
+              "within": 0.39164941760844174
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.03631999388105399,
+            "positive": 134,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.006753426008084394,
+            "positive": 117,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.028868991601910865,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": 0.0003853979009258505,
+            "positive": 131,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5793380648985664,
+              "total": 1.7502958898776368,
+              "within": 1.1709578249790704
+            },
+            "stock": {
+              "common": 0.4709534745044855,
+              "total": 1.6083506057972103,
+              "within": 1.1373971312927247
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.015684798293493948,
+            "positive": 131,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.26195331147958467,
+              "total": 0.663726148228077,
+              "within": 0.4017728367484924
+            },
+            "stock": {
+              "common": 0.21070332076254467,
+              "total": 0.604631881031125,
+              "within": 0.39392856026858036
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.0632455880903086,
+            "positive": 154,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.004692458965322532,
+            "positive": 113,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.006123561595825466,
+            "positive": 121,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.02961993029459297,
+            "positive": 121,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.451816798092584,
+              "total": 7.906923194012357,
+              "within": 3.4551063959197728
+            },
+            "stock": {
+              "common": 3.770148703100314,
+              "total": 7.06783879815812,
+              "within": 3.297690095057805
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.009857084444790595,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.3396611311348456,
+              "total": 4.420234432966092,
+              "within": 1.0805733018312473
+            },
+            "stock": {
+              "common": 2.85295043988178,
+              "total": 3.881346932797398,
+              "within": 1.028396492915619
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.021549290289919983,
+            "positive": 127,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    },
+    "daily-23": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.021571534303216275,
+            "positive": 110,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -6.523876262313817e-05,
+            "positive": 121,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.01654589996873039,
+            "positive": 129,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.3189637374731193,
+              "total": 2.8781434326059308,
+              "within": 1.5591796951328114
+            },
+            "stock": {
+              "common": 1.0731266293220565,
+              "total": 2.5774048817522086,
+              "within": 1.5042782524301523
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.009198665529862482,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.3303101644890871,
+              "total": 0.7320791305920273,
+              "within": 0.4017689661029402
+            },
+            "stock": {
+              "common": 0.2697260276978089,
+              "total": 0.6614888722529562,
+              "within": 0.3917628445551473
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.034497807752614615,
+            "positive": 132,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.005126688356502022,
+            "positive": 114,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.029541197243060605,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": -0.00560171367624784,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5798393076806692,
+              "total": 1.750700139332862,
+              "within": 1.170860831652193
+            },
+            "stock": {
+              "common": 0.471503879080124,
+              "total": 1.608822857117897,
+              "within": 1.137318978037773
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.017522160379303237,
+            "positive": 133,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.26158198174708214,
+              "total": 0.6633454329686823,
+              "within": 0.40176345122160023
+            },
+            "stock": {
+              "common": 0.21040654945527684,
+              "total": 0.6043185995643781,
+              "within": 0.3939120501091012
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.06454070429225711,
+            "positive": 155,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.01208162152689889,
+            "positive": 109,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -0.00067660974707451,
+            "positive": 120,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.02756089487723671,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.449375742072881,
+              "total": 7.905455370206802,
+              "within": 3.456079628133921
+            },
+            "stock": {
+              "common": 3.768408712727088,
+              "total": 7.066950903692595,
+              "within": 3.2985421909655064
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.00785159368367764,
+            "positive": 119,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.327991632678245,
+              "total": 4.408379997902955,
+              "within": 1.0803883652247106
+            },
+            "stock": {
+              "common": 2.8431202548375802,
+              "total": 3.8713228874039958,
+              "within": 1.028202632566416
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.019100839190794222,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    },
+    "daily-37": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.022583859930127043,
+            "positive": 112,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.0007131271638460241,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.023771655332369003,
+            "positive": 124,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.316802780315819,
+              "total": 2.8759513294449603,
+              "within": 1.5591485491291412
+            },
+            "stock": {
+              "common": 1.0713249298170262,
+              "total": 2.575575706750723,
+              "within": 1.5042507769336968
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.006431642149639723,
+            "positive": 125,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.32999777442666706,
+              "total": 0.73156836936076,
+              "within": 0.401570594934093
+            },
+            "stock": {
+              "common": 0.26947869296523685,
+              "total": 0.6610388395221027,
+              "within": 0.391560146556866
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.03618051790579073,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.004656144407697204,
+            "positive": 119,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.028797289666854888,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": -0.003078701836465814,
+            "positive": 124,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5784637370784336,
+              "total": 1.7489981076671821,
+              "within": 1.1705343705887485
+            },
+            "stock": {
+              "common": 0.4703552475899283,
+              "total": 1.607369450931402,
+              "within": 1.1370142033414736
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.01621808143547274,
+            "positive": 135,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.26154565798627916,
+              "total": 0.6631179684769328,
+              "within": 0.4015723104906537
+            },
+            "stock": {
+              "common": 0.21041299673646918,
+              "total": 0.6041622039926469,
+              "within": 0.3937492072561777
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.06743566992014198,
+            "positive": 154,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.006848848303121166,
+            "positive": 113,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.00356315348819097,
+            "positive": 120,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.0034268579995716452,
+            "positive": 119,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.441612116379263,
+              "total": 7.89817067155208,
+              "within": 3.4565585551728173
+            },
+            "stock": {
+              "common": 3.7607593800432517,
+              "total": 7.0600325473156245,
+              "within": 3.299273167272373
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": -0.0009978776845343497,
+            "positive": 117,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.342398651099271,
+              "total": 4.423055543445839,
+              "within": 1.0806568923465685
+            },
+            "stock": {
+              "common": 2.855430877565958,
+              "total": 3.883873809777293,
+              "within": 1.0284429322113353
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.021335111664946758,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    },
+    "separated-11": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.02077517147671314,
+            "positive": 113,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -3.374418756369588e-05,
+            "positive": 122,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.02414059178306538,
+            "positive": 139,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.3263179681742545,
+              "total": 2.8836135132276492,
+              "within": 1.5572955450533945
+            },
+            "stock": {
+              "common": 1.0802561529535455,
+              "total": 2.5828583406565224,
+              "within": 1.5026021877029772
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.011448278034108621,
+            "positive": 130,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.33189860501281077,
+              "total": 0.7331761289603574,
+              "within": 0.4012775239475468
+            },
+            "stock": {
+              "common": 0.2712055693381492,
+              "total": 0.6624828682041994,
+              "within": 0.3912772988660502
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.04148060496579465,
+            "positive": 143,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.013260376614413889,
+            "positive": 121,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.03592715083398313,
+            "positive": 139,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": -0.021568838339024676,
+            "positive": 126,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5760866855090176,
+              "total": 1.7485523435186359,
+              "within": 1.1724656580096182
+            },
+            "stock": {
+              "common": 0.46832844028276727,
+              "total": 1.6071252108591518,
+              "within": 1.1387967705763846
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": -0.002505086356018032,
+            "positive": 121,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.26824859710735055,
+              "total": 0.6696663670412802,
+              "within": 0.40141776993392964
+            },
+            "stock": {
+              "common": 0.21617650278801104,
+              "total": 0.6097957446015687,
+              "within": 0.39361924181355773
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.06618088605666246,
+            "positive": 154,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.014802663603263306,
+            "positive": 103,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -0.00726260246500127,
+            "positive": 117,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.022318386261414754,
+            "positive": 130,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.406612551906788,
+              "total": 7.862566928530844,
+              "within": 3.4559543766240557
+            },
+            "stock": {
+              "common": 3.7328064626248034,
+              "total": 7.031222118666955,
+              "within": 3.298415656042153
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": -0.004415000292061761,
+            "positive": 120,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.3871621857392844,
+              "total": 4.4662494781242685,
+              "within": 1.0790872923849846
+            },
+            "stock": {
+              "common": 2.8959611842447495,
+              "total": 3.9228722480670943,
+              "within": 1.0269110638223444
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.02468895422418661,
+            "positive": 116,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    },
+    "separated-23": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.02191797462887018,
+            "positive": 115,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -0.001711955115731317,
+            "positive": 119,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.01335594943770936,
+            "positive": 139,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.3280924641979879,
+              "total": 2.8856255879896473,
+              "within": 1.5575331237916594
+            },
+            "stock": {
+              "common": 1.081873861855565,
+              "total": 2.5847166956382956,
+              "within": 1.5028428337827306
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.01074639893278383,
+            "positive": 135,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.3322166480136609,
+              "total": 0.7336227260805472,
+              "within": 0.4014060780668864
+            },
+            "stock": {
+              "common": 0.2714797733192194,
+              "total": 0.6628892578958563,
+              "within": 0.3914094845766369
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.03940196301187121,
+            "positive": 140,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.01379365975639268,
+            "positive": 120,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.04108072741613115,
+            "positive": 142,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": -0.029801116757638507,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5770218513509127,
+              "total": 1.749238762610397,
+              "within": 1.1722169112594845
+            },
+            "stock": {
+              "common": 0.4693132967052162,
+              "total": 1.607874935080554,
+              "within": 1.1385616383753376
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": -0.0012234142668925295,
+            "positive": 127,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.26888009202505936,
+              "total": 0.6701898065576527,
+              "within": 0.4013097145325933
+            },
+            "stock": {
+              "common": 0.21670256598473003,
+              "total": 0.6102132283753379,
+              "within": 0.393510662390608
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.07353929714178162,
+            "positive": 157,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.016277575497965307,
+            "positive": 104,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -0.008343230981911642,
+            "positive": 116,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.027716661149944512,
+            "positive": 125,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.3946559803009295,
+              "total": 7.851789357731578,
+              "within": 3.4571333774306487
+            },
+            "stock": {
+              "common": 3.7222713234736897,
+              "total": 7.021691439462371,
+              "within": 3.299420115988682
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.0012169240055296979,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.3474850626175967,
+              "total": 4.426439296251822,
+              "within": 1.0789542336342262
+            },
+            "stock": {
+              "common": 2.8614952353452434,
+              "total": 3.8882630232756368,
+              "within": 1.0267677879303931
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.026519207928503288,
+            "positive": 118,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    },
+    "separated-37": {
+      "2018": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.018773016347934064,
+            "positive": 113,
+            "undefined": 0,
+            "valid": 251
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.0022203675416909456,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 251
+          },
+          "stock_ranks": {
+            "mean": 0.017324265895199552,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 1.3238627177484177,
+              "total": 2.88138958876661,
+              "within": 1.5575268710181924
+            },
+            "stock": {
+              "common": 1.078179433317614,
+              "total": 2.581015027541026,
+              "within": 1.5028355942234124
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 1.317783457567037,
+              "total": 2.8781232200799787,
+              "within": 1.5603397625129416
+            },
+            "stock": {
+              "common": 1.072181679302806,
+              "total": 2.577545230381745,
+              "within": 1.5053635510789394
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.011371791208964258,
+            "positive": 134,
+            "undefined": 0,
+            "valid": 251
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.3331441371872592,
+              "total": 0.7343823568652501,
+              "within": 0.4012382196779909
+            },
+            "stock": {
+              "common": 0.2722639210821386,
+              "total": 0.6634988059750846,
+              "within": 0.391234884892946
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.3291718215659003,
+              "total": 0.7303487716548183,
+              "within": 0.40117695008891807
+            },
+            "stock": {
+              "common": 0.2688274756420781,
+              "total": 0.6599640559624058,
+              "within": 0.39113658032032766
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.04160208404102394,
+            "positive": 145,
+            "undefined": 0,
+            "valid": 251
+          }
+        }
+      },
+      "2019": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": 0.011736710494474471,
+            "positive": 126,
+            "undefined": 0,
+            "valid": 252
+          },
+          "overnight_forecast_vs_full": {
+            "mean": 0.038454644044706165,
+            "positive": 136,
+            "undefined": 0,
+            "valid": 252
+          },
+          "stock_ranks": {
+            "mean": -0.028416373136870034,
+            "positive": 123,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 0.5739947195880142,
+              "total": 1.7459310836684678,
+              "within": 1.1719363640804539
+            },
+            "stock": {
+              "common": 0.4666764302293538,
+              "total": 1.6050053464395622,
+              "within": 1.1383289162102086
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.5834132621601882,
+              "total": 1.7551150237137834,
+              "within": 1.171701761553595
+            },
+            "stock": {
+              "common": 0.4742992042563044,
+              "total": 1.6122390801750361,
+              "within": 1.1379398759187316
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.0024513099047260545,
+            "positive": 129,
+            "undefined": 0,
+            "valid": 252
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 0.2672738783583906,
+              "total": 0.66853038783833,
+              "within": 0.4012565094799393
+            },
+            "stock": {
+              "common": 0.21533379056383062,
+              "total": 0.6088042821521872,
+              "within": 0.39347049158835656
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 0.26025126971965784,
+              "total": 0.6624306063532313,
+              "within": 0.4021793366335733
+            },
+            "stock": {
+              "common": 0.20960767994483273,
+              "total": 0.6040477997823954,
+              "within": 0.39444011983756266
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.07129413030034149,
+            "positive": 150,
+            "undefined": 0,
+            "valid": 252
+          }
+        }
+      },
+      "2020": {
+        "close_liquidation": {
+          "overnight_forecast_vs_day": {
+            "mean": -0.017674604256313405,
+            "positive": 106,
+            "undefined": 0,
+            "valid": 232
+          },
+          "overnight_forecast_vs_full": {
+            "mean": -0.0077493720672131535,
+            "positive": 117,
+            "undefined": 0,
+            "valid": 232
+          },
+          "stock_ranks": {
+            "mean": 0.004322514067641504,
+            "positive": 120,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "full": {
+          "model": {
+            "panel": {
+              "common": 4.374046776470768,
+              "total": 7.833053663075227,
+              "within": 3.4590068866044588
+            },
+            "stock": {
+              "common": 3.7028833471509834,
+              "total": 7.004304609951777,
+              "within": 3.301421262800793
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 4.434588258520062,
+              "total": 7.89859390494923,
+              "within": 3.464005646429168
+            },
+            "stock": {
+              "common": 3.7534344653649923,
+              "total": 7.05999203057541,
+              "within": 3.3065575652104178
+            }
+          },
+          "stock_ranks": {
+            "mean": -0.009482271851087442,
+            "positive": 118,
+            "undefined": 0,
+            "valid": 232
+          }
+        },
+        "overnight": {
+          "model": {
+            "panel": {
+              "common": 3.3803204121791612,
+              "total": 4.459587419844808,
+              "within": 1.079267007665645
+            },
+            "stock": {
+              "common": 2.8899079672561574,
+              "total": 3.9169568667275874,
+              "within": 1.0270488994714293
+            }
+          },
+          "prior": {
+            "panel": {
+              "common": 3.2928100496543777,
+              "total": 4.376215298130416,
+              "within": 1.0834052484760388
+            },
+            "stock": {
+              "common": 2.811403358733327,
+              "total": 3.8425037814911924,
+              "within": 1.0311004227578653
+            }
+          },
+          "stock_ranks": {
+            "mean": 0.02419731692595261,
+            "positive": 116,
+            "undefined": 0,
+            "valid": 232
+          }
+        }
+      }
+    }
+  },
+  "development_evaluated": false,
+  "evaluation_sha256": "7b7b63f7ef1cdafaee90b91acde04091359ed70ef33ebbc66d45b16b98ffb765",
+  "retired_test_access": false,
+  "training_performed": false
+}

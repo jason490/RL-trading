@@ -100,3 +100,14 @@ long and separated requested short. Matched requests can have different
 cash flows due to prior exposure. The [sensitivity report](../results/eligible-carry-2026-12-25/README.md#concentration-of-the-improvement)
 explains the fixed-denominator date sums and reweighted symbol means.
 Do not feed the identified dates, symbols or future outcomes into a model.
+
+## Checking cross-stock predictions
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.carry_errors`
+to reproduce the [forecast audit](../results/eligible-carry-2026-12-25/README.md#cross-stock-forecasts).
+For each date and action, split prediction errors into their cross-sectional
+mean and deviations from that mean. Sum their squares separately and verify
+they reconcile to the original squared error. Repeat for stocks alone.
+Measure daily Spearman correlation across the 22 stocks using average ranks
+for ties. Report undefined dates separately. Daytime labels equal the full
+payoff minus the incremental overnight payoff. No close trade is introduced.
