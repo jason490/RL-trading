@@ -83,3 +83,24 @@ share class and the price provider. Measure coverage across the fixed
 training panel including unresolved events. Keep language change separate
 from numerical guidance revisions and distinguish a missing source from
 a confirmed absence of news.
+
+## Price source fields
+
+The [original price inventory](price-fields.json) verifies the immutable
+combined Yahoo snapshot and its 122 source parts. For each of the 22
+stocks, all 1,239 retained source dates between January 2016 and
+December 2, 2020 matched the normalized dates. The requests and
+retained source records use ticker symbols. Neither the saved daily
+rows nor the normalized bars include a permanent security identifier,
+CIK or share-class identifier. This conclusion concerns our saved
+files. It makes no claim about every Yahoo product.
+
+Reproduce offline with
+`PYTHONPATH=src .venv/bin/python scripts/audit_earnings_prices.py`.
+The script checks all source hashes and field names without scoring
+returns or fitting a model. Two runs matched. Only the small field
+inventory was created. No new downloads, training or credits were used.
+
+Keep issuer text disabled for historical modeling until independent
+dated share-class evidence can support the price link. Continue model
+diagnostics on the existing panel without adding unverified features.

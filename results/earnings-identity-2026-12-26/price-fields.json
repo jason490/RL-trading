@@ -1,0 +1,146 @@
+{
+  "combined_snapshot": "09bc69ec15798c6bf2987c3332397104ce3066846bad638b1512e29e41f1028f",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "field_inventory": {
+    "daily": [
+      "Adj Close",
+      "Close",
+      "Dividends",
+      "High",
+      "Low",
+      "Open",
+      "Stock Splits",
+      "Volume",
+      "date"
+    ],
+    "normalized": [
+      "adjustments",
+      "available_time",
+      "close",
+      "dividend",
+      "event_time",
+      "feed",
+      "high",
+      "low",
+      "open",
+      "open_time",
+      "provider",
+      "retrieved_time",
+      "revision",
+      "session",
+      "split",
+      "symbol",
+      "volume"
+    ],
+    "request": [
+      "end",
+      "start",
+      "symbol"
+    ],
+    "source": [
+      "retrieved_time",
+      "rows",
+      "symbol"
+    ]
+  },
+  "historical_price_link_verified": false,
+  "inventory_sha256": "1755e13097d024c1b0773ea417f4e9d12850eae9a515250dbd1869b37cc73e3a",
+  "model_inputs_enabled": false,
+  "parts_verified": 122,
+  "retired_test_access": false,
+  "symbols": {
+    "AAPL": {
+      "sessions": 1239,
+      "snapshot": "46897a9e5bc2efdd3708242679b9d6b5948d600716601dc6cdb3d4e83bafd5c4"
+    },
+    "AMT": {
+      "sessions": 1239,
+      "snapshot": "6bdb62ee92fecef6c51b29f5e22228445917cb81fbf6560232f6863b08ed9697"
+    },
+    "AMZN": {
+      "sessions": 1239,
+      "snapshot": "387c0bfac23cd0939d649ce09d8c5ea461d99e8eca8cc03cbbeeb8d6ae857674"
+    },
+    "APD": {
+      "sessions": 1239,
+      "snapshot": "ef21ae3be1f0ac9409da46d5f5bdbf0331f2924c1aefd5c72db04d83413c1212"
+    },
+    "BAC": {
+      "sessions": 1239,
+      "snapshot": "05e592bc405eacad001d27e441b170492f6c0e7841e8bc26ed9d907b56665ae9"
+    },
+    "CAT": {
+      "sessions": 1239,
+      "snapshot": "0596a3033055aa287f17d9d2ffaf19264d1e8b8aa8042a553a2463b8b5e4c47c"
+    },
+    "CVX": {
+      "sessions": 1239,
+      "snapshot": "6aabfcc631338e9224cbd745f9cf8122704924094ba29e3c9cbe3952e88dc822"
+    },
+    "DIS": {
+      "sessions": 1239,
+      "snapshot": "d6d2d29f041cd7d2369c3e07ab23eb52c852091079e50ee20f50d2bc18963492"
+    },
+    "DUK": {
+      "sessions": 1239,
+      "snapshot": "a1208458b7b17e0e89539945d9fe0d96dd49009cb17e8fa80e95790fa154c46c"
+    },
+    "GOOGL": {
+      "sessions": 1239,
+      "snapshot": "a8eb122b44ef5ef0ea64676a27e189e1b39b96dea573c84a5c3b1aceed266156"
+    },
+    "HD": {
+      "sessions": 1239,
+      "snapshot": "4003ad025617a7c14405028ee2b9133d4685a3c10efeb3f86772cd37401a83d0"
+    },
+    "HON": {
+      "sessions": 1239,
+      "snapshot": "d5ce93c0c9c5d7b23d6de3f297d7c772ffb6300207afd5e9e2af6ad33f85809b"
+    },
+    "JNJ": {
+      "sessions": 1239,
+      "snapshot": "fce26ac6d60197a55bfba7d0a9b3f43de9ae9ada8fbb383a670d15fa172c532e"
+    },
+    "JPM": {
+      "sessions": 1239,
+      "snapshot": "07db9acb44e4dddd0c775810df1be231ae0ba36c1b38fd63ac1a11bc2804dd8d"
+    },
+    "KO": {
+      "sessions": 1239,
+      "snapshot": "8aa0cac5c0807e8e6c5aa2c8c01b8d2738f933b340d92f81d4db3814d736fcbc"
+    },
+    "LIN": {
+      "sessions": 1239,
+      "snapshot": "87431300cc00f9cfdbf9332641bfb1e9c03ac18562b8360dc618123082ec9e63"
+    },
+    "MSFT": {
+      "sessions": 1239,
+      "snapshot": "163499b3a3b407478fb51811a6024d7594d195f560f3a0dacc639d6a0c158121"
+    },
+    "NEE": {
+      "sessions": 1239,
+      "snapshot": "d1338cc89cd78275ada26cd4b2995573a3693d7064af990c343114effb6227de"
+    },
+    "PG": {
+      "sessions": 1239,
+      "snapshot": "452c606d78720840fe87da12987cf25bf4170f8c3c021160d73d56502ab13019"
+    },
+    "PLD": {
+      "sessions": 1239,
+      "snapshot": "95affd59ee9c1f620744ffbc5e15c2bba91d088f1a26e5a3a92eaed2e4769f59"
+    },
+    "UNH": {
+      "sessions": 1239,
+      "snapshot": "aafd7216594d243f16f8e05d646d0d245b77ae15ea70cd4c3c8c2b3738dcc955"
+    },
+    "XOM": {
+      "sessions": 1239,
+      "snapshot": "f7567e724d2805a48a9676de4617d4fc7156ecb671af9044c75d366f48f9fdb9"
+    }
+  },
+  "training_performed": false,
+  "window": [
+    "2016-01-01",
+    "2020-12-02"
+  ]
+}

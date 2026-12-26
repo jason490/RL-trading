@@ -158,3 +158,8 @@ A match identifies a period for manual review. Require the same fiscal
 period, metric definition and accounting basis for numerical revisions.
 Keep textual tone change separate. Documented issuer observations do
 not prove a continuous [security history](historical-universe.md#required-evidence).
+
+The [price field audit](../results/earnings-identity-2026-12-26/README.md#price-source-fields)
+checked the original Yahoo source parts and normalized rows. Both rely on
+ticker strings. Use independent dated security identifiers and historical
+aliases before merging filing observations with those price histories.

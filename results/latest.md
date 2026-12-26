@@ -11,8 +11,9 @@ had ticker and exchange evidence by the assumed decision dates after
 checking an earlier Apple filing. The [initial review](earnings-identity-2026-12-26/pairs.json)
 keeps the gap visible. See the [supplement](earnings-identity-2026-12-26/supplement.json).
 Only one [guidance pair](earnings-identity-2026-12-26/guidance.json)
-concerned the same fiscal period. Price-series identity and first
-publication remain unverified. We retained 28 additional unique SEC
+concerned the same fiscal period. The [price field audit](earnings-identity-2026-12-26/price-fields.json)
+found ticker-only identifiers in all 22 retained stock histories.
+Price-series identity and first publication remain unverified. We retained 28 additional unique SEC
 sources, reproduced all checks offline and found no redundant downloads.
 No sentiment fit, performance metrics, trades or Colab usage for this audit.
 
@@ -101,8 +102,10 @@ CPU session `rl-stocks-cpu-331e8d89028a` used 0.01 measured units,
 removed one verified duplicate upload of 16,453,852 bytes. The archive,
 nine ensembles, datasets and ledger remain local.
 
-Keep the horizon comparison closed. Before a [sentiment study](../docs/sentiment.md),
-audit dated share-class links to the price provider and panel coverage.
+Keep the horizon comparison closed. Decompose its frozen forecast errors
+into long, short and directional components before choosing another
+training target. A [sentiment study](../docs/sentiment.md) still requires
+dated share-class links and broader event coverage.
 The [original news probe](sentiment-coverage-2026-12-25/README.md)
 returned zero articles from 14 queries. Preserve missingness. Test tone
 incrementally against event presence only when data quality permits.
