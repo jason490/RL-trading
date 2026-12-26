@@ -1,0 +1,103 @@
+# Model research roadmap
+
+Start with the [latest results](../results/latest.md) and follow the
+[research protocol](research-loop.md#research-goal). The question is whether
+a model can match or beat holding the same stocks and ETFs after costs
+on new dates. The [85-stock replay](../results/stock-transfer-2026-12-26/README.md)
+was encouraging for separated ridge, especially on declines. It used
+familiar dates and the model lagged on its original stocks. Neither panel
+can provide independent confirmation.
+
+## Sequence and decisions
+
+| Step | Status | Deliverable | Decision |
+| --- | --- | --- | --- |
+| 1. Robust regression | Protocol frozen, implementation started | Compare Huber with ridge on the same panel forecasts | Close if gains vanish when a single event is removed or economic gates fail |
+| 2. EMA/SMI | Inputs verified, study pending | Matched ridge fits with and without six daily inputs | Retain only if predictive and economic checks both pass |
+| 3. SwingTrend | Proposed | Causal confirmed swings, pivot age and distances | Reject any backfilled pivot or unverified timestamp before fitting |
+| 4. News and earnings | Coverage insufficient | Point-in-time source audit followed by a separate feature study if admissible | Keep text disabled while publication or instrument identity is uncertain |
+| 5. Ensemble | Conditional | Combine complementary learned forecasts using earlier out-of-fold predictions | Skip if no independently credible pair or if errors are redundant |
+| 6. Prospective shadow | Awaiting qualified model | Frozen predictions and matched returns on fresh dates, without orders | Review after 126 settled sessions, preserving all failures |
+
+## Shared experiment design
+
+* Lock one hypothesis, exact dataset and code identities, features, costs,
+  baseline, fit schedule, evaluation window and pass criteria before each
+  comparison. Keep the other inputs fixed. Save final fits only for the
+  supervised comparisons. Close a failed question before testing the next
+  independent one. Never stack unsuccessful changes.
+* Use expanding annual training folds for 2018, 2019 and 2020 through
+  December 2. Fit scaling and models only on outcomes available before
+  each fold. Remove overlapping labels at boundaries. Keep the original
+  22 stocks and four ETFs as separate accounts, with the same initial
+  capital, order timing, fees, borrow, stops and 20-session limit.
+* For each feature comparison require lower pooled directional squared
+  error than the unchanged predictor and eligible past mean, with both
+  advantages in at least two years. Require a net improvement over the
+  control even after removing its strongest paired session. Follow the
+  [development thresholds](research-loop.md#development-targets) on the
+  mean and at least two of seeds 11, 23 and 37. Report downside P&L
+  separately without selecting on future declines.
+* Use short CPU jobs in Colab for these small models. Check kernel,
+  balance and rate, enforce finite study limits, meter every minute,
+  retain verified models and confirm owned shutdown. Reuse saved paths
+  and report only compact deltas during monitoring. Publish every result
+  in [the index](../results/README.md) and remove verified duplicate staging.
+  The retired test stays closed. Reused development dates are exploratory.
+
+## 1. Robust regression
+
+The [fixed experiment](../configs/experiments/robust_panel.json) isolates
+the influence of large residuals. Keep the original 2,497 date rows,
+10-session outcomes, 16 block draws per seed and the same L2 penalty.
+Train two arms across three years and three seeds, restoring all 18
+exports. Check the fitted gradient and reproduce the original ridge
+control. Measure forecast gains against both references after removing
+all entry-to-exit windows touching each possible session. Check net
+performance against ridge and always-long separately. The CPU job has
+a 0.25-unit ceiling and a one-hour timeout including retrieval.
+
+## 2. EMA/SMI
+
+Use the seven daily inputs as the control. Add only the [six verified
+measurements](strategy-inputs.md) to a matched one-session ridge model.
+Build both arms from identical historical bar prefixes, including the
+same warmup. Verify the existing control paths before scoring any new
+ones. Record the two schemas independently. A later study can test
+interaction with separated overnight features if this comparison succeeds.
+
+## 3. SwingTrend
+
+First reproduce point-by-point swing state on growing prefixes. Require
+the same outputs when later bars are appended or altered. Use confirmation
+time for a change of trend even when the turning point predates it.
+Compare to the unchanged daily control in a separate trial. Avoid adding
+intraday noise bands until matched five-minute histories are available.
+
+## 4. News and earnings
+
+Resolve [source gaps](sentiment.md) before scoring sentiment. Check issuer
+and share class, first publication, revisions, matched fiscal periods,
+duplicates and coverage by symbol and date. Distinguish unavailable news
+from neutral coverage. Lock a minimum coverage requirement and test a
+missingness-only control before attributing improvements to text.
+
+## 5. Ensemble
+
+Inspect paired forecast errors on earlier folds. For eligible models with
+complementary errors, test a fixed equal-weight forecast on comparable
+payoff units first. Use only out-of-fold predictions if learning a
+combiner. Compare with each individual control using identical trades
+and costs. Record disagreements, turnover and concentration by stock
+and market period. Indicators never place trades.
+
+## 6. Prospective confirmation
+
+Freeze the model, preprocessing, portfolio, benchmarks, data availability
+rules, review dates and failure criteria before observing a new session.
+Use the [shadow workflow](shadow-inference.md) with a compatible predictor
+and a separate campaign identity. Log input freshness, missing sessions,
+forecast dispersion and distribution drift. Set thresholds on earlier
+data only. Report cumulative net excess, drawdown, breadth and short
+contribution. Any retuning requires fresh dates. No order execution or
+automatic promotion follows from this plan.

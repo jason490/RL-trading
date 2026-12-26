@@ -6,6 +6,10 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+Follow the [six-step model roadmap](docs/model-roadmap.md) for the current
+sequence, dependencies and stopping criteria. Start with the preregistered
+Huber comparison and evaluate each new feature family separately.
+
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
 ETF evidence remain open requirements for assessing generalization.
