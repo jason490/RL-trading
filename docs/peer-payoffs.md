@@ -55,3 +55,23 @@ Run `rl_stocks.runtime.colab.peer` as a module from a clean checkout with
 `--cli-python` set to the installed CLI interpreter. The controller checks
 the default kernel and ledger, caps the CPU job at one hour including
 retrieval and reserves 15 minutes for cleanup. No automatic retry.
+
+## Interrupted attempt and recovery
+
+The December 25 controller disappeared after kernel inspection. The last
+meter reading still showed an active CPU assignment. On December 26 the CLI
+reported no server sessions and zero assignments twice. No model archive
+was available and no performance metrics can be inferred. The [receipt](../results/peer-payoffs-2026-12-26/interruption.json)
+records the balance change and the larger conservative charge through
+verification. The actual end time is unknown. The original claim and
+ledger remain intact. All 906 upload entries matched retained sources
+before removal of the 16,450,687-byte duplicate.
+
+The reviewed recovery uses a separate single-use claim and checks the
+interrupted session identity, accounting and shutdown before allocation.
+It keeps the original data, model protocol and gates. Before setup it arms
+a daemon timer in the current managed kernel to request
+[Colab runtime release](https://github.com/googlecolab/colabtools/blob/main/google/colab/runtime.py)
+at the controller deadline. The timer is a fallback only. Kernel loss or a
+runtime API failure can defeat it. Continue local minute metering, bounded
+retrieval and explicit shutdown verification on every run.

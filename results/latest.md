@@ -1,8 +1,18 @@
 # Latest research statistics
 
-Updated December 25, 2026. Last attempt and completed comparison on
-December 25. **No model has passed multi-seed and prospective confirmation.**
+Updated December 26, 2026. The December 25 attempt was reconciled on
+December 26. Last completed comparison on December 25. **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Colab shutdown verified.
+
+## Interrupted peer comparison · December 26, 2026
+
+The [first attempt](peer-payoffs-2026-12-26/interruption.json) lost the
+controller before model retrieval. Both arms and all seeds have unavailable
+metrics. The server now shows zero sessions. The account fell 0.23 units
+to 199.76. The ledger conservatively counted 1.923252 units through
+verification, reaching 42.332627. The verified duplicate upload was removed.
+The [reviewed recovery](../docs/peer-payoffs.md#interrupted-attempt-and-recovery)
+retains the original protocol and adds a remote expiry timer.
 
 ## Earnings source pilot · December 25, 2026
 

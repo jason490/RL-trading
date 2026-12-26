@@ -35,3 +35,48 @@ def test_peer_source_and_execution_constraints(tmp_path):
         validate({"rows": []})
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path, peer_study=True)
+
+
+def test_owned_kernel_expiry_timer_uses_remaining_deadline():
+    import runpy
+    from unittest.mock import Mock
+
+    arm = runpy.run_path("scripts/check_peer_kernel.py")["arm"]
+    timer = Mock()
+    release = Mock()
+    arm(3600, release, clock=lambda: 90, timer=timer)
+    timer.assert_called_once_with(3510, release)
+    timer.return_value.start.assert_called_once_with()
+    assert timer.return_value.daemon
+    release.assert_not_called()
+    for bad in (89, 3691, float("nan")):
+        with pytest.raises(ValueError):
+            arm(bad, release, clock=lambda: 90, timer=timer)
+
+
+def test_peer_recovery_requires_exact_charged_interruption(tmp_path):
+    import json
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    from rl_stocks.runtime.colab.peer import reviewed_claim
+
+    path = Path("results/peer-payoffs-2026-12-26/interruption.json")
+    dest = tmp_path/path
+    dest.parent.mkdir(parents=True)
+    dest.write_bytes(path.read_bytes())
+    receipt = json.loads(dest.read_bytes())
+    claim = tmp_path / protocol()["claim"]
+    claim.parent.mkdir()
+    claim.write_text(json.dumps(receipt["binding"]))
+    ledger = SimpleNamespace(active=dict(receipt, protocol=receipt["binding"], status="stopped"),
+                             value=dict(consumed=receipt["project_units"], budget_stopped=False))
+    reviewed = reviewed_claim(tmp_path, ledger)
+    assert reviewed["claim"] != protocol()["claim"]
+    assert dict(reviewed, claim=protocol()["claim"]) == protocol()
+    for key, bad in (("status", "active"), ("cleanup_verified", False), ("charged", 0)):
+        saved = ledger.active[key]
+        ledger.active[key] = bad
+        with pytest.raises(ValueError):
+            reviewed_claim(tmp_path, ledger)
+        ledger.active[key] = saved

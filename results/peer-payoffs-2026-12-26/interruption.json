@@ -1,0 +1,77 @@
+{
+  "artifacts_verified": false,
+  "binding": {
+    "admission": {
+      "prior_units": 40.4093754353636,
+      "provider_limits": true,
+      "training_only": true
+    },
+    "automatic_retry": false,
+    "dataset": "992fe911fce30c9699f1047f815f092b8805522994424397119c366d07caf7ac",
+    "execution_review": null,
+    "performance_allocation": false,
+    "runtime_sha256": "9c80c545ec72181c493f2afc2e30f3d03cb356f52fb82f5433225fc78acc5394",
+    "session": "rl-stocks-cpu-af29c2745d4e",
+    "source": {
+      "dirty": "",
+      "revision": "41631125fc71542982c32c8d8982d60e777f5744"
+    },
+    "source_hash": "e937d2185650907efd4af2e02ba9b6d3e0e9f7bbad60038702377f3484ec5696",
+    "training": true,
+    "upload_sha256": "9eb33c828fb71d60a5dd6cd97b582df1bd6a607d3fe392996953a246f4b5b795"
+  },
+  "charged": 1.9232519325786166,
+  "cleanup_verified": true,
+  "deadline": 1798175158.0894578,
+  "end": 1798248488.1846707,
+  "estimated": 1.9232519325786166,
+  "initial_balance": 199.99,
+  "interruption": {
+    "last_meter_estimate": 0.0016367590606212615,
+    "last_meter_time": 1798171623.5598202,
+    "last_operation": "exec",
+    "no_server_sessions": true,
+    "teardown_time_unknown": true
+  },
+  "kernel": {
+    "executable": "/usr/bin/python3",
+    "python": [
+      3,
+      13,
+      18
+    ],
+    "supported": true
+  },
+  "last_balance": 199.76,
+  "ledger_sha256": "b96c4049ac8396dc56ba6b97d197b30e56e6204c3054b0ca21d8f3312ec94ac5",
+  "measured": 0.2300000000000182,
+  "meter_readings": [
+    {
+      "assignments": 1,
+      "balance": 199.99,
+      "rate": 0.08,
+      "time": 1798171562.6441936
+    },
+    {
+      "assignments": 1,
+      "balance": 199.99,
+      "rate": 0.08,
+      "time": 1798171623.5598202
+    },
+    {
+      "assignments": 0,
+      "balance": 199.76,
+      "rate": 0.0,
+      "time": 1798248488.1645222
+    }
+  ],
+  "model_results": null,
+  "project_units": 42.332627367942216,
+  "retired_test_access": false,
+  "session": "rl-stocks-cpu-af29c2745d4e",
+  "staging_bytes": 16450687,
+  "start": 1798171558.0894578,
+  "training_verified": false,
+  "upload_members": 906,
+  "usage_policy": "colab"
+}
