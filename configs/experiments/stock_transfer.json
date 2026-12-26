@@ -1,0 +1,12 @@
+{
+  "schema": "stock-transfer-v1",
+  "question": "How do two frozen ridge predictors perform on stocks absent from their fits during the same historical dates?",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "period": ["2018-01-02", "2020-12-02"],
+  "seeds": [11, 23, 37],
+  "arms": ["one", "separated"],
+  "reference": "Original 22 stocks and four ETFs. Require exact reproduction of saved paths.",
+  "transfer": "Every other train stock in the locked dataset, 85 in total. No unseen ETFs. Retain the original 26-symbol market context.",
+  "policy": "Apply the original expanding annual forecasts, preprocessing, previous request state, costs and simulator without refitting. Compare each account with matched holding.",
+  "reporting": "Report all seeds, stock excess, profitable accounts, drawdown, exit fills, monthly curves and ex-post short attribution. Descriptive only. No selection, promotion, development or retired-test access."
+}

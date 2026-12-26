@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Stock transfer | [Frozen replay on additional stocks](stock-transfer.md) | Same dates, new symbols, fixed market context and matched holding |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |
 | Holding horizon | [One-session and ten-session forecasts](holding-horizon.md) | Matched rolling targets, common purge and switching controls |
 | Peer comparison | [Peer-relative payoff regression](peer-payoffs.md) | Same-date inputs and stock-specific forecast checks |
