@@ -4,39 +4,37 @@ Last attempt and completed comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
-## Closing inventory replay · December 26, 2026
+## Entry cost comparison · December 26, 2026
 
-Both variants failed in every seed. Using actual closing inventory as the
-prior direction cut mean costs but left the peer model requesting cash
-94.78% of the time. The [replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
-used the six frozen models below on the same 2018–2020 training accounts.
-Holding returned 56.45% overall, 58.15% on stocks and 47.15% on ETFs,
-with −36.05% mean maximum drawdown.
+Removing the extra entry margin improved every seed versus the
+[closing inventory replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay).
+Both models still trailed their original mean returns and holding. No
+seed passed. These are cumulative net returns on the same separate
+accounts from January 2, 2018 through December 2, 2020. Drawdown is
+the mean of individual maximum drawdowns.
 
-| Closing inventory variant | Overall | 22 stocks | 4 ETFs | Median excess (pp) | Drawdown | Mean costs | Stocks ahead |
+| Model | Overall | 22 stocks | 4 ETFs | Median stock excess (pp) | Drawdown | Mean costs | Stocks ahead |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Absolute 11 | 20.79% | 21.51% | 16.80% | −36.79 | −34.62% | $766 | 6/22 |
-| Absolute 23 | 20.99% | 22.69% | 11.63% | −28.77 | −32.11% | $614 | 3/22 |
-| Absolute 37 | 22.72% | 25.17% | 9.25% | −33.69 | −29.48% | $503 | 5/22 |
-| Absolute mean | 21.50% | 23.12% | 12.56% | −33.08 | −32.07% | $628 | — |
-| Peer 11 | 6.91% | 7.12% | 5.78% | −33.33 | −10.81% | $165 | 3/22 |
-| Peer 23 | 4.38% | 4.13% | 5.78% | −46.65 | −9.41% | $121 | 3/22 |
-| Peer 37 | 7.26% | 7.53% | 5.78% | −43.78 | −7.71% | $120 | 2/22 |
-| Peer mean | 6.18% | 6.26% | 5.78% | −41.25 | −9.31% | $135 | — |
+| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
+| Absolute 11 | 34.94% | 34.05% | 39.87% | −16.94 | −37.01% | $1,823 | 8/22 |
+| Absolute 23 | 34.40% | 33.46% | 39.60% | −15.26 | −37.05% | $1,615 | 4/22 |
+| Absolute 37 | 36.36% | 34.92% | 44.27% | −13.46 | −35.34% | $1,552 | 8/22 |
+| Absolute mean | 35.24% | 34.14% | 41.25% | −15.22 | −36.47% | $1,663 | — |
+| Peer 11 | 35.72% | 35.26% | 38.26% | −13.85 | −29.22% | $1,475 | 6/22 |
+| Peer 23 | 24.73% | 26.32% | 16.03% | −23.08 | −36.15% | $1,393 | 5/22 |
+| Peer 37 | 41.47% | 42.76% | 34.39% | −9.37 | −26.41% | $1,272 | 8/22 |
+| Peer mean | 33.97% | 34.78% | 29.56% | −15.44 | −30.59% | $1,380 | — |
 
-Only absolute seed 11 requested shorts, 48 times with a −0.90-point
-contribution. No seed had positive total and net short results on either
-declining stock. The [fixed protocol](../configs/experiments/inventory_replay.json),
-[metrics](peer-payoffs-2026-12-26/inventory-replay.json) and
-[chart](peer-payoffs-2026-12-26/inventory-returns.png) preserve the
-comparison. No new fitting, checkpoint selection or Colab usage.
-
-## Reentry audit · December 26, 2026
-
-The [inventory check](peer-payoffs-2026-12-26/README.md#requests-after-mandatory-exits)
-found 2,980 peer reentries after 2,980 mandatory exits. Using the actual
-flat position as prior would have requested cash on 2,955 of those dates
-at the observed states. Two local replays agreed. No new training or usage.
+The fixed margin blocked 19.90% of flat decisions for absolute and
+12.07% for peer after accounting for uncertainty. The training targets
+already included about six basis points of round-trip fees and impact.
+Shorts contributed −1.35, −0.05 and −0.12 points for absolute and zero
+for peer. No seed earned positive total and short returns on either
+declining stock. See the [protocol](../configs/experiments/flat_entry_replay.json),
+[results](peer-payoffs-2026-12-26/README.md#entry-cost-comparison),
+[monthly chart](peer-payoffs-2026-12-26/flat-entry.png) and
+[all gates](peer-payoffs-2026-12-26/flat-entry.json). This replay used
+the frozen models below. No new fit, selection or Colab usage occurred.
 
 ## Peer-relative payoff regression · December 26, 2026
 
@@ -127,7 +125,8 @@ remaining and no active sessions. [Cleanup](peer-payoffs-2026-12-26/cleanup.json
 and the earlier interruption review removed 32,902,859 duplicate upload
 bytes in total. The archive and all 18 models remain available.
 
-Both peer and inventory comparisons are closed. Before another fit,
-measure how much of the switching threshold reflects fees already included
-in the simulated payoffs. Keep all prior failures, the interrupted PPO/TRPO
-replay stopped and the retired test closed.
+Close the entry comparison. The one-day targets assume full liquidation
+regardless of inventory. Next investigate a longer horizon that measures
+the value of maintaining a position under the existing mandatory exits.
+Preserve the previous failures, the interrupted PPO/TRPO replay and
+retired-test isolation.

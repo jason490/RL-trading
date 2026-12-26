@@ -191,3 +191,75 @@ Two independent executions produced identical results. All 42 focused
 tests passed, including the gap-timing and best-day checks. The chart
 preview was removed after inspection. The saved report contains monthly
 curves and aggregate results without duplicate model files.
+
+## Entry cost comparison
+
+**Neither model passed.** Removing the fixed six-basis-point hurdle for
+entry from cash improved every seed relative to the closing inventory
+replay. It failed to recover the original mean returns or match holding.
+The [fixed comparison](../../configs/experiments/flat_entry_replay.json)
+retained actual fees, impact, borrow and the paired uncertainty requirement.
+All invested decisions retained the original margin. No thresholds were
+searched and neither change was applied to the original models.
+
+![Entry comparison and paired gains against closing inventory](flat-entry.png)
+
+| Model | Overall | 22 stocks | 4 ETFs | Median stock excess (pp) | Drawdown | Mean costs | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
+| Absolute 11 | 34.94% | 34.05% | 39.87% | −16.94 | −37.01% | $1,823 | 8/22 |
+| Absolute 23 | 34.40% | 33.46% | 39.60% | −15.26 | −37.05% | $1,615 | 4/22 |
+| Absolute 37 | 36.36% | 34.92% | 44.27% | −13.46 | −35.34% | $1,552 | 8/22 |
+| Absolute mean | 35.24% | 34.14% | 41.25% | −15.22 | −36.47% | $1,663 | — |
+| Peer 11 | 35.72% | 35.26% | 38.26% | −13.85 | −29.22% | $1,475 | 6/22 |
+| Peer 23 | 24.73% | 26.32% | 16.03% | −23.08 | −36.15% | $1,393 | 5/22 |
+| Peer 37 | 41.47% | 42.76% | 34.39% | −9.37 | −26.41% | $1,272 | 8/22 |
+| Peer mean | 33.97% | 34.78% | 29.56% | −15.44 | −30.59% | $1,380 | — |
+
+The [full results](flat-entry.json) use the same 26 training accounts,
+dates and costs as above. Absolute improved by 13.74 points and peer by
+27.79 points versus the inventory controls. Gains stayed positive after
+subtracting each comparison's most favorable date, at 11.48 and 23.58
+points respectively. Both trailed the original prior-request models by
+7.20 and 3.57 points and always long by 8.04 and 9.30 points respectively.
+
+### What the six basis points did
+
+Every simulated target starts flat and liquidates by the next open after
+entry. Reconstructing 19,110 scored scenarios for each side reproduced
+every target exactly. Mean costs in basis points of starting capital include
+unfilled scenarios.
+
+| Side | Fees | Impact | Borrow | Total | No fill |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Long | 1.99 | 3.98 | 0.00 | 5.98 | 1 |
+| Short | 1.98 | 3.96 | 1.18 | 7.13 | 100 |
+
+The fixed hurdle therefore demanded approximately another round trip of
+forecast advantage before opening from cash. The simulator charged fees
+once per fill. Removing the hurdle had no effect on actual per-fill charges.
+
+| Original flat decisions across seeds | Absolute | Peer |
+| --- | ---: | ---: |
+| No positive mean forecast | 24,834 | 23,579 |
+| Positive mean below or equal to uncertainty | 10,548 | 24,259 |
+| Blocked only by six-basis-point hurdle | 8,953 | 6,576 |
+| Entry requested | 652 | 81 |
+| Total | 44,987 | 54,495 |
+
+The fixed margin alone prevented entries at 19.90% of observed flat
+decisions for absolute and 12.07% for peer. It changed no direction
+among already qualifying entries. These counts describe the original
+paths. The new paths depend on prior fills, positions and changed equity.
+
+Absolute requested shorts 100, 20 and 16 times for contributions of
+−1.35, −0.05 and −0.12 points. Peer never requested a short. Neither
+model achieved positive total returns and profitable shorts on either
+declining stock in any seed. Future declines remained reporting-only.
+
+Two independent offline executions produced identical results. The checks
+restored all 18 ensembles, reproduced every original inventory path and
+verified the matched holding and always-long controls. All 93 focused tests
+passed. Only the compact results and chart were added. The temporary chart
+preview was removed. No new model fit, Colab allocation, development
+evaluation or retired-test access occurred.

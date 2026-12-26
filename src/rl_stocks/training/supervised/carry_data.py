@@ -34,11 +34,16 @@ def components(bars, i):
 
 
 def outcome(before, entry, exit_bar, atr):
+    return outcome_details(before, entry, exit_bar, atr)[0]
+
+
+def outcome_details(before, entry, exit_bar, atr):
+    """Return original targets and the costs of the realized open-liquidation branch."""
     if (before.symbol != entry.symbol or entry.symbol != exit_bar.symbol
             or not before.session < entry.session < exit_bar.session <= "2020-12-02"
             or timestamp(entry.available_time) >= timestamp(exit_bar.open_time)):
         raise ValueError("ordered training-only triplet required")
-    total, incremental = [], []
+    total, incremental, expenses = [], [], []
     for side in (-1, 1):
         sim = Simulator()
         row = sim.advance([side, 1., 1., 1.], before, entry, atr)
@@ -53,7 +58,10 @@ def outcome(before, entry, exit_bar, atr):
         sim.trade(0, exit_bar.open, exit_bar.open_time, "exit_open")
         total.append(sim.portfolio.cash / sim.config.initial_equity - 1)
         incremental.append((sim.portfolio.cash - close_cash) / sim.config.initial_equity)
-    return total + incremental
+        events = sim.portfolio.events
+        expenses.append(dict(fees=sum(e["fee"] for e in events), impact=sum(e["impact"] for e in events),
+                             borrow=row["borrow_cost"], fills=len(events)))
+    return total + incremental, expenses
 
 
 def build(data):

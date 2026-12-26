@@ -6,6 +6,11 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 entry comparison](results/peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
+recovered some lost exposure. Neither model matched the original mean
+or holding. Preserve the switching criteria and investigate the mismatch
+between one-day targets and longer holding periods.
+
 The [December 26 peer comparison](results/peer-payoffs-2026-12-26/README.md)
 failed in all three seeds. The model requested long exposure 97.14% of
 the time despite cash often ranking first. The [closing inventory

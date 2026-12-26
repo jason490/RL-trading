@@ -132,3 +132,11 @@ original switching rule stays in place while invested. Keep the same
 initial long prior and match every original inventory path first.
 Do not search for an intermediate threshold or revise the original
 predictive gates.
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.flat_entry`
+with the original datasets, retrieved Colab ensembles and prior reports.
+The evaluator reconstructs simulated labels and costs, checks all original
+inventory digests and writes [the results](../results/peer-payoffs-2026-12-26/flat-entry.json)
+once. The [entry comparison](../results/peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
+is closed. The changed policy improved on the inventory replay but failed
+the original strategy and matched holding criteria.

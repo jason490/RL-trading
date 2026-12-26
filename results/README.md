@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 entry cost comparison](peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
+improved both inventory replays but missed the original strategy and
+holding requirements. See the [chart](peer-payoffs-2026-12-26/flat-entry.png).
+
 [December 26 peer-relative payoffs](peer-payoffs-2026-12-26/README.md)
 ranked stocks slightly better, yet returned 37.55% against 56.45% for
 holding. No seed passed. The [inventory replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
