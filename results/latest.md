@@ -4,6 +4,35 @@ Last frozen replay and last completed training comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Robust panel regression · December 26, 2026
+
+**Huber returned 43.28%, ridge 48.37% and holding 56.45%. No seed passed.**
+The [full comparison](robust-panel-2026-12-26/README.md) covers January 2,
+2018 through December 2, 2020 on 22 stocks and four ETFs. Each row is a
+final fit across annual folds with no checkpoint selection. Returns are
+cumulative. Drawdown averages individual maximum drawdowns.
+
+| Arm and seed | Net | Stocks | ETFs | Drawdown | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | −36.05% | — |
+| Always long | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+| Ridge 11 | 50.44% | 50.52% | 49.97% | −40.45% | 6/22 |
+| Ridge 23 | 51.38% | 51.45% | 51.04% | −40.45% | 9/22 |
+| Ridge 37 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+| Huber 11 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+| Huber 23 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+| Huber 37 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+
+Huber requested long every day. Neither model shorted, so neither
+achieved positive net returns with short gains on either declining stock.
+Huber lowered pooled forecast error by 0.061% versus ridge. Excluding
+windows touching April 6, 2020 left error 1.107% higher. The comparison
+is closed without promotion, development scoring or retired-test access.
+
+[Chart](robust-panel-2026-12-26/returns.png) · [Evaluation and dataset
+identities](robust-panel-2026-12-26/evaluation.json) ·
+[Protocol](../configs/experiments/robust_panel.json)
+
 ## Different stocks on the same dates · December 26, 2026
 
 [Two frozen ridge models](stock-transfer-2026-12-26/README.md) reproduced
@@ -22,54 +51,6 @@ stocks, ETFs and transfer accounts](stock-transfer-2026-12-26/transfer.json)
 · [Protocol](../configs/experiments/stock_transfer.json). No new training,
 checkpoint selection, Colab charges or staging files. The dates were reused.
 No promotion. Keep the retired test closed.
-
-## Daily panel forecasts · December 26, 2026
-
-**Ridge returned 48.37%, Extra Trees 43.28% and holding 56.45%.**
-Neither model advanced. All three tree seeds failed both the forecast
-and economic requirements. The study used retrospective training years.
-Each final fit was evaluated once without checkpoint selection,
-development evaluation or retired-test access.
-
-Cumulative net returns from January 2, 2018 through December 2, 2020
-on 22 stocks and SPY, QQQ, IWM and DIA. Each instrument starts with its
-own $100,000. Accounts are equally weighted. Drawdown averages their
-individual maximum drawdowns. Median excess compares each stock with
-holding that stock in percentage points. Mean rows average the seed
-statistics. The always-long and Extra Trees curves coincide.
-
-| Model and seed | Overall | Stocks | ETFs | Median stock excess (pp) | Drawdown | Mean costs | Stocks ahead |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
-| Always long | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
-| Ridge 11 | 50.44% | 50.52% | 49.97% | −6.93 | −40.45% | $2,818 | 6/22 |
-| Ridge 23 | 51.38% | 51.45% | 51.04% | −5.17 | −40.45% | $2,781 | 9/22 |
-| Ridge 37 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
-| Ridge mean | 48.37% | 48.61% | 47.05% | −7.80 | −40.46% | $2,791 | — |
-| Extra Trees 11 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
-| Extra Trees 23 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
-| Extra Trees 37 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
-| Extra Trees mean | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | — |
-
-Ridge lowered directional squared error by 3.51% versus the historical
-mean. Trees increased error by 0.24%. Every tree seed and ridge seed
-37 requested long on all 736 dates. Ridge 11 and 23 each requested
-cash for four sessions in June 2020. June 11 accounted for 4.81 points
-of ridge's 5.09-point lead. Neither model requested shorts or earned
-positive total and short returns on either declining stock.
-
-The [overlap audit](panel-payoffs-2026-12-26/README.md#overlapping-outcomes)
-found ridge improved on the historical mean in nine of ten starting
-offsets. Removing the 11 outcomes touching April 6, 2020 changed its
-3.51% error reduction to a 1.42% increase. Removing those touching
-June 11 left a 3.29% reduction. This retrospective sensitivity check
-used frozen forecasts only. No new Colab usage or trades.
-
-See the [full results](panel-payoffs-2026-12-26/README.md),
-[monthly chart](panel-payoffs-2026-12-26/returns.png),
-[hashes, curves and gates](panel-payoffs-2026-12-26/evaluation.json),
-[protocol](../configs/experiments/panel_payoffs.json) and
-[preceding forecast diagnosis](holding-horizon-2026-12-26/README.md#what-improved-in-the-forecasts).
 
 ## Earnings release pairs · December 26, 2026
 
@@ -111,16 +92,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-71fc63b7effb` used 0.003694 estimated
-units, with 0.00 measured at display precision. The ledger reached
-42.350768 units. Colab confirmed 199.75 units and zero active sessions.
-[Cleanup](panel-payoffs-2026-12-26/cleanup.json) removed one verified
-8,831,304-byte duplicate upload. We retained the archive, all 18 models,
-source hashes, training payload and ledger.
+Colab CPU session `rl-stocks-cpu-79be48ba5ff2` used an estimated
+0.004043 units, with 0.00 measured at display precision. The ledger
+reached 42.354810 units. Colab confirmed 199.75 units and zero active
+assignments. [Cleanup](robust-panel-2026-12-26/cleanup.json) removed
+8,850,832 bytes of duplicate staging. All 18 models and the archive
+were verified and retained.
 
-Close the shared exposure comparison. For a distinct follow-up, investigate
-whether a robust regression loss can reduce dependence on extreme
-outcomes. Require robustness checks before considering any extension. Keep the 20-session limit and costs
-unchanged. Sentiment remains disabled pending share-class evidence and
-wider coverage. Keep the interrupted PPO/TRPO replay stopped and the
-retired test closed.
+Next, register the [separate EMA/SMI comparison](../docs/model-roadmap.md).
+The matched input check covered 64,922 records. Keep sentiment disabled
+pending source verification, the interrupted PPO/TRPO replay stopped
+and the retired test closed.

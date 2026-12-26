@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 robust regression](robust-panel-2026-12-26/README.md)
+returned 43.28% versus 48.37% for ridge and 56.45% for holding.
+All seeds failed the overlap and economic checks.
+
 [December 26 stock transfer](stock-transfer-2026-12-26/README.md)
 compares frozen ridge models on 85 additional stocks. Separated ridge
 earned 36.43% versus 30.14% for holding on reused dates.

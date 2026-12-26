@@ -6,6 +6,13 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Robust panel comparison — 2026-12-26
+
+All 230 focused tests passed before launch. The [Colab CPU study](../results/robust-panel-2026-12-26/README.md)
+reproduced nine ridge files and three trading paths, verified 288 Huber
+gradients and replayed twice identically. All 18 models were retrieved.
+Session termination and staging cleanup were verified.
+
 ## Daily strategy inputs — 2026-12-26
 
 The [optional EMA/SMI builder](strategy-inputs.md) matched all six derived

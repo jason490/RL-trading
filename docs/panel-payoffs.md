@@ -82,7 +82,7 @@ whether limiting the influence of large training errors reduces reliance
 on overlapping extreme outcomes. Run
 `python -m rl_stocks.training.supervised.robust_spec` to check the saved
 evidence and input identity locally without writing another dataset.
-The preflight verified the original 2,497 rows. Training remains pending.
+The preflight verified the original 2,497 rows. The [completed study](../results/robust-panel-2026-12-26/README.md) failed both gates.
 
 Use identical folds, draws, costs, features and execution in both arms.
 Do not add strategy inputs to this comparison. Compare Huber with

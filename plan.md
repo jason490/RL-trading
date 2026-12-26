@@ -7,8 +7,8 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 `plan.html` remains preserved. Earlier status entries below are historical.
 
 Follow the [six-step model roadmap](docs/model-roadmap.md) for the current
-sequence, dependencies and stopping criteria. Start with the preregistered
-Huber comparison and evaluate each new feature family separately.
+sequence, dependencies and stopping criteria. The [Huber comparison](results/robust-panel-2026-12-26/README.md)
+closed with no passing seeds. The next step is a matched EMA/SMI study.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
