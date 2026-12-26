@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 daily panel models](panel-payoffs-2026-12-26/README.md)
+returned 48.37% for ridge and 43.28% for Extra Trees against 56.45% for
+holding. See the [chart](panel-payoffs-2026-12-26/returns.png).
+
 [December 26 earnings pairs](earnings-identity-2026-12-26/README.md)
 documents issuer evidence for eight releases, delays to first trade
 and the risk of comparing guidance for different periods.

@@ -6,6 +6,14 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Daily panel comparison — 2026-12-26
+
+A [Colab CPU run](../results/panel-payoffs-2026-12-26/README.md)
+restored all 18 models on Python 3.13.18 and reproduced both reference
+paths. Two offline evaluations agreed. All 216 focused tests and lint
+checks passed. The session was verified stopped and its duplicate
+upload removed. All three tree seeds failed.
+
 ## Paired earnings review — 2026-12-26
 
 The [offline source checks](sentiment.md#paired-source-checks)

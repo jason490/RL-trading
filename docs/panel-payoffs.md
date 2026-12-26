@@ -49,3 +49,17 @@ Python kernel before setup. Meter every minute. The job has a one-hour
 timeout with 15 minutes reserved for retrieval and shutdown, a 0.25-unit
 job allowance and no automatic retry. Retain the archive and restored
 models. Remove a verified duplicate upload only after replay and shutdown.
+
+## Offline verification
+
+Run with the retained session, original daily dataset and panel payload.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_panel.py artifacts/colab/rl-stocks-cpu-71fc63b7effb --output artifacts/panel-payoffs-v1/verified.json
+```
+
+The evaluator checks the archive, model hashes, metadata, forecast
+restoration, reference account paths and original error audit. Compare
+the parsed JSON with the [dated evaluation](../results/panel-payoffs-2026-12-26/evaluation.json).
+The [report and chart](../results/panel-payoffs-2026-12-26/README.md)
+show why neither method advanced. Do not start the closed controller again.

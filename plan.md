@@ -6,6 +6,10 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 daily panel comparison](results/panel-payoffs-2026-12-26/README.md)
+closed without promotion. The trees reproduced always-long trading.
+Check overlapping outcome concentration before any further fitting.
+
 The [December 26 earnings audit](results/earnings-identity-2026-12-26/README.md)
 found exchange evidence by all eight release cutoffs. Only one pair of
 guidance statements covered the same period. Verify price-series identity

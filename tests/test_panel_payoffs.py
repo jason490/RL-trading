@@ -64,3 +64,47 @@ def test_panel_training_requires_colab_and_fixed_payload(tmp_path):
         validate({})
     with pytest.raises(RuntimeError):
         run(tmp_path, panel_study=True)
+
+
+def test_directional_error_cancels_equal_offsets_and_omits_incomplete_outcomes():
+    from rl_stocks.evaluation.panel import errors
+
+    actual = np.array([[1., 2.], [2., 5.]])
+    pred = np.array([[2., 3.], [1., 4.], [10., 0.]])
+    result = errors(pred, actual, np.zeros(2))
+    assert result == dict(sse=0., prior_sse=10., scored_dates=2, forecasts=3)
+    with pytest.raises(ValueError):
+        errors(pred[:1], actual, np.zeros(2))
+
+
+def test_panel_comparison_requires_both_references_and_dispersed_gains():
+    from rl_stocks.evaluation.panel import gate
+
+    cells, flows = {}, {"constant": np.full((3, 6), .5)}
+    for seed in (11, 23, 37):
+        for arm in ("trees", "ridge"):
+            key = f"{arm}-{seed}"
+            candidate = arm == "trees"
+            yearly = {str(y): dict(sse=8 if candidate else 9, prior_sse=10) for y in (2018, 2019, 2020)}
+            cells[key] = dict(score=.06 if candidate else 0., yearly=yearly,
+                              groups=dict(stock=dict(excess_return=0, median_excess_return=0),
+                                          etf=dict(excess_return=0)),
+                              holding_drawdown=-.3, mean_max_drawdown=-.3)
+            flows[key] = np.full((3, 6), float(candidate))
+
+    def assess():
+        return gate(cells, flows, dict(score=.03), ["A", "B", "C"], [f"2018-01-0{i}" for i in range(1, 7)])
+
+    assert assess()["passed"]
+    flows["constant"][:] = [-2., 1., 1., 1., 1., 1.]
+    assert not assess()["passed"]
+    flows["constant"][:] = .5
+    cells["trees-11"]["yearly"]["2020"]["sse"] = 11
+    assert assess()["passing_seeds"] == 2
+    for y in ("2018", "2019"):
+        cells["trees-23"]["yearly"][y]["sse"] = 9
+    assert not assess()["passed"]
+    assert assess()["seeds"]["23"]["trees_vs_ridge"] > 0
+    del flows["ridge-11"]
+    with pytest.raises(ValueError):
+        assess()
