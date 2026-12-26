@@ -8,7 +8,7 @@ No sentiment model has been trained or evaluated.
 
 ## What the signal could address
 
-[Tetlock, Saar-Tsechansky and Macskassy](https://www.columbia.edu/~pt2238/papers/TSM_More_Than_Words_JF_05_07.pdf)
+[Tetlock, Saar-Tsechansky and Macskassy](https://business.columbia.edu/sites/default/files-efs/pubfiles/3096/More_Than_Words_tetlock.pdf)
 found a brief stock-price response to negative company news, especially
 stories about fundamentals. [Von Beschwitz, Keim and Massa](https://academic.oup.com/raps/article-abstract/10/1/122/5555424)
 found that automated news analysis accelerated price and volume reactions.
@@ -21,6 +21,25 @@ an earlier story cannot allow a new order at tomorrow's open to earn the
 preceding close-to-open gap. To affect that exposure the model must already
 hold a position. A compulsory exit can still prevent participation. Study
 returns after the first feasible fill, including costs.
+
+## Can the model act before the information loses value?
+
+The [December 26 horizon study](../results/holding-horizon-2026-12-26/README.md)
+shows why forecast accuracy alone is insufficient. The ten-session model
+improved squared error by 1.62% against its historical benchmark and
+requested long on every decision. A useful sentiment feature would need
+to change some decisions and improve realized net results across seeds.
+Record how often the highest forecast changes, how often that leads to a
+different request, and which fills and costs actually change.
+
+The [pilot timing check](../results/sentiment-coverage-2026-12-25/README.md#first-feasible-trade)
+puts several days between EDGAR acceptance and execution under our delayed
+filing convention. Start with the change in a company's guidance language
+relative to its previous release. Test whether that information persists
+after the first feasible open. For example, a company may still describe
+sales positively while scaling back its growth expectations. Compare
+issuer-specific changes with the tone level and track whether prior text
+is missing. A cold start cannot be treated as unchanged guidance.
 
 ## Candidate data and timing
 

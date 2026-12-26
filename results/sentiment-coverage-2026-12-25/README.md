@@ -63,3 +63,27 @@ No scores or features were generated. We retained 16 unique source documents
 (3,269,932 bytes) and private acquisition receipts locally. Offline replay
 reproduced the compact audit. There were no duplicate downloads to clean up.
 No new model fitting, return evaluation or Colab session occurred.
+
+## First feasible trade
+
+On December 26 we matched only timestamps from the four original exhibits
+to the [study calendar](../../configs/experiments/holding_horizon.json).
+Under the assumed two-session filing delay, the first eligible daily
+decision falls at 21:15 UTC and the next open at 14:30 UTC on the dates
+below. All dates are in 2018. This is a timing illustration using candidate
+issuer links. Actual first publication remains unknown.
+
+| Candidate | Acceptance date | First daily decision | First trade |
+| --- | --- | --- | --- |
+| AAPL | Feb 1 | Feb 5 | Feb 6 |
+| AMT | Feb 27 | Mar 1 | Mar 2 |
+| AMZN | Feb 1 | Feb 5 | Feb 6 |
+| APD | Jan 26 | Jan 30 | Jan 31 |
+
+To reproduce, load the protocol's `dataset` with `read_dataset` and select
+`training_window(dataset, original_panel_only=True)`. For each case with
+an exhibit in [the source audit](earnings.json), find the candidate symbol's
+first bar with `available_time` at or after the reconstructed exhibit
+`available_time`, comparing timezone-aware instants. Read the following
+bar's `open_time`. This check used no returns, fitted no model and observed
+no sentiment effect. See the [proposed study](../../docs/sentiment.md#can-the-model-act-before-the-information-loses-value).

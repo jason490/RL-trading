@@ -62,8 +62,10 @@ The [document audit](sentiment-coverage-2026-12-25/README.md#earnings-exhibit-pi
 found four earnings exhibits among 12 original filings for AAPL, AMT,
 AMZN and APD in 2018 Q1. All six clock mentions concerned calls or
 replays. First publication and historical listing links remain unverified.
-All 16 documents reproduced offline. Sentiment remains disabled and no
-new model or Colab session ran.
+All 16 documents reproduced offline. The December 26 [timing check](sentiment-coverage-2026-12-25/README.md#first-feasible-trade)
+places the first feasible trade three to five calendar days after the
+acceptance date under the assumed delay. Sentiment remains disabled.
+This check required no model fit or additional Colab session.
 
 ## Last completed RL development comparison · 2026-10-31
 
