@@ -6,10 +6,14 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 earnings audit](results/earnings-identity-2026-12-26/README.md)
+found exchange evidence by all eight release cutoffs. Only one pair of
+guidance statements covered the same period. Verify price-series identity
+and broader coverage before the event and sentiment comparison.
+
 The [December 26 horizon comparison](results/holding-horizon-2026-12-26/README.md)
 closed without promotion. Ten-session forecasts improved on their past
-means but always requested long. Check [sentiment source timing](docs/sentiment.md)
-before testing earnings language as a model input.
+means but always requested long.
 
 The [December 26 entry comparison](results/peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
 recovered some lost exposure. Neither model matched the original mean

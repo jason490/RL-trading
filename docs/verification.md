@@ -6,6 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Paired earnings review — 2026-12-26
+
+The [offline source checks](sentiment.md#paired-source-checks)
+reproduced all six reports in the [paired review](../results/earnings-identity-2026-12-26/README.md)
+and the original 2018 Q1 pilot using 44 SEC documents. All 195 focused
+tests passed, including changed receipts, future issuer evidence,
+conflicting exchanges, missing sessions and mismatched guidance periods.
+No text feature or trading result was admitted.
+
 ## Holding horizon — 2026-12-26
 
 The [CPU study](../results/holding-horizon-2026-12-26/README.md) restored

@@ -1,0 +1,175 @@
+{
+  "calendar_dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "development_evaluated": false,
+  "first_publication_verified": false,
+  "inputs": {
+    "results/earnings-identity-2026-12-26/annual.json": "71c39dd354f7b8d6a9684136490eed3ce882abd6d257c519fb6ce074042d3727",
+    "results/earnings-identity-2026-12-26/previous.json": "eccc08a9c909f2acb5db2794f1717d843712256596affdabc383d5d0ba08e18b",
+    "results/sentiment-coverage-2026-12-25/earnings.json": "9f27ee1d5c24d0695944aae68f3bdcebf99b0f1f5125ce9024004878d1d7787b"
+  },
+  "pairs": [
+    {
+      "cik": "320193",
+      "current": {
+        "accession": "0000320193-18-000005",
+        "available_time": "2018-02-05T14:30:00Z",
+        "evidence": [
+          "0000320193-17-000070"
+        ],
+        "exchange": "NASDAQ",
+        "guidance_mention": true,
+        "trading_dates": {
+          "2": {
+            "decision": "2018-02-05T21:15:00+00:00",
+            "execution": "2018-02-06T14:30:00+00:00"
+          },
+          "3": {
+            "decision": "2018-02-06T21:15:00+00:00",
+            "execution": "2018-02-07T14:30:00+00:00"
+          },
+          "5": {
+            "decision": "2018-02-08T21:15:00+00:00",
+            "execution": "2018-02-09T14:30:00+00:00"
+          }
+        }
+      },
+      "historical_price_link_verified": false,
+      "model_inputs_enabled": false,
+      "previous": {
+        "accession": "0000320193-17-000067",
+        "available_time": "2017-11-06T14:30:00Z",
+        "evidence": [],
+        "exchange": null,
+        "guidance_mention": true
+      },
+      "symbol": "AAPL",
+      "validity_interval_inferred": false
+    },
+    {
+      "cik": "1053507",
+      "current": {
+        "accession": "0001053507-18-000004",
+        "available_time": "2018-03-01T14:30:00Z",
+        "evidence": [
+          "0001053507-17-000054",
+          "0001053507-18-000004"
+        ],
+        "exchange": "NYSE",
+        "guidance_mention": true,
+        "trading_dates": {
+          "2": {
+            "decision": "2018-03-01T21:15:00+00:00",
+            "execution": "2018-03-02T14:30:00+00:00"
+          },
+          "3": {
+            "decision": "2018-03-02T21:15:00+00:00",
+            "execution": "2018-03-05T14:30:00+00:00"
+          },
+          "5": {
+            "decision": "2018-03-06T21:15:00+00:00",
+            "execution": "2018-03-07T14:30:00+00:00"
+          }
+        }
+      },
+      "historical_price_link_verified": false,
+      "model_inputs_enabled": false,
+      "previous": {
+        "accession": "0001053507-17-000054",
+        "available_time": "2017-11-02T13:30:00Z",
+        "evidence": [
+          "0001053507-17-000054"
+        ],
+        "exchange": "NYSE",
+        "guidance_mention": true
+      },
+      "symbol": "AMT",
+      "validity_interval_inferred": false
+    },
+    {
+      "cik": "1018724",
+      "current": {
+        "accession": "0001018724-18-000002",
+        "available_time": "2018-02-05T14:30:00Z",
+        "evidence": [
+          "0001018724-17-000011",
+          "0001018724-17-000131",
+          "0001018724-18-000002"
+        ],
+        "exchange": "NASDAQ",
+        "guidance_mention": true,
+        "trading_dates": {
+          "2": {
+            "decision": "2018-02-05T21:15:00+00:00",
+            "execution": "2018-02-06T14:30:00+00:00"
+          },
+          "3": {
+            "decision": "2018-02-06T21:15:00+00:00",
+            "execution": "2018-02-07T14:30:00+00:00"
+          },
+          "5": {
+            "decision": "2018-02-08T21:15:00+00:00",
+            "execution": "2018-02-09T14:30:00+00:00"
+          }
+        }
+      },
+      "historical_price_link_verified": false,
+      "model_inputs_enabled": false,
+      "previous": {
+        "accession": "0001018724-17-000131",
+        "available_time": "2017-10-30T13:30:00Z",
+        "evidence": [
+          "0001018724-17-000011",
+          "0001018724-17-000131"
+        ],
+        "exchange": "NASDAQ",
+        "guidance_mention": true
+      },
+      "symbol": "AMZN",
+      "validity_interval_inferred": false
+    },
+    {
+      "cik": "2969",
+      "current": {
+        "accession": "0000002969-18-000011",
+        "available_time": "2018-01-30T14:30:00Z",
+        "evidence": [
+          "0000002969-17-000039",
+          "0000002969-17-000035",
+          "0000002969-18-000011"
+        ],
+        "exchange": "NYSE",
+        "guidance_mention": true,
+        "trading_dates": {
+          "2": {
+            "decision": "2018-01-30T21:15:00+00:00",
+            "execution": "2018-01-31T14:30:00+00:00"
+          },
+          "3": {
+            "decision": "2018-01-31T21:15:00+00:00",
+            "execution": "2018-02-01T14:30:00+00:00"
+          },
+          "5": {
+            "decision": "2018-02-02T21:15:00+00:00",
+            "execution": "2018-02-05T14:30:00+00:00"
+          }
+        }
+      },
+      "historical_price_link_verified": false,
+      "model_inputs_enabled": false,
+      "previous": {
+        "accession": "0000002969-17-000035",
+        "available_time": "2017-10-30T13:30:00Z",
+        "evidence": [
+          "0000002969-17-000035"
+        ],
+        "exchange": "NYSE",
+        "guidance_mention": true
+      },
+      "symbol": "APD",
+      "validity_interval_inferred": false
+    }
+  ],
+  "retired_test_access": false,
+  "sentiment_scored": false,
+  "training_performed": false
+}

@@ -1,0 +1,21 @@
+{
+  "earlier_sha256": "f76774b8dcdfa1c4178a84cb06529c70eea1aed741ff9c0cbceae4a484542e85",
+  "historical_price_link_verified": false,
+  "model_inputs_enabled": false,
+  "original_sha256": "3365833021c695a138a94fd9573308daea4ac47371b6a40aceb6fe0a728d20a2",
+  "supplement": [
+    {
+      "cik": "320193",
+      "previous": {
+        "accession": "0000320193-17-000067",
+        "available_time": "2017-11-06T14:30:00Z",
+        "evidence": [
+          "0001628280-16-020309"
+        ],
+        "exchange": "NASDAQ",
+        "guidance_mention": true
+      },
+      "symbol": "AAPL"
+    }
+  ]
+}

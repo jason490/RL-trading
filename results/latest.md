@@ -1,8 +1,20 @@
 # Latest research statistics
 
-Last attempt and completed comparison on December 26, 2026.
+Last source audit and last completed model comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Earnings release pairs · December 26, 2026
+
+[Four companies and eight releases](earnings-identity-2026-12-26/README.md)
+had ticker and exchange evidence by the assumed decision dates after
+checking an earlier Apple filing. The [initial review](earnings-identity-2026-12-26/pairs.json)
+keeps the gap visible. See the [supplement](earnings-identity-2026-12-26/supplement.json).
+Only one [guidance pair](earnings-identity-2026-12-26/guidance.json)
+concerned the same fiscal period. Price-series identity and first
+publication remain unverified. We retained 28 additional unique SEC
+sources, reproduced all checks offline and found no redundant downloads.
+No sentiment fit, performance metrics, trades or Colab usage for this audit.
 
 ## One-session and ten-session forecasts · December 26, 2026
 
@@ -56,17 +68,6 @@ and [requests](holding-horizon-2026-12-26/requests.json).
 The [earlier entry and peer studies](peer-payoffs-2026-12-26/README.md)
 remain closed.
 
-## Earnings source pilot · December 25, 2026
-
-The [document audit](sentiment-coverage-2026-12-25/README.md#earnings-exhibit-pilot)
-found four earnings exhibits among 12 original filings for AAPL, AMT,
-AMZN and APD in 2018 Q1. All six clock mentions concerned calls or
-replays. First publication and historical listing links remain unverified.
-All 16 documents reproduced offline. The December 26 [timing check](sentiment-coverage-2026-12-25/README.md#first-feasible-trade)
-places the first feasible trade three to five calendar days after the
-acceptance date under the assumed delay. Sentiment remains disabled.
-This check required no model fit or additional Colab session.
-
 ## Last completed RL development comparison · 2026-10-31
 
 Seed 11, reused 2021–2023 development history. Each return is the mean net total
@@ -100,8 +101,9 @@ CPU session `rl-stocks-cpu-331e8d89028a` used 0.01 measured units,
 removed one verified duplicate upload of 16,453,852 bytes. The archive,
 nine ensembles, datasets and ledger remain local.
 
-Close the horizon comparison. Before a [sentiment study](../docs/sentiment.md),
-verify historical issuer links and determine which original releases were
-available by each decision. Compare event presence with incremental tone
-only after coverage checks. Keep the interrupted PPO/TRPO replay stopped
-and the retired test closed.
+Keep the horizon comparison closed. Before a [sentiment study](../docs/sentiment.md),
+audit dated share-class links to the price provider and panel coverage.
+The [original news probe](sentiment-coverage-2026-12-25/README.md)
+returned zero articles from 14 queries. Preserve missingness. Test tone
+incrementally against event presence only when data quality permits.
+Keep the interrupted PPO/TRPO replay stopped and the retired test closed.

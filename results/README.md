@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 earnings pairs](earnings-identity-2026-12-26/README.md)
+documents issuer evidence for eight releases, delays to first trade
+and the risk of comparing guidance for different periods.
+
 [December 26 forecast horizons](holding-horizon-2026-12-26/README.md)
 compared one and ten sessions. Better ten-session prediction errors led
 to the same trades as always requesting long. See the

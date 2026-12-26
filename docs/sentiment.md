@@ -1,10 +1,12 @@
 # Sentiment as a model input
 
-**Status on December 25, 2026** — [Source checks](../results/sentiment-coverage-2026-12-25/README.md)
-found no usable historical news pages in the tested account and incomplete
-historical issuer evidence for filings. The pilot recovered four earnings
-exhibits with acceptance times and no verified first-publication times. No sentiment features are enabled.
-No sentiment model has been trained or evaluated.
+**Status on December 26, 2026** — The [news probe](../results/sentiment-coverage-2026-12-25/README.md)
+returned no articles. The [paired SEC review](../results/earnings-identity-2026-12-26/README.md)
+found ticker and exchange evidence available by the assumed decision
+cutoffs for eight releases. Only one of four guidance comparisons
+concerned the same period. First publication and continuous share-class
+links to the price series remain unverified. No sentiment features are
+enabled and no sentiment model has been trained.
 
 ## What the signal could address
 
@@ -119,3 +121,40 @@ as reconstructed availability. Any future model study must first verify
 the historical listing and issuer mapping, restrict decisions to times
 after availability, and test sensitivity to additional publication delay.
 The pilot contains too few observations to estimate a trading effect.
+
+
+## Paired source checks
+
+From the repository root with the immutable master indexes, SEC HTML
+receipts and original price dataset available locally, run the following
+offline checks. Repeating them requires byte-identical results.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python scripts/audit_earnings_sources.py
+.venv/bin/python scripts/audit_earnings_sources.py --previous
+.venv/bin/python scripts/audit_earnings_identity.py
+.venv/bin/python scripts/audit_earnings_identity.py --earlier
+.venv/bin/python scripts/review_earnings_pairs.py
+```
+
+The previous quarter includes all 14 original 8-K filings from 2017 Q4
+for the same four issuers. The annual check uses one original 2017
+10-K per issuer and follows the sequence-one primary HTML link from the
+verified filing index. The earlier check uses 2016 only for the prior
+event left unresolved in the first comparison. All collection runs are
+closed. Local replay requires no credentials or network access.
+
+[Pair checks](../src/rl_stocks/data/providers/sec/earnings_pairs.py)
+require distinct original documents with the same symbol and CIK.
+Use explicit exchange and ticker wording in the release or an available
+common-stock statement in the annual report. Ignore later evidence
+at earlier decision times. Conflicting exchanges require review.
+The first two-session cutoff and the three- and five-session delays
+are checked against actual daily decision and next-open timestamps.
+
+Guidance topics and phrase patterns were reviewed on this small sample.
+A match identifies a period for manual review. Require the same fiscal
+period, metric definition and accounting basis for numerical revisions.
+Keep textual tone change separate. Documented issuer observations do
+not prove a continuous [security history](historical-universe.md#required-evidence).

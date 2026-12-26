@@ -1,0 +1,198 @@
+{
+  "cases": [
+    {
+      "accepted_source": "2017-11-03 08:01:37",
+      "accession": "0000320193-17-000070",
+      "availability_reconstructed": true,
+      "available_time": "2017-11-07T14:30:00Z",
+      "cik": "320193",
+      "company_name": "APPLE INC",
+      "event_accession": "0000320193-18-000005",
+      "event_available_time": "2018-02-05T14:30:00Z",
+      "event_filed": "2018-02-01",
+      "exact_first_publication_verified": false,
+      "filed": "2017-11-03",
+      "filing_directory_cik": "320193",
+      "form": "10-K",
+      "index": "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/0000320193-17-000070-index.htm",
+      "master_sha256": "015f28212e308fe39b51d790a5dfffff09f07e0661b667405730451dd096b7d3",
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "primary": "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm",
+      "review": {
+        "common_equity_cover_hint": true,
+        "expected_symbol": "AAPL",
+        "explicit_ticker_clause_hint": true,
+        "first_ticker_clause": {
+          "nearby_common_equity": true,
+          "position": 96379,
+          "review_excerpt": "the Nasdaq Stock Market LLC (\u201cNasdaq\u201d) under the symbol AAPL. Price Range of Common Stock The price range",
+          "ticker_anchor": "symbol AAPL"
+        },
+        "historical_identity_verified": false,
+        "historical_metadata_admitted": false,
+        "model_inputs_enabled": false,
+        "schema": "sec-html-stock-review-hints-v1",
+        "source_sha256": "2005714a90fa2c1aadd9328e60983e9aa1b5e8d7080f2d763c10ce3714f3b506",
+        "validity_interval_inferred": false
+      },
+      "submission_url": "https://www.sec.gov/Archives/edgar/data/320193/0000320193-17-000070.txt",
+      "symbol": "AAPL"
+    },
+    {
+      "accepted_source": "2017-02-27 17:05:07",
+      "accession": "0001053507-17-000009",
+      "availability_reconstructed": true,
+      "available_time": "2017-03-01T14:30:00Z",
+      "cik": "1053507",
+      "company_name": "AMERICAN TOWER CORP /MA/",
+      "event_accession": "0001053507-18-000004",
+      "event_available_time": "2018-03-01T14:30:00Z",
+      "event_filed": "2018-02-27",
+      "exact_first_publication_verified": false,
+      "filed": "2017-02-27",
+      "filing_directory_cik": "1053507",
+      "form": "10-K",
+      "index": "https://www.sec.gov/Archives/edgar/data/1053507/000105350717000009/0001053507-17-000009-index.htm",
+      "master_sha256": "2c3a52fb2e3e8593e477a256a5aec484ee8b7ff113b6d69a82b0a24ae0f5c81d",
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "primary": "https://www.sec.gov/Archives/edgar/data/1053507/000105350717000009/amt1231201610k.htm",
+      "review": {
+        "common_equity_cover_hint": true,
+        "expected_symbol": "AMT",
+        "explicit_ticker_clause_hint": false,
+        "first_ticker_clause": null,
+        "historical_identity_verified": false,
+        "historical_metadata_admitted": false,
+        "model_inputs_enabled": false,
+        "schema": "sec-html-stock-review-hints-v1",
+        "source_sha256": "930fff5598870ef43d976dd3853b33ea7be45aba0f9b9b87ffe3bb1199c22cd9",
+        "validity_interval_inferred": false
+      },
+      "submission_url": "https://www.sec.gov/Archives/edgar/data/1053507/0001053507-17-000009.txt",
+      "symbol": "AMT"
+    },
+    {
+      "accepted_source": "2017-02-09 17:56:36",
+      "accession": "0001018724-17-000011",
+      "availability_reconstructed": true,
+      "available_time": "2017-02-14T14:30:00Z",
+      "cik": "1018724",
+      "company_name": "AMAZON COM INC",
+      "event_accession": "0001018724-18-000002",
+      "event_available_time": "2018-02-05T14:30:00Z",
+      "event_filed": "2018-02-01",
+      "exact_first_publication_verified": false,
+      "filed": "2017-02-10",
+      "filing_directory_cik": "1018724",
+      "form": "10-K",
+      "index": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000011/0001018724-17-000011-index.htm",
+      "master_sha256": "2c3a52fb2e3e8593e477a256a5aec484ee8b7ff113b6d69a82b0a24ae0f5c81d",
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "primary": "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000011/amzn-20161231x10k.htm",
+      "review": {
+        "common_equity_cover_hint": true,
+        "expected_symbol": "AMZN",
+        "explicit_ticker_clause_hint": true,
+        "first_ticker_clause": {
+          "nearby_common_equity": true,
+          "position": 5706,
+          "review_excerpt": "on the NASDAQ Global Select Market under the symbol \u201cAMZN.\u201d As used herein, \u201cAmazon.com,\u201d \u201cwe,\u201d \u201cour,\u201d and similar",
+          "ticker_anchor": "symbol \u201cAMZN"
+        },
+        "historical_identity_verified": false,
+        "historical_metadata_admitted": false,
+        "model_inputs_enabled": false,
+        "schema": "sec-html-stock-review-hints-v1",
+        "source_sha256": "6de24591c0b671e5eac2ac8eba7c04b1025cdf826e98e5a807079291e8d9661b",
+        "validity_interval_inferred": false
+      },
+      "submission_url": "https://www.sec.gov/Archives/edgar/data/1018724/0001018724-17-000011.txt",
+      "symbol": "AMZN"
+    },
+    {
+      "accepted_source": "2017-11-16 08:20:11",
+      "accession": "0000002969-17-000039",
+      "availability_reconstructed": true,
+      "available_time": "2017-11-20T14:30:00Z",
+      "cik": "2969",
+      "company_name": "AIR PRODUCTS & CHEMICALS INC /DE/",
+      "event_accession": "0000002969-18-000011",
+      "event_available_time": "2018-01-30T14:30:00Z",
+      "event_filed": "2018-01-26",
+      "exact_first_publication_verified": false,
+      "filed": "2017-11-16",
+      "filing_directory_cik": "2969",
+      "form": "10-K",
+      "index": "https://www.sec.gov/Archives/edgar/data/2969/000000296917000039/0000002969-17-000039-index.htm",
+      "master_sha256": "015f28212e308fe39b51d790a5dfffff09f07e0661b667405730451dd096b7d3",
+      "policy": "sec-source-dates-plus-two-xnys-sessions-v1",
+      "primary": "https://www.sec.gov/Archives/edgar/data/2969/000000296917000039/apd-10xkx30sep2017.htm",
+      "review": {
+        "common_equity_cover_hint": true,
+        "expected_symbol": "APD",
+        "explicit_ticker_clause_hint": true,
+        "first_ticker_clause": {
+          "nearby_common_equity": true,
+          "position": 63634,
+          "review_excerpt": "PURCHASES OF EQUITY SECURITIES Our common stock (ticker symbol APD) is listed on the New York Stock Exchange.",
+          "ticker_anchor": "ticker symbol APD"
+        },
+        "historical_identity_verified": false,
+        "historical_metadata_admitted": false,
+        "model_inputs_enabled": false,
+        "schema": "sec-html-stock-review-hints-v1",
+        "source_sha256": "528f5a00e9cb4e2d7cb1a4370a85d523c86c9c0ca683ef1fdd7585d2d91596f5",
+        "validity_interval_inferred": false
+      },
+      "submission_url": "https://www.sec.gov/Archives/edgar/data/2969/0000002969-17-000039.txt",
+      "symbol": "APD"
+    }
+  ],
+  "historical_price_link_verified": false,
+  "model_inputs_enabled": false,
+  "pilot_sha256": "9f27ee1d5c24d0695944aae68f3bdcebf99b0f1f5125ce9024004878d1d7787b",
+  "retired_test_access": false,
+  "sources": {
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000011/0001018724-17-000011-index.htm": {
+      "bytes": 12648,
+      "retrieved_utc": "2026-12-26T01:57:36.691300+00:00",
+      "sha256": "2522e457cd5c4f47b3ba12d21c295545a3c673b60e93d43cb95f506fb7441fed"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1018724/000101872417000011/amzn-20161231x10k.htm": {
+      "bytes": 2176562,
+      "retrieved_utc": "2026-12-26T01:57:39.293403+00:00",
+      "sha256": "6de24591c0b671e5eac2ac8eba7c04b1025cdf826e98e5a807079291e8d9661b"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350717000009/0001053507-17-000009-index.htm": {
+      "bytes": 13780,
+      "retrieved_utc": "2026-12-26T01:57:31.153824+00:00",
+      "sha256": "b67e9f6be2d558eb545988f5bda319e99be869be2a0d01c0b3b89365cc646475"
+    },
+    "https://www.sec.gov/Archives/edgar/data/1053507/000105350717000009/amt1231201610k.htm": {
+      "bytes": 4390296,
+      "retrieved_utc": "2026-12-26T01:57:34.117693+00:00",
+      "sha256": "930fff5598870ef43d976dd3853b33ea7be45aba0f9b9b87ffe3bb1199c22cd9"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000000296917000039/0000002969-17-000039-index.htm": {
+      "bytes": 15259,
+      "retrieved_utc": "2026-12-26T01:57:41.705071+00:00",
+      "sha256": "4b1d882719385fa67d71df0709414f1a93953f6390eea5864fca63acdee3bbb5"
+    },
+    "https://www.sec.gov/Archives/edgar/data/2969/000000296917000039/apd-10xkx30sep2017.htm": {
+      "bytes": 4349280,
+      "retrieved_utc": "2026-12-26T01:57:44.344112+00:00",
+      "sha256": "528f5a00e9cb4e2d7cb1a4370a85d523c86c9c0ca683ef1fdd7585d2d91596f5"
+    },
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/0000320193-17-000070-index.htm": {
+      "bytes": 13773,
+      "retrieved_utc": "2026-12-26T01:57:26.167301+00:00",
+      "sha256": "57aa6827994d2aebd4583ff2478a49f91115ff5d1017d168070a391ea517006d"
+    },
+    "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/a10-k20179302017.htm": {
+      "bytes": 2683946,
+      "retrieved_utc": "2026-12-26T01:57:28.717184+00:00",
+      "sha256": "2005714a90fa2c1aadd9328e60983e9aa1b5e8d7080f2d763c10ce3714f3b506"
+    }
+  },
+  "training_performed": false
+}

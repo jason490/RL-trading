@@ -64,3 +64,51 @@ def test_conference_times_are_descriptive_only(tmp_path):
     assert review["clock_mentions"] == 3
     assert review["clock_mentions_after_call_language"] == 2
     assert "available_time" not in review
+
+
+def test_annual_filing_must_identify_original_and_unique_primary(tmp_path):
+    from rl_stocks.data.providers.sec.earnings import inspect_annual
+
+    row = dict(ROW, form="10-K")
+    table = TABLE.replace(">2<", ">1<").replace("EX-99.1", "10-K")
+    html = DOC.replace(TABLE, table).replace("8-K", "10-K").replace("Item 2.02: Results", "")
+    result = inspect_annual(*document(tmp_path, html), row)
+    assert result["primary"].endswith("/000032019318000005/q1.htm")
+    assert result["available_time"] == "2018-02-05T14:30:00Z"
+    assert not result["exact_first_publication_verified"]
+    for bad in (html.replace("Form 10-K", "Form 10-K/A"), html.replace(table, table * 2),
+                html.replace("q1.htm", "https://invalid.example/q1.htm"),
+                html.replace("CIK: 0000320193", "CIK: 0000320194")):
+        with pytest.raises(ValueError):
+            inspect_annual(*document(tmp_path, bad), row)
+    with pytest.raises(ValueError):
+        inspect_annual(*document(tmp_path, html), ROW)
+
+
+def test_original_reader_requires_exact_receipt_and_immutable_content(tmp_path):
+    import json
+
+    from rl_stocks.data.providers.sec.earnings import original_reader
+
+    url = index_url(ROW)
+    sha = hashlib.sha256(b"html").hexdigest()
+    base = tmp_path / sha
+    base.mkdir()
+    source = base / "filing.htm"
+    source.write_bytes(b"html")
+    record = dict(sha256=sha, bytes=4, retrieved_utc="2026-12-26T00:00:00Z")
+    evidence = dict(record, source_url=url, cik=ROW["cik"], accession=ROW["accession"])
+    (base / "receipt.json").write_text(json.dumps(evidence))
+    fetch = original_reader(tmp_path, {}, accepted={url: record})
+    assert fetch(url, ROW) == (source, sha)
+    with pytest.raises(ValueError):
+        original_reader(tmp_path, {})
+    with pytest.raises(ValueError):
+        original_reader(tmp_path, {}, accepted={}, user_agent="test")
+    with pytest.raises(ValueError, match="changed"):
+        original_reader(tmp_path, {}, accepted={url: dict(record, retrieved_utc="later")})(url, ROW)
+    with pytest.raises(ValueError):
+        fetch(url, dict(ROW, cik="123"))
+    source.write_bytes(b"edit")
+    with pytest.raises(ValueError):
+        fetch(url, ROW)

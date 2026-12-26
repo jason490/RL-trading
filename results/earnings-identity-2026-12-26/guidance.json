@@ -1,0 +1,76 @@
+{
+  "comparisons": {
+    "AAPL": {
+      "accounting_basis_verified": false,
+      "current": {
+        "fiscal_quarter": 2,
+        "fiscal_year": 2018,
+        "metric": "revenue",
+        "offset": 1553
+      },
+      "previous": {
+        "fiscal_quarter": 1,
+        "fiscal_year": 2018,
+        "metric": "revenue",
+        "offset": 1526
+      },
+      "revision_feature_enabled": false,
+      "same_metric_and_period": false
+    },
+    "AMT": {
+      "accounting_basis_verified": false,
+      "current": {
+        "fiscal_quarter": null,
+        "fiscal_year": 2018,
+        "metric": "annual outlook",
+        "offset": 12503
+      },
+      "previous": {
+        "fiscal_quarter": null,
+        "fiscal_year": 2017,
+        "metric": "annual outlook",
+        "offset": 7157
+      },
+      "revision_feature_enabled": false,
+      "same_metric_and_period": false
+    },
+    "AMZN": {
+      "accounting_basis_verified": false,
+      "current": {
+        "fiscal_quarter": 1,
+        "fiscal_year": 2018,
+        "metric": "net sales",
+        "offset": 21375
+      },
+      "previous": {
+        "fiscal_quarter": 4,
+        "fiscal_year": 2017,
+        "metric": "net sales",
+        "offset": 15945
+      },
+      "revision_feature_enabled": false,
+      "same_metric_and_period": false
+    },
+    "APD": {
+      "accounting_basis_verified": false,
+      "current": {
+        "fiscal_quarter": null,
+        "fiscal_year": 2018,
+        "metric": "adjusted EPS",
+        "offset": 1100
+      },
+      "previous": {
+        "fiscal_quarter": null,
+        "fiscal_year": 2018,
+        "metric": "adjusted EPS",
+        "offset": 1383
+      },
+      "revision_feature_enabled": false,
+      "same_metric_and_period": true
+    }
+  },
+  "original_sha256": "3365833021c695a138a94fd9573308daea4ac47371b6a40aceb6fe0a728d20a2",
+  "returns_examined": false,
+  "sentiment_scored": false,
+  "training_performed": false
+}
