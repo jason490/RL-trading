@@ -57,3 +57,15 @@ With the SPY intraday inputs, logistic regression fell from 50.65% to
 dates. These results apply to that specific feature set and training
 design. No evidence yet establishes a return improvement from EMA/SMI,
 SwingTrend or the noise-band variants.
+
+### Matched input preflight
+
+Run `python -m rl_stocks.training.supervised.momentum_data` against the
+locked daily and holding-horizon datasets. The helper uses just the train
+bars for the 26 fitting accounts and verifies the original seven values
+and next execution timestamp per record. It appends six measurements
+without changing the original release times or targets. All 64,922 rows
+matched with at least 202 prior bars, including the terminal decisions
+without complete labels. The resulting in-memory input digest is
+`ad6eca90415752374b7066674a1a4637b54ec368cd114ab0f9065c3f4c64cccc`.
+This check performs no training or trading.

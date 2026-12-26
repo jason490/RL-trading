@@ -46,3 +46,21 @@ def test_delayed_and_mixed_series_rejected():
         measurements([replace(bars[0], available_time=bars[-1].available_time), *bars[1:]])
     with pytest.raises(ValueError, match="symbol"):
         augmented_daily([*bars[:-1], replace(bars[-1], symbol="QQQ")])
+
+
+def test_matched_inputs_preserve_control_and_reject_late_or_missing_history():
+    from dataclasses import asdict
+    from rl_stocks.training.supervised.momentum_data import align
+
+    bars = [bar(str(date(2018, 1, 1) + timedelta(days=i))) for i in range(205)]
+    episode = dict(split="train", bars=[asdict(b) for b in bars], features=[[1.]*7]*205)
+    record = ["SPY-train-0", bars[202].available_time, bars[203].available_time, None, [1.]*7, None]
+    values, prior = align(episode, [record])
+    assert prior == 202 and values == [measurements(bars[:203])[-1]]
+    with pytest.raises(ValueError):
+        align(dict(episode, split="validation"), [record])
+    for idx, changed in ((2, bars[-1].available_time), (4, [0.]*7), (1, bars[30].available_time)):
+        bad = record.copy()
+        bad[idx] = changed
+        with pytest.raises(ValueError):
+            align(episode, [bad])
