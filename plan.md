@@ -6,10 +6,14 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 horizon comparison](results/holding-horizon-2026-12-26/README.md)
+closed without promotion. Ten-session forecasts improved on their past
+means but always requested long. Check [sentiment source timing](docs/sentiment.md)
+before testing earnings language as a model input.
+
 The [December 26 entry comparison](results/peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
 recovered some lost exposure. Neither model matched the original mean
-or holding. Preserve the switching criteria and investigate the mismatch
-between one-day targets and longer holding periods.
+or holding. This motivated the paired horizon comparison.
 
 The [December 26 peer comparison](results/peer-payoffs-2026-12-26/README.md)
 failed in all three seeds. The model requested long exposure 97.14% of

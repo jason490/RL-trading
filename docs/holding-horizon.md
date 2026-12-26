@@ -58,3 +58,20 @@ From a clean committed checkout, launch the single-use CPU controller
 CLI interpreter. Verify the kernel and one-hour expiry before installing
 dependencies. The study uses a 15-minute retrieval and shutdown reserve,
 minute metering and verified release. No automatic retry.
+
+## Replaying the completed study
+
+Use the [saved results](../results/holding-horizon-2026-12-26/README.md)
+and retained local artifacts to reproduce the comparison offline. The first
+command verifies the accepted archive, restores the models and replays all
+six paths per instrument plus the always-long control. The second checks
+the frozen mean forecasts against the resulting request counts.
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_horizon.py artifacts/colab/rl-stocks-cpu-331e8d89028a --output artifacts/holding-horizon-v1/verified.json
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.horizon_requests
+```
+
+The dated evaluation is a sorted, indented copy of the verified JSON.
+The request audit reads that exact copy and the nine retrieved files.
+The seven price inputs contain no text or sentiment features.

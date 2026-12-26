@@ -6,6 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Holding horizon — 2026-12-26
+
+The [CPU study](../results/holding-horizon-2026-12-26/README.md) restored
+nine ensembles on Python 3.13.18. Two offline replays matched and the
+[request audit](holding-horizon.md#replaying-the-completed-study) reproduced
+the decision counts. All 220 focused tests and related lint checks passed.
+Colab shutdown and removal of the duplicate upload were verified.
+No seed passed both forecast and performance criteria.
+
 ## Peer-relative payoffs — 2026-12-26
 
 The [reviewed CPU run](../results/peer-payoffs-2026-12-26/README.md)

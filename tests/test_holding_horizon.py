@@ -62,3 +62,52 @@ def test_horizon_requires_registered_colab_inputs(tmp_path):
         validate({})
     with pytest.raises(RuntimeError, match="Colab"):
         run(tmp_path, horizon_study=True)
+
+
+def test_horizon_gate_requires_paired_improvement_and_both_forecast_checks():
+    from rl_stocks.evaluation.horizon import gate
+
+    symbols = ["A", "B", "C"]
+    dates = [f"2019-01-0{i}" for i in range(1, 7)]
+    cells, flows = {}, {}
+    for seed in (11, 23, 37):
+        for arm in ("one", "ten"):
+            key = f"{arm}-{seed}"
+            yearly = {str(y): dict(sse=9, prior_sse=10) for y in (2018, 2019, 2020)}
+            cells[key] = dict(score=.56 if arm == "ten" else .50, yearly=yearly,
+                              groups=dict(stock=dict(excess_return=0, median_excess_return=0),
+                                          etf=dict(excess_return=0)),
+                              holding_drawdown=-.3, mean_max_drawdown=-.3)
+            flows[key] = np.full((3, 6), float(arm == "ten"))
+
+    def assess():
+        return gate(cells, flows, dict(score=.51), symbols, dates)
+
+    assert assess()["passed"]
+    flows["ten-11"][:] = [0, 6, 0, 0, 0, 0]
+    assert not assess()["seeds"]["11"]["economic_passed"]
+    assert assess()["passing_seeds"] == 2
+    yearly = cells["ten-23"]["yearly"]
+    yearly["2020"]["sse"] = 13
+    assert not assess()["seeds"]["23"]["predictive_passed"]
+    assert not assess()["passed"]
+    yearly["2020"]["sse"] = yearly["2018"]["sse"] = 10
+    assert assess()["seeds"]["23"]["ten"]["skill"] > 0
+    assert not assess()["passed"]
+    del flows["one-11"]
+    with pytest.raises(ValueError, match="pairs"):
+        assess()
+
+
+def test_horizon_errors_score_only_mature_labels_and_rank_stocks_only():
+    from rl_stocks.evaluation.horizon import errors
+
+    keys = [(symbol, day, day) for day in ("2018", "2019") for symbol in ("A", "B", "ETF")]
+    pred = np.array([[0, 1], [0, 2], [0, -5]] * 2, dtype=float)
+    actual = np.array([[0, 1], [0, 2], [0, 5]], dtype=float)
+    result = errors(keys, pred, actual, np.zeros(2), {"A", "B"})
+    assert result["rows"] == 3 and result["predictions"] == 6
+    assert result["sse"] == 100 and result["prior_sse"] == 30
+    assert result["ranks"]["valid"] == 1 and result["ranks"]["mean"] == pytest.approx(1)
+    with pytest.raises(ValueError, match="aligned"):
+        errors(keys, pred[:-1], actual, np.zeros(2), {"A", "B"})

@@ -3,6 +3,11 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 forecast horizons](holding-horizon-2026-12-26/README.md)
+compared one and ten sessions. Better ten-session prediction errors led
+to the same trades as always requesting long. See the
+[chart](holding-horizon-2026-12-26/returns.png).
+
 [December 26 entry cost comparison](peer-payoffs-2026-12-26/README.md#entry-cost-comparison)
 improved both inventory replays but missed the original strategy and
 holding requirements. See the [chart](peer-payoffs-2026-12-26/flat-entry.png).

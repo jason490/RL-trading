@@ -4,81 +4,57 @@ Last attempt and completed comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
-## Entry cost comparison · December 26, 2026
+## One-session and ten-session forecasts · December 26, 2026
 
-Removing the extra entry margin improved every seed versus the
-[closing inventory replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay).
-Both models still trailed their original mean returns and holding. No
-seed passed. These are cumulative net returns on the same separate
-accounts from January 2, 2018 through December 2, 2020. Drawdown is
-the mean of individual maximum drawdowns.
+**The ten-session model returned 43.28% versus 44.14% for one session
+and 56.45% for holding.** It reduced squared forecast error by 1.62%
+versus the historical mean of ten-session payoffs. All three seeds passed
+the forecast requirement and failed the economic requirements. No model
+advanced. These are retrospective training years, subject to survivorship
+bias. No development or retired-test evaluation occurred.
 
-| Model | Overall | 22 stocks | 4 ETFs | Median stock excess (pp) | Drawdown | Mean costs | Stocks ahead |
+Cumulative net returns from January 2, 2018 through December 2, 2020.
+Each instrument starts with $100,000 in its own account. Overall returns
+weight all 26 accounts equally. Stock and ETF columns average 22 stocks
+and SPY, QQQ, IWM and DIA separately. Median excess compares each stock
+with holding it in percentage points. Drawdown averages the maximum
+drawdowns of the individual accounts. Costs are mean dollars per account.
+Mean rows average the seed statistics.
+
+| Forecast and seed | Overall | Stocks | ETFs | Median stock excess (pp) | Drawdown | Costs | Stocks ahead |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
-| Absolute 11 | 34.94% | 34.05% | 39.87% | −16.94 | −37.01% | $1,823 | 8/22 |
-| Absolute 23 | 34.40% | 33.46% | 39.60% | −15.26 | −37.05% | $1,615 | 4/22 |
-| Absolute 37 | 36.36% | 34.92% | 44.27% | −13.46 | −35.34% | $1,552 | 8/22 |
-| Absolute mean | 35.24% | 34.14% | 41.25% | −15.22 | −36.47% | $1,663 | — |
-| Peer 11 | 35.72% | 35.26% | 38.26% | −13.85 | −29.22% | $1,475 | 6/22 |
-| Peer 23 | 24.73% | 26.32% | 16.03% | −23.08 | −36.15% | $1,393 | 5/22 |
-| Peer 37 | 41.47% | 42.76% | 34.39% | −9.37 | −26.41% | $1,272 | 8/22 |
-| Peer mean | 33.97% | 34.78% | 29.56% | −15.44 | −30.59% | $1,380 | — |
+| Hold | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — | — |
+| Always long | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
+| One 11 | 43.86% | 45.75% | 33.50% | +0.57 | −36.11% | $2,420 | 11/22 |
+| One 23 | 42.97% | 43.69% | 39.04% | −8.12 | −35.06% | $2,256 | 10/22 |
+| One 37 | 45.59% | 46.30% | 41.68% | −3.08 | −36.76% | $2,488 | 10/22 |
+| One mean | 44.14% | 45.25% | 38.07% | −3.54 | −35.98% | $2,388 | — |
+| Ten 11 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
+| Ten 23 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
+| Ten 37 | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | 4/22 |
+| Ten mean | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | $2,774 | — |
 
-The fixed margin blocked 19.90% of flat decisions for absolute and
-12.07% for peer after accounting for uncertainty. The training targets
-already included about six basis points of round-trip fees and impact.
-Shorts contributed −1.35, −0.05 and −0.12 points for absolute and zero
-for peer. No seed earned positive total and short returns on either
-declining stock. See the [protocol](../configs/experiments/flat_entry_replay.json),
-[results](peer-payoffs-2026-12-26/README.md#entry-cost-comparison),
-[monthly chart](peer-payoffs-2026-12-26/flat-entry.png) and
-[all gates](peer-payoffs-2026-12-26/flat-entry.json). This replay used
-the frozen models below. No new fit, selection or Colab usage occurred.
+The always-long curve coincides with the ten-session curve. A constant
+request still incurs forced exits, protective fills, resizing and re-entry.
+The 13.18-point shortfall to holding includes 10.64 points less overnight
+P&L, 0.59 points more intraday P&L, 2.74 points more costs and 0.39 points
+less dividend income. Rounded components may differ by 0.01 point.
 
-## Peer-relative payoff regression · December 26, 2026
+The ten-session model requested long on all 57,408 decisions across
+seeds. Cash ranked first 304 times and shorts 11 times. No alternative
+cleared the switching requirement. One-session shorts contributed +0.67,
+−0.40 and −0.16 points in seed order. Ten-session shorts contributed zero.
+No seed earned positive net and short returns on either declining stock.
+The ten-session deficit versus one session grew from 0.86 to 2.06 points
+after excluding the best paired date.
 
-The peer model averaged **37.55% versus 42.43% for absolute forecasts
-and 56.45% for holding**. It ranked stocks slightly better, but its
-within-date prediction errors were higher in every seed and year.
-All three seeds failed both the forecast and economic requirements.
-Subtracting the strongest day's contribution leaves a 5.91-point deficit
-to the absolute model.
-
-These are cumulative returns after modeled costs on January 2, 2018 through
-December 2, 2020. Each instrument starts in a separate $100,000 account.
-The four ETFs are SPY, QQQ, IWM and DIA. Drawdown averages the worst
-peak-to-trough loss in each account. Median excess compares each stock
-with holding that same stock, in percentage points. Mean rows average
-seed statistics. The retrospective panel can introduce survivorship bias.
-
-| Approach | Overall | 22 stocks | 4 ETFs | Median excess | Drawdown | Stocks ahead |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — |
-| Always long with mandatory exits | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
-| Absolute 11 | 38.19% | 37.01% | 44.64% | −7.41 | −36.95% | 7/22 |
-| Absolute 23 | 45.38% | 46.43% | 39.58% | −8.27 | −35.77% | 7/22 |
-| Absolute 37 | 43.73% | 44.11% | 41.68% | −9.01 | −36.56% | 6/22 |
-| Absolute mean | 42.43% | 42.52% | 41.97% | −8.23 | −36.43% | — |
-| Peer 11 | 35.79% | 35.00% | 40.14% | −21.26 | −38.06% | 3/22 |
-| Peer 23 | 38.43% | 38.11% | 40.14% | −12.55 | −40.22% | 4/22 |
-| Peer 37 | 38.43% | 38.11% | 40.14% | −12.55 | −40.22% | 4/22 |
-| Peer mean | 37.55% | 37.08% | 40.14% | −15.45 | −39.50% | — |
-
-Across 57,408 peer decisions, shorts ranked first once and were never
-requested. Cash ranked first 42.35% of the time. The model requested
-long 97.14% of the time and switched direction only nine times.
-Absolute requested shorts 102, 33 and 29 times, contributing −1.44,
-−0.10 and −0.17 points. Neither model achieved positive net returns
-with profitable shorts on either declining stock. Reporting only.
-
-See the [report](peer-payoffs-2026-12-26/README.md),
-[monthly curves](peer-payoffs-2026-12-26/returns.png),
-[model and data hashes, returns and gates](peer-payoffs-2026-12-26/evaluation.json),
-[request counts](peer-payoffs-2026-12-26/requests.json) and
-[protocol](../configs/experiments/peer_payoffs.json). Each year used only
-earlier released training labels. No checkpoint selection, development
-evaluation or retired-test access occurred.
+See the [protocol](../configs/experiments/holding_horizon.json),
+[full comparison](holding-horizon-2026-12-26/README.md),
+[monthly chart](holding-horizon-2026-12-26/returns.png),
+[hashes, curves and gates](holding-horizon-2026-12-26/evaluation.json)
+and [requests](holding-horizon-2026-12-26/requests.json).
+The [earlier entry and peer studies](peer-payoffs-2026-12-26/README.md)
+remain closed.
 
 ## Earnings source pilot · December 25, 2026
 
@@ -116,17 +92,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-The [interrupted attempt](peer-payoffs-2026-12-26/interruption.json)
-had no retrievable models. The account fell by 0.23 units. The ledger
-conservatively counted 1.923252 units through verification of inactivity.
-The recovery consumed 0.004446 estimated units and 0.00 measured at display
-precision. The ledger reached 42.337074 units. Colab showed 199.76 units
-remaining and no active sessions. [Cleanup](peer-payoffs-2026-12-26/cleanup.json)
-and the earlier interruption review removed 32,902,859 duplicate upload
-bytes in total. The archive and all 18 models remain available.
+CPU session `rl-stocks-cpu-331e8d89028a` used 0.01 measured units,
+0.004559 estimated. The ledger reached 42.347074 units. Colab showed
+199.75 units remaining and no active sessions. [Cleanup](holding-horizon-2026-12-26/cleanup.json)
+removed one verified duplicate upload of 16,453,852 bytes. The archive,
+nine ensembles, datasets and ledger remain local.
 
-Close the entry comparison. The one-day targets assume full liquidation
-regardless of inventory. Next investigate a longer horizon that measures
-the value of maintaining a position under the existing mandatory exits.
-Preserve the previous failures, the interrupted PPO/TRPO replay and
-retired-test isolation.
+Close the horizon comparison. Before a [sentiment study](../docs/sentiment.md),
+verify historical issuer links and determine which original releases were
+available by each decision. Compare event presence with incremental tone
+only after coverage checks. Keep the interrupted PPO/TRPO replay stopped
+and the retired test closed.
