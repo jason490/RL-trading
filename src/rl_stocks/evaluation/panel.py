@@ -30,10 +30,11 @@ def errors(forecast, actual, prior):
 
 
 def gate(cells, flows, constant, symbols, dates):
-    return _gate(cells, flows, constant, symbols, dates, protocol())
+    return paired_gate(cells, flows, constant, symbols, dates, protocol())
 
 
-def _gate(cells, flows, constant, symbols, dates, spec, losses=None):
+def paired_gate(cells, flows, constant, symbols, dates, spec, losses=None):
+    """Compare a candidate with its paired ridge control and constant exposure."""
     candidate = spec["arms"][1]
     expected = {f"{arm}-{s}" for arm in spec["arms"] for s in spec["seeds"]}
     if set(cells) != expected or set(flows) != expected | {"constant"}:
@@ -173,5 +174,5 @@ def _evaluate(data, payload, folder, spec, batches, study):
         cells[name] = cell
     losses = {name: np.concatenate(parts, axis=1) for name, parts in loss_parts.items()}
     return dict(cells=cells, constant_long=constant, holding_sha256=HOLDING,
-                gates=_gate(cells, flows, constant, symbols, dates, spec, losses), development_evaluated=False,
+                gates=paired_gate(cells, flows, constant, symbols, dates, spec, losses), development_evaluated=False,
                 retired_test_access=False, performance_promotion=False)

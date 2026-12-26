@@ -69,3 +69,30 @@ matched with at least 202 prior bars, including the terminal decisions
 without complete labels. The resulting in-memory input digest is
 `ad6eca90415752374b7066674a1a4637b54ec368cd114ab0f9065c3f4c64cccc`.
 This check performs no training or trading.
+
+## Preregistered daily comparison
+
+The [EMA/SMI protocol](../configs/experiments/ema_smi.json) preserves the
+one-session arm of the [holding horizon study](holding-horizon.md).
+The original four target columns are independent ridge regressions. Only
+the one-session long and short outputs set requests and enter the forecast
+test. Both arms retain the longer horizon's purge for exact pairing. The
+last ten dates contribute to simulated trading only. The score uses the
+squared error of the long-minus-short forecast per instrument and date.
+Require improvements over both the historical mean and original ridge
+pooled and in two common years. Check net performance against both
+unmodified ridge and always long after subtracting each strongest paired
+day. Apply stock, ETF, median and drawdown gates at the seed mean and in
+two of three seeds. No checkpoint selection or retired-test evaluation.
+
+1. Build the immutable input with
+   `python -m rl_stocks.training.supervised.momentum_data`.
+2. From the clean committed study checkout with shared ledger, use
+   `python -m rl_stocks.runtime.colab.momentum --cli-python "$CLI_PYTHON"`
+   once with the existing CLI interpreter. The CPU allocation is limited
+   to one hour and 0.25 units including setup and retrieval.
+3. After verified shutdown and retrieval, run
+   `python scripts/evaluate_momentum.py artifacts/colab/SESSION --output OUTPUT`
+   with the actual session ID and a new output path. Require the nine
+   reference file hashes and three original account path hashes to match.
+   Keep the accepted models, archive, compact evaluation and cleanup receipt.

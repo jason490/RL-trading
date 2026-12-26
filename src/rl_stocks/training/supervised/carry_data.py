@@ -105,10 +105,14 @@ def split(rows, year, arm):
     spec = protocol()
     if year not in spec["years"] or arm not in spec["arms"]:
         raise ValueError("unregistered carry fold")
+    return split_features(rows, year, NAMES if arm == "daily" else FIELDS)
+
+
+def split_features(rows, year, names):
+    """Keep only outcomes released strictly before the first prediction."""
     probe = [r for r in rows if int(r[2][:4]) == year]
     first = min(timestamp(r[1]) for r in probe)
     fit = [r for r in rows if r[3] is not None and timestamp(r[3]) < first]
-    names = NAMES if arm == "daily" else FIELDS
     norm = Normalizer.fit(names, [r[4][:len(names)] for r in fit])
 
     def arrays(part):

@@ -2,10 +2,11 @@
 
 from collections import defaultdict
 
-from rl_stocks.core.contracts import Bar, digest
+from rl_stocks.core.contracts import Bar, canonical, digest
+from rl_stocks.core.files import write_once
 from rl_stocks.data.generation.datasets import read_dataset
 from rl_stocks.features.momentum.ema_smi import NAMES, measurements
-from rl_stocks.training.supervised import horizon
+from rl_stocks.training.supervised import horizon, momentum_spec
 
 
 def align(episode, records):
@@ -50,6 +51,25 @@ def preflight():
                 minimum_prior_bars=min(warmup))
 
 
+def validate(data):
+    if digest(data) != momentum_spec.PAYLOAD or data["parent"] != horizon.PAYLOAD:
+        raise ValueError("locked EMA/SMI payload required")
+    return data
+
+
+def folds(data):
+    spec = momentum_spec.protocol()
+    rows = validate(data)["rows"]
+    for arm, fields in zip(spec["arms"], (horizon.NAMES, tuple(data["fields"])), strict=True):
+        for key, meta, fit, probe, draws in horizon.annual_folds(rows, fields, spec):
+            # Preserve the exact original control file name and metadata.
+            if arm != "ridge":
+                key = f"{meta['year']}-{arm}-{meta['seed']}"
+                meta = dict(meta, arm=arm)
+            yield key, meta, fit, probe, draws
+
+
 if __name__ == "__main__":
-    data = preflight()
+    data = validate(preflight())
+    write_once(momentum_spec.ROOT / "data/datasets" / momentum_spec.PAYLOAD / "dataset.json", canonical(data))
     print(digest(data), len(data["rows"]), data["minimum_prior_bars"])

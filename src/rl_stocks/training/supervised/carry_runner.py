@@ -37,7 +37,8 @@ def check_horizons(record, meta, xp):
     return check_record(record, meta, xp, summary=horizon_summary)
 
 
-def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robust_study=False):
+def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robust_study=False,
+        momentum_study=False):
     from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
 
     require_colab_cpu()
@@ -45,9 +46,13 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robus
     from threadpoolctl import threadpool_limits
 
     summary = summarize
-    if sum((horizon_study, peer_study, panel_study, robust_study)) > 1:
+    if sum((horizon_study, peer_study, panel_study, robust_study, momentum_study)) > 1:
         raise ValueError("select exactly one study")
-    if robust_study:
+    if momentum_study:
+        from rl_stocks.training.supervised import momentum_data, momentum_spec
+        spec, payload, study = momentum_spec.protocol(), momentum_spec.PAYLOAD, momentum_spec.PROTOCOL
+        batches, directory, summary = momentum_data.folds, "momentum", horizon_summary
+    elif robust_study:
         from rl_stocks.models import panel as panel_model
         from rl_stocks.training.supervised import robust, robust_spec
         spec, payload, study = robust_spec.protocol(), robust_spec.PAYLOAD, robust_spec.PROTOCOL
@@ -115,7 +120,8 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robus
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"], ["--robust"]):
+    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"], ["--robust"], ["--momentum"]):
         raise ValueError("unexpected ridge study")
     run(Path.cwd(), peer_study="--peer" in sys.argv, horizon_study="--horizon" in sys.argv,
-        panel_study="--panel" in sys.argv, robust_study="--robust" in sys.argv)
+        panel_study="--panel" in sys.argv, robust_study="--robust" in sys.argv,
+        momentum_study="--momentum" in sys.argv)

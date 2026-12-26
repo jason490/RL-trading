@@ -32,6 +32,7 @@ def main():
         from rl_stocks.training.supervised.downside_spec import PAYLOAD as RISK_PAYLOAD
         from rl_stocks.training.supervised.payoff_spec import PAYLOAD
         from rl_stocks.training.supervised.horizon_spec import PAYLOAD as HORIZON_PAYLOAD
+        from rl_stocks.training.supervised.momentum_spec import PAYLOAD as MOMENTUM_PAYLOAD
         from rl_stocks.training.supervised.panel_spec import PAYLOAD as PANEL_PAYLOAD
         from rl_stocks.training.supervised.peer_spec import PAYLOAD as PEER_PAYLOAD
         from rl_stocks.training.supervised.robust_spec import PAYLOAD as ROBUST_PAYLOAD
@@ -40,13 +41,15 @@ def main():
         worker = {PAYLOAD: "payoff_runner", RISK_PAYLOAD: "downside_runner",
                   DISTRIBUTION_PAYLOAD: "distribution_runner", CARRY_PAYLOAD: "carry_runner",
                   ROBUST_PAYLOAD: "carry_runner", PANEL_PAYLOAD: "carry_runner", PEER_PAYLOAD: "carry_runner",
-                  HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
+                  MOMENTUM_PAYLOAD: "carry_runner", HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
         commands[-1] = [str(root / ".venv/bin/python"), "-m",
                         "rl_stocks.training.supervised." + worker]
         if payload == PEER_PAYLOAD:
             commands[-1].append("--peer")
         elif payload == HORIZON_PAYLOAD:
             commands[-1].append("--horizon")
+        elif payload == MOMENTUM_PAYLOAD:
+            commands[-1].append("--momentum")
         elif payload == ROBUST_PAYLOAD:
             commands[-1].append("--robust")
         elif payload == PANEL_PAYLOAD:

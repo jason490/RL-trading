@@ -9,7 +9,7 @@ from rl_stocks.core.files import write_once
 from rl_stocks.data.generation.datasets import read_dataset
 from rl_stocks.environment.execution.simulator import Simulator
 from rl_stocks.features.registry.assemble import NAMES
-from rl_stocks.training.supervised.carry_data import samples, split
+from rl_stocks.training.supervised.carry_data import samples, split_features
 from rl_stocks.training.supervised.horizon_spec import PAYLOAD, PROTOCOL, ROOT, protocol
 from rl_stocks.training.supervised.peer import groups, validate as validate_parent
 
@@ -84,9 +84,12 @@ def validate(data):
 
 def folds(data):
     rows = validate(data)["rows"]
-    spec = protocol()
+    yield from annual_folds(rows, NAMES, protocol())
+
+
+def annual_folds(rows, fields, spec):
     for year in spec["years"]:
-        fit, probe, keys, norm = split(rows, year, "daily")
+        fit, probe, keys, norm = split_features(rows, year, fields)
         if len(probe[0])-len(probe[1]) != (spec["sessions"]*26 if year == 2020 else 0):
             raise ValueError("unexpected missing ten-session outcomes")
         for seed in spec["seeds"]:
