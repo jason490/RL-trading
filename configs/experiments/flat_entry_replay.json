@@ -1,0 +1,17 @@
+{
+  "schema": "flat-entry-cost-v1",
+  "hypothesis": "A flat account already faces simulated round-trip costs in both net forecasts. Removing the additional fixed margin exclusively for entry from cash, retaining paired uncertainty, improves returns relative to the frozen inventory replay.",
+  "evaluation": "bcf995f739472fa858dae8be3596caba8582dcb3fbd3e4ae3d6b6a8b94048fce",
+  "control": "e6628b4932ac60ff121f5f1f911f7540f355471b6af10f830546259efecfece1",
+  "period": ["2018-01-02", "2020-12-02"],
+  "arms": ["absolute", "peer"],
+  "seeds": [11, 23, 37],
+  "scope": "Frozen 18 Colab ensembles and original 26 accounts. Training history only. No new fits, optimization, checkpoint selection, external data, development, retired test or Colab allocation.",
+  "diagnostics": "Reconstruct each scored full payoff from the simulator. Report realized label fees, impact and borrow by side. On original inventory paths partition every flat decision into no positive mean, positive but blocked by paired dispersion, blocked only by fixed margin, and allowed. Report changed directions between eligible entries separately. Do not treat these counts as realized returns.",
+  "intervention": "Reproduce original prior-inventory controls. Keep the initial long prior, next-session execution, costs, six basis points while invested, one paired population standard deviation, and all constraints. On later decisions with actual closing shares zero remove only the fixed six-basis-point margin. Retain cash at zero. Use the highest qualifying action under the existing tie order and strict greater-than test. No other thresholds.",
+  "gate": "Each arm must beat its matched inventory control and its original previous-request model and the always-long reference on net return. It must retain a positive gain over inventory after subtracting the strongest paired date. Mean stock excess, mean ETF excess, median stock excess and drawdown worsening must be within two points of holding or better. Require both arms to pass at the seed mean and in at least two seeds per arm. No promotion, preserve failed predictive gates.",
+  "minimum_seeds": 2,
+  "tolerance": 0.02,
+  "entry_margin": 0,
+  "invested_margin": 0.0006
+}

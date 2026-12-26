@@ -112,3 +112,23 @@ can use that prior close, including an earlier stop or required exit.
 It cannot see the coming opening price or gap execution. The evaluator
 independently replays those requests, checks baseline digests and compares
 all paired differences with the preregistered criteria.
+
+## Entry costs and switching requirements
+
+The [entry comparison](../configs/experiments/flat_entry_replay.json)
+tests a single explanation for the low exposure in the closing inventory
+replay. Each simulated training payoff already pays fees and impact
+on its actual fills. One basis point in fees and two in impact per
+side imply approximately six basis points for a full-size round trip.
+Shorts may also pay borrow. The switching rule adds a separate six-basis-point
+hurdle to a paired uncertainty estimate. It does not
+debit another fee from the account.
+
+When starting from cash the target directly models a new round trip.
+The comparison removes only the fixed entry hurdle in that state. It
+keeps all trading charges and the uncertainty requirement. Inherited
+positions have different turnover and protection histories, so the
+original switching rule stays in place while invested. Keep the same
+initial long prior and match every original inventory path first.
+Do not search for an intermediate threshold or revise the original
+predictive gates.
