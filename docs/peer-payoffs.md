@@ -75,3 +75,23 @@ a daemon timer in the current managed kernel to request
 at the controller deadline. The timer is a fallback only. Kernel loss or a
 runtime API failure can defeat it. Continue local minute metering, bounded
 retrieval and explicit shutdown verification on every run.
+
+## Reproducing the results
+
+The [December 26 comparison](../results/peer-payoffs-2026-12-26/README.md)
+failed the predictive and economic criteria. To replay from the retained
+session archive, extracted ensembles and immutable input datasets, run
+
+```bash
+PYTHONPATH=src .venv/bin/python scripts/evaluate_peer.py \
+  artifacts/colab/rl-stocks-cpu-22b74c153248 \
+  --output artifacts/peer-payoffs-v1/verified.json
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.peer_requests
+```
+
+The evaluation verifies the archive, all models, chronological decision
+keys, holding paths and exact control histories. The request audit uses
+the published evaluation digest. Each count key encodes previous request,
+highest forecast payoff and next request. Directions −1, 0 and 1 mean
+short, cash and long. A change in request differs from an actual execution.
+The audit never executes an alternative strategy.

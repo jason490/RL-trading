@@ -1,0 +1,116 @@
+# Peer-relative payoff regression · December 26, 2026
+
+**Closed with zero passing seeds.** The peer model ranked stocks slightly
+better than the absolute model. Its payoff errors were higher in every
+year and its mean return was 4.89 percentage points lower. Both models
+trailed holding. No checkpoint search, threshold changes, development
+evaluation, retired-test access or promotion occurred.
+
+![Monthly paired returns and the range of differences across seeds](returns.png)
+
+## Matched accounts
+
+These are cumulative returns after modeled costs on January 2, 2018 through
+December 2, 2020. Each instrument starts in a separate $100,000 account.
+The four ETFs are SPY, QQQ, IWM and DIA. Drawdown averages the worst
+peak-to-trough loss in each account. Median excess compares each stock
+with holding that same stock, in percentage points. Mean rows average
+seed statistics. The retrospective panel can introduce survivorship bias.
+
+| Approach | Overall | 22 stocks | 4 ETFs | Median excess | Drawdown | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | 0.00 | −36.05% | — |
+| Always long with mandatory exits | 43.28% | 43.85% | 40.14% | −11.29 | −40.48% | 4/22 |
+| Absolute 11 | 38.19% | 37.01% | 44.64% | −7.41 | −36.95% | 7/22 |
+| Absolute 23 | 45.38% | 46.43% | 39.58% | −8.27 | −35.77% | 7/22 |
+| Absolute 37 | 43.73% | 44.11% | 41.68% | −9.01 | −36.56% | 6/22 |
+| Absolute mean | 42.43% | 42.52% | 41.97% | −8.23 | −36.43% | — |
+| Peer 11 | 35.79% | 35.00% | 40.14% | −21.26 | −38.06% | 3/22 |
+| Peer 23 | 38.43% | 38.11% | 40.14% | −12.55 | −40.22% | 4/22 |
+| Peer 37 | 38.43% | 38.11% | 40.14% | −12.55 | −40.22% | 4/22 |
+| Peer mean | 37.55% | 37.08% | 40.14% | −15.45 | −39.50% | — |
+
+Peer trailed stock holding by 21.07 points and ETF holding by 7.00 points.
+Mean maximum drawdown worsened by 3.45 points. All three exceed the
+two-point tolerance. The peer model trailed always long by 5.73 points.
+The absolute control reproduced all three [previous daily account
+paths](../eligible-carry-2026-12-25/evaluation.json) exactly. Holding
+and mandatory-exit control hashes also matched.
+
+## Forecasts and decisions
+
+Both arms used seven daily features and identical bootstrap samples.
+The peer model centered features and training targets within stocks and
+within ETFs separately on each date. Each fit restored its sampled mean
+payoff in the intercept. Only inputs were centered at inference.
+The [protocol](../../configs/experiments/peer_payoffs.json) fixed all
+thresholds before training.
+
+| Seed | Absolute rank | Peer rank | Peer error reduction vs absolute | Net gain vs absolute (pp) | Gain excluding strongest date (pp) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 11 | 0.0118 | 0.0183 | −0.099% | −2.39 | −3.86 |
+| 23 | 0.0116 | 0.0164 | −0.089% | −6.95 | −8.33 |
+| 37 | 0.0074 | 0.0196 | −0.075% | −5.31 | −6.15 |
+| Mean | 0.0103 | 0.0181 | −0.087% | −4.89 | −5.91 |
+
+Ranks are daily Spearman correlations between predicted and actual
+long-minus-short payoffs across stocks, averaged over 735 dates. Within-date
+stock squared error improved 0.080% over the historical action means,
+but increased relative to absolute forecasts in all nine year and seed
+comparisons. Neither the predictive nor economic criteria passed. The
+largest mean paired contribution was +1.03 points on February 4, 2020.
+Excluding it subtracts that day's contribution on the observed paths.
+No fills were changed and no date was removed from training or scoring.
+
+The [request audit](requests.json) tracks the previous request, the highest
+mean predicted payoff and the next request. Cash had a zero forecast.
+A change required a payoff advantage greater than six basis points plus
+one paired bootstrap standard deviation.
+
+| Peer seed | Short ranked first | Cash ranked first | Long ranked first | Changes | Cash requested | Long requested |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 11 | 1 | 7,467 | 11,668 | 5 | 920 | 18,216 |
+| 23 | 0 | 7,799 | 11,337 | 2 | 360 | 18,776 |
+| 37 | 0 | 9,049 | 10,087 | 2 | 360 | 18,776 |
+
+The model started long on every symbol. Its nine changes across 57,408
+decisions all went from long to cash. It retained a long request in
+23,357 of the 24,315 cases where cash ranked first. Seeds 23 and 37
+produced identical trading paths despite different forecasts. Mandatory
+exits and position adjustments can still produce fills when a request
+stays the same. Mean costs were $2,671 per peer account versus $2,363
+for absolute. Mean intraday excess over holding fell from +8.25 to +1.87
+points, while overnight excess improved from −18.77 to −17.55 points.
+
+The control requested shorts 102, 33 and 29 times, contributing −1.44,
+−0.10 and −0.17 points respectively. The peer model never requested a
+short. CVX returned −10.21% and XOM −51.88% in every peer seed.
+Neither model achieved both positive returns and profitable shorts on
+either declining stock. These two ex-post labels were used only for reporting.
+
+## Execution and retention
+
+The [interrupted attempt](interruption.json) lost its controller before
+model retrieval on December 25. Its exact shutdown time is unknown.
+The account balance fell by 0.23 units across the monitoring gap. The
+ledger charged 1.923252 estimated units through the December 26 idle
+check. The first claim, charge and failure remain recorded. The 16,450,687
+duplicate upload bytes were verified against the retained input and Git
+revision before removal.
+
+The [reviewed recovery](../../docs/peer-payoffs.md) ran the unchanged
+study from revision `86d9110` in Colab CPU session
+`rl-stocks-cpu-22b74c153248` with Python 3.13.18. All 18 ensembles of
+16 fits restored. Annual fits used 45,734, 52,260 and 58,812 previously
+available labels respectively. Each arm and seed had 19,136 decisions,
+19,110 with completed outcomes. The last 26 contribute only to economic
+results. All 459,264 scalar forecasts agreed within 1e−12 and all 344,448
+possible prior-direction requests matched. Two [offline evaluations](evaluation.json)
+agreed, including daily contributions, account digests and monthly returns.
+
+The recovery used 0.004446 estimated units and 0.00 measured at display
+precision. Cumulative ledger usage reached 42.337074. Colab showed
+199.76 units remaining and no active sessions. [Verified cleanup](cleanup.json)
+removed 16,452,172 duplicate upload bytes. The temporary checkout and
+chart preview were removed. The original data, archive, models, verified
+replay and ledger remain local.

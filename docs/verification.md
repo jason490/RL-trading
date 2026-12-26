@@ -6,6 +6,16 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Peer-relative payoffs — 2026-12-26
+
+The [reviewed CPU run](../results/peer-payoffs-2026-12-26/README.md)
+restored 18 ensembles on Python 3.13.18 after the first controller was
+interrupted. The first attempt has no performance results. Both sessions
+are verified inactive. Two replays agreed, all three absolute controls
+matched earlier account digests, and the [request audit](peer-payoffs.md#reproducing-the-results)
+reproduced every request count. All 190 focused tests and related lint checks
+passed. No seed cleared the research criteria.
+
 ## First tradable overnight return — 2026-12-25
 
 The [three-seed comparison](../results/eligible-carry-2026-12-25/README.md)

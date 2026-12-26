@@ -6,6 +6,11 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 peer comparison](results/peer-payoffs-2026-12-26/README.md)
+failed in all three seeds. The model requested long exposure 97.14% of
+the time despite cash often ranking first. Next reconcile requested
+directions with actual inventory and fills before further fitting.
+
 The [supervised comparison](results/direction-classifiers-2026-12-22/README.md)
 completed on December 22. Logistic regression and Extra Trees used indicators
 only as model inputs. Neither passed the internal walk-forward criteria. The [December 24 regression study](results/position-payoffs-2026-12-24/README.md)

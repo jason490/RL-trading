@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 peer-relative payoffs](peer-payoffs-2026-12-26/README.md)
+ranked stocks slightly better, yet returned 37.55% against 56.45% for
+holding. No seed passed. See the [monthly curves](peer-payoffs-2026-12-26/returns.png).
+
 [December 25 overnight forecasts](eligible-carry-2026-12-25/README.md)
 improved realized daytime performance. All three seeds missed the overnight
 forecast and stock return targets. See the [chart](eligible-carry-2026-12-25/returns.png).
