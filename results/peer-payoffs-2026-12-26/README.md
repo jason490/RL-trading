@@ -143,3 +143,51 @@ earn. Later fills and capital would change too.
 Two local runs reproduced all six account digests. No fitting, external
 sessions or new data were needed. The audit stores counts and checksums
 only and created no redundant staging files.
+
+## Closing inventory replay
+
+**Both variants failed in all three seeds.** A [separate fixed protocol](../../configs/experiments/inventory_replay.json)
+retained the same first request and all previously trained forecasts. For
+each later decision it used the sign of shares actually held at the previous
+close as the prior direction. Each next-open trade faced the original
+protections, costs, whole-share sizing and holding limit. All six original
+account paths reproduced exactly before comparison.
+
+![Inventory-based decisions compared with holding and original peer requests](inventory-returns.png)
+
+| Closing inventory variant | Overall | 22 stocks | 4 ETFs | Median excess (pp) | Drawdown | Mean costs | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Absolute 11 | 20.79% | 21.51% | 16.80% | −36.79 | −34.62% | $766 | 6/22 |
+| Absolute 23 | 20.99% | 22.69% | 11.63% | −28.77 | −32.11% | $614 | 3/22 |
+| Absolute 37 | 22.72% | 25.17% | 9.25% | −33.69 | −29.48% | $503 | 5/22 |
+| Absolute mean | 21.50% | 23.12% | 12.56% | −33.08 | −32.07% | $628 | — |
+| Peer 11 | 6.91% | 7.12% | 5.78% | −33.33 | −10.81% | $165 | 3/22 |
+| Peer 23 | 4.38% | 4.13% | 5.78% | −46.65 | −9.41% | $121 | 3/22 |
+| Peer 37 | 7.26% | 7.53% | 5.78% | −43.78 | −7.71% | $120 | 2/22 |
+| Peer mean | 6.18% | 6.26% | 5.78% | −41.25 | −9.31% | $135 | — |
+
+The [paired replay](inventory-replay.json) used the same holding accounts
+as above. Mean net return fell 20.94 points for absolute and 31.36 points
+for peer. Subtracting the best paired day increased the deficits to
+25.18 and 41.50 points respectively. Peer requested cash 94.78% of the
+time and absolute 77.27%. The peer drawdown improved, but the overnight
+return deficit to holding grew from 17.55 to 45.45 points.
+
+Average modeled costs fell $1,735 per absolute account and $2,535 per
+peer account. The savings were insufficient to offset missed returns.
+Only absolute seed 11 requested shorts, 48 times, with a −0.90-point
+contribution. Neither variant achieved positive net returns and positive
+short contributions on either declining stock in any seed.
+
+This isolates a problem with the switching rule. After a forced exit,
+reusing the last request often led to immediate reentry. Using inventory
+instead allowed the same decision margin to keep the account flat for
+long periods. The outcome does not establish a better threshold. No
+change was applied to the original models. The comparison uses only
+the training window. No additional Colab time, training, development
+or retired-test access was needed.
+
+Two independent executions produced identical results. All 42 focused
+tests passed, including the gap-timing and best-day checks. The chart
+preview was removed after inspection. The saved report contains monthly
+curves and aggregate results without duplicate model files.

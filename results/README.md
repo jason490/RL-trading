@@ -5,7 +5,9 @@ entries below preserve earlier findings and the status at the time of each study
 
 [December 26 peer-relative payoffs](peer-payoffs-2026-12-26/README.md)
 ranked stocks slightly better, yet returned 37.55% against 56.45% for
-holding. No seed passed. See the [monthly curves](peer-payoffs-2026-12-26/returns.png).
+holding. No seed passed. The [inventory replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
+also failed. See the [original curves](peer-payoffs-2026-12-26/returns.png)
+and [inventory comparison](peer-payoffs-2026-12-26/inventory-returns.png).
 
 [December 25 overnight forecasts](eligible-carry-2026-12-25/README.md)
 improved realized daytime performance. All three seeds missed the overnight

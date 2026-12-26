@@ -8,8 +8,9 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 
 The [December 26 peer comparison](results/peer-payoffs-2026-12-26/README.md)
 failed in all three seeds. The model requested long exposure 97.14% of
-the time despite cash often ranking first. Next reconcile requested
-directions with actual inventory and fills before further fitting.
+the time despite cash often ranking first. The [closing inventory
+replay](results/peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
+reduced costs but suppressed entries and failed in both model families.
 
 The [supervised comparison](results/direction-classifiers-2026-12-22/README.md)
 completed on December 22. Logistic regression and Extra Trees used indicators

@@ -4,6 +4,33 @@ Last attempt and completed comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Closing inventory replay · December 26, 2026
+
+Both variants failed in every seed. Using actual closing inventory as the
+prior direction cut mean costs but left the peer model requesting cash
+94.78% of the time. The [replay](peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
+used the six frozen models below on the same 2018–2020 training accounts.
+Holding returned 56.45% overall, 58.15% on stocks and 47.15% on ETFs,
+with −36.05% mean maximum drawdown.
+
+| Closing inventory variant | Overall | 22 stocks | 4 ETFs | Median excess (pp) | Drawdown | Mean costs | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Absolute 11 | 20.79% | 21.51% | 16.80% | −36.79 | −34.62% | $766 | 6/22 |
+| Absolute 23 | 20.99% | 22.69% | 11.63% | −28.77 | −32.11% | $614 | 3/22 |
+| Absolute 37 | 22.72% | 25.17% | 9.25% | −33.69 | −29.48% | $503 | 5/22 |
+| Absolute mean | 21.50% | 23.12% | 12.56% | −33.08 | −32.07% | $628 | — |
+| Peer 11 | 6.91% | 7.12% | 5.78% | −33.33 | −10.81% | $165 | 3/22 |
+| Peer 23 | 4.38% | 4.13% | 5.78% | −46.65 | −9.41% | $121 | 3/22 |
+| Peer 37 | 7.26% | 7.53% | 5.78% | −43.78 | −7.71% | $120 | 2/22 |
+| Peer mean | 6.18% | 6.26% | 5.78% | −41.25 | −9.31% | $135 | — |
+
+Only absolute seed 11 requested shorts, 48 times with a −0.90-point
+contribution. No seed had positive total and net short results on either
+declining stock. The [fixed protocol](../configs/experiments/inventory_replay.json),
+[metrics](peer-payoffs-2026-12-26/inventory-replay.json) and
+[chart](peer-payoffs-2026-12-26/inventory-returns.png) preserve the
+comparison. No new fitting, checkpoint selection or Colab usage.
+
 ## Reentry audit · December 26, 2026
 
 The [inventory check](peer-payoffs-2026-12-26/README.md#requests-after-mandatory-exits)
@@ -100,6 +127,7 @@ remaining and no active sessions. [Cleanup](peer-payoffs-2026-12-26/cleanup.json
 and the earlier interruption review removed 32,902,859 duplicate upload
 bytes in total. The archive and all 18 models remain available.
 
-The peer comparison is closed. Next run the [preregistered inventory
-replay](../configs/experiments/inventory_replay.json) on both frozen models.
-Keep the PPO/TRPO replay stopped and the retired test closed.
+Both peer and inventory comparisons are closed. Before another fit,
+measure how much of the switching threshold reflects fees already included
+in the simulated payoffs. Keep all prior failures, the interrupted PPO/TRPO
+replay stopped and the retired test closed.

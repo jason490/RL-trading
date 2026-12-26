@@ -103,3 +103,12 @@ to reproduce the [entry audit](../results/peer-payoffs-2026-12-26/README.md#requ
 This audit inspects the alternative decision only at the observed state.
 The [separate replay protocol](../configs/experiments/inventory_replay.json)
 fixes how to test the entire changed path using both frozen models.
+
+The [closing inventory replay](../results/peer-payoffs-2026-12-26/README.md#closing-inventory-replay)
+uses the same retained inputs. Reproduce it with
+`PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.inventory_replay`.
+The simulator updates inventory after each day's fills. The next decision
+can use that prior close, including an earlier stop or required exit.
+It cannot see the coming opening price or gap execution. The evaluator
+independently replays those requests, checks baseline digests and compares
+all paired differences with the preregistered criteria.
