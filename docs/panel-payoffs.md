@@ -90,3 +90,14 @@ paired ridge and the past mean on the original uncapped squared errors.
 Require positive savings even after excluding all labels touching any
 one session. The economic checks still use actual simulated net returns.
 This remains a retrospective study with no selection or trading authority.
+
+Run `python -m rl_stocks.training.supervised.robust` to write the verified
+payload. From a clean checkout with the shared ledger and locked environment,
+use `python -m rl_stocks.runtime.colab.robust --cli-python "$CLI_PYTHON"`
+once, with the existing Colab CLI interpreter. Verify the accepted archive
+and run `python scripts/evaluate_robust.py artifacts/colab/SESSION --output OUTPUT`
+with the recorded session and a new report path. Verification recomputes all
+288 side-specific gradients. Evaluation also checks nine ridge export hashes
+and three full control paths against the earlier comparison. The overlap
+test applies to both reference forecasts independently in each seed and
+on mean squared losses across seeds.

@@ -17,13 +17,13 @@ def export(model):
 
 def predict(weights, arm, xp):
     spec = protocol()
-    if (arm not in spec["arms"] or len(weights) != spec["replicates"] or xp.ndim != 2
+    if (arm not in (*spec["arms"], "huber") or len(weights) != spec["replicates"] or xp.ndim != 2
             or xp.shape[1] != 7 or not np.isfinite(xp).all()):
         raise ValueError("fixed seven-input panel forecast required")
-    if arm == "ridge":
+    if arm in ("ridge", "huber"):
         w = np.array(weights, dtype=float)
         if w.shape != (spec["replicates"], 2, 8) or not np.isfinite(w).all():
-            raise ValueError("finite paired ridge weights required")
+            raise ValueError("finite paired linear weights required")
         return xp @ w[:, :, 1:].transpose(0, 2, 1) + w[:, None, :, 0]
     trees = spec["trees"]
     result = []

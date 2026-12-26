@@ -69,8 +69,10 @@ def split(rows, year):
 
 
 def folds(data):
-    spec = protocol()
-    rows = validate(data)["rows"]
+    yield from annual_folds(validate(data)["rows"], protocol())
+
+
+def annual_folds(rows, spec):
     for year in spec["years"]:
         fit, probe, keys, norm = split(rows, year)
         if len(probe[0])-len(probe[1]) != (10 if year == 2020 else 0):

@@ -37,7 +37,7 @@ def check_horizons(record, meta, xp):
     return check_record(record, meta, xp, summary=horizon_summary)
 
 
-def run(root, *, peer_study=False, horizon_study=False, panel_study=False):
+def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robust_study=False):
     from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
 
     require_colab_cpu()
@@ -45,9 +45,14 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False):
     from threadpoolctl import threadpool_limits
 
     summary = summarize
-    if sum((horizon_study, peer_study, panel_study)) > 1:
+    if sum((horizon_study, peer_study, panel_study, robust_study)) > 1:
         raise ValueError("select exactly one study")
-    if panel_study:
+    if robust_study:
+        from rl_stocks.models import panel as panel_model
+        from rl_stocks.training.supervised import robust, robust_spec
+        spec, payload, study = robust_spec.protocol(), robust_spec.PAYLOAD, robust_spec.PROTOCOL
+        batches, directory, summary = robust.folds, "robust", panel_model.decisions
+    elif panel_study:
         from rl_stocks.models import panel as panel_model
         from rl_stocks.training.supervised import panel
         from sklearn.ensemble import ExtraTreesRegressor
@@ -81,6 +86,10 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False):
                 else:
                     model = Ridge(alpha=spec["ridge"] * len(sample), solver="cholesky")
                 model.fit(x[sample], y[sample])
+                if robust_study and meta["arm"] == "huber":
+                    initial = np.column_stack((model.intercept_, model.coef_))
+                    fitted = robust.fit_huber(x[sample], y[sample], initial, spec)
+                    model.intercept_, model.coef_ = fitted[:, 0], fitted[:, 1:]
                 if peer_study and meta["arm"] == "peer":
                     model.intercept_ += np.asarray(meta["offsets"][i])
                 weights.append(panel_model.export(model) if trees else
@@ -90,7 +99,7 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False):
             path = models / (key + ".json")
             path.write_bytes(canonical(dict(metadata=meta, weights=weights, forecast=forecast.tolist(),
                                             decisions=decisions.tolist())))
-            if panel_study:
+            if panel_study or robust_study:
                 panel_model.check(json.loads(path.read_bytes()), meta, xp)
             else:
                 check_record(json.loads(path.read_bytes()), meta, xp, summary=summary)
@@ -106,7 +115,7 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"]):
+    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"], ["--robust"]):
         raise ValueError("unexpected ridge study")
     run(Path.cwd(), peer_study="--peer" in sys.argv, horizon_study="--horizon" in sys.argv,
-        panel_study="--panel" in sys.argv)
+        panel_study="--panel" in sys.argv, robust_study="--robust" in sys.argv)
