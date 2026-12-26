@@ -4,6 +4,13 @@ Last attempt and completed comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Reentry audit · December 26, 2026
+
+The [inventory check](peer-payoffs-2026-12-26/README.md#requests-after-mandatory-exits)
+found 2,980 peer reentries after 2,980 mandatory exits. Using the actual
+flat position as prior would have requested cash on 2,955 of those dates
+at the observed states. Two local replays agreed. No new training or usage.
+
 ## Peer-relative payoff regression · December 26, 2026
 
 The peer model averaged **37.55% versus 42.43% for absolute forecasts
@@ -93,7 +100,6 @@ remaining and no active sessions. [Cleanup](peer-payoffs-2026-12-26/cleanup.json
 and the earlier interruption review removed 32,902,859 duplicate upload
 bytes in total. The archive and all 18 models remain available.
 
-Close the peer comparison. Next measure how often the model's prior
-request differs from actual inventory after mandatory exits and how much
-additional trading this produces. Use the existing frozen accounts before
-any new fitting. Keep the PPO/TRPO replay stopped and the retired test closed.
+The peer comparison is closed. Next run the [preregistered inventory
+replay](../configs/experiments/inventory_replay.json) on both frozen models.
+Keep the PPO/TRPO replay stopped and the retired test closed.

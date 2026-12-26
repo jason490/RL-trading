@@ -1,0 +1,14 @@
+{
+  "schema": "peer-inventory-replay-v1",
+  "hypothesis": "Using actual closing inventory as the prior for the frozen switching decision reduces costly repeated entries and improves returns for both payoff models.",
+  "evaluation": "bcf995f739472fa858dae8be3596caba8582dcb3fbd3e4ae3d6b6a8b94048fce",
+  "arms": ["absolute", "peer"],
+  "seeds": [11, 23, 37],
+  "period": ["2018-01-02", "2020-12-02"],
+  "scope": "Local offline replay of the six existing Colab models across all 26 original accounts. No new fitting, data, optimization, threshold selection, development, retired test, Colab allocation or promotion.",
+  "change": "Keep the initial long prior. From the second decision onward select the frozen request using the sign of actual shares at the previous close. No future execution or preemptive gap information. Carry state through every year. Reproduce the prior-request controls exactly.",
+  "execution": "Original four-component requests, margins, stops, sizing, mandatory exits, costs, dividends, split and borrow accounting. Full matched holding and always-long references. Report short diagnostics separately.",
+  "gate": "For BOTH arms require the mean and at least two seeds to reduce average cost and beat the paired previous-request control, including after subtracting the best paired day. Beat always long. Stock mean, ETF mean and median stock excess must each be at least -2 percentage points vs holding and mean drawdown worsening at most 2 points. Failures close this mechanism. Preserve original predictive failures.",
+  "tolerance": 0.02,
+  "minimum_seeds": 2
+}

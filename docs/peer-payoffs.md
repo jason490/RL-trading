@@ -95,3 +95,11 @@ the published evaluation digest. Each count key encodes previous request,
 highest forecast payoff and next request. Directions −1, 0 and 1 mean
 short, cash and long. A change in request differs from an actual execution.
 The audit never executes an alternative strategy.
+
+## Inventory after exits
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.peer_inventory`
+to reproduce the [entry audit](../results/peer-payoffs-2026-12-26/README.md#requests-after-mandatory-exits).
+This audit inspects the alternative decision only at the observed state.
+The [separate replay protocol](../configs/experiments/inventory_replay.json)
+fixes how to test the entire changed path using both frozen models.

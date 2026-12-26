@@ -114,3 +114,32 @@ precision. Cumulative ledger usage reached 42.337074. Colab showed
 removed 16,452,172 duplicate upload bytes. The temporary checkout and
 chart preview were removed. The original data, archive, models, verified
 replay and ledger remain local.
+
+## Requests after mandatory exits
+
+The [inventory audit](inventory.json) compared previous requests with actual
+closing inventory on the original paths. It excluded the first entry and
+paired every subsequent decision with the prior session's last fill.
+A reentry requires an observed fill from flat in the same direction as
+the previous request.
+
+| Model | After mandatory exits | Same-side reentries | Cash ranked first at reentry | Flat prior would request cash |
+| --- | ---: | ---: | ---: | ---: |
+| Absolute 11 | 839 | 834 | 331 | 733 |
+| Absolute 23 | 769 | 765 | 296 | 673 |
+| Absolute 37 | 893 | 892 | 375 | 821 |
+| Peer 11 | 974 | 974 | 359 | 963 |
+| Peer 23 | 1,003 | 1,003 | 385 | 997 |
+| Peer 37 | 1,003 | 1,003 | 454 | 995 |
+
+The peer model reopened on every one of 2,980 occasions, including 481
+following stops. In 2,955 cases the saved decision for a flat account
+would have requested cash under the original margin and uncertainty rule.
+Those entries incurred $1,286 in fees and impact per account on average.
+That figure is only 1.29 points of starting capital. It cannot explain
+the entire gap and does not predict how much an alternative policy would
+earn. Later fills and capital would change too.
+
+Two local runs reproduced all six account digests. No fitting, external
+sessions or new data were needed. The audit stores counts and checksums
+only and created no redundant staging files.

@@ -1,0 +1,93 @@
+{
+  "alternate_policy_evaluated": false,
+  "cells": {
+    "absolute-11": {
+      "after_holding_limit": 695,
+      "after_mandatory_exit": 839,
+      "after_stop": 136,
+      "after_target_far": 3,
+      "cash_ranked_first": 331,
+      "different_request_with_inventory": 735,
+      "entry_fees_impact": 24673.07161053562,
+      "flat_prior_requests_cash": 733,
+      "mismatch": 839,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "72caeb3599598ac3b68ab059d0a872cf2f4957da82590957c85c947f7478acea",
+      "same_side_reentry": 834
+    },
+    "absolute-23": {
+      "after_holding_limit": 644,
+      "after_mandatory_exit": 769,
+      "after_stop": 118,
+      "after_target_far": 3,
+      "cash_ranked_first": 296,
+      "different_request_with_inventory": 676,
+      "entry_fees_impact": 23366.14496312495,
+      "flat_prior_requests_cash": 673,
+      "mismatch": 770,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "df3e0830819cacb639cb115077e1abce1212c823940d2e95569ec03df2a0e31c",
+      "same_side_reentry": 765
+    },
+    "absolute-37": {
+      "after_holding_limit": 755,
+      "after_mandatory_exit": 893,
+      "after_stop": 133,
+      "after_target_far": 4,
+      "cash_ranked_first": 375,
+      "different_request_with_inventory": 822,
+      "entry_fees_impact": 28141.06844425352,
+      "flat_prior_requests_cash": 821,
+      "mismatch": 893,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "43205d0160bf7251a21a3419f93d9dc16d5613213912886eb90d0e3d20c67fb3",
+      "same_side_reentry": 892
+    },
+    "peer-11": {
+      "after_holding_limit": 808,
+      "after_mandatory_exit": 974,
+      "after_stop": 159,
+      "after_target_far": 7,
+      "cash_ranked_first": 359,
+      "different_request_with_inventory": 963,
+      "entry_fees_impact": 32533.911454247238,
+      "flat_prior_requests_cash": 963,
+      "mismatch": 974,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "38a48877f585494f698075e813eaad621401f09b7afda325264e53cbb94ed33a",
+      "same_side_reentry": 974
+    },
+    "peer-23": {
+      "after_holding_limit": 834,
+      "after_mandatory_exit": 1003,
+      "after_stop": 162,
+      "after_target_far": 7,
+      "cash_ranked_first": 385,
+      "different_request_with_inventory": 997,
+      "entry_fees_impact": 33912.15004211426,
+      "flat_prior_requests_cash": 997,
+      "mismatch": 1003,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "ae693b67f50761f3896478ea5bdc5a5a3039c6cbfea211a31d3a41d40d1dd40f",
+      "same_side_reentry": 1003
+    },
+    "peer-37": {
+      "after_holding_limit": 834,
+      "after_mandatory_exit": 1003,
+      "after_stop": 162,
+      "after_target_far": 7,
+      "cash_ranked_first": 454,
+      "different_request_with_inventory": 995,
+      "entry_fees_impact": 33840.02326719923,
+      "flat_prior_requests_cash": 995,
+      "mismatch": 1003,
+      "noninitial_decisions": 19110,
+      "paths_sha256": "ae693b67f50761f3896478ea5bdc5a5a3039c6cbfea211a31d3a41d40d1dd40f",
+      "same_side_reentry": 1003
+    }
+  },
+  "development_evaluated": false,
+  "evaluation_sha256": "bcf995f739472fa858dae8be3596caba8582dcb3fbd3e4ae3d6b6a8b94048fce",
+  "retired_test_access": false,
+  "training_performed": false
+}
