@@ -19,6 +19,12 @@ def summarize(p):
     spec = protocol()
     if p.ndim != 3 or p.shape[0] != spec["replicates"] or p.shape[2] != 4 or not np.isfinite(p).all():
         raise ValueError("paired net and incremental forecasts required")
+    return p.mean(axis=0), switch(p[:, :, :2], spec)
+
+
+def switch(p, spec):
+    if (p.ndim != 3 or p.shape[0] != spec["replicates"] or p.shape[2] != 2 or not np.isfinite(p).all()):
+        raise ValueError("paired action forecasts required")
     values = np.stack((p[:, :, 0], np.zeros_like(p[:, :, 0]), p[:, :, 1]), axis=-1)
     # Preserve every possible previous request so fold boundaries never reset state.
     decisions = []
@@ -27,4 +33,4 @@ def summarize(p):
         eligible = delta.mean(axis=0) > spec["margin"] + delta.std(axis=0)
         eligible[:, prior] = True
         decisions.append(np.where(eligible, values.mean(axis=0), -np.inf).argmax(axis=1) - 1)
-    return p.mean(axis=0), np.stack(decisions, axis=1)
+    return np.stack(decisions, axis=1)
