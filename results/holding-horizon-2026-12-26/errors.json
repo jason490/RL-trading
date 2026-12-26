@@ -1,0 +1,1755 @@
+{
+  "decisions_changed": false,
+  "development_evaluated": false,
+  "evaluation_sha256": "58afb7004d097155ca588c0ede1060edb0d3876b2547b834378180529655566c",
+  "pooled": {
+    "one": {
+      "all": {
+        "direction": {
+          "relative_reduction": -9.873736757315399e-05,
+          "sse_saved": -0.003631134495627464
+        },
+        "direction_shared": {
+          "relative_reduction": -0.0016653716130601293,
+          "sse_saved": -0.031310735099086884
+        },
+        "direction_within": {
+          "relative_reduction": 0.0015399254619712366,
+          "sse_saved": 0.027679600603466525
+        },
+        "level": {
+          "relative_reduction": 0.011003089355281381,
+          "sse_saved": 0.005440398943392322
+        },
+        "level_shared": {
+          "relative_reduction": 0.03774394322358787,
+          "sse_saved": 0.004352770318308344
+        },
+        "level_within": {
+          "relative_reduction": 0.0028688303858016573,
+          "sse_saved": 0.0010876286250840472
+        },
+        "long": {
+          "relative_reduction": 0.0018228481347817294,
+          "sse_saved": 0.034764380550040386
+        },
+        "short": {
+          "relative_reduction": -0.0018108533275766892,
+          "sse_saved": -0.03295511610227564
+        },
+        "total": {
+          "relative_reduction": 4.854462458669939e-05,
+          "sse_saved": 0.0018092644477576414
+        }
+      },
+      "etf": {
+        "direction": {
+          "relative_reduction": 0.0007646126289467814,
+          "sse_saved": 0.0029271767195551135
+        },
+        "direction_shared": {
+          "relative_reduction": 0.0004947027771927681,
+          "sse_saved": 0.0016817040253842563
+        },
+        "direction_within": {
+          "relative_reduction": 0.002903942482944788,
+          "sse_saved": 0.0012454726941699135
+        },
+        "level": {
+          "relative_reduction": -0.10654078813437362,
+          "sse_saved": -6.562611125252135e-05
+        },
+        "level_shared": {
+          "relative_reduction": -0.20142746244932663,
+          "sse_saved": -6.1519473496249e-05
+        },
+        "level_within": {
+          "relative_reduction": -0.01322357819079456,
+          "sse_saved": -4.1066377562723575e-06
+        },
+        "long": {
+          "relative_reduction": 0.000910668878438381,
+          "sse_saved": 0.0017387925294940487
+        },
+        "short": {
+          "relative_reduction": 0.0005849003027640354,
+          "sse_saved": 0.0011227580788084612
+        },
+        "total": {
+          "relative_reduction": 0.0007473500769917818,
+          "sse_saved": 0.002861550608302288
+        }
+      },
+      "stock": {
+        "direction": {
+          "relative_reduction": -0.00019905414435150703,
+          "sse_saved": -0.006558311215187018
+        },
+        "direction_shared": {
+          "relative_reduction": -0.002118512756841051,
+          "sse_saved": -0.033224713143715334
+        },
+        "direction_within": {
+          "relative_reduction": 0.001544594635192742,
+          "sse_saved": 0.026666401928533645
+        },
+        "level": {
+          "relative_reduction": 0.011149706935376757,
+          "sse_saved": 0.005506025054644814
+        },
+        "level_shared": {
+          "relative_reduction": 0.032956738435814814,
+          "sse_saved": 0.00449452747190382
+        },
+        "level_within": {
+          "relative_reduction": 0.0028297572637878687,
+          "sse_saved": 0.00101149758274105
+        },
+        "long": {
+          "relative_reduction": 0.0019243319766708566,
+          "sse_saved": 0.03302558802054634
+        },
+        "short": {
+          "relative_reduction": -0.002093351889306927,
+          "sse_saved": -0.03407787418108654
+        },
+        "total": {
+          "relative_reduction": -3.146675814358346e-05,
+          "sse_saved": -0.0010522861605437583
+        }
+      }
+    },
+    "ten": {
+      "all": {
+        "direction": {
+          "relative_reduction": 0.016707138956054912,
+          "sse_saved": 5.73693292509688
+        },
+        "direction_shared": {
+          "relative_reduction": 0.03011881042774811,
+          "sse_saved": 5.918976095711656
+        },
+        "direction_within": {
+          "relative_reduction": -0.0012395591963567654,
+          "sse_saved": -0.18204317061477582
+        },
+        "level": {
+          "relative_reduction": -0.014282117179914344,
+          "sse_saved": -0.08090020777549789
+        },
+        "level_shared": {
+          "relative_reduction": -0.06339793837715968,
+          "sse_saved": -0.06900582956499912
+        },
+        "level_within": {
+          "relative_reduction": -0.002599304221169163,
+          "sse_saved": -0.011894378210497436
+        },
+        "long": {
+          "relative_reduction": 0.019934825904062592,
+          "sse_saved": 3.496205807977418
+        },
+        "short": {
+          "relative_reduction": 0.012436759766227157,
+          "sse_saved": 2.1598269093439626
+        },
+        "total": {
+          "relative_reduction": 0.01620423526447623,
+          "sse_saved": 5.656032717321409
+        }
+      },
+      "etf": {
+        "direction": {
+          "relative_reduction": 0.024926639894497615,
+          "sse_saved": 0.9584242326277987
+        },
+        "direction_shared": {
+          "relative_reduction": 0.02726897818725027,
+          "sse_saved": 0.9622118690823598
+        },
+        "direction_within": {
+          "relative_reduction": -0.0011971628171820736,
+          "sse_saved": -0.0037876364545565977
+        },
+        "level": {
+          "relative_reduction": 0.006454165167737891,
+          "sse_saved": 0.002545193873498053
+        },
+        "level_shared": {
+          "relative_reduction": 0.008651697850380669,
+          "sse_saved": 0.0020828897705726934
+        },
+        "level_within": {
+          "relative_reduction": 0.003009796347857363,
+          "sse_saved": 0.00046230410292527613
+        },
+        "long": {
+          "relative_reduction": 0.022417469385815347,
+          "sse_saved": 0.4196325943856216
+        },
+        "short": {
+          "relative_reduction": 0.026898529080505384,
+          "sse_saved": 0.5413368321156788
+        },
+        "total": {
+          "relative_reduction": 0.024739105771528602,
+          "sse_saved": 0.9609694265013005
+        }
+      },
+      "stock": {
+        "direction": {
+          "relative_reduction": 0.015670718391936123,
+          "sse_saved": 4.778508692469131
+        },
+        "direction_shared": {
+          "relative_reduction": 0.030141034828557678,
+          "sse_saved": 4.916813941129391
+        },
+        "direction_within": {
+          "relative_reduction": -0.0009753170894486463,
+          "sse_saved": -0.13830524866028782
+        },
+        "level": {
+          "relative_reduction": -0.015833766273849692,
+          "sse_saved": -0.08344540164899605
+        },
+        "level_shared": {
+          "relative_reduction": -0.06427259619560122,
+          "sse_saved": -0.07287643940120869
+        },
+        "level_within": {
+          "relative_reduction": -0.002555218190450237,
+          "sse_saved": -0.010568962247786473
+        },
+        "long": {
+          "relative_reduction": 0.0196381849713414,
+          "sse_saved": 3.0765732135918142
+        },
+        "short": {
+          "relative_reduction": 0.010541188882413843,
+          "sse_saved": 1.618490077228273
+        },
+        "total": {
+          "relative_reduction": 0.015135482321444904,
+          "sse_saved": 4.695063290820144
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 2.8751665442818606,
+        "direction_shared": 1.3194367044942874,
+        "direction_within": 1.5557298397875736,
+        "level": 0.0033386914841222427,
+        "level_shared": 0.00011320216127214292,
+        "level_within": 0.003225489322850099,
+        "long": 1.4356767241645507,
+        "short": 1.4428285116014323,
+        "total": 2.8785052357659833
+      },
+      "prior": {
+        "direction": 2.874798966476793,
+        "direction_shared": 1.3176650034663933,
+        "direction_within": 1.5571339630103997,
+        "level": 0.003311390748678814,
+        "level_shared": 0.00010559124613691993,
+        "level_within": 0.003205799502541895,
+        "long": 1.435391557689853,
+        "short": 1.4427187995356188,
+        "total": 2.8781103572254714
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 2.574544409565914,
+        "direction_shared": 1.073483177733308,
+        "direction_within": 1.5010612318326064,
+        "level": 0.003128480884060221,
+        "level_shared": 0.00014017424379067693,
+        "level_within": 0.0029883066402695436,
+        "long": 1.2866692230921142,
+        "short": 1.2910036673578607,
+        "total": 2.577672890449975
+      },
+      "prior": {
+        "direction": 2.5744286218021433,
+        "direction_shared": 1.0720367992847553,
+        "direction_within": 1.5023918225173878,
+        "level": 0.0031063608367730266,
+        "level_shared": 0.00013463227522160555,
+        "level_within": 0.002971728561551421,
+        "long": 1.2864928609723096,
+        "short": 1.2910421216666066,
+        "total": 2.577534982638916
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.3006221347159464,
+        "direction_shared": 0.2723758999663141,
+        "direction_within": 0.02824623474963232,
+        "level": 0.0002102106000620218,
+        "level_shared": 0.00010607939021446007,
+        "level_within": 0.00010413120984756175,
+        "long": 0.14900750107243677,
+        "short": 0.15182484424357168,
+        "total": 0.30083234531600844
+      },
+      "prior": {
+        "direction": 0.30037034467464935,
+        "direction_shared": 0.2721084493621945,
+        "direction_within": 0.02826189531245483,
+        "level": 0.00020502991190578742,
+        "level_shared": 0.00010152987219246564,
+        "level_within": 0.00010350003971332182,
+        "long": 0.14889869671754313,
+        "short": 0.151676677869012,
+        "total": 0.30057537458655514
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 24.27170429759079,
+        "direction_shared": 11.48022989593109,
+        "direction_within": 12.791474401659702,
+        "level": 0.257193027916582,
+        "level_shared": 0.02820297468811594,
+        "level_within": 0.22899005322846608,
+        "long": 12.111376411736153,
+        "short": 12.417520913771222,
+        "total": 24.528897325507373
+      },
+      "prior": {
+        "direction": 24.372902409330393,
+        "direction_shared": 11.54559042423711,
+        "direction_within": 12.827311985093285,
+        "level": 0.25842849791372047,
+        "level_shared": 0.028643166668093547,
+        "level_within": 0.22978533124562694,
+        "long": 12.15081949013904,
+        "short": 12.480511417105076,
+        "total": 24.63133090724412
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 21.663028307028682,
+        "direction_shared": 9.302752295049919,
+        "direction_within": 12.360276011978764,
+        "level": 0.1947245242587486,
+        "level_shared": 0.014410995007989817,
+        "level_within": 0.18031352925075875,
+        "long": 10.877237517433233,
+        "short": 10.980515313854198,
+        "total": 21.85775283128743
+      },
+      "prior": {
+        "direction": 21.740485969930138,
+        "direction_shared": 9.340140414299702,
+        "direction_within": 12.400345555630434,
+        "level": 0.19535693477681443,
+        "level_shared": 0.014586955845196188,
+        "level_within": 0.18076997893161828,
+        "long": 10.911434836947716,
+        "short": 11.024408067759236,
+        "total": 21.935842904706952
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 2.6086759905621095,
+        "direction_shared": 2.406805780072047,
+        "direction_within": 0.20187021049006307,
+        "level": 0.062468503657833435,
+        "level_shared": 0.04710216331132816,
+        "level_within": 0.015366340346505275,
+        "long": 1.2341388943029192,
+        "short": 1.437005599917024,
+        "total": 2.6711444942199436
+      },
+      "prior": {
+        "direction": 2.6324164394002585,
+        "direction_shared": 2.4357284618627526,
+        "direction_within": 0.1966879775375057,
+        "level": 0.06307156313690604,
+        "level_shared": 0.04769212523836028,
+        "level_within": 0.015379437898545756,
+        "long": 1.2393846531913233,
+        "short": 1.4561033493458413,
+        "total": 2.6954880025371644
+      },
+      "seed": 11,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 2.875727069036005,
+        "direction_shared": 1.3198840673028829,
+        "direction_within": 1.5558430017331222,
+        "level": 0.00334452141871261,
+        "level_shared": 0.00011520530802860222,
+        "level_within": 0.003229316110684008,
+        "long": 1.4359883668306392,
+        "short": 1.4430832236240785,
+        "total": 2.8790715904547177
+      },
+      "prior": {
+        "direction": 2.874798966476793,
+        "direction_shared": 1.3176650034663933,
+        "direction_within": 1.5571339630103997,
+        "level": 0.003311390748678814,
+        "level_shared": 0.00010559124613691993,
+        "level_within": 0.003205799502541895,
+        "long": 1.435391557689853,
+        "short": 1.4427187995356188,
+        "total": 2.8781103572254714
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 2.5749982107079106,
+        "direction_shared": 1.073835249992122,
+        "direction_within": 1.5011629607157884,
+        "level": 0.00313300513699519,
+        "level_shared": 0.0001414174792122363,
+        "level_within": 0.0029915876577829535,
+        "long": 1.286932392873681,
+        "short": 1.2911988229712241,
+        "total": 2.578131215844906
+      },
+      "prior": {
+        "direction": 2.5744286218021433,
+        "direction_shared": 1.0720367992847553,
+        "direction_within": 1.5023918225173878,
+        "level": 0.0031063608367730266,
+        "level_shared": 0.00013463227522160555,
+        "level_within": 0.002971728561551421,
+        "long": 1.2864928609723096,
+        "short": 1.2910421216666066,
+        "total": 2.577534982638916
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.30072885832809476,
+        "direction_shared": 0.27247708287287997,
+        "direction_within": 0.028251775455214727,
+        "level": 0.00021151628171741976,
+        "level_shared": 0.00010724611639735533,
+        "level_within": 0.00010427016532006447,
+        "long": 0.14905597395695802,
+        "short": 0.15188440065285408,
+        "total": 0.30094037460981216
+      },
+      "prior": {
+        "direction": 0.30037034467464935,
+        "direction_shared": 0.2721084493621945,
+        "direction_within": 0.02826189531245483,
+        "level": 0.00020502991190578742,
+        "level_shared": 0.00010152987219246564,
+        "level_within": 0.00010350003971332182,
+        "long": 0.14889869671754313,
+        "short": 0.151676677869012,
+        "total": 0.30057537458655514
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 24.189039368273825,
+        "direction_shared": 11.391710175270832,
+        "direction_within": 12.797329193002993,
+        "level": 0.2570867675097941,
+        "level_shared": 0.028247307108921017,
+        "level_within": 0.22883946040087305,
+        "long": 12.068718644574709,
+        "short": 12.377407491208906,
+        "total": 24.446126135783615
+      },
+      "prior": {
+        "direction": 24.372902409330393,
+        "direction_shared": 11.54559042423711,
+        "direction_within": 12.827311985093285,
+        "level": 0.25842849791372047,
+        "level_shared": 0.028643166668093547,
+        "level_within": 0.22978533124562694,
+        "long": 12.15081949013904,
+        "short": 12.480511417105076,
+        "total": 24.63133090724412
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 21.59167512747408,
+        "direction_shared": 9.227337068396613,
+        "direction_within": 12.364338059077468,
+        "level": 0.19465445238016008,
+        "level_shared": 0.014421322122183219,
+        "level_within": 0.18023313025797688,
+        "long": 10.839402354178013,
+        "short": 10.946927225676227,
+        "total": 21.78632957985424
+      },
+      "prior": {
+        "direction": 21.740485969930138,
+        "direction_shared": 9.340140414299702,
+        "direction_within": 12.400345555630434,
+        "level": 0.19535693477681443,
+        "level_shared": 0.014586955845196188,
+        "level_within": 0.18076997893161828,
+        "long": 10.911434836947716,
+        "short": 11.024408067759236,
+        "total": 21.935842904706952
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 2.5973642407997417,
+        "direction_shared": 2.3946368461306986,
+        "direction_within": 0.20272739466904305,
+        "level": 0.062432315129633986,
+        "level_shared": 0.04706503029940262,
+        "level_within": 0.015367284830231368,
+        "long": 1.2293162903966959,
+        "short": 1.43048026553268,
+        "total": 2.6597965559293755
+      },
+      "prior": {
+        "direction": 2.6324164394002585,
+        "direction_shared": 2.4357284618627526,
+        "direction_within": 0.1966879775375057,
+        "level": 0.06307156313690604,
+        "level_shared": 0.04769212523836028,
+        "level_within": 0.015379437898545756,
+        "long": 1.2393846531913233,
+        "short": 1.4561033493458413,
+        "total": 2.6954880025371644
+      },
+      "seed": 23,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 2.8727905488827785,
+        "direction_shared": 1.3167157989566551,
+        "direction_within": 1.5560747499261236,
+        "level": 0.0033231864813903253,
+        "level_shared": 0.00010653509745448832,
+        "level_within": 0.0032166513839358376,
+        "long": 1.434338570546814,
+        "short": 1.4417751648173551,
+        "total": 2.876113735364169
+      },
+      "prior": {
+        "direction": 2.874798966476793,
+        "direction_shared": 1.3176650034663933,
+        "direction_within": 1.5571339630103997,
+        "level": 0.003311390748678814,
+        "level_shared": 0.00010559124613691993,
+        "level_within": 0.003205799502541895,
+        "long": 1.435391557689853,
+        "short": 1.4427187995356188,
+        "total": 2.8781103572254714
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 2.5724838223006405,
+        "direction_shared": 1.0711042935034587,
+        "direction_within": 1.5013795287971816,
+        "level": 0.0031138437913432893,
+        "level_shared": 0.00013353070414817779,
+        "level_within": 0.0029803130871951123,
+        "long": 1.2854999036466308,
+        "short": 1.290097762445353,
+        "total": 2.5755976660919835
+      },
+      "prior": {
+        "direction": 2.5744286218021433,
+        "direction_shared": 1.0720367992847553,
+        "direction_within": 1.5023918225173878,
+        "level": 0.0031063608367730266,
+        "level_shared": 0.00013463227522160555,
+        "level_within": 0.002971728561551421,
+        "long": 1.2864928609723096,
+        "short": 1.2910421216666066,
+        "total": 2.577534982638916
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.3003067265821381,
+        "direction_shared": 0.2720587464727989,
+        "direction_within": 0.0282479801093392,
+        "level": 0.00020934269004703617,
+        "level_shared": 0.00010541136181668411,
+        "level_within": 0.00010393132823035211,
+        "long": 0.14883866690018294,
+        "short": 0.15167740237200222,
+        "total": 0.30051606927218516
+      },
+      "prior": {
+        "direction": 0.30037034467464935,
+        "direction_shared": 0.2721084493621945,
+        "direction_within": 0.02826189531245483,
+        "level": 0.00020502991190578742,
+        "level_shared": 0.00010152987219246564,
+        "level_within": 0.00010350003971332182,
+        "long": 0.14889869671754313,
+        "short": 0.151676677869012,
+        "total": 0.30057537458655514
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 24.174488039958593,
+        "direction_shared": 11.383404145923414,
+        "direction_within": 12.791083894035175,
+        "level": 0.25706243469967804,
+        "level_shared": 0.028239861190501148,
+        "level_within": 0.22882257350917687,
+        "long": 12.061195418032558,
+        "short": 12.370355056625712,
+        "total": 24.431550474658266
+      },
+      "prior": {
+        "direction": 24.372902409330393,
+        "direction_shared": 11.54559042423711,
+        "direction_within": 12.827311985093285,
+        "level": 0.25842849791372047,
+        "level_shared": 0.028643166668093547,
+        "level_within": 0.22978533124562694,
+        "long": 12.15081949013904,
+        "short": 12.480511417105076,
+        "total": 24.63133090724412
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 21.5840827233074,
+        "direction_shared": 9.22204799303476,
+        "direction_within": 12.36203473027264,
+        "level": 0.19465877845256824,
+        "level_shared": 0.014422995136835485,
+        "level_within": 0.18023578331573276,
+        "long": 10.835803585302934,
+        "short": 10.942937916457034,
+        "total": 21.778741501759967
+      },
+      "prior": {
+        "direction": 21.740485969930138,
+        "direction_shared": 9.340140414299702,
+        "direction_within": 12.400345555630434,
+        "level": 0.19535693477681443,
+        "level_shared": 0.014586955845196188,
+        "level_within": 0.18076997893161828,
+        "long": 10.911434836947716,
+        "short": 11.024408067759236,
+        "total": 21.935842904706952
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 2.590405316651191,
+        "direction_shared": 2.3894212336021057,
+        "direction_within": 0.2009840830490852,
+        "level": 0.062403656247109765,
+        "level_shared": 0.047040584134540715,
+        "level_within": 0.015363072112569057,
+        "long": 1.225391832729622,
+        "short": 1.4274171401686786,
+        "total": 2.652808972898301
+      },
+      "prior": {
+        "direction": 2.6324164394002585,
+        "direction_shared": 2.4357284618627526,
+        "direction_within": 0.1966879775375057,
+        "level": 0.06307156313690604,
+        "level_shared": 0.04769212523836028,
+        "level_within": 0.015379437898545756,
+        "long": 1.2393846531913233,
+        "short": 1.4561033493458413,
+        "total": 2.6954880025371644
+      },
+      "seed": 37,
+      "year": 2018
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 1.7492976948137322,
+        "direction_shared": 0.578914598488687,
+        "direction_within": 1.170383096325045,
+        "level": 0.0004283250644959855,
+        "level_shared": 2.3604040718700407e-05,
+        "level_within": 0.00040472102377728497,
+        "long": 0.8741232048112417,
+        "short": 0.8756028150669863,
+        "total": 1.7497260198782283
+      },
+      "prior": {
+        "direction": 1.7542904134448611,
+        "direction_shared": 0.5829848489234114,
+        "direction_within": 1.1713055645214498,
+        "level": 0.0004125264661857078,
+        "level_shared": 1.6329434040566288e-05,
+        "level_within": 0.00039619703214514135,
+        "long": 0.8769029095827447,
+        "short": 0.8778000303283023,
+        "total": 1.754702939911047
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 1.6074110203931058,
+        "direction_shared": 0.4705804268247454,
+        "direction_within": 1.1368305935683602,
+        "level": 0.00042616668209104864,
+        "level_shared": 2.4909739543269273e-05,
+        "level_within": 0.0004012569425477794,
+        "long": 0.8032706742585504,
+        "short": 0.8045665128166464,
+        "total": 1.6078371870751966
+      },
+      "prior": {
+        "direction": 1.6114673807894424,
+        "direction_shared": 0.47392080980888895,
+        "direction_within": 1.1375465709805535,
+        "level": 0.0004124747799790657,
+        "level_shared": 1.9169841800864355e-05,
+        "level_within": 0.00039330493817820133,
+        "long": 0.8055365248472549,
+        "short": 0.8063433307221667,
+        "total": 1.6118798555694216
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.1418866744206265,
+        "direction_shared": 0.12492214622986744,
+        "direction_within": 0.016964528190759078,
+        "level": 2.1583824049367825e-06,
+        "level_shared": 1.9741900459596865e-06,
+        "level_within": 1.8419235897709553e-07,
+        "long": 0.07085253055269145,
+        "short": 0.07103630225034,
+        "total": 0.14188883280303144
+      },
+      "prior": {
+        "direction": 0.14282303265541885,
+        "direction_shared": 0.1257928771838235,
+        "direction_within": 0.01703015547159531,
+        "level": 5.1686206642144144e-08,
+        "level_shared": 4.862779486885053e-08,
+        "level_within": 3.0584117732936084e-09,
+        "long": 0.07136638473548979,
+        "short": 0.07145669960613568,
+        "total": 0.1428230843416255
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 16.601663285847536,
+        "direction_shared": 5.170031819138936,
+        "direction_within": 11.4316314667086,
+        "level": 0.04450268448743871,
+        "level_shared": 0.0037294109356410016,
+        "level_within": 0.040773273551797704,
+        "long": 8.602535839285085,
+        "short": 8.043630131049891,
+        "total": 16.646165970334977
+      },
+      "prior": {
+        "direction": 16.84467245638281,
+        "direction_shared": 5.326443744223134,
+        "direction_within": 11.518228712159678,
+        "level": 0.043926434460899624,
+        "level_shared": 0.0033107586788020203,
+        "level_within": 0.040615675782097606,
+        "long": 8.715285656141845,
+        "short": 8.173313234701865,
+        "total": 16.88859889084371
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 15.344800589121965,
+        "direction_shared": 4.1687187471750775,
+        "direction_within": 11.176081841946887,
+        "level": 0.04210029425727041,
+        "level_shared": 0.0036702861974871512,
+        "level_within": 0.038430008059783256,
+        "long": 7.960632483305821,
+        "short": 7.426268400073415,
+        "total": 15.386900883379237
+      },
+      "prior": {
+        "direction": 15.560729939224359,
+        "direction_shared": 4.304816222177495,
+        "direction_within": 11.255913717046864,
+        "level": 0.04151540050885147,
+        "level_shared": 0.0032642967371668856,
+        "level_within": 0.038251103771684586,
+        "long": 8.061047332750643,
+        "short": 7.541198006982567,
+        "total": 15.602245339733212
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 1.2568626967255727,
+        "direction_shared": 1.114885154742212,
+        "direction_within": 0.14197754198336052,
+        "level": 0.0024023902301682984,
+        "level_shared": 0.00115028466265105,
+        "level_within": 0.0012521055675172484,
+        "long": 0.6419033559792635,
+        "short": 0.6173617309764775,
+        "total": 1.259265086955741
+      },
+      "prior": {
+        "direction": 1.283942517158452,
+        "direction_shared": 1.1408937305763758,
+        "direction_within": 0.14304878658207604,
+        "level": 0.0024110339520481538,
+        "level_shared": 0.0011436044344961325,
+        "level_within": 0.0012674295175520212,
+        "long": 0.654238323391201,
+        "short": 0.6321152277192992,
+        "total": 1.2863535511105002
+      },
+      "seed": 11,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 1.7499246456973885,
+        "direction_shared": 0.5792608256425258,
+        "direction_within": 1.1706638200548625,
+        "level": 0.0004234923000152035,
+        "level_shared": 2.1435409059006832e-05,
+        "level_within": 0.00040205689095619676,
+        "long": 0.874493374000049,
+        "short": 0.8758547639973546,
+        "total": 1.7503481379974035
+      },
+      "prior": {
+        "direction": 1.7542904134448611,
+        "direction_shared": 0.5829848489234114,
+        "direction_within": 1.1713055645214498,
+        "level": 0.0004125264661857078,
+        "level_shared": 1.6329434040566288e-05,
+        "level_within": 0.00039619703214514135,
+        "long": 0.8769029095827447,
+        "short": 0.8778000303283023,
+        "total": 1.754702939911047
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 1.608039080905646,
+        "direction_shared": 0.47091778563447767,
+        "direction_within": 1.1371212952711682,
+        "level": 0.0004219989754008599,
+        "level_shared": 2.3181566657020854e-05,
+        "level_within": 0.0003988174087438391,
+        "long": 0.8036355210223336,
+        "short": 0.8048255588587132,
+        "total": 1.6084610798810468
+      },
+      "prior": {
+        "direction": 1.6114673807894424,
+        "direction_shared": 0.47392080980888895,
+        "direction_within": 1.1375465709805535,
+        "level": 0.0004124747799790657,
+        "level_shared": 1.9169841800864355e-05,
+        "level_within": 0.00039330493817820133,
+        "long": 0.8055365248472549,
+        "short": 0.8063433307221667,
+        "total": 1.6118798555694216
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.1418855647917426,
+        "direction_shared": 0.12492592745422382,
+        "direction_within": 0.016959637337518787,
+        "level": 1.4933246143435929e-06,
+        "level_shared": 1.369533016672547e-06,
+        "level_within": 1.2379159767104586e-07,
+        "long": 0.07085785297771555,
+        "short": 0.07102920513864142,
+        "total": 0.14188705811635693
+      },
+      "prior": {
+        "direction": 0.14282303265541885,
+        "direction_shared": 0.1257928771838235,
+        "direction_within": 0.01703015547159531,
+        "level": 5.1686206642144144e-08,
+        "level_shared": 4.862779486885053e-08,
+        "level_within": 3.0584117732936084e-09,
+        "long": 0.07136638473548979,
+        "short": 0.07145669960613568,
+        "total": 0.1428230843416255
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 16.620284302197994,
+        "direction_shared": 5.187057714770145,
+        "direction_within": 11.43322658742785,
+        "level": 0.04450076050925808,
+        "level_shared": 0.003725525682766291,
+        "level_within": 0.04077523482649179,
+        "long": 8.611929814340364,
+        "short": 8.052855248366889,
+        "total": 16.664785062707253
+      },
+      "prior": {
+        "direction": 16.84467245638281,
+        "direction_shared": 5.326443744223134,
+        "direction_within": 11.518228712159678,
+        "level": 0.043926434460899624,
+        "level_shared": 0.0033107586788020203,
+        "level_within": 0.040615675782097606,
+        "long": 8.715285656141845,
+        "short": 8.173313234701865,
+        "total": 16.88859889084371
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 15.366108444202789,
+        "direction_shared": 4.189167487841557,
+        "direction_within": 11.176940956361232,
+        "level": 0.04209645760747772,
+        "level_shared": 0.0036704153688361498,
+        "level_within": 0.038426042238641565,
+        "long": 7.971408070223601,
+        "short": 7.436796831586666,
+        "total": 15.408204901810267
+      },
+      "prior": {
+        "direction": 15.560729939224359,
+        "direction_shared": 4.304816222177495,
+        "direction_within": 11.255913717046864,
+        "level": 0.04151540050885147,
+        "level_shared": 0.0032642967371668856,
+        "level_within": 0.038251103771684586,
+        "long": 8.061047332750643,
+        "short": 7.541198006982567,
+        "total": 15.602245339733212
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 1.2541758579952043,
+        "direction_shared": 1.1128425171648446,
+        "direction_within": 0.14133334083035945,
+        "level": 0.0024043029017803605,
+        "level_shared": 0.0011486766813664834,
+        "level_within": 0.001255626220413877,
+        "long": 0.6405217441167612,
+        "short": 0.6160584167802232,
+        "total": 1.2565801608969844
+      },
+      "prior": {
+        "direction": 1.283942517158452,
+        "direction_shared": 1.1408937305763758,
+        "direction_within": 0.14304878658207604,
+        "level": 0.0024110339520481538,
+        "level_shared": 0.0011436044344961325,
+        "level_within": 0.0012674295175520212,
+        "long": 0.654238323391201,
+        "short": 0.6321152277192992,
+        "total": 1.2863535511105002
+      },
+      "seed": 23,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 1.7483170031252966,
+        "direction_shared": 0.5780738957508464,
+        "direction_within": 1.1702431073744504,
+        "level": 0.00042346440857210076,
+        "level_shared": 2.127240259679248e-05,
+        "level_within": 0.00040219200597530825,
+        "long": 0.8736746198201046,
+        "short": 0.8750658477137641,
+        "total": 1.748740467533869
+      },
+      "prior": {
+        "direction": 1.7542904134448611,
+        "direction_shared": 0.5829848489234114,
+        "direction_within": 1.1713055645214498,
+        "level": 0.0004125264661857078,
+        "level_shared": 1.6329434040566288e-05,
+        "level_within": 0.00039619703214514135,
+        "long": 0.8769029095827447,
+        "short": 0.8778000303283023,
+        "total": 1.754702939911047
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 1.6066682099252911,
+        "direction_shared": 0.4699435389055741,
+        "direction_within": 1.1367246710197172,
+        "level": 0.0004218895383826669,
+        "level_shared": 2.3017638504920255e-05,
+        "level_within": 0.0003988718998777466,
+        "long": 0.8029374769603788,
+        "short": 0.8041526225032949,
+        "total": 1.6070900994636736
+      },
+      "prior": {
+        "direction": 1.6114673807894424,
+        "direction_shared": 0.47392080980888895,
+        "direction_within": 1.1375465709805535,
+        "level": 0.0004124747799790657,
+        "level_shared": 1.9169841800864355e-05,
+        "level_within": 0.00039330493817820133,
+        "long": 0.8055365248472549,
+        "short": 0.8063433307221667,
+        "total": 1.6118798555694216
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.14164879320000567,
+        "direction_shared": 0.12467815238881645,
+        "direction_within": 0.0169706408111892,
+        "level": 1.5748701894339112e-06,
+        "level_shared": 1.4369973574005098e-06,
+        "level_within": 1.3787283203340137e-07,
+        "long": 0.07073714285972585,
+        "short": 0.07091322521046925,
+        "total": 0.1416503680701951
+      },
+      "prior": {
+        "direction": 0.14282303265541885,
+        "direction_shared": 0.1257928771838235,
+        "direction_within": 0.01703015547159531,
+        "level": 5.1686206642144144e-08,
+        "level_shared": 4.862779486885053e-08,
+        "level_within": 3.0584117732936084e-09,
+        "long": 0.07136638473548979,
+        "short": 0.07145669960613568,
+        "total": 0.1428230843416255
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 16.533802366042785,
+        "direction_shared": 5.104558688745938,
+        "direction_within": 11.429243677296844,
+        "level": 0.044439654768358636,
+        "level_shared": 0.0037006783227179645,
+        "level_within": 0.040738976445640666,
+        "long": 8.567257578602831,
+        "short": 8.010984442208311,
+        "total": 16.578242020811143
+      },
+      "prior": {
+        "direction": 16.84467245638281,
+        "direction_shared": 5.326443744223134,
+        "direction_within": 11.518228712159678,
+        "level": 0.043926434460899624,
+        "level_shared": 0.0033107586788020203,
+        "level_within": 0.040615675782097606,
+        "long": 8.715285656141845,
+        "short": 8.173313234701865,
+        "total": 16.88859889084371
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 15.288011550911603,
+        "direction_shared": 4.114043694888923,
+        "direction_within": 11.17396785602268,
+        "level": 0.04203878127062445,
+        "level_shared": 0.0036453875638898163,
+        "level_within": 0.03839339370673463,
+        "long": 7.9309940402987955,
+        "short": 7.399056291883433,
+        "total": 15.330050332182228
+      },
+      "prior": {
+        "direction": 15.560729939224359,
+        "direction_shared": 4.304816222177495,
+        "direction_within": 11.255913717046864,
+        "level": 0.04151540050885147,
+        "level_shared": 0.0032642967371668856,
+        "level_within": 0.038251103771684586,
+        "long": 8.061047332750643,
+        "short": 7.541198006982567,
+        "total": 15.602245339733212
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 1.2457908151311798,
+        "direction_shared": 1.1039527728498642,
+        "direction_within": 0.14183804228131566,
+        "level": 0.0024008734977341867,
+        "level_shared": 0.001145914951128616,
+        "level_within": 0.0012549585466055707,
+        "long": 0.6362635383040345,
+        "short": 0.6119281503248795,
+        "total": 1.248191688628914
+      },
+      "prior": {
+        "direction": 1.283942517158452,
+        "direction_shared": 1.1408937305763758,
+        "direction_within": 0.14304878658207604,
+        "level": 0.0024110339520481538,
+        "level_shared": 0.0011436044344961325,
+        "level_within": 0.0012674295175520212,
+        "long": 0.654238323391201,
+        "short": 0.6321152277192992,
+        "total": 1.2863535511105002
+      },
+      "seed": 37,
+      "year": 2019
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 7.6395382684762225,
+        "direction_shared": 4.384641067596366,
+        "direction_within": 3.2548972008798573,
+        "level": 0.15879619103434034,
+        "level_shared": 0.03650913381949015,
+        "level_within": 0.12228705721485023,
+        "long": 4.037953466967291,
+        "short": 3.760380992543272,
+        "total": 7.7983344595105635
+      },
+      "prior": {
+        "direction": 7.629472854011782,
+        "direction_shared": 4.3663668409702625,
+        "direction_within": 3.263106013041521,
+        "level": 0.16109036865600818,
+        "level_shared": 0.03831930499783715,
+        "level_within": 0.12277106365817106,
+        "long": 4.044859828195479,
+        "short": 3.7457033944723106,
+        "total": 7.79056322266779
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 6.805998888617306,
+        "direction_shared": 3.6992333906257966,
+        "direction_within": 3.1067654979915096,
+        "level": 0.1587734392486059,
+        "level_shared": 0.043436934653900305,
+        "level_within": 0.11533650459470558,
+        "long": 3.6214891020927857,
+        "short": 3.343283225773126,
+        "total": 6.964772327865911
+      },
+      "prior": {
+        "direction": 6.79656178806437,
+        "direction_shared": 3.6817212639626633,
+        "direction_within": 3.1148405241017083,
+        "level": 0.161090126351411,
+        "level_shared": 0.04530505986611112,
+        "level_within": 0.1157850664852999,
+        "long": 3.6286723816723017,
+        "short": 3.32897953274348,
+        "total": 6.957651914415781
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.833539379858917,
+        "direction_shared": 0.7362116772373143,
+        "direction_within": 0.09732770262160281,
+        "level": 2.2751785734494165e-05,
+        "level_shared": 2.1837487454642366e-05,
+        "level_within": 9.14298279851796e-07,
+        "long": 0.4164643648745049,
+        "short": 0.41709776677014665,
+        "total": 0.8335621316446516
+      },
+      "prior": {
+        "direction": 0.8329110659474117,
+        "direction_shared": 0.7352396912636432,
+        "direction_within": 0.09767137468376831,
+        "level": 2.423045971788664e-07,
+        "level_shared": 2.2733580119501738e-07,
+        "level_within": 1.496879598384901e-08,
+        "long": 0.41618744652317785,
+        "short": 0.41672386172883097,
+        "total": 0.8329113082520087
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 71.90011816545713,
+        "direction_shared": 47.124887252124154,
+        "direction_within": 24.775230913332976,
+        "level": 1.6164555885881158,
+        "level_shared": 0.3561378809470464,
+        "level_within": 1.2603177076410692,
+        "long": 36.70702801185461,
+        "short": 36.809545742190636,
+        "total": 73.51657375404525
+      },
+      "prior": {
+        "direction": 73.24313441923819,
+        "direction_shared": 48.63493652139776,
+        "direction_within": 24.60819789784043,
+        "level": 1.5857920128899559,
+        "level_shared": 0.33086454757398265,
+        "level_within": 1.2549274653159732,
+        "long": 37.59449749961287,
+        "short": 37.23442893251528,
+        "total": 74.82892643212816
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 63.217105795891044,
+        "direction_shared": 39.45189762169867,
+        "direction_within": 23.765208174192374,
+        "level": 1.5507022514288984,
+        "level_shared": 0.38645509191637595,
+        "level_within": 1.1642471595125223,
+        "long": 32.457595576020374,
+        "short": 32.31021247129958,
+        "total": 64.76780804731995
+      },
+      "prior": {
+        "direction": 64.3428945256732,
+        "direction_shared": 40.73068075284099,
+        "direction_within": 23.612213772832213,
+        "level": 1.5198249281403469,
+        "level_shared": 0.36010370652868817,
+        "level_within": 1.159721221611659,
+        "long": 33.2484540332747,
+        "short": 32.61426542053886,
+        "total": 65.86271945381355
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 8.683012369566082,
+        "direction_shared": 7.970694774697705,
+        "direction_within": 0.7123175948683764,
+        "level": 0.0657533371592175,
+        "level_shared": 0.03133017916561194,
+        "level_within": 0.03442315799360555,
+        "long": 4.249432435834242,
+        "short": 4.499333270891058,
+        "total": 8.7487657067253
+      },
+      "prior": {
+        "direction": 8.900239893564986,
+        "direction_shared": 8.185361974759433,
+        "direction_within": 0.7148779188055563,
+        "level": 0.06596708474960868,
+        "level_shared": 0.03141402039907297,
+        "level_within": 0.0345530643505357,
+        "long": 4.346043466338175,
+        "short": 4.620163511976422,
+        "total": 8.966206978314595
+      },
+      "seed": 11,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 7.6362733185911535,
+        "direction_shared": 4.380030240965415,
+        "direction_within": 3.2562430776257383,
+        "level": 0.15913095947361774,
+        "level_shared": 0.03677185982880987,
+        "level_within": 0.1223590996448079,
+        "long": 4.03575223412479,
+        "short": 3.75965204393998,
+        "total": 7.795404278064771
+      },
+      "prior": {
+        "direction": 7.629472854011782,
+        "direction_shared": 4.3663668409702625,
+        "direction_within": 3.263106013041521,
+        "level": 0.16109036865600818,
+        "level_shared": 0.03831930499783715,
+        "level_within": 0.12277106365817106,
+        "long": 4.044859828195479,
+        "short": 3.7457033944723106,
+        "total": 7.79056322266779
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 6.803805518555146,
+        "direction_shared": 3.6958650472200647,
+        "direction_within": 3.1079404713350813,
+        "level": 0.15911514888306885,
+        "level_shared": 0.04371279321050504,
+        "level_within": 0.11540235567256384,
+        "long": 3.6197930013451414,
+        "short": 3.343127666093074,
+        "total": 6.962920667438215
+      },
+      "prior": {
+        "direction": 6.79656178806437,
+        "direction_shared": 3.6817212639626633,
+        "direction_within": 3.1148405241017083,
+        "level": 0.161090126351411,
+        "level_shared": 0.04530505986611112,
+        "level_within": 0.1157850664852999,
+        "long": 3.6286723816723017,
+        "short": 3.32897953274348,
+        "total": 6.957651914415781
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.8324678000360074,
+        "direction_shared": 0.7351242319748922,
+        "direction_within": 0.09734356806111513,
+        "level": 1.581059054890302e-05,
+        "level_shared": 1.5148082018650533e-05,
+        "level_within": 6.625085302524855e-07,
+        "long": 0.4159592327796497,
+        "short": 0.41652437784690655,
+        "total": 0.8324836106265563
+      },
+      "prior": {
+        "direction": 0.8329110659474117,
+        "direction_shared": 0.7352396912636432,
+        "direction_within": 0.09767137468376831,
+        "level": 2.423045971788664e-07,
+        "level_shared": 2.2733580119501738e-07,
+        "level_within": 1.496879598384901e-08,
+        "long": 0.41618744652317785,
+        "short": 0.41672386172883097,
+        "total": 0.8329113082520087
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 71.75626954360196,
+        "direction_shared": 46.975267342959974,
+        "direction_within": 24.781002200641996,
+        "level": 1.6117728898280457,
+        "level_shared": 0.3526832752884562,
+        "level_within": 1.2590896145395896,
+        "long": 36.63411493729913,
+        "short": 36.73392749613089,
+        "total": 73.36804243343002
+      },
+      "prior": {
+        "direction": 73.24313441923819,
+        "direction_shared": 48.63493652139776,
+        "direction_within": 24.60819789784043,
+        "level": 1.5857920128899559,
+        "level_shared": 0.33086454757398265,
+        "level_within": 1.2549274653159732,
+        "long": 37.59449749961287,
+        "short": 37.23442893251528,
+        "total": 74.82892643212816
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 63.111995500035455,
+        "direction_shared": 39.34359623502764,
+        "direction_within": 23.768399265007815,
+        "level": 1.5459901004670282,
+        "level_shared": 0.3829932183241096,
+        "level_within": 1.1629968821429189,
+        "long": 32.40417344065485,
+        "short": 32.25381215984763,
+        "total": 64.65798560050249
+      },
+      "prior": {
+        "direction": 64.3428945256732,
+        "direction_shared": 40.73068075284099,
+        "direction_within": 23.612213772832213,
+        "level": 1.5198249281403469,
+        "level_shared": 0.36010370652868817,
+        "level_within": 1.159721221611659,
+        "long": 33.2484540332747,
+        "short": 32.61426542053886,
+        "total": 65.86271945381355
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 8.64427404356651,
+        "direction_shared": 7.932038124389683,
+        "direction_within": 0.712235919176827,
+        "level": 0.06578278936101746,
+        "level_shared": 0.031364206821307486,
+        "level_within": 0.03441858253970997,
+        "long": 4.229941496644272,
+        "short": 4.480115336283257,
+        "total": 8.710056832927528
+      },
+      "prior": {
+        "direction": 8.900239893564986,
+        "direction_shared": 8.185361974759433,
+        "direction_within": 0.7148779188055563,
+        "level": 0.06596708474960868,
+        "level_shared": 0.03141402039907297,
+        "level_within": 0.0345530643505357,
+        "long": 4.346043466338175,
+        "short": 4.620163511976422,
+        "total": 8.966206978314595
+      },
+      "seed": 23,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "all",
+      "model": {
+        "direction": 7.6322827433914995,
+        "direction_shared": 4.375403615981623,
+        "direction_within": 3.2568791274098734,
+        "level": 0.15979362700395922,
+        "level_shared": 0.03728865864830582,
+        "level_within": 0.12250496835565337,
+        "long": 4.034697944588709,
+        "short": 3.7573784258067477,
+        "total": 7.792076370395458
+      },
+      "prior": {
+        "direction": 7.629472854011782,
+        "direction_shared": 4.3663668409702625,
+        "direction_within": 3.263106013041521,
+        "level": 0.16109036865600818,
+        "level_shared": 0.03831930499783715,
+        "level_within": 0.12277106365817106,
+        "long": 4.044859828195479,
+        "short": 3.7457033944723106,
+        "total": 7.79056322266779
+      },
+      "seed": 37,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "stock",
+      "model": {
+        "direction": 6.799982522212092,
+        "direction_shared": 3.691298421873091,
+        "direction_within": 3.1086841003390013,
+        "level": 0.15978688770989646,
+        "level_shared": 0.04424609924123531,
+        "level_within": 0.11554078846866114,
+        "long": 3.6188524191634364,
+        "short": 3.3409169907585525,
+        "total": 6.959769409921989
+      },
+      "prior": {
+        "direction": 6.79656178806437,
+        "direction_shared": 3.6817212639626633,
+        "direction_within": 3.1148405241017083,
+        "level": 0.161090126351411,
+        "level_shared": 0.04530505986611112,
+        "level_within": 0.1157850664852999,
+        "long": 3.6286723816723017,
+        "short": 3.32897953274348,
+        "total": 6.957651914415781
+      },
+      "seed": 37,
+      "year": 2020
+    },
+    {
+      "arm": "one",
+      "group": "etf",
+      "model": {
+        "direction": 0.832300221179406,
+        "direction_shared": 0.734967484806492,
+        "direction_within": 0.09733273637291416,
+        "level": 6.739294062757435e-06,
+        "level_shared": 6.43382254001236e-06,
+        "level_within": 3.0547152274507634e-07,
+        "long": 0.4158455254252732,
+        "short": 0.41646143504819566,
+        "total": 0.8323069604734687
+      },
+      "prior": {
+        "direction": 0.8329110659474117,
+        "direction_shared": 0.7352396912636432,
+        "direction_within": 0.09767137468376831,
+        "level": 2.423045971788664e-07,
+        "level_shared": 2.2733580119501738e-07,
+        "level_within": 1.496879598384901e-08,
+        "long": 0.41618744652317785,
+        "short": 0.41672386172883097,
+        "total": 0.8329113082520087
+      },
+      "seed": 37,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "all",
+      "model": {
+        "direction": 71.59782556078669,
+        "direction_shared": 46.78478893899788,
+        "direction_within": 24.813036621788797,
+        "level": 1.612327235261954,
+        "level_shared": 0.35279433416346784,
+        "level_within": 1.2595329010984861,
+        "long": 36.52144547397839,
+        "short": 36.68870732207024,
+        "total": 73.21015279604865
+      },
+      "prior": {
+        "direction": 73.24313441923819,
+        "direction_shared": 48.63493652139776,
+        "direction_within": 24.60819789784043,
+        "level": 1.5857920128899559,
+        "level_shared": 0.33086454757398265,
+        "level_within": 1.2549274653159732,
+        "long": 37.59449749961287,
+        "short": 37.23442893251528,
+        "total": 74.82892643212816
+      },
+      "seed": 37,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "stock",
+      "model": {
+        "direction": 62.987014574040984,
+        "direction_shared": 39.190537083712016,
+        "direction_within": 23.796477490328968,
+        "level": 1.5465715518042584,
+        "level_shared": 0.38305160509665526,
+        "level_within": 1.1635199467076032,
+        "long": 32.30898832790973,
+        "short": 32.224597797935516,
+        "total": 64.53358612584523
+      },
+      "prior": {
+        "direction": 64.3428945256732,
+        "direction_shared": 40.73068075284099,
+        "direction_within": 23.612213772832213,
+        "level": 1.5198249281403469,
+        "level_shared": 0.36010370652868817,
+        "level_within": 1.159721221611659,
+        "long": 33.2484540332747,
+        "short": 32.61426542053886,
+        "total": 65.86271945381355
+      },
+      "seed": 37,
+      "year": 2020
+    },
+    {
+      "arm": "ten",
+      "group": "etf",
+      "model": {
+        "direction": 8.6108109867457,
+        "direction_shared": 7.898463428864158,
+        "direction_within": 0.7123475578815404,
+        "level": 0.0657556834576956,
+        "level_shared": 0.03131932041787837,
+        "level_within": 0.034436363039817244,
+        "long": 4.212457146068665,
+        "short": 4.464109524134731,
+        "total": 8.676566670203394
+      },
+      "prior": {
+        "direction": 8.900239893564986,
+        "direction_shared": 8.185361974759433,
+        "direction_within": 0.7148779188055563,
+        "level": 0.06596708474960868,
+        "level_shared": 0.03141402039907297,
+        "level_within": 0.0345530643505357,
+        "long": 4.346043466338175,
+        "short": 4.620163511976422,
+        "total": 8.966206978314595
+      },
+      "seed": 37,
+      "year": 2020
+    }
+  ],
+  "retired_test_access": false,
+  "training_performed": false
+}

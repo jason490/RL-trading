@@ -75,3 +75,13 @@ PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.horizon_requests
 The dated evaluation is a sorted, indented copy of the verified JSON.
 The request audit reads that exact copy and the nine retrieved files.
 The seven price inputs contain no text or sentiment features.
+
+## Frozen error attribution
+
+The [error audit](../results/holding-horizon-2026-12-26/README.md#what-improved-in-the-forecasts)
+splits each pair of forecast errors into their sum and difference, each
+divided by the square root of two. Their squared values sum to the two
+original squared errors. For each component, subtract the same-date
+cross-sectional mean to isolate the residual. Multiply the squared mean
+by the instrument count to measure the shared part. Repeat within stocks
+and ETFs. This calculation uses realized labels for reporting only.

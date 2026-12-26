@@ -61,6 +61,11 @@ No seed earned positive net and short returns on either declining stock.
 The ten-session deficit versus one session grew from 0.86 to 2.06 points
 after excluding the best paired date.
 
+The [frozen error audit](holding-horizon-2026-12-26/README.md#what-improved-in-the-forecasts)
+found 3.01% lower squared error in ten-session direction averaged across
+instruments and 0.12% higher error in differences within the same date.
+This required no new training, credits or temporary files.
+
 See the [protocol](../configs/experiments/holding_horizon.json),
 [full comparison](holding-horizon-2026-12-26/README.md),
 [monthly chart](holding-horizon-2026-12-26/returns.png),
@@ -102,9 +107,8 @@ CPU session `rl-stocks-cpu-331e8d89028a` used 0.01 measured units,
 removed one verified duplicate upload of 16,453,852 bytes. The archive,
 nine ensembles, datasets and ledger remain local.
 
-Keep the horizon comparison closed. Decompose its frozen forecast errors
-into long, short and directional components before choosing another
-training target. A [sentiment study](../docs/sentiment.md) still requires
+Keep the horizon comparison closed. Test direct prediction of shared ten-session
+payoffs across the panel as a separate hypothesis. A [sentiment study](../docs/sentiment.md) still requires
 dated share-class links and broader event coverage.
 The [original news probe](sentiment-coverage-2026-12-25/README.md)
 returned zero articles from 14 queries. Preserve missingness. Test tone

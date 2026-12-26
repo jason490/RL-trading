@@ -101,3 +101,34 @@ reaching 42.347074 cumulative units. Colab showed 199.75 units and no
 active sessions. [Cleanup](cleanup.json) verified 919 upload members
 and removed the 16,453,852-byte duplicate. The datasets, nine ensembles,
 archive, receipts and ledger remain local. Temporary checkout removed.
+
+## What improved in the forecasts
+
+The [error audit](errors.json) restored all nine ensembles and reconciled
+18 annual model error totals and their historical references. It reused
+the 18,876 mature observations per seed and horizon. No fit, new trading
+path, threshold change or Colab allocation occurred.
+
+Positive percentages indicate lower squared error than the corresponding
+historical mean forecast. Pool losses before calculating ratios. The
+directional component compares long and short payoffs. Its shared part
+measures errors in the daily average across instruments. The remainder
+measures errors in differences among instruments on the same date.
+
+| Horizon and group | Short | Long | Direction | Shared direction | Within date |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| One session, all | −0.18% | +0.18% | −0.01% | −0.17% | +0.15% |
+| Ten sessions, all | +1.24% | +1.99% | +1.67% | +3.01% | −0.12% |
+| Ten sessions, stocks | +1.05% | +1.96% | +1.57% | +3.01% | −0.10% |
+| Ten sessions, ETFs | +2.69% | +2.24% | +2.49% | +2.73% | −0.12% |
+
+The ten-session shared direction improved by 1.10%, 3.24% and 3.44%
+in 2018, 2019 and 2020. Within-date improvements were +0.27%, +0.75%
+and −0.74%. Shared directional gains accounted for 104.65% of the net
+squared error saved. The other components erased some of this gain.
+Lower errors alone did not change the strategy's requests. A separate
+experiment can test direct prediction of the average payoff across all
+accounts, using each trading date as one observation.
+
+Reproduce with
+`PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.horizon_errors`.
