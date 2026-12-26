@@ -95,3 +95,41 @@ showed 199.75 units and zero assignments. [Cleanup](cleanup.json)
 verified 932 upload members and removed 8,831,304 duplicate bytes.
 The archive, 18 models, immutable payload and receipts remain local.
 The temporary checkout and chart preview were removed.
+
+## Overlapping outcomes
+
+The [forecast sensitivity check](overlap.json) restored the same 18
+ensembles. It recomputed the original directional squared errors for
+all 726 completed targets per seed. It did not change any trades.
+
+Each row compares a forecast with its eligible historical mean. Positive
+values indicate lower squared error. The June column excludes the 11
+outcomes whose entry through exit interval includes June 11, the largest
+daily contributor to ridge's return lead. The last column removes the
+11 outcomes touching April 6, the date associated with the largest
+combined squared error savings in both models and every seed. These are
+separate checks. Both dates are in 2020.
+
+| Model | All dates | Positive offsets | Exclude June 11 | Exclude April 6 |
+| --- | ---: | ---: | ---: | ---: |
+| Ridge 11 | +2.96% | 8/10 | +2.72% | −1.61% |
+| Ridge 23 | +3.59% | 9/10 | +3.36% | −1.37% |
+| Ridge 37 | +3.99% | 10/10 | +3.79% | −1.28% |
+| Ridge pooled | +3.51% | 9/10 | +3.29% | −1.42% |
+| Extra Trees 11 | −0.54% | 4/10 | −0.59% | −3.26% |
+| Extra Trees 23 | −0.01% | 7/10 | −0.03% | −2.75% |
+| Extra Trees 37 | −0.17% | 6/10 | −0.15% | −2.54% |
+| Extra Trees pooled | −0.24% | 5/10 | −0.26% | −2.85% |
+
+Taking every tenth start date gives ten offsets with 72 or 73 observations
+each. Within an offset consecutive targets meet at an exit and entry open.
+Across offsets the windows overlap, so the ten scores are dependent.
+A large move can enter every offset. The April date was identified after
+observing errors. Its removal is a stress check, with no causal claim about
+a single day's forecast or estimate of future performance.
+
+The apparent forecasting and trading advantages concentrated in different
+windows. Both checks support closing this family. A future study should
+measure sensitivity to extreme outcomes before extending training and
+keep the original net account metrics for evaluation. The audit used
+no Colab session and retained only the compact JSON alongside the code.

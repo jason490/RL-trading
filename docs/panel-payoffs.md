@@ -63,3 +63,14 @@ restoration, reference account paths and original error audit. Compare
 the parsed JSON with the [dated evaluation](../results/panel-payoffs-2026-12-26/evaluation.json).
 The [report and chart](../results/panel-payoffs-2026-12-26/README.md)
 show why neither method advanced. Do not start the closed controller again.
+
+## Overlap diagnostic
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.panel_overlap`
+to reproduce the [overlap analysis](../results/panel-payoffs-2026-12-26/README.md#overlapping-outcomes).
+Partition scored start dates by index modulo ten across year boundaries.
+For each model and seed compare directional squared errors with the
+eligible annual historical mean. Average losses across seeds before
+computing the pooled reduction. Verify each outcome's release against
+the session ten rows ahead. Exclusions include the entry and exit opens.
+The search for the largest overlapping savings is descriptive only.

@@ -39,6 +39,13 @@ cash for four sessions in June 2020. June 11 accounted for 4.81 points
 of ridge's 5.09-point lead. Neither model requested shorts or earned
 positive total and short returns on either declining stock.
 
+The [overlap audit](panel-payoffs-2026-12-26/README.md#overlapping-outcomes)
+found ridge improved on the historical mean in nine of ten starting
+offsets. Removing the 11 outcomes touching April 6, 2020 changed its
+3.51% error reduction to a 1.42% increase. Removing those touching
+June 11 left a 3.29% reduction. This retrospective sensitivity check
+used frozen forecasts only. No new Colab usage or trades.
+
 See the [full results](panel-payoffs-2026-12-26/README.md),
 [monthly chart](panel-payoffs-2026-12-26/returns.png),
 [hashes, curves and gates](panel-payoffs-2026-12-26/evaluation.json),
@@ -92,9 +99,9 @@ units, with 0.00 measured at display precision. The ledger reached
 8,831,304-byte duplicate upload. We retained the archive, all 18 models,
 source hashes, training payload and ledger.
 
-Close the shared exposure comparison. Before another fit, check whether
-ridge's reduction in forecast error is concentrated in overlapping
-outcomes from the same market move. Keep the 20-session limit and costs
+Close the shared exposure comparison. For a distinct follow-up, investigate
+whether a robust regression loss can reduce dependence on extreme
+outcomes. Require robustness checks before considering any extension. Keep the 20-session limit and costs
 unchanged. Sentiment remains disabled pending share-class evidence and
 wider coverage. Keep the interrupted PPO/TRPO replay stopped and the
 retired test closed.

@@ -1,0 +1,481 @@
+{
+  "cells": {
+    "ridge-11": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": 0.027224427505043836,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.01605380689827962,
+        "rows": 715
+      },
+      "full": {
+        "reduction": 0.02964258056619473,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.00742675296414097,
+          "rows": 73
+        },
+        {
+          "reduction": 0.03412847278470865,
+          "rows": 73
+        },
+        {
+          "reduction": -0.005144089883984737,
+          "rows": 73
+        },
+        {
+          "reduction": 0.02867163646902071,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04502970432277409,
+          "rows": 73
+        },
+        {
+          "reduction": 0.019161132610638787,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04529152022532634,
+          "rows": 72
+        },
+        {
+          "reduction": 0.043236752225565445,
+          "rows": 72
+        },
+        {
+          "reduction": 0.05463493434501021,
+          "rows": 72
+        },
+        {
+          "reduction": 0.014780698851264429,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 8,
+      "strongest_date": "2020-04-06"
+    },
+    "ridge-23": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": 0.03360228488031558,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.013728348432019422,
+        "rows": 715
+      },
+      "full": {
+        "reduction": 0.035903601900065585,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.00284391295180364,
+          "rows": 73
+        },
+        {
+          "reduction": 0.041268358271044914,
+          "rows": 73
+        },
+        {
+          "reduction": 0.009771063883158515,
+          "rows": 73
+        },
+        {
+          "reduction": 0.038669933634063014,
+          "rows": 73
+        },
+        {
+          "reduction": 0.045741767208381856,
+          "rows": 73
+        },
+        {
+          "reduction": 0.026790925868648174,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04535921608546922,
+          "rows": 72
+        },
+        {
+          "reduction": 0.04942518031089649,
+          "rows": 72
+        },
+        {
+          "reduction": 0.06056574884327126,
+          "rows": 72
+        },
+        {
+          "reduction": 0.02318086712296208,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 9,
+      "strongest_date": "2020-04-06"
+    },
+    "ridge-37": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": 0.03786820310881578,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.012818367490079696,
+        "rows": 715
+      },
+      "full": {
+        "reduction": 0.03987236048697662,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": 0.005904921295521448,
+          "rows": 73
+        },
+        {
+          "reduction": 0.0466433408939777,
+          "rows": 73
+        },
+        {
+          "reduction": 0.0142556127847,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04251275849592395,
+          "rows": 73
+        },
+        {
+          "reduction": 0.05395374115845797,
+          "rows": 73
+        },
+        {
+          "reduction": 0.02980926223039959,
+          "rows": 73
+        },
+        {
+          "reduction": 0.05044976942666213,
+          "rows": 72
+        },
+        {
+          "reduction": 0.05037543435128766,
+          "rows": 72
+        },
+        {
+          "reduction": 0.06394699646218982,
+          "rows": 72
+        },
+        {
+          "reduction": 0.020813728315593805,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 10,
+      "strongest_date": "2020-04-06"
+    },
+    "ridge-mean": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": 0.03289830516472503,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.014200174273459654,
+        "rows": 715
+      },
+      "full": {
+        "reduction": 0.035139514317745646,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.0014552482068077577,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04068005731657709,
+          "rows": 73
+        },
+        {
+          "reduction": 0.006294195594624741,
+          "rows": 73
+        },
+        {
+          "reduction": 0.036618109533002596,
+          "rows": 73
+        },
+        {
+          "reduction": 0.04824173756320438,
+          "rows": 73
+        },
+        {
+          "reduction": 0.025253773569895444,
+          "rows": 73
+        },
+        {
+          "reduction": 0.0470335019124859,
+          "rows": 72
+        },
+        {
+          "reduction": 0.04767912229591664,
+          "rows": 72
+        },
+        {
+          "reduction": 0.05971589321682369,
+          "rows": 72
+        },
+        {
+          "reduction": 0.01959176476327351,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 9,
+      "strongest_date": "2020-04-06"
+    },
+    "trees-11": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": -0.005880519099878745,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.03259449676903148,
+        "rows": 715
+      },
+      "full": {
+        "reduction": -0.005388215499803728,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.04466814519732343,
+          "rows": 73
+        },
+        {
+          "reduction": -0.00787491723676581,
+          "rows": 73
+        },
+        {
+          "reduction": 0.009902339335713828,
+          "rows": 73
+        },
+        {
+          "reduction": 0.00778518989660093,
+          "rows": 73
+        },
+        {
+          "reduction": 0.005791189057117618,
+          "rows": 73
+        },
+        {
+          "reduction": -0.007325777836829861,
+          "rows": 73
+        },
+        {
+          "reduction": 0.011595356195653439,
+          "rows": 72
+        },
+        {
+          "reduction": -0.001952037871082668,
+          "rows": 72
+        },
+        {
+          "reduction": -0.005774723255663083,
+          "rows": 72
+        },
+        {
+          "reduction": -0.03618591644852476,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 4,
+      "strongest_date": "2020-04-06"
+    },
+    "trees-23": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": -0.0002826393304005137,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.02748985739960319,
+        "rows": 715
+      },
+      "full": {
+        "reduction": -5.906014213175048e-05,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.034975715824078435,
+          "rows": 73
+        },
+        {
+          "reduction": 0.00011154772059729368,
+          "rows": 73
+        },
+        {
+          "reduction": 0.016919422655905625,
+          "rows": 73
+        },
+        {
+          "reduction": 0.011188797842706433,
+          "rows": 73
+        },
+        {
+          "reduction": 0.010640626630674888,
+          "rows": 73
+        },
+        {
+          "reduction": 2.56005336924936e-05,
+          "rows": 73
+        },
+        {
+          "reduction": 0.012419160255391137,
+          "rows": 72
+        },
+        {
+          "reduction": 0.0028238569568814764,
+          "rows": 72
+        },
+        {
+          "reduction": -0.0006496967406748322,
+          "rows": 72
+        },
+        {
+          "reduction": -0.03111222704037142,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 7,
+      "strongest_date": "2020-04-06"
+    },
+    "trees-37": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": -0.0015113647597304602,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.025360936437574866,
+        "rows": 715
+      },
+      "full": {
+        "reduction": -0.0016907473863265743,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.03499482141808885,
+          "rows": 73
+        },
+        {
+          "reduction": -0.006132243257138237,
+          "rows": 73
+        },
+        {
+          "reduction": 0.014624683853721954,
+          "rows": 73
+        },
+        {
+          "reduction": 0.005268105316726168,
+          "rows": 73
+        },
+        {
+          "reduction": 0.005926428475511281,
+          "rows": 73
+        },
+        {
+          "reduction": -0.003775540095902974,
+          "rows": 73
+        },
+        {
+          "reduction": 0.012202608533064874,
+          "rows": 72
+        },
+        {
+          "reduction": 0.00345511108945884,
+          "rows": 72
+        },
+        {
+          "reduction": 0.0024681635637114896,
+          "rows": 72
+        },
+        {
+          "reduction": -0.027757722764625292,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 6,
+      "strongest_date": "2020-04-06"
+    },
+    "trees-mean": {
+      "event": "2020-06-11",
+      "excluding_event": {
+        "reduction": -0.0025581743966698323,
+        "rows": 715
+      },
+      "excluding_strongest": {
+        "reduction": -0.028481763535403104,
+        "rows": 715
+      },
+      "full": {
+        "reduction": -0.0023793410094206102,
+        "rows": 726
+      },
+      "offsets": [
+        {
+          "reduction": -0.0382128941464972,
+          "rows": 73
+        },
+        {
+          "reduction": -0.0046318709244355105,
+          "rows": 73
+        },
+        {
+          "reduction": 0.013815481948447172,
+          "rows": 73
+        },
+        {
+          "reduction": 0.008080697685344584,
+          "rows": 73
+        },
+        {
+          "reduction": 0.0074527480544347435,
+          "rows": 73
+        },
+        {
+          "reduction": -0.0036919057996800397,
+          "rows": 73
+        },
+        {
+          "reduction": 0.012072374994703261,
+          "rows": 72
+        },
+        {
+          "reduction": 0.0014423100584193271,
+          "rows": 72
+        },
+        {
+          "reduction": -0.0013187521442088457,
+          "rows": 72
+        },
+        {
+          "reduction": -0.031685288751173823,
+          "rows": 72
+        }
+      ],
+      "positive_offsets": 5,
+      "strongest_date": "2020-04-06"
+    }
+  },
+  "decisions_changed": false,
+  "development_evaluated": false,
+  "evaluation_sha256": "f686722307edb3aa6d7dd3a2f65b2ffa33611b93dfec33f0eaf0a31ee32eea4d",
+  "retired_test_access": false,
+  "training_performed": false
+}
