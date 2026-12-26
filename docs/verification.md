@@ -6,6 +6,14 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Daily strategy inputs — 2026-12-26
+
+The [optional EMA/SMI builder](strategy-inputs.md) matched all six derived
+fields from the strategy reference on 320 synthetic daily bars. A local
+schema check returned 293,507 usable rows across all 111 train series
+when restarted from the first retained bar. No performance claim follows
+from this check. No saved model was changed.
+
 ## Stock transfer replay — 2026-12-26
 
 The [two-model replay](../results/stock-transfer-2026-12-26/README.md)
