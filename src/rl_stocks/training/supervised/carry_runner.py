@@ -18,23 +18,40 @@ from rl_stocks.training.supervised.carry_spec import PAYLOAD, PROTOCOL, protocol
 from rl_stocks.training.supervised.forest_spec import verify_forest_environment
 
 
-def check_record(record, meta, xp):
+def horizon_summary(p):
+    forecast, one = summarize(p)
+    _, ten = summarize(p[:, :, [2, 3, 0, 1]])
+    return forecast, np.stack((one, ten), axis=1)
+
+
+def check_record(record, meta, xp, *, summary=summarize):
     if canonical(record["metadata"]) != canonical(meta):
         raise ValueError("carry fold or preprocessing mismatch")
-    forecast, decisions = summarize(predict(record["weights"], xp))
+    forecast, decisions = summary(predict(record["weights"], xp))
     np.testing.assert_allclose(forecast, np.asarray(record["forecast"]), rtol=0, atol=1e-12, strict=True)
     np.testing.assert_array_equal(decisions, np.asarray(record["decisions"]), strict=True)
     return forecast, decisions
 
 
-def run(root, *, peer_study=False):
+def check_horizons(record, meta, xp):
+    return check_record(record, meta, xp, summary=horizon_summary)
+
+
+def run(root, *, peer_study=False, horizon_study=False):
     from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.linear_model import Ridge
     from threadpoolctl import threadpool_limits
 
-    if peer_study:
+    summary = summarize
+    if horizon_study and peer_study:
+        raise ValueError("select exactly one study")
+    if horizon_study:
+        from rl_stocks.training.supervised import horizon
+        spec, payload, study = horizon.protocol(), horizon.PAYLOAD, horizon.PROTOCOL
+        batches, directory, summary = horizon.folds, "horizon", horizon_summary
+    elif peer_study:
         from rl_stocks.training.supervised import peer
         spec, payload, study, batches, directory = peer.protocol(), peer.PAYLOAD, peer.PROTOCOL, peer.folds, "peer"
     else:
@@ -58,11 +75,11 @@ def run(root, *, peer_study=False):
                     model.intercept_ += np.asarray(meta["offsets"][i])
                 weights.append(np.column_stack((model.intercept_, model.coef_)).tolist())
                 native.append(model.predict(xp))
-            forecast, decisions = summarize(np.asarray(native))
+            forecast, decisions = summary(np.asarray(native))
             path = models / (key + ".json")
             path.write_bytes(canonical(dict(metadata=meta, weights=weights, forecast=forecast.tolist(),
                                             decisions=decisions.tolist())))
-            check_record(json.loads(path.read_bytes()), meta, xp)
+            check_record(json.loads(path.read_bytes()), meta, xp, summary=summary)
             files[path.name] = checksum(path)
             export_artifacts(output)
             print(key, "verified", len(xp), flush=True)
@@ -75,6 +92,6 @@ def run(root, *, peer_study=False):
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] not in ([], ["--peer"]):
+    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"]):
         raise ValueError("unexpected ridge study")
-    run(Path.cwd(), peer_study=sys.argv[1:] == ["--peer"])
+    run(Path.cwd(), peer_study="--peer" in sys.argv, horizon_study="--horizon" in sys.argv)

@@ -51,6 +51,21 @@ class SupervisedJob(TrpoSmokeJob):
                     archive_sha256=checksum(archive), session=self.session, cleanup_verified=True)
 
 
+class ExpiringSupervisedJob(SupervisedJob):
+    """Arm an owned-kernel expiry before uploading data or installing dependencies."""
+
+    def setup_operation(self, script, timeout):
+        if script == "check_colab_kernel.py":
+            self.operation(["exec", "-s", self.session, "--timeout", str(timeout),
+                            "--env", "RL_ALLOCATION_DEADLINE=" + str(self.ledger.active["deadline"]),
+                            "-f", str(self.root / "scripts/check_peer_kernel.py")], timeout)
+            return
+        kernel = json.loads((self.output / "kernel.json").read_bytes())
+        if kernel.get("expiry_armed") != self.ledger.active["deadline"]:
+            raise ValueError("owned kernel expiry missing")
+        super().setup_operation(script, timeout)
+
+
 def launch(job, payload_id):
     parser = argparse.ArgumentParser(description=job.kind)
     parser.add_argument("--cli-python", required=True)

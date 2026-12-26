@@ -3,7 +3,7 @@
 import json
 
 from rl_stocks.inference.bundle import checksum
-from rl_stocks.runtime.colab.supervised import SupervisedJob, launch, verify_matrix
+from rl_stocks.runtime.colab.supervised import ExpiringSupervisedJob, launch, verify_matrix
 from rl_stocks.training.supervised.carry_runner import check_record
 from rl_stocks.training.supervised.peer import PAYLOAD, PROTOCOL, folds, protocol, validate
 
@@ -18,7 +18,7 @@ def verify(folder, dataset, source, source_hash):
                          protocol_id=PROTOCOL, cells=cells, check=check_record, directory="peer", count=18)
 
 
-class PeerJob(SupervisedJob):
+class PeerJob(ExpiringSupervisedJob):
     verify = staticmethod(verify)
     cells = staticmethod(cells)
     runtime_sha256 = PROTOCOL
@@ -53,17 +53,6 @@ class ReviewedPeerJob(PeerJob):
 
     def admission_record(self):
         return dict(super().admission_record(), interruption_sha256=INTERRUPTION)
-
-    def setup_operation(self, script, timeout):
-        if script == "check_colab_kernel.py":
-            self.operation(["exec", "-s", self.session, "--timeout", str(timeout),
-                            "--env", "RL_ALLOCATION_DEADLINE=" + str(self.ledger.active["deadline"]),
-                            "-f", str(self.root / "scripts/check_peer_kernel.py")], timeout)
-            return
-        kernel = json.loads((self.output / "kernel.json").read_bytes())
-        if kernel.get("expiry_armed") != self.ledger.active["deadline"]:
-            raise ValueError("owned kernel expiry missing")
-        super().setup_operation(script, timeout)
 
 
 if __name__ == "__main__":

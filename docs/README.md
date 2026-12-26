@@ -6,6 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
+| Holding horizon | [One-session and ten-session forecasts](holding-horizon.md) | Matched rolling targets, common purge and switching controls |
 | Peer comparison | [Peer-relative payoff regression](peer-payoffs.md) | Same-date inputs and stock-specific forecast checks |
 | Overnight exposure | [First tradable overnight return](eligible-carry.md) | Open-to-open labels, paired resampling and forecast comparisons |
 | Sentiment | [News and filing tone](sentiment.md) | Historical source coverage, publication timing and proposed feature comparisons |
