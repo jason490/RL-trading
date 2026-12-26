@@ -1,8 +1,27 @@
 # Latest research statistics
 
-Last source audit and last completed model comparison on December 26, 2026.
+Last frozen replay and last completed training comparison on December 26, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Different stocks on the same dates · December 26, 2026
+
+[Two frozen ridge models](stock-transfer-2026-12-26/README.md) reproduced
+their original paths and traded all 85 stocks outside their fitting panel.
+From January 2, 2018 through December 2, 2020, separated ridge earned
+**36.43% versus 30.14% for holding**, with −42.43% mean drawdown.
+Seeds 11, 23 and 37 earned 29.05%, 36.97% and 43.27%. One-session ridge
+earned **29.14%** with −43.06% drawdown, from 23.91%, 33.00% and 30.51%.
+Averaging each stock across seeds, the models beat holding on 51 and 43
+of 85 respectively. Thirteen and three of 24 declining stocks had both
+positive net returns and short gains. Both models lagged holding on the
+original stocks. There were no unfamiliar ETFs.
+
+[Chart](stock-transfer-2026-12-26/returns.png) · [All six cells, original
+stocks, ETFs and transfer accounts](stock-transfer-2026-12-26/transfer.json)
+· [Protocol](../configs/experiments/stock_transfer.json). No new training,
+checkpoint selection, Colab charges or staging files. The dates were reused.
+No promotion. Keep the retired test closed.
 
 ## Daily panel forecasts · December 26, 2026
 

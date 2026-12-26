@@ -6,6 +6,10 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
+The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
+checked 85 stocks outside the fitting panel. Different dates and independent
+ETF evidence remain open requirements for assessing generalization.
+
 The [December 26 daily panel comparison](results/panel-payoffs-2026-12-26/README.md)
 closed without promotion. The trees reproduced always-long trading.
 Check overlapping outcome concentration before any further fitting.

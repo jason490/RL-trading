@@ -6,6 +6,12 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Stock transfer replay — 2026-12-26
+
+The [two-model replay](../results/stock-transfer-2026-12-26/README.md)
+matched all six saved reference path hashes and reproduced the report
+byte for byte. All 218 focused tests passed. No session was needed.
+
 ## Daily panel comparison — 2026-12-26
 
 A [Colab CPU run](../results/panel-payoffs-2026-12-26/README.md)

@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 26 stock transfer](stock-transfer-2026-12-26/README.md)
+compares frozen ridge models on 85 additional stocks. Separated ridge
+earned 36.43% versus 30.14% for holding on reused dates.
+
 [December 26 daily panel models](panel-payoffs-2026-12-26/README.md)
 returned 48.37% for ridge and 43.28% for Extra Trees against 56.45% for
 holding. See the [chart](panel-payoffs-2026-12-26/returns.png).
