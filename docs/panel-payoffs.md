@@ -74,3 +74,19 @@ eligible annual historical mean. Average losses across seeds before
 computing the pooled reduction. Verify each outcome's release against
 the session ten rows ahead. Exclusions include the entry and exit opens.
 The search for the largest overlapping savings is descriptive only.
+
+## Preregistered robust loss comparison
+
+The [Huber comparison](../configs/experiments/robust_panel.json) asks
+whether limiting the influence of large training errors reduces reliance
+on overlapping extreme outcomes. Run
+`python -m rl_stocks.training.supervised.robust_spec` to check the saved
+evidence and input identity locally without writing another dataset.
+The preflight verified the original 2,497 rows. Training remains pending.
+
+Use identical folds, draws, costs, features and execution in both arms.
+Do not add strategy inputs to this comparison. Compare Huber with
+paired ridge and the past mean on the original uncapped squared errors.
+Require positive savings even after excluding all labels touching any
+one session. The economic checks still use actual simulated net returns.
+This remains a retrospective study with no selection or trading authority.

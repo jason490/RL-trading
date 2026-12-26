@@ -1,0 +1,50 @@
+{
+  "schema": "robust-panel-v1",
+  "hypothesis": "Limiting the influence of large payoff residuals in training improves panel forecasts, reduces dependence on any one overlapping event and improves net trading results relative to paired ridge.",
+  "evidence_sha256": "d2c335ded7b09578b62a822ab5bb3e4c3bdbc35db5a8632d56b8a3550e7fb57a",
+  "input": "0bad98a8e45b49e182b922ebc0844364796c1adc7e178e496688d4895fb035ca",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "period": [
+    "2018-01-02",
+    "2020-12-02"
+  ],
+  "years": [
+    2018,
+    2019,
+    2020
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "arms": [
+    "ridge",
+    "huber"
+  ],
+  "features": "One row per date. Equal average of each original daily input over all 26 accounts at the same decision timestamp. No text, future membership or cross-date imputation.",
+  "targets": "Panel mean of each executable ten-session short and long outcome. Unchanged horizon-v1 release times. Each yearly expanding fold fits normalization and models only on labels released strictly before the first decision. Keep ten incomplete dates for execution only.",
+  "fit": "Final fit only. Reproduce each frozen paired ridge control. Use identical inputs, draws, preprocessor and L2 penalty for two independent linear Huber regressions with unpenalized intercept. Per draw and side fix delta to 1.345 times 1.4826 times the median absolute deviation from the training median. Solve by iteratively reweighted least squares from ridge. Check the gradient of mean Huber plus 0.125 times squared coefficient norm. No checkpoint selection.",
+  "replicates": 16,
+  "block": 20,
+  "ridge": 0.25,
+  "margin": 0.0006,
+  "decision": "One shared daily request. Start long. Require forecast advantage above six basis points plus one paired standard deviation across replicates. Use original separate accounts, next-open execution, full exposures, mandatory protections, borrow, impact, fees and holding limits unchanged.",
+  "gate": "Huber directional (long minus short) squared error below both eligible past mean and paired ridge pooled and in at least two of three years against both together. Net return higher than both ridge and always long, retaining positive gains over each after subtracting its best paired date. Stock and ETF excess and median stock excess at least -2pp and mean drawdown worsening at most 2pp relative to holding. Require the seed mean and at least two seeds. No tuning, development evaluation, retired test or promotion. Short results reporting only. Additionally require positive pooled squared error savings over both references even after deleting all entry-through-exit windows touching any one session, independently per comparison and seed or seed mean.",
+  "minimum_seeds": 2,
+  "minimum_years": 2,
+  "tolerance": 0.02,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "timeout_seconds": 3600,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/robust-panel-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "reference": "f686722307edb3aa6d7dd3a2f65b2ffa33611b93dfec33f0eaf0a31ee32eea4d",
+  "delta_multiplier": 1.345,
+  "mad_scale": 1.4826,
+  "max_iterations": 200,
+  "gradient_tolerance": 1e-10
+}
