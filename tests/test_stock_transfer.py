@@ -35,3 +35,23 @@ def test_extra_stock_inputs_use_only_completed_bars_and_original_market():
     bars[-1]["available_time"] = bars[-2]["available_time"]
     with pytest.raises(ValueError, match="calendar"):
         transfer_rows({"X": episode}, calendar, market)
+
+
+def test_directional_transfer_checks_existing_paths_universe_and_holding():
+    from rl_stocks.evaluation.directional_transfer import verify
+    from rl_stocks.evaluation.stock_transfer import forecasts
+
+    symbols = set(range(85))
+    ref = dict(holding_sha256="held", paths_sha256="previous")
+    row = dict(ref, transfer=dict(symbols=dict.fromkeys(symbols)))
+    verify(row, ref, symbols, repeat=True)
+    changed = dict(row, paths_sha256="new")
+    verify(changed, ref, symbols, repeat=False)
+    with pytest.raises(ValueError):
+        verify(changed, ref, symbols, repeat=True)
+    with pytest.raises(ValueError):
+        verify(dict(row, holding_sha256="different"), ref, symbols, repeat=False)
+    with pytest.raises(ValueError):
+        verify(row, ref, set(range(1, 86)), repeat=True)
+    with pytest.raises(ValueError):
+        forecasts("one", None, None, None, choice=lambda x: x)

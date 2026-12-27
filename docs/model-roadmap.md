@@ -132,3 +132,22 @@ Run from the root with the verified datasets and archived models.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.directional_choice
 ```
+
+### Transfer check for both action sets
+
+The [original comparison](../results/directional-choice-2026-12-27/README.md)
+failed. Preserve that decision. Use the same seeds and original annual
+fits, daily and separated, with and without voluntary cash. Replay all
+85 additional stocks on the [existing calendar](../configs/experiments/stock_transfer.json).
+Require each original panel path and each additional holding path to
+match, including the earlier separated model's three transfer paths
+with cash enabled. Keep the original 26-symbol market inputs. Report
+all 12 cells, monthly returns, drawdown, positive total and short
+contributions on declining stocks, and the proportion of stocks beating
+holding after averaging across seeds. This checks dependence on the
+stocks used for fitting. Dates are shared, so it cannot prove the
+models will generalize to other periods. No tuning or promotion.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.directional_transfer
+```

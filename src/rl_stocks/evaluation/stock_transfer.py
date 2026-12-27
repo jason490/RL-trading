@@ -68,7 +68,9 @@ def transfer_rows(extra, calendar, market):
     return windows, rows
 
 
-def forecasts(arm, payload, original, transfer):
+def forecasts(arm, payload, original, transfer, *, choice=None):
+    if arm not in ("one", "daily", "separated") or (arm == "one" and choice is not None):
+        raise ValueError("registered transfer arm required")
     one = arm == "one"
     source, module, folder = ((horizon_requests, horizon, "horizon") if one else
                               (carry_concentration, carry_data, "carry"))
@@ -88,12 +90,15 @@ def forecasts(arm, payload, original, transfer):
             raise ValueError("model or decision order changed")
         record = json.loads(file.read_bytes())
         decisions = check_horizons(record, meta, xp)[1][:, 0] if one else check_record(record, meta, xp)[1]
+        if choice is not None:
+            decisions = choice(predict(record["weights"], xp)[:, :, :2])
         table = tables.setdefault(meta["seed"], {})
         table.update(zip(map(tuple, ids), decisions.tolist(), strict=True))
         norm = normalizer_from(record["metadata"]["normalizer"])
-        names = NAMES if one else carry_data.FIELDS
+        names = NAMES if arm in ("one", "daily") else carry_data.FIELDS
         values = [norm.transform(x[:len(names)], names) for _, x in transfer[year]]
-        _, choices = summarize(predict(record["weights"], values))
+        predictions = predict(record["weights"], values)
+        choices = summarize(predictions)[1] if choice is None else choice(predictions[:, :, :2])
         table.update(zip((k for k, _ in transfer[year]), choices.tolist(), strict=True))
     return report, tables
 
