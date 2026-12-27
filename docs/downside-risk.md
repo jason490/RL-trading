@@ -91,3 +91,48 @@ PY
 A positive long advantage means requesting long for five sessions would
 have left more equity than the original request. Counts cover complete
 blocks only. These values are diagnostic and never enter model selection.
+
+## One-session loss forecasts
+
+The [drawdown audit](../results/drawdown-windows-2026-12-27/README.md)
+identified a shared trough month on both stock panels. The separate
+[session risk study](../configs/experiments/session_risk.json) asks whether
+the model can anticipate losses on the next complete executable trade.
+Each outcome starts flat at the next open and exits by the following
+open. A net loss of at least 2% counts as an event, including actual
+protection, borrowing, impact, fees and corporate actions in the original
+[payoff simulation](eligible-carry.md). Score short and long separately.
+Omit the final entry without a complete outcome.
+
+Use annual 2018, 2019 and 2020 folds of the original 26 instruments.
+The seven daily inputs plus 12 own and market return fields compete
+against a volatility-only model and each side's eligible past frequency.
+Only outcomes released strictly before the first forecast of each year
+enter preprocessing and fitting. Draw 16 circular 20-date block samples
+per seed, shared by models and sides. Fit unweighted logistic regression
+with C of 0.01 for each side on Colab CPU. Use only the final fits.
+
+Average squared probability error across individual examples and sides.
+Require at least 1% lower pooled error versus each reference, improvement
+in at least two years and lower errors separately for each side. For
+each comparison require positive pooled gains after excluding both the
+entries and exits touching any one session. Independently remove every
+outcome touching March 2020. Count each excluded outcome once.
+Apply the checks to the average losses across seeds and at least two of
+seeds 11, 23 and 37. Preserve failures. A passing forecast only permits
+designing a subsequent sizing study. This job has no trading actions,
+checkpoint selection, later evaluation or account returns.
+
+Run the following once from a clean committed checkout with the retained
+carry dataset, verified Colab CLI and shared ledger. The job checks the
+kernel before setup and enforces a one-hour timeout and 0.25-unit limit.
+Replace the shell variables with the installed CLI interpreter, owned
+session name and intended immutable result path.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python -m rl_stocks.training.supervised.session_risk_data
+.venv/bin/python -m rl_stocks.runtime.colab.session_risk --cli-python "$CLI_PYTHON"
+.venv/bin/python -m rl_stocks.evaluation.session_risk "artifacts/colab/$SESSION" --output "$RESULT"
+.venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
+```
