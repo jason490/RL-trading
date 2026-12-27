@@ -1,37 +1,42 @@
 # Latest research statistics
 
-Last frozen replay and last completed training comparison on December 26, 2026.
+Latest comparison verified December 27, 2026. Last training run December 26.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
-## Robust panel regression · December 26, 2026
+## Daily EMA/SMI · December 27, 2026
 
-**Huber returned 43.28%, ridge 48.37% and holding 56.45%. No seed passed.**
-The [full comparison](robust-panel-2026-12-26/README.md) covers January 2,
-2018 through December 2, 2020 on 22 stocks and four ETFs. Each row is a
-final fit across annual folds with no checkpoint selection. Returns are
-cumulative. Drawdown averages individual maximum drawdowns.
+**EMA/SMI returned 48.38%, original ridge 44.14% and holding 56.45%.**
+[No seed passed](ema-smi-2026-12-27/README.md). Stock performance improved
+over ridge while ETF returns fell. The extra inputs increased directional
+squared error by 0.032% versus ridge. Keep the seven daily inputs as the control.
 
-| Arm and seed | Net | Stocks | ETFs | Drawdown | Stocks ahead |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Holding | 56.45% | 58.15% | 47.15% | −36.05% | — |
-| Always long | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
-| Ridge 11 | 50.44% | 50.52% | 49.97% | −40.45% | 6/22 |
-| Ridge 23 | 51.38% | 51.45% | 51.04% | −40.45% | 9/22 |
-| Ridge 37 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
-| Huber 11 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
-| Huber 23 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
-| Huber 37 | 43.28% | 43.85% | 40.14% | −40.48% | 4/22 |
+Cumulative returns cover January 2, 2018 through December 2, 2020.
+Each of 22 stocks and four ETFs started with $100,000. Results include
+the same costs, protections and 20-session limit. Drawdown averages
+individual account maximum drawdowns. Median excess compares each stock
+with its own holding return, in percentage points.
 
-Huber requested long every day. Neither model shorted, so neither
-achieved positive net returns with short gains on either declining stock.
-Huber lowered pooled forecast error by 0.061% versus ridge. Excluding
-windows touching April 6, 2020 left error 1.107% higher. The comparison
-is closed without promotion, development scoring or retired-test access.
+| Model | Net | Stocks | ETFs | Drawdown | Median excess | Mean costs | Stocks ahead |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 56.45% | 58.15% | 47.15% | −36.05% | 0.00 | — | — |
+| Always long | 43.28% | 43.85% | 40.14% | −40.48% | −11.29 | $2,774 | 4/22 |
+| Ridge 11 | 43.86% | 45.75% | 33.50% | −36.11% | +0.57 | $2,420 | 11/22 |
+| Ridge 23 | 42.97% | 43.69% | 39.04% | −35.06% | −8.12 | $2,256 | 10/22 |
+| Ridge 37 | 45.59% | 46.30% | 41.68% | −36.76% | −3.08 | $2,488 | 10/22 |
+| Ridge mean | 44.14% | 45.25% | 38.07% | −35.98% | −3.54 | $2,388 | — |
+| EMA/SMI 11 | 41.30% | 43.83% | 27.39% | −36.00% | +0.57 | $2,430 | 11/22 |
+| EMA/SMI 23 | 48.79% | 50.32% | 40.39% | −34.53% | −12.25 | $2,264 | 9/22 |
+| EMA/SMI 37 | 55.05% | 57.48% | 41.70% | −34.50% | +2.03 | $2,505 | 13/22 |
+| EMA/SMI mean | 48.38% | 50.54% | 36.49% | −35.01% | −3.22 | $2,400 | — |
 
-[Chart](robust-panel-2026-12-26/returns.png) · [Evaluation and dataset
-identities](robust-panel-2026-12-26/evaluation.json) ·
-[Protocol](../configs/experiments/robust_panel.json)
+Neither model had positive net and short gains together on either
+declining stock. EMA/SMI short contributions averaged −0.001 points.
+All fits were final with no checkpoint selection or promotion.
+
+[Returns](ema-smi-2026-12-27/returns.png) · [Evaluation, input identities
+and seed diagnostics](ema-smi-2026-12-27/evaluation.json) ·
+[Protocol](../configs/experiments/ema_smi.json)
 
 ## Different stocks on the same dates · December 26, 2026
 
@@ -92,14 +97,12 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-79be48ba5ff2` used an estimated
-0.004043 units, with 0.00 measured at display precision. The ledger
-reached 42.354810 units. Colab confirmed 199.75 units and zero active
-assignments. [Cleanup](robust-panel-2026-12-26/cleanup.json) removed
-8,850,832 bytes of duplicate staging. All 18 models and the archive
-were verified and retained.
+Colab CPU session `rl-stocks-cpu-f65d17c6e953` used an estimated
+0.004503 units, with 0.00 measured at display precision. The ledger
+reached 42.359314 units. Colab confirmed 199.75 units and zero active
+assignments. [Cleanup](ema-smi-2026-12-27/cleanup.json) removed 19,240,253
+redundant upload bytes. All 18 models and the archive were retained.
 
-Next, register the [separate EMA/SMI comparison](../docs/model-roadmap.md).
-The matched input check covered 64,922 records. Keep sentiment disabled
-pending source verification, the interrupted PPO/TRPO replay stopped
-and the retired test closed.
+Next, verify [SwingTrend](../docs/model-roadmap.md#3-swingtrend) on
+growing prefixes before a separate comparison. Keep sentiment disabled,
+the interrupted PPO/TRPO replay stopped and the retired test closed.

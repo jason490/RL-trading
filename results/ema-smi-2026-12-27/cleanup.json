@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "0f9f26aa45317e0ada9edd7d89e8b7bc80b5b45dbe893001bac3a25cd4f57729",
+  "cleanup_verified": true,
+  "evaluation_sha256": "5839e0d94ae883ccf9773918700b6a79f62c8851ff276e03a6387b71a57fb391",
+  "ledger_sha256": "399724d8bd386e67b732d6e1e28656558ccf6b133614888bd98aed201dd2a1e5",
+  "logical_bytes": 19240253,
+  "retained_models": 18,
+  "session": "rl-stocks-cpu-f65d17c6e953",
+  "staging": [
+    {
+      "bytes": 19240253,
+      "path": "artifacts/colab/rl-stocks-cpu-f65d17c6e953/upload.tar.gz",
+      "sha256": "64c98b642e8a7aad54c893a11ae09306d282305cad24006f102a390e6b4707fd"
+    }
+  ],
+  "upload_members": 949
+}

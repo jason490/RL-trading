@@ -13,7 +13,7 @@ can provide independent confirmation.
 | Step | Status | Deliverable | Decision |
 | --- | --- | --- | --- |
 | 1. Robust regression | [Closed, 0/3 passed](../results/robust-panel-2026-12-26/README.md) | Compare Huber with ridge on the same panel forecasts | Close if gains vanish when a single event is removed or economic gates fail |
-| 2. EMA/SMI | 64,922 rows aligned, study pending | Matched ridge fits with and without six daily inputs | Retain only if predictive and economic checks both pass |
+| 2. EMA/SMI | [Closed, 0/3 passed](../results/ema-smi-2026-12-27/README.md) | Matched ridge fits with and without six daily inputs | Retain only if predictive and economic checks both pass |
 | 3. SwingTrend | Proposed | Causal confirmed swings, pivot age and distances | Reject any backfilled pivot or unverified timestamp before fitting |
 | 4. News and earnings | Coverage insufficient | Point-in-time source audit followed by a separate feature study if admissible | Keep text disabled while publication or instrument identity is uncertain |
 | 5. Ensemble | Conditional | Combine complementary learned forecasts using earlier out-of-fold predictions | Skip if no independently credible pair or if errors are redundant |

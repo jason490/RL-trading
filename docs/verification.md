@@ -6,6 +6,14 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## EMA/SMI comparison — 2026-12-27
+
+The [Colab CPU study](../results/ema-smi-2026-12-27/README.md)
+passed 234 focused checks before launch. Both evaluations agreed, all
+nine historical controls matched and all three original trading paths
+reproduced. All 18 models were verified and retained. Shutdown and
+staging cleanup were confirmed.
+
 ## Robust panel comparison — 2026-12-26
 
 All 230 focused tests passed before launch. The [Colab CPU study](../results/robust-panel-2026-12-26/README.md)

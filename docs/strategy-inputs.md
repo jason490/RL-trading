@@ -8,7 +8,7 @@ dependency on a separate strategy repository.
 
 | Strategy | Candidate measurements | Current support |
 | --- | --- | --- |
-| EMA/SMI | Distance from both moving averages, crossover direction and smoothed momentum | Optional daily feature builder, no trained model yet |
+| EMA/SMI | Distance from both moving averages, crossover direction and smoothed momentum | [Tested on three seeds](../results/ema-smi-2026-12-27/README.md), failed the joint gate |
 | SwingTrend | Confirmed trend, sideways state, time since confirmation, distance to confirmed swing levels | Proposed daily inputs. Timestamp each pivot at confirmation. Never backfill the earlier pivot date. |
 | Noise Band Breakout | Price relative to upper and lower bands, VWAP distance, time-of-day volatility | Requires completed five-minute bars and matched historical time slots |
 | Noise Band V2 | Changes in band width and distances from its variant boundaries | Check overlap with the first version before any second study |
@@ -55,8 +55,8 @@ observed and cannot serve as fresh confirmation.
 With the SPY intraday inputs, logistic regression fell from 50.65% to
 4.32% and Extra Trees fell from 38.45% to −26.44% on reused historical
 dates. These results apply to that specific feature set and training
-design. No evidence yet establishes a return improvement from EMA/SMI,
-SwingTrend or the noise-band variants.
+design. The separate daily EMA/SMI comparison improved net returns over ridge
+but fell short on forecasts, ETFs and stock outcomes versus holding.
 
 ### Matched input preflight
 
