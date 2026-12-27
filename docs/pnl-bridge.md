@@ -161,3 +161,32 @@ cash and any remaining flat night as unfilled. These groups partition
 only the flat part of overnight performance. Reconcile each account
 before averaging by asset group and seed. Share ratios measure units
 relative to passive shares and can differ from fractions of equity.
+
+## Drawdown windows
+
+Replay the [12 paired comparisons](../results/directional-choice-2026-12-27/transfer.json)
+on the 22 original stocks, four original ETFs and 85 additional stocks.
+Verify both policy and passive paths before using any window. Include
+initial equity. For tied maximum losses use the first trough and the
+latest preceding high. A monotone account has an empty interval.
+
+For each account compute net long and short contributions by subtracting
+marked P&L through the peak from marked P&L through the trough. Independently
+sum overnight, daytime including fills, dividend and cost flows after the
+peak through the trough. Each breakdown must equal the account's reported
+drawdown, expressed as a percentage of peak equity. Use holding equity at
+the model peak for the passive breakdown over those same dates. Also
+report passive maximum drawdown using its own dates for the original gate.
+Keep the two comparisons separate.
+
+For calendar concentration report the distribution of trough months and
+split cumulative model excess at the December 31, 2019 close in percentage
+points of initial capital. Use equal account and seed weights. A common
+period for the next risk investigation requires a strict majority of
+separated long-or-short account troughs in the same month on **each** stock
+panel, pooling all three seeds. Report ETFs separately. Dates and declines
+are descriptive only. This diagnostic cannot change a promotion decision.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.drawdown_windows
+```

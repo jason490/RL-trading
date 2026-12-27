@@ -21,7 +21,8 @@ def verify(result, reference, symbols, *, repeat):
         raise ValueError("unmatched transfer paths")
 
 
-def audit():
+def scenarios():
+    """Yield the two panels and a complete request table for each frozen comparison."""
     prior = transfer.STUDY / "transfer.json"
     if checksum(choice.OUTPUT) != REFERENCE or checksum(prior) != PRIOR:
         raise ValueError("verified directional and transfer results required")
@@ -39,9 +40,7 @@ def audit():
         raise ValueError("fixed calendar required")
     data = read_dataset(root / PAYLOAD)
     windows, rows = transfer.transfer_rows(extra, calendar, transfer.context(data["rows"], original))
-    symbols = {e["symbol"] for e in windows.values()}
     del extra
-    cells = {}
     for arm in spec["arms"]:
         for label, policy in (("cash", None), ("directional", choice.directional)):
             report, tables = transfer.forecasts(arm, data, original, rows, choice=policy)
@@ -49,14 +48,22 @@ def audit():
                 name = f"{arm}-{seed}"
                 table = tables.pop(seed)
                 control = (report if policy is None else changed)["cells"][name]
-                transfer.replay(original, {k: v for k, v in table.items() if k[0] in original},
-                                control["paths_sha256"])
-                result = transfer.replay(windows, {k: v for k, v in table.items() if k[0] in windows})
-                verify(result, baseline["cells"][f"separated-{seed}"], symbols,
-                       repeat=arm == "separated" and policy is None)
-                result["original_paths_sha256"] = control["paths_sha256"]
-                cells[f"{label}-{name}"] = result
-                print(label, name, "verified", flush=True)
+                yield f"{label}-{name}", original, windows, table, control["paths_sha256"], baseline
+
+
+def audit():
+    cells = {}
+    for key, original, windows, table, identity, baseline in scenarios():
+        label, arm, seed = key.split("-")
+        transfer.replay(original, {k: v for k, v in table.items() if k[0] in original}, identity)
+        result = transfer.replay(windows, {k: v for k, v in table.items() if k[0] in windows})
+        verify(result, baseline["cells"][f"separated-{seed}"], {e["symbol"] for e in windows.values()},
+               repeat=arm == "separated" and label == "cash")
+        result["original_paths_sha256"] = identity
+        cells[key] = result
+        print(key, "verified", flush=True)
+    spec = choice.protocol()
+    changed = json.loads(choice.OUTPUT.read_bytes())
     return dict(cells=cells, reference=REFERENCE, prior=PRIOR, dataset=changed["dataset"], period=spec["period"],
                 symbol_columns=baseline["symbol_columns"], training_performed=False, development_evaluated=False,
                 retired_test_access=False, performance_promotion=False, original_passed=changed["passed"])
