@@ -9,7 +9,10 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 Follow the [six-step model roadmap](docs/model-roadmap.md) for the current
 sequence, dependencies and stopping criteria. The [Huber comparison](results/robust-panel-2026-12-26/README.md)
 closed with no passing seeds. The [EMA/SMI comparison](results/ema-smi-2026-12-27/README.md)
-also failed its joint gate. Check SwingTrend confirmation timing next.
+also failed its joint gate. The [SwingTrend comparison](results/swingtrend-2026-12-27/README.md)
+verified confirmation timing and failed the joint gate. The cached
+[Alpaca data](results/earnings-identity-2026-12-27/README.md) could
+not establish the historical price link for earnings text.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

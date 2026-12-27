@@ -1,21 +1,20 @@
 # Latest research statistics
 
-Latest comparison verified December 27, 2026. Last training run December 26.
+Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
-## Daily EMA/SMI · December 27, 2026
+## SwingTrend · December 27, 2026
 
-**EMA/SMI returned 48.38%, original ridge 44.14% and holding 56.45%.**
-[No seed passed](ema-smi-2026-12-27/README.md). Stock performance improved
-over ridge while ETF returns fell. The extra inputs increased directional
-squared error by 0.032% versus ridge. Keep the seven daily inputs as the control.
+**SwingTrend returned 47.10%, ridge 44.14% and holding 56.45%.**
+[No seed passed](swingtrend-2026-12-27/README.md). All three improved
+over matched ridge. No year beat both predictive references. The
+[separate EMA/SMI study](ema-smi-2026-12-27/README.md) also failed.
 
-Cumulative returns cover January 2, 2018 through December 2, 2020.
-Each of 22 stocks and four ETFs started with $100,000. Results include
-the same costs, protections and 20-session limit. Drawdown averages
-individual account maximum drawdowns. Median excess compares each stock
-with its own holding return, in percentage points.
+Net returns cover January 2, 2018 through December 2, 2020 with $100,000
+per instrument. The 22 stocks and four ETFs have equal initial weights.
+Drawdown averages their individual maximum drawdowns. The median is stock
+excess return against holding in percentage points. Each fit is final.
 
 | Model | Net | Stocks | ETFs | Drawdown | Median excess | Mean costs | Stocks ahead |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,18 +24,18 @@ with its own holding return, in percentage points.
 | Ridge 23 | 42.97% | 43.69% | 39.04% | −35.06% | −8.12 | $2,256 | 10/22 |
 | Ridge 37 | 45.59% | 46.30% | 41.68% | −36.76% | −3.08 | $2,488 | 10/22 |
 | Ridge mean | 44.14% | 45.25% | 38.07% | −35.98% | −3.54 | $2,388 | — |
-| EMA/SMI 11 | 41.30% | 43.83% | 27.39% | −36.00% | +0.57 | $2,430 | 11/22 |
-| EMA/SMI 23 | 48.79% | 50.32% | 40.39% | −34.53% | −12.25 | $2,264 | 9/22 |
-| EMA/SMI 37 | 55.05% | 57.48% | 41.70% | −34.50% | +2.03 | $2,505 | 13/22 |
-| EMA/SMI mean | 48.38% | 50.54% | 36.49% | −35.01% | −3.22 | $2,400 | — |
+| SwingTrend 11 | 45.12% | 49.57% | 20.68% | −36.50% | +2.43 | $2,487 | 11/22 |
+| SwingTrend 23 | 47.84% | 49.45% | 39.04% | −35.45% | −11.23 | $2,359 | 8/22 |
+| SwingTrend 37 | 48.32% | 49.53% | 41.68% | −36.40% | −6.56 | $2,554 | 9/22 |
+| SwingTrend mean | 47.10% | 49.51% | 33.80% | −36.12% | −5.12 | $2,467 | — |
 
-Neither model had positive net and short gains together on either
-declining stock. EMA/SMI short contributions averaged −0.001 points.
-All fits were final with no checkpoint selection or promotion.
+Short contributions averaged +0.36 points for SwingTrend, but neither
+model earned both positive total returns and positive short P&L on either
+declining stock. No checkpoint selection or promotion occurred.
 
-[Returns](ema-smi-2026-12-27/returns.png) · [Evaluation, input identities
-and seed diagnostics](ema-smi-2026-12-27/evaluation.json) ·
-[Protocol](../configs/experiments/ema_smi.json)
+[Chart](swingtrend-2026-12-27/returns.png) · [Evaluation and dataset
+identities](swingtrend-2026-12-27/evaluation.json) ·
+[Protocol](../configs/experiments/swingtrend.json)
 
 ## Different stocks on the same dates · December 26, 2026
 
@@ -103,12 +102,12 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-f65d17c6e953` used an estimated
-0.004503 units, with 0.00 measured at display precision. The ledger
-reached 42.359314 units. Colab confirmed 199.75 units and zero active
-assignments. [Cleanup](ema-smi-2026-12-27/cleanup.json) removed 19,240,253
-redundant upload bytes. All 18 models and the archive were retained.
+Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
+0.004573 units with 0.00 measured at display precision. The ledger reached
+42.363887 units. Colab confirmed 199.75 units and zero active sessions.
+[Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
+of redundant staging. All 18 models and the archive were retained.
 
-Next, verify [SwingTrend](../docs/model-roadmap.md#3-swingtrend) on
-growing prefixes before a separate comparison. Keep sentiment disabled,
-the interrupted PPO/TRPO replay stopped and the retired test closed.
+Review saved forecast errors before considering combinations. Keep
+sentiment disabled, the interrupted PPO/TRPO replay stopped and the
+retired test closed.

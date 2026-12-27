@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 SwingTrend comparison](swingtrend-2026-12-27/README.md)
+earned 47.10% versus 44.14% for ridge and 56.45% for holding.
+All seeds improved on ridge. None passed the joint gate.
+
 [December 27 Alpaca identity audit](earnings-identity-2026-12-27/README.md)
 checked all 22 original stocks. The saved bars cannot verify share-class continuity.
 

@@ -6,6 +6,14 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## SwingTrend comparison — 2026-12-27
+
+The [SwingTrend comparison](../results/swingtrend-2026-12-27/README.md)
+passed 237 focused tests before launch. The reference indicator
+comparison matched 13 measurements on 200 synthetic bars. All 18
+models restored and the two evaluations matched. Colab shutdown
+and staging cleanup were verified.
+
 ## EMA/SMI comparison — 2026-12-27
 
 The [Colab CPU study](../results/ema-smi-2026-12-27/README.md)

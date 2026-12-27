@@ -9,7 +9,7 @@ dependency on a separate strategy repository.
 | Strategy | Candidate measurements | Current support |
 | --- | --- | --- |
 | EMA/SMI | Distance from both moving averages, crossover direction and smoothed momentum | [Tested on three seeds](../results/ema-smi-2026-12-27/README.md), failed the joint gate |
-| SwingTrend | Confirmed trend, sideways state, time since confirmation, distance to confirmed swing levels | Verified at confirmation time. See the paired study below. |
+| SwingTrend | Confirmed trend, sideways state, time since confirmation, distance to confirmed swing levels | [Tested on three seeds](../results/swingtrend-2026-12-27/README.md), failed the joint gate |
 | Noise Band Breakout | Price relative to upper and lower bands, VWAP distance, time-of-day volatility | Requires completed five-minute bars and matched historical time slots |
 | Noise Band V2 | Changes in band width and distances from its variant boundaries | Check overlap with the first version before any second study |
 | Zarattini Beat the Market | Intraday breakout, noise, VWAP distance, realized volatility and availability | Existing [SPY feature experiment](../results/direction-classifiers-2026-12-22/README.md) reduced returns for both classifiers |
