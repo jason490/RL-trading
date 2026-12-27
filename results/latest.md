@@ -4,6 +4,26 @@ Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Removing voluntary cash · December 27, 2026
+
+**Separated ridge returned 70.09% versus 56.45% holding. Zero of three
+seeds passed.** Average maximum drawdown was 2.56 points worse than
+holding, beyond the fixed 2-point allowance. The models could request
+long or short. Stops and mandatory exits stayed active. The same dates,
+assets and metric definitions as the SwingTrend table apply.
+
+| Frozen predictor | Net by seed 11 / 23 / 37 | Mean | Stocks | ETFs | Drawdown | Short contribution | Decliners positive overall and short |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Daily | 45.74 / 43.48 / 45.14% | 44.79% | 45.63% | 40.14% | −40.29% | +0.17 pp | 0/2 each |
+| Separated | 65.07 / 63.60 / 81.62% | 70.09% | 71.24% | 63.79% | −38.61% | +9.37 pp | 1/2 each |
+
+[All results](directional-choice-2026-12-27/README.md) ·
+[Chart](directional-choice-2026-12-27/returns.png) ·
+[Curves and dataset](directional-choice-2026-12-27/evaluation.json) ·
+[Protocol](../configs/experiments/directional_choice.json) ·
+[Matched controls](eligible-carry-2026-12-25/README.md).
+Frozen annual fits only. No selection, new training, staging or Colab use.
+
 ## Exposure audit · December 27, 2026
 
 [All 13 paths reconciled](exposure-timing-2026-12-27/README.md).
@@ -125,7 +145,6 @@ Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
 [Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Next, isolate how retaining cash as an option affects the frozen
-forecasts' returns and drawdowns. Skip the ensemble and prospective
-campaign for these models. Keep sentiment disabled, the interrupted
-PPO/TRPO replay stopped and the retired test closed.
+Check the same frozen action comparison on all 85 additional stocks
+as a descriptive transfer audit. Keep both failed gates closed, sentiment
+disabled, the interrupted PPO/TRPO replay stopped and the retired test closed.
