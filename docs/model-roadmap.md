@@ -151,3 +151,32 @@ models will generalize to other periods. No tuning or promotion.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.directional_transfer
 ```
+
+## Next investigation after the transfer check
+
+The [85-stock results](../results/directional-choice-2026-12-27/README.md#transfer-to-85-additional-stocks)
+show higher average returns, weaker protection on declining stocks and
+gains concentrated in 2020. Keep the failed action comparison closed.
+Prioritize these steps in order.
+
+1. **Locate drawdowns.** Replay the existing paired paths without fitting.
+   For each account identify its own peak and subsequent trough. Compare
+   matched holding over that same interval. Report contributions from
+   long and short inventory, overnight moves, daytime moves, dividends
+   and costs on both stock panels and the original ETFs. Separately
+   quantify how much excess accrued before 2020. Do not label a future
+   peak, trough or declining stock as a model input.
+2. **Test whether risk is predictable.** If losses are concentrated in a
+   common period, evaluate a learned one-session downside forecast against
+   a past-only constant and a volatility-only model. Use net executable
+   payoffs for both sides and retain earlier folds for training. This is a
+   different target from the [five-session classifier](downside-risk.md).
+   Register the loss measure, minimum improvement, controls and folds before
+   allocating Colab. Stop if forecast gains depend on a single event or
+   fail to persist across years and seeds.
+3. **Evaluate sizing only after predictive success.** Compare learned
+   size adjustments to a fixed exposure control with identical directions,
+   costs, protections and dates. Preserve the two-point drawdown allowance,
+   stock and ETF requirements, short reporting and multi-seed checks.
+   Require independent prospective confirmation for any surviving model.
+   Leave sentiment and order submission disabled.

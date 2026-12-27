@@ -4,6 +4,28 @@ Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## 85 additional stocks · December 27, 2026
+
+**Separated ridge with long or short requests earned 44.94% versus
+30.14% holding** on stocks outside the fit. It beat holding on 61 of
+85 stocks after averaging seeds. Its cumulative lead was just 0.44
+points at the end of 2019. These are reused January 2018 to December 2,
+2020 dates. The original drawdown failure stands. No additional ETFs.
+
+| Model | Net by seed 11 / 23 / 37 | Mean | Drawdown | Ahead | Decliners positive overall and short |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Holding | — | 30.14% | −43.10% | — | — |
+| Daily with cash | 24.71 / 28.12 / 30.74% | 27.86% | −43.37% | 36/85 | 3/24 |
+| Daily long or short | 29.11 / 28.26 / 29.68% | 29.02% | −45.35% | 34/85 | 4/24 |
+| Separated with cash | 29.05 / 36.97 / 43.27% | 36.43% | −42.43% | 51/85 | 13/24 |
+| Separated long or short | 36.83 / 45.05 / 52.93% | 44.94% | −45.07% | 61/85 | 8/24 |
+
+[Report](directional-choice-2026-12-27/README.md#transfer-to-85-additional-stocks)
+· [Chart](directional-choice-2026-12-27/transfer.png) ·
+[Curves and dataset](directional-choice-2026-12-27/transfer.json) ·
+[Protocol](../docs/model-roadmap.md#transfer-check-for-both-action-sets).
+No selection, training, Colab charge or redundant staging.
+
 ## Removing voluntary cash · December 27, 2026
 
 **Separated ridge returned 70.09% versus 56.45% holding. Zero of three
@@ -145,6 +167,7 @@ Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
 [Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Check the same frozen action comparison on all 85 additional stocks
-as a descriptive transfer audit. Keep both failed gates closed, sentiment
-disabled, the interrupted PPO/TRPO replay stopped and the retired test closed.
+Next, [attribute drawdowns](../docs/model-roadmap.md#next-investigation-after-the-transfer-check)
+on both panels before testing a learned risk forecast. Keep the failed
+gates closed, sentiment disabled, the interrupted PPO/TRPO replay stopped
+and the retired test closed.

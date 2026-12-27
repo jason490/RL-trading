@@ -60,3 +60,55 @@ reproduced twice. Six original paths, always long, matched holding
 and 18 frozen annual exports verified. No fit, later data, Colab charge,
 temporary staging or promotion. Reused dates and a retrospectively
 chosen universe limit inference. Keep the gates fixed.
+
+## Transfer to 85 additional stocks
+
+**Separated ridge with only long and short requests earned 44.94% against
+30.14% for holding.** It beat holding on 61 of 85 stocks after averaging
+the three seeds per stock. The cumulative advantage was only 0.44 points
+at the end of 2019. It reached 14.80 by December 2, 2020. This concentration
+in one period limits what we can conclude about new dates.
+
+![Monthly returns on the 85 additional stocks](transfer.png)
+
+Each row uses 85 separate accounts and the same dates, opening capital
+and cost assumptions as above. The median for this table is calculated
+after averaging the three returns per stock. The last column counts stocks
+with positive total and positive short returns among 24 declining stocks.
+
+| Model | Net | Drawdown | Median excess | Profitable | Beat holding | Ahead in all seeds | Decliners |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Holding | 30.14% | −43.10% | 0.00 | 61 | — | — | — |
+| Daily with cash | 27.86% | −43.37% | −2.25 | 61 | 36 | 23 | 3 |
+| Daily long or short | 29.02% | −45.35% | −2.25 | 61 | 34 | 20 | 4 |
+| Separated with cash | 36.43% | −42.43% | +10.02 | 70 | 51 | 32 | 13 |
+| Separated long or short | 44.94% | −45.07% | +12.51 | 67 | 61 | 40 | 8 |
+
+| Model | Seed | Net | Drawdown | Stocks ahead | Mean costs | Short contribution | Decliners |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Daily with cash | 11 | 24.71% | −44.17% | 37 | $2,359 | +1.49 | 3 |
+| Daily with cash | 23 | 28.12% | −42.73% | 45 | $2,140 | +1.55 | 4 |
+| Daily with cash | 37 | 30.74% | −43.21% | 38 | $2,354 | +0.66 | 1 |
+| Daily long or short | 11 | 29.11% | −45.31% | 37 | $2,791 | +2.64 | 6 |
+| Daily long or short | 23 | 28.26% | −45.34% | 31 | $2,786 | +2.27 | 5 |
+| Daily long or short | 37 | 29.68% | −45.40% | 32 | $2,672 | +2.51 | 2 |
+| Separated with cash | 11 | 29.05% | −43.33% | 44 | $2,402 | +3.87 | 8 |
+| Separated with cash | 23 | 36.97% | −42.62% | 49 | $2,223 | +4.72 | 10 |
+| Separated with cash | 37 | 43.27% | −41.35% | 51 | $2,482 | +7.57 | 12 |
+| Separated long or short | 11 | 36.83% | −45.41% | 51 | $3,275 | +5.90 | 10 |
+| Separated long or short | 23 | 45.05% | −45.23% | 56 | $3,225 | +8.71 | 9 |
+| Separated long or short | 37 | 52.93% | −44.57% | 64 | $3,433 | +12.55 | 9 |
+
+With separated ridge, removing cash raised average returns and lowered
+the number of profitable stocks. Shorts earned money on 20 of 24 declining
+stocks, yet losses elsewhere left only eight positive overall with positive
+short P&L. The model with cash achieved both on 13 stocks. These counts
+are for reporting only. Neither model can infer future declines.
+
+[Protocol](../../docs/model-roadmap.md#transfer-check-for-both-action-sets)
+committed at `1cc1927`. [All 12 cells and account statistics](transfer.json)
+reproduce the original panel paths, the 85-stock holding histories and
+the prior separated-with-cash results. All monthly endpoints reconciled
+to the individual returns. The stocks were absent from fitting, but
+the dates were reused and no independent ETFs were available. No new
+fits, promotion, later data, Colab use or temporary staging.
