@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 drawdowns](drawdown-windows-2026-12-27/README.md)
+trace peak-to-trough losses on both stock panels and the original ETFs.
+
 [December 27 long and short replay](directional-choice-2026-12-27/README.md)
 improved separated ridge returns and exceeded the drawdown allowance.
 The [85-stock comparison](directional-choice-2026-12-27/README.md#transfer-to-85-additional-stocks)

@@ -4,6 +4,16 @@ Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Drawdown attribution · December 27, 2026
+
+[All 1,332 accounts reconciled](drawdown-windows-2026-12-27/README.md).
+For separated ridge without voluntary cash, 58/66 original stock accounts,
+12/12 ETFs and 195/255 additional stock accounts reached their worst
+trough in March 2020. Long positions accounted for almost all the losses.
+The stock advantage accrued mostly in 2020. The original decision stands.
+[Seed summaries and windows](drawdown-windows-2026-12-27/diagnostic.json).
+No new fit, trading path, Colab charge or staging.
+
 ## 85 additional stocks · December 27, 2026
 
 **Separated ridge with long or short requests earned 44.94% versus
@@ -167,7 +177,7 @@ Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
 [Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Next, [attribute drawdowns](../docs/model-roadmap.md#next-investigation-after-the-transfer-check)
-on both panels before testing a learned risk forecast. Keep the failed
-gates closed, sentiment disabled, the interrupted PPO/TRPO replay stopped
-and the retired test closed.
+Next, test whether one-session net loss risk is predictable beyond
+past loss rates and volatility alone. Keep both failed trading gates
+closed, sentiment disabled, the interrupted PPO/TRPO replay stopped and
+the retired test closed.

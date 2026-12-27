@@ -20,7 +20,8 @@ The [exposure audit](results/exposure-timing-2026-12-27/README.md)
 identified missed overnight participation. The [long and short replay](results/directional-choice-2026-12-27/README.md)
 improved returns but failed the risk limit. The [85-stock transfer check](results/directional-choice-2026-12-27/README.md#transfer-to-85-additional-stocks)
 showed that most excess accrued in 2020. Follow the [risk investigation](docs/model-roadmap.md#next-investigation-after-the-transfer-check)
-before any new sizing or prospective study.
+before any new sizing or prospective study. The [drawdown audit](results/drawdown-windows-2026-12-27/README.md)
+confirmed a shared trough month and predominantly long losses.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
