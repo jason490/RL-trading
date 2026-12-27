@@ -13,6 +13,9 @@ also failed its joint gate. The [SwingTrend comparison](results/swingtrend-2026-
 verified confirmation timing and failed the joint gate. The cached
 [Alpaca data](results/earnings-identity-2026-12-27/README.md) could
 not establish the historical price link for earnings text.
+The [forecast overlap audit](results/indicator-overlap-2026-12-27/README.md)
+found no eligible pair. Skip a combined model and keep independent
+prospective evaluation pending a qualifying candidate.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

@@ -16,7 +16,7 @@ can provide independent confirmation.
 | 2. EMA/SMI | [Closed, 0/3 passed](../results/ema-smi-2026-12-27/README.md) | Matched ridge fits with and without six daily inputs | Retain only if predictive and economic checks both pass |
 | 3. SwingTrend | [Closed, 0/3 passed](../results/swingtrend-2026-12-27/README.md) | Causal confirmed swings, pivot age and distances | Reject any backfilled pivot or unverified timestamp before fitting |
 | 4. News and earnings | [Price link unresolved](../results/earnings-identity-2026-12-27/README.md) | Point-in-time source audit followed by a separate feature study if admissible | Keep text disabled while publication or instrument identity is uncertain |
-| 5. Ensemble | Conditional | Combine complementary learned forecasts using earlier out-of-fold predictions | Skip if no independently credible pair or if errors are redundant |
+| 5. Ensemble | [Skipped for these four models](../results/indicator-overlap-2026-12-27/README.md) | Combine complementary learned forecasts using earlier out-of-fold predictions | Skip if no independently credible pair or if errors are redundant |
 | 6. Prospective shadow | Awaiting qualified model | Frozen predictions and matched returns on fresh dates, without orders | Review after 126 settled sessions, preserving all failures |
 
 ## Shared experiment design

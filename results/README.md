@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 forecast overlap](indicator-overlap-2026-12-27/README.md)
+compares four predictors on shared outcomes. None met all four economic requirements.
+
 [December 27 SwingTrend comparison](swingtrend-2026-12-27/README.md)
 earned 47.10% versus 44.14% for ridge and 56.45% for holding.
 All seeds improved on ridge. None passed the joint gate.

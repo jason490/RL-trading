@@ -37,6 +37,14 @@ declining stock. No checkpoint selection or promotion occurred.
 identities](swingtrend-2026-12-27/evaluation.json) ·
 [Protocol](../configs/experiments/swingtrend.json)
 
+## Forecast overlap · December 27, 2026
+
+The [four-predictor audit](indicator-overlap-2026-12-27/README.md)
+found no eligible pair. EMA/SMI and SwingTrend forecasts had a mean
+correlation of 0.983 and disagreed on 6.42% of requests. Separated
+ridge made different requests more often but still missed the stock
+target. No new policy was tested. No additional compute units were used.
+
 ## Different stocks on the same dates · December 26, 2026
 
 [Two frozen ridge models](stock-transfer-2026-12-26/README.md) reproduced
@@ -108,6 +116,8 @@ Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
 [Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Review saved forecast errors before considering combinations. Keep
-sentiment disabled, the interrupted PPO/TRPO replay stopped and the
-retired test closed.
+Skip the ensemble and prospective campaign for these models. Before
+another fit, measure how much relative performance comes from differences
+in passive exposure, overnight participation and costs across the same
+accounts. Keep sentiment disabled, the interrupted PPO/TRPO replay
+stopped and the retired test closed.
