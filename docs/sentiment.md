@@ -1,6 +1,6 @@
 # Sentiment as a model input
 
-**Status on December 26, 2026** — The [news probe](../results/sentiment-coverage-2026-12-25/README.md)
+**Status on December 27, 2026** — The [news probe](../results/sentiment-coverage-2026-12-25/README.md)
 returned no articles. The [paired SEC review](../results/earnings-identity-2026-12-26/README.md)
 found ticker and exchange evidence available by the assumed decision
 cutoffs for eight releases. Only one of four guidance comparisons
@@ -163,3 +163,11 @@ The [price field audit](../results/earnings-identity-2026-12-26/README.md#price-
 checked the original Yahoo source parts and normalized rows. Both rely on
 ticker strings. Use independent dated security identifiers and historical
 aliases before merging filing observations with those price histories.
+
+## Alternative price identity check
+
+The [December 27 Alpaca inventory](../results/earnings-identity-2026-12-27/README.md)
+checked the original 22 stock symbols against saved SIP responses.
+The cached files cannot link SEC issuers to historical share classes.
+Keep the independent price mapping and publication checks open before
+modeling text. Run `python scripts/audit_alpaca_identity.py` offline.

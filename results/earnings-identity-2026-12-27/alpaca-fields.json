@@ -1,0 +1,143 @@
+{
+  "alpaca_sha256": "76a10b535749e6f38991605b467ebed0617a00c8e4877477bb491f7da84f9541",
+  "field_inventory": {
+    "daily": [
+      "close",
+      "high",
+      "low",
+      "open",
+      "symbol",
+      "timestamp",
+      "trade_count",
+      "volume",
+      "vwap"
+    ],
+    "normalized": [
+      "adjustments",
+      "available_time",
+      "close",
+      "dividend",
+      "event_time",
+      "feed",
+      "high",
+      "low",
+      "open",
+      "open_time",
+      "provider",
+      "retrieved_time",
+      "revision",
+      "session",
+      "split",
+      "symbol",
+      "volume"
+    ],
+    "request": [
+      "end",
+      "start",
+      "symbol"
+    ],
+    "source": [
+      "data"
+    ]
+  },
+  "historical_price_link_verified": false,
+  "model_inputs_enabled": false,
+  "parts_verified": 70,
+  "retired_test_access": false,
+  "symbols": {
+    "AAPL": {
+      "sessions": 1239,
+      "snapshot": "5e5e759b2c7e438d5b89c507d4c9c9ab2a1f122901b097257e09df8c376bfe13"
+    },
+    "AMT": {
+      "sessions": 1239,
+      "snapshot": "c705c01f236aca0b890028b0c7ecf696af335be2fe1e5c90b1fbc21a8c525f1a"
+    },
+    "AMZN": {
+      "sessions": 1239,
+      "snapshot": "f30d9227f2d14aac1840d6e1a7ef3436503ef9681271068a2411d34900fa5ed6"
+    },
+    "APD": {
+      "sessions": 1239,
+      "snapshot": "d119ea727abce8d161dea89655f2b39a90f61fb3da631a92557f7548f60bd537"
+    },
+    "BAC": {
+      "sessions": 1239,
+      "snapshot": "5e002474c7cc5e1414a6ad32788bc93ed694494b836ef2c8f4840b4437e8332c"
+    },
+    "CAT": {
+      "sessions": 1239,
+      "snapshot": "91899773dfb98488464b8b8e05952aa0e70e97b0b468d52450f465a2fc2d7363"
+    },
+    "CVX": {
+      "sessions": 1239,
+      "snapshot": "23710d7df4f5145a58ae23c1555310ec4fdf30d90690ede368a07fc97b98e28c"
+    },
+    "DIS": {
+      "sessions": 1239,
+      "snapshot": "1b0c61bdd972324ff52dec59e9fae2945db1d01409ce099f6521e393266ec4b6"
+    },
+    "DUK": {
+      "sessions": 1239,
+      "snapshot": "ef43dfaa641e56492db9702685117619e1a4775c16947dec9ab005fb7c213476"
+    },
+    "GOOGL": {
+      "sessions": 1239,
+      "snapshot": "d202a18ddbe59353be4d12ce5e44127713f26498f7b32fca7ba25e1311900663"
+    },
+    "HD": {
+      "sessions": 1239,
+      "snapshot": "142d96eaa752fa2338ce69b1b1c1ea0360c7eec5135d278f9ed0073398bb6cd3"
+    },
+    "HON": {
+      "sessions": 1239,
+      "snapshot": "9ba270ecbd0cedb583b7886bd13980690bdeb0a87c153358e33178ae4a3d254e"
+    },
+    "JNJ": {
+      "sessions": 1239,
+      "snapshot": "4dae48fd1c4bd2cbeeb538628de3621d07a1ab7f8e1bafd6bfc5a669835ff180"
+    },
+    "JPM": {
+      "sessions": 1239,
+      "snapshot": "c51f534bff905171e8151fab43cd9cbea6725bacf2f572459b80b4929e7148a8"
+    },
+    "KO": {
+      "sessions": 1239,
+      "snapshot": "845834a142e7842683259e3232915d14c490f640c2d11c22ec2351356043ccc3"
+    },
+    "LIN": {
+      "sessions": 526,
+      "snapshot": "116f79f1243f6c44745119c8732a8d44ee90588bc4cfbaf6aea18dc85d32ea58"
+    },
+    "MSFT": {
+      "sessions": 1239,
+      "snapshot": "992cfab5ccc326e46f25167ee181634e4ecb0b555e116f69a230a9580e547ef4"
+    },
+    "NEE": {
+      "sessions": 1239,
+      "snapshot": "c9c9740072ec7a1f8b13bcaa8d2f6a9ffb41369284ae11dd4b99cbb18fe9e8b8"
+    },
+    "PG": {
+      "sessions": 1239,
+      "snapshot": "5d6cfdc74c19783f1d1e9342daeb1143ca055e2e5e8c96694c2010bb26831b0d"
+    },
+    "PLD": {
+      "sessions": 1239,
+      "snapshot": "50006118ce937da4de269f9783b3f2ddd4603137cdc45b29a6e7c727a6d7fe48"
+    },
+    "UNH": {
+      "sessions": 1239,
+      "snapshot": "a94290c0f73d60326be02fadce17113bf0665950273c2911771a39ff9a8d57bf"
+    },
+    "XOM": {
+      "sessions": 1239,
+      "snapshot": "5143bea53fd6dd8f52804dedb43bd006f1449c0bd174edbdfcea0a90c2813acb"
+    }
+  },
+  "training_performed": false,
+  "window": [
+    "2016-01-01",
+    "2020-12-02"
+  ],
+  "yahoo_sha256": "a4b2ffdb9ab0efb4824a8caaa0321004a7b0f9006649620049e0527891681ea5"
+}

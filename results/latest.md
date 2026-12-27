@@ -57,6 +57,12 @@ stocks, ETFs and transfer accounts](stock-transfer-2026-12-26/transfer.json)
 checkpoint selection, Colab charges or staging files. The dates were reused.
 No promotion. Keep the retired test closed.
 
+## Alpaca identifier check · December 27, 2026
+
+The [local inventory](earnings-identity-2026-12-27/README.md) found no
+permanent security identifier in the saved 26,545 daily bars for 22
+stocks. Keep historical text disabled. No model or returns were scored.
+
 ## Earnings release pairs · December 26, 2026
 
 [Four companies and eight releases](earnings-identity-2026-12-26/README.md)

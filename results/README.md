@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 Alpaca identity audit](earnings-identity-2026-12-27/README.md)
+checked all 22 original stocks. The saved bars cannot verify share-class continuity.
+
 [December 27 EMA/SMI comparison](ema-smi-2026-12-27/README.md)
 earned 48.38% versus 44.14% for ridge and 56.45% for holding.
 Forecast accuracy deteriorated slightly. No seed passed.
