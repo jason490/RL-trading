@@ -22,6 +22,8 @@ improved returns but failed the risk limit. The [85-stock transfer check](result
 showed that most excess accrued in 2020. Follow the [risk investigation](docs/model-roadmap.md#next-investigation-after-the-transfer-check)
 before any new sizing or prospective study. The [drawdown audit](results/drawdown-windows-2026-12-27/README.md)
 confirmed a shared trough month and predominantly long losses.
+The [session risk experiment](results/session-risk-2026-12-27/README.md)
+failed on all three seeds. Skip sizing with this model.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

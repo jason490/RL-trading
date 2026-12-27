@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 downside probability](session-risk-2026-12-27/README.md)
+failed the historical frequency comparison on all three seeds.
+
 [December 27 drawdowns](drawdown-windows-2026-12-27/README.md)
 trace peak-to-trough losses on both stock panels and the original ETFs.
 

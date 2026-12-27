@@ -4,6 +4,20 @@ Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## One-session downside risk · December 27, 2026
+
+**Zero of three seeds passed.** Predicting a 2% net loss with separated
+inputs reduced squared probability error by 1.98% versus volatility
+alone and increased it by 3.77% versus eligible historical rates.
+The full model's Brier scores were 0.084593, 0.084908 and 0.085228
+for seeds 11, 23 and 37. The historical score was 0.081822. Both long
+and short forecasts lagged history. No trade, return, drawdown or sizing
+decision followed. Final fits only, with no checkpoint selection.
+
+[All arms and years](session-risk-2026-12-27/README.md) ·
+[Dataset and model identities](session-risk-2026-12-27/evaluation.json) ·
+[Protocol](../configs/experiments/session_risk.json).
+
 ## Drawdown attribution · December 27, 2026
 
 [All 1,332 accounts reconciled](drawdown-windows-2026-12-27/README.md).
@@ -171,13 +185,13 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
-0.004573 units with 0.00 measured at display precision. The ledger reached
-42.363887 units. Colab confirmed 199.75 units and zero active sessions.
-[Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
+Colab CPU session `rl-stocks-cpu-db58c14ed9f7` used an estimated
+0.003408 units with 0.00 measured at display precision. The ledger reached
+42.367295 units. Colab confirmed 199.75 units and zero active sessions.
+[Cleanup](session-risk-2026-12-27/cleanup.json) removed 18,418,097 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Next, test whether one-session net loss risk is predictable beyond
-past loss rates and volatility alone. Keep both failed trading gates
-closed, sentiment disabled, the interrupted PPO/TRPO replay stopped and
-the retired test closed.
+Inspect calibration of the frozen probabilities and the concentration
+of errors during March 2020. Skip sizing with this failed model. Keep
+sentiment disabled, the interrupted PPO/TRPO replay stopped and the
+retired test closed.
