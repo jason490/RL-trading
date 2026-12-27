@@ -1,0 +1,2 @@
+# Optional local feature generation with Python 3.13. The Colab fit consumes fixed numeric rows.
+swingtrend==2.0.4 --hash=sha256:462563740e0e52bff966ea1a749f881ed9eb8be40434e5a5f9bc5957bc6f5913

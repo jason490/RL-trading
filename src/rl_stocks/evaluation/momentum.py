@@ -23,7 +23,16 @@ def one_session(pred, choices, actual, prior):
 
 
 def evaluate(data, payload, folder):
-    spec = protocol()
+    return evaluate_indicators(data, payload, folder, protocol(), folds)
+
+
+def evaluate_swing(data, payload, folder):
+    from rl_stocks.training.supervised import swing_data, swing_spec
+
+    return evaluate_indicators(data, payload, folder, swing_spec.protocol(), swing_data.folds)
+
+
+def evaluate_indicators(data, payload, folder, spec, batches):
     source = STUDY / "evaluation.json"
     if digest(data) != spec["dataset"] or checksum(source) != spec["reference"] or spec["reference"] != EVALUATION:
         raise ValueError("verified one-session control and daily accounts required")
@@ -36,7 +45,7 @@ def evaluate(data, payload, folder):
     if [dates[0], dates[-1]] != spec["period"] or len(stocks) != 22:
         raise ValueError("original account calendar required")
     tables, yearly, logs, sizes = {}, {}, {}, {}
-    for key, meta, _, (xp, actual), _ in folds(payload):
+    for key, meta, _, (xp, actual), _ in batches(payload):
         path = folder / (key + ".json")
         arm = meta.get("arm", "ridge")
         if arm == "ridge" and checksum(path) != reference["model_files"][path.name]:

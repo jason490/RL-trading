@@ -9,7 +9,7 @@ dependency on a separate strategy repository.
 | Strategy | Candidate measurements | Current support |
 | --- | --- | --- |
 | EMA/SMI | Distance from both moving averages, crossover direction and smoothed momentum | [Tested on three seeds](../results/ema-smi-2026-12-27/README.md), failed the joint gate |
-| SwingTrend | Confirmed trend, sideways state, time since confirmation, distance to confirmed swing levels | Proposed daily inputs. Timestamp each pivot at confirmation. Never backfill the earlier pivot date. |
+| SwingTrend | Confirmed trend, sideways state, time since confirmation, distance to confirmed swing levels | Verified at confirmation time. See the paired study below. |
 | Noise Band Breakout | Price relative to upper and lower bands, VWAP distance, time-of-day volatility | Requires completed five-minute bars and matched historical time slots |
 | Noise Band V2 | Changes in band width and distances from its variant boundaries | Check overlap with the first version before any second study |
 | Zarattini Beat the Market | Intraday breakout, noise, VWAP distance, realized volatility and availability | Existing [SPY feature experiment](../results/direction-classifiers-2026-12-22/README.md) reduced returns for both classifiers |
@@ -96,3 +96,41 @@ two of three seeds. No checkpoint selection or retired-test evaluation.
    with the actual session ID and a new output path. Require the nine
    reference file hashes and three original account path hashes to match.
    Keep the accepted models, archive, compact evaluation and cleanup receipt.
+
+## Confirmed SwingTrend measurements
+
+The [SwingTrend comparison](../configs/experiments/swingtrend.json)
+uses the original seven daily inputs and adds 13 fields for the candidate
+only. It excludes EMA/SMI. It uses the same dates, costs, annual fits,
+label cutoffs and gates as the EMA/SMI experiment.
+
+Install the optional local builder with
+`python -m pip install --require-hashes --no-deps -r requirements-swing.lock`
+in the matching Python 3.13 environment. The immutable training payload
+contains numeric rows, so the Colab worker needs no swing library.
+Version 2.0.4 of SwingTrend matched the strategy project's implementation
+hash. Its settings use 5% retracement, 20 bars for sideways state and
+a 40-bar minimum. The builder retains at least 200 prior bars.
+
+Read trend direction, stability, sideways state, bars since swing and
+completed legs immediately after each bar. Breakouts and reversals are
+signed measurements on the confirmation date. For each structural level
+(change of character, swing high and swing low), store close divided by
+the level minus one plus a separate presence flag. Missing levels have
+distance zero and flag zero. No callbacks write into past rows.
+
+The 13 fields matched the reference strategy's indicator output on 200
+synthetic bars with four breakouts and four reversals. Every synthetic
+prefix reproduced the corresponding rows. Three growing historical
+prefixes on each of 26 instruments also matched, with 64,922 aligned
+observations and at least 202 prior bars.
+
+Run `python -m rl_stocks.training.supervised.swing_data` to verify and
+save the input. The single-use launch command is
+`python -m rl_stocks.runtime.colab.swing --cli-python "$CLI_PYTHON"`.
+Use a clean committed source checkout with the shared usage ledger.
+After retrieval and verified shutdown, use
+`python scripts/evaluate_swing.py artifacts/colab/SESSION --output OUTPUT`.
+Only the original one-session control and candidate forecasts enter the
+paired feature comparison. Keep the original study payload and model
+identities available for verification.

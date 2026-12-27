@@ -1,0 +1,53 @@
+{
+  "schema": "swingtrend-v1",
+  "hypothesis": "Confirmed daily swing states and distances improve individual one-session net direction forecasts and net returns over paired seven-field ridge.",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "input": "f3e3e385f36bb72eb851843991585a0e1b332493a283a3069abe440bc376f592",
+  "payload": "b5a57a7707b6651a9a71a18f1f4f5e80a172e4e236d6d807e3c6fc432c433cc5",
+  "reference": "58afb7004d097155ca588c0ede1060edb0d3876b2547b834378180529655566c",
+  "period": [
+    "2018-01-02",
+    "2020-12-02"
+  ],
+  "years": [
+    2018,
+    2019,
+    2020
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "arms": [
+    "ridge",
+    "swing"
+  ],
+  "features": "Add only trend, stable and sideways flags, bars since swing, completed legs, signed breakout and reversal at confirmation, and three relative distances with presence masks. Require 200 earlier bars. No backfilled pivot labels, EMA/SMI or strategy orders.",
+  "fit": "Final ridge only. Match the original joint one- and ten-session fit with four independent outputs and identical purging, annual training-only scaling and date-block draws. Only one-session columns enter forecasts, requests and gates. Reproduce the original exported control and account paths.",
+  "sessions": 10,
+  "replicates": 16,
+  "block": 20,
+  "ridge": 0.25,
+  "margin": 0.0006,
+  "decision": "Each account starts long in request space. Switch only above six basis points plus one paired standard deviation. Keep previous request across folds. Use original simulator, next open, stops, 20-session limit, costs and borrow.",
+  "gate": "Lower one-session long-minus-short squared error than both the historical training mean and control pooled and for at least two common years. Beat ridge and always-long net, retaining positive gains versus both after subtracting the best paired session. Require stock and ETF mean excess and median stock excess >= -2pp, mean drawdown worsening <= 2pp relative to holding. Pass on seed mean and at least two seeds. Report declining-stock outcomes separately. No other fits, checkpoint selection, development evaluation, retired test or promotion.",
+  "minimum_seeds": 2,
+  "minimum_years": 2,
+  "tolerance": 0.02,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "timeout_seconds": 3600,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/swingtrend-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "swingtrend": {
+    "version": "2.0.4",
+    "retrace_threshold_pct": 5,
+    "sideways_threshold": 20,
+    "minimum_bar_count": 40,
+    "source_sha256": "ba7f3aa029d86767a99b1e29d065a0ad90fd1a175e6d025aa6e112ed6cffea93"
+  }
+}

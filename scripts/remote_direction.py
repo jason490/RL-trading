@@ -36,11 +36,13 @@ def main():
         from rl_stocks.training.supervised.panel_spec import PAYLOAD as PANEL_PAYLOAD
         from rl_stocks.training.supervised.peer_spec import PAYLOAD as PEER_PAYLOAD
         from rl_stocks.training.supervised.robust_spec import PAYLOAD as ROBUST_PAYLOAD
+        from rl_stocks.training.supervised.swing_spec import PAYLOAD as SWING_PAYLOAD
         with (root / "dataset.json").open("rb") as stream:
             payload = hashlib.file_digest(stream, "sha256").hexdigest()
         worker = {PAYLOAD: "payoff_runner", RISK_PAYLOAD: "downside_runner",
                   DISTRIBUTION_PAYLOAD: "distribution_runner", CARRY_PAYLOAD: "carry_runner",
                   ROBUST_PAYLOAD: "carry_runner", PANEL_PAYLOAD: "carry_runner", PEER_PAYLOAD: "carry_runner",
+                  SWING_PAYLOAD: "carry_runner",
                   MOMENTUM_PAYLOAD: "carry_runner", HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
         commands[-1] = [str(root / ".venv/bin/python"), "-m",
                         "rl_stocks.training.supervised." + worker]
@@ -48,6 +50,8 @@ def main():
             commands[-1].append("--peer")
         elif payload == HORIZON_PAYLOAD:
             commands[-1].append("--horizon")
+        elif payload == SWING_PAYLOAD:
+            commands[-1].append("--swing")
         elif payload == MOMENTUM_PAYLOAD:
             commands[-1].append("--momentum")
         elif payload == ROBUST_PAYLOAD:

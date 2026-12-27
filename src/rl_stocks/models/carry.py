@@ -8,7 +8,7 @@ from rl_stocks.training.supervised.carry_spec import protocol
 def predict(weights, x):
     w = np.asarray(weights, dtype=float)
     x = np.asarray(x, dtype=float)
-    if (x.ndim != 2 or x.shape[1] not in (7, 13, 19)
+    if (x.ndim != 2 or x.shape[1] not in (7, 13, 19, 20)
             or w.shape != (protocol()["replicates"], 4, x.shape[1]+1)
             or not np.isfinite(w).all() or not np.isfinite(x).all()):
         raise ValueError("finite carry ensemble required")

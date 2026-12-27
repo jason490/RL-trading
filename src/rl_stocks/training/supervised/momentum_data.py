@@ -9,7 +9,7 @@ from rl_stocks.features.momentum.ema_smi import NAMES, measurements
 from rl_stocks.training.supervised import horizon, momentum_spec
 
 
-def align(episode, records):
+def align(episode, records, *, compute=measurements, ready_index=-1):
     """Return only the extra inputs, checking the original timing and feature prefix."""
     if episode["split"] != "train" or not records:
         raise ValueError("nonempty training series required")
@@ -17,18 +17,18 @@ def align(episode, records):
     if bars[-1].session > "2020-12-02":
         raise ValueError("training cutoff exceeded")
     times = {b.available_time: i for i, b in enumerate(bars)}
-    values = measurements(bars)
+    values = compute(bars)
     result = []
     for _, decision, execution, _, control, _ in records:
         i = times[decision]
         if (i < 200 or i+1 >= len(bars) or bars[i+1].available_time != execution
-                or episode["features"][i] != control or values[i][-1] != 1):
+                or episode["features"][i] != control or values[i][ready_index] != 1):
             raise ValueError("incomplete or misaligned daily inputs")
         result.append(values[i])
     return result, times[records[0][1]]
 
 
-def preflight():
+def preflight(*, fields=NAMES, compute=measurements, ready_index=-1):
     root = horizon.ROOT / "data/datasets"
     data = read_dataset(root / horizon.protocol()["dataset"])
     parent = horizon.validate(read_dataset(root / horizon.PAYLOAD))
@@ -41,13 +41,13 @@ def preflight():
         raise ValueError("original accounts required")
     inputs, warmup = {}, []
     for key, records in grouped.items():
-        extra, length = align(data["episodes"][key], records)
+        extra, length = align(data["episodes"][key], records, compute=compute, ready_index=ready_index)
         inputs.update({(r[0], r[1]): x for r, x in zip(records, extra, strict=True)})
         warmup.append(length)
     if len(inputs) != len(rows):
-        raise ValueError("duplicate momentum rows")
+        raise ValueError("duplicate indicator rows")
     combined = [[k, t, u, release, x + inputs[k, t], y] for k, t, u, release, x, y in rows]
-    return dict(parent=horizon.PAYLOAD, fields=parent["fields"]+list(NAMES), rows=combined,
+    return dict(parent=horizon.PAYLOAD, fields=parent["fields"]+list(fields), rows=combined,
                 minimum_prior_bars=min(warmup))
 
 
@@ -58,8 +58,11 @@ def validate(data):
 
 
 def folds(data):
-    spec = momentum_spec.protocol()
-    rows = validate(data)["rows"]
+    yield from paired_folds(validate(data), momentum_spec.protocol())
+
+
+def paired_folds(data, spec):
+    rows = data["rows"]
     for arm, fields in zip(spec["arms"], (horizon.NAMES, tuple(data["fields"])), strict=True):
         for key, meta, fit, probe, draws in horizon.annual_folds(rows, fields, spec):
             # Preserve the exact original control file name and metadata.

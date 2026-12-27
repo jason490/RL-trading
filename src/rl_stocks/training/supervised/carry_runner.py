@@ -38,7 +38,7 @@ def check_horizons(record, meta, xp):
 
 
 def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robust_study=False,
-        momentum_study=False):
+        momentum_study=False, swing_study=False):
     from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
 
     require_colab_cpu()
@@ -46,9 +46,13 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robus
     from threadpoolctl import threadpool_limits
 
     summary = summarize
-    if sum((horizon_study, peer_study, panel_study, robust_study, momentum_study)) > 1:
+    if sum((horizon_study, peer_study, panel_study, robust_study, momentum_study, swing_study)) > 1:
         raise ValueError("select exactly one study")
-    if momentum_study:
+    if swing_study:
+        from rl_stocks.training.supervised import swing_data, swing_spec
+        spec, payload, study = swing_spec.protocol(), swing_spec.PAYLOAD, swing_spec.PROTOCOL
+        batches, directory, summary = swing_data.folds, "swing", horizon_summary
+    elif momentum_study:
         from rl_stocks.training.supervised import momentum_data, momentum_spec
         spec, payload, study = momentum_spec.protocol(), momentum_spec.PAYLOAD, momentum_spec.PROTOCOL
         batches, directory, summary = momentum_data.folds, "momentum", horizon_summary
@@ -120,8 +124,8 @@ def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robus
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"], ["--robust"], ["--momentum"]):
+    if sys.argv[1:] not in ([], ["--peer"], ["--horizon"], ["--panel"], ["--robust"], ["--momentum"], ["--swing"]):
         raise ValueError("unexpected ridge study")
     run(Path.cwd(), peer_study="--peer" in sys.argv, horizon_study="--horizon" in sys.argv,
         panel_study="--panel" in sys.argv, robust_study="--robust" in sys.argv,
-        momentum_study="--momentum" in sys.argv)
+        momentum_study="--momentum" in sys.argv, swing_study="--swing" in sys.argv)
