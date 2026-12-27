@@ -1,0 +1,12 @@
+{
+  "schema": "directional-choice-v1",
+  "hypothesis": "Excluding voluntary cash from frozen paired forecasts recovers overnight exposure and improves net returns without excessive drawdown.",
+  "evaluation": "7b7b63f7ef1cdafaee90b91acde04091359ed70ef33ebbc66d45b16b98ffb765",
+  "period": ["2018-01-02", "2020-12-02"],
+  "arms": ["daily", "separated"],
+  "seeds": [11, 23, 37],
+  "choice": "Start with long as the previous request. Reverse only when the opposite predicted net payoff advantage exceeds its paired population standard deviation plus 0.0006. Preserve prior request across years. Keep executable costs, protections, holding limit, sizing and timing unchanged.",
+  "minimum_seeds": 2,
+  "tolerance": 0.02,
+  "gate": "For both arms require the mean and at least two seeds to improve overnight excess and net return over the original, beat always-long, retain both net advantages after removing each comparison's strongest paired day and meet the matched stock, ETF, median stock and drawdown tolerances. No retuning, new fit, later data or promotion."
+}

@@ -101,3 +101,34 @@ forecast dispersion and distribution drift. Set thresholds on earlier
 data only. Report cumulative net excess, drawdown, breadth and short
 contribution. Any retuning requires fresh dates. No order execution or
 automatic promotion follows from this plan.
+
+## Follow-up on missed overnight moves
+
+The [exposure breakdown](../results/exposure-timing-2026-12-27/README.md)
+motivates one fixed comparison before any further fit. Use the paired daily
+and separated forecasts from the [same original study](../results/eligible-carry-2026-12-25/README.md).
+The daily model here shares that study's resamples. Its paths differ from
+the one-session ridge control in the later feature experiments.
+
+1. Restore annual exports, verify their normalizers and predictions, and
+   reproduce all six controls, always long and matched holding.
+2. [Exclude voluntary cash](../configs/experiments/directional_choice.json)
+   from both sets of learned forecasts. Start with long as the prior.
+   Switch only when the opposite predicted payoff exceeds the prior by
+   more than six basis points plus one paired standard deviation.
+   Keep protective exits, holding limits, costs and all other rules.
+3. Require an overnight gain over each original and net gains over
+   the original and always long, including after excluding the best
+   paired date from each difference. Keep subsequent fills unchanged
+   for this sensitivity calculation. Require both arms to meet the
+   stock, ETF, median and drawdown targets on average and in two of
+   three seeds. Declining stocks remain reporting-only.
+4. Close a failure without tuning thresholds. Even a pass would need a
+   new predictive hypothesis and fresh confirmation. This comparison
+   cannot override earlier forecast failures.
+
+Run from the root with the verified datasets and archived models.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.directional_choice
+```
