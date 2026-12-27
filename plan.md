@@ -16,6 +16,9 @@ not establish the historical price link for earnings text.
 The [forecast overlap audit](results/indicator-overlap-2026-12-27/README.md)
 found no eligible pair. Skip a combined model and keep independent
 prospective evaluation pending a qualifying candidate.
+The [exposure audit](results/exposure-timing-2026-12-27/README.md)
+identified missed overnight participation. Replay the frozen models with
+a single change to the available actions before considering further fits.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

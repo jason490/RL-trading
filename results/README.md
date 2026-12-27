@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 27 exposure attribution](exposure-timing-2026-12-27/README.md)
+separates overnight and daytime returns, share counts and costs on 13 paths.
+
 [December 27 forecast overlap](indicator-overlap-2026-12-27/README.md)
 compares four predictors on shared outcomes. None met all four economic requirements.
 

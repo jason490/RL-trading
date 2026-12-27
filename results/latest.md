@@ -4,6 +4,15 @@ Latest comparison verified December 27, 2026. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Exposure audit · December 27, 2026
+
+[All 13 paths reconciled](exposure-timing-2026-12-27/README.md).
+Separated ridge earned 49.26% versus 56.45% for holding. Its +16.79
+points intraday did not cover −18.78 overnight, −2.83 in dividends
+and −2.38 in costs. Stocks lagged by 8.88 points and ETFs led by 2.09.
+Flat nights following cash requests accounted for −10.26 overnight
+points. A policy change requires a separate replay. No new Colab usage.
+
 ## SwingTrend · December 27, 2026
 
 **SwingTrend returned 47.10%, ridge 44.14% and holding 56.45%.**
@@ -116,8 +125,7 @@ Colab CPU session `rl-stocks-cpu-827b3225efa0` used an estimated
 [Cleanup](swingtrend-2026-12-27/cleanup.json) removed 18,328,032 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Skip the ensemble and prospective campaign for these models. Before
-another fit, measure how much relative performance comes from differences
-in passive exposure, overnight participation and costs across the same
-accounts. Keep sentiment disabled, the interrupted PPO/TRPO replay
-stopped and the retired test closed.
+Next, isolate how retaining cash as an option affects the frozen
+forecasts' returns and drawdowns. Skip the ensemble and prospective
+campaign for these models. Keep sentiment disabled, the interrupted
+PPO/TRPO replay stopped and the retired test closed.

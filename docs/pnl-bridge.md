@@ -131,3 +131,33 @@ optimization, checkpoint selection, new forecasts or deployment decision.
 Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.entry_schedule`
 from the project root. The output is an immutable `entry-schedule.json`
 beside the December 24 study.
+
+## Relative share counts
+
+The [December 27 audit](../results/exposure-timing-2026-12-27/README.md)
+checks four frozen predictors and the always-long control on 736
+training-window sessions. Run from the root with the original archived
+models and local datasets.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.exposure_timing
+```
+
+For each account take the signed share count divided by passive shares
+before each of 735 nights and after split processing and opening fills
+on each of 736 days. Compute each period separately. If the ratio is
+`r` and the corresponding passive price gain is `h`, the difference
+from passive comprises the following terms.
+
+* Average exposure contributes `(mean(r) - 1) * sum(h)`.
+* Variation over time contributes `sum((r - mean(r)) * h)`.
+* For daytime moves add each later fill's signed quantity change times
+  the close minus its reference price. Record fees, impact, borrow and
+  dividend differences separately.
+
+Classify flat nights by the prior close. Give the last closing stop,
+target or holding limit precedence, then classify a zero request as
+cash and any remaining flat night as unfilled. These groups partition
+only the flat part of overnight performance. Reconcile each account
+before averaging by asset group and seed. Share ratios measure units
+relative to passive shares and can differ from fractions of equity.
