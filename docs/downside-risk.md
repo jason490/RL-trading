@@ -177,3 +177,8 @@ export PYTHONPATH=src
 .venv/bin/python -m rl_stocks.evaluation.session_trees "artifacts/colab/$SESSION" --output "$RESULT"
 .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
 ```
+
+Compare calibration on the frozen probability trees using
+`PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.risk_calibration --trees`.
+It checks the same bins, labels and dates as the logistic study. Run
+without the flag to reproduce the original logistic report.

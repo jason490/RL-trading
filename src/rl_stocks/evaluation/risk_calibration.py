@@ -46,13 +46,13 @@ def periods(intervals):
     return {"full": np.ones(len(intervals), dtype=bool), "march": march, "other": ~march}
 
 
-def audit():
-    path = STUDY / "evaluation.json"
-    if checksum(path) != EVALUATION:
+def audit(folder=STUDY, identity=EVALUATION, directory="session_risk"):
+    path = folder / "evaluation.json"
+    if checksum(path) != identity:
         raise ValueError("registered evaluation required")
     report = json.loads(path.read_bytes())
     spec = study.protocol()
-    folder = study.ROOT / "artifacts/colab" / report["session"] / "retrieved/artifacts/session_risk"
+    folder = study.ROOT / "artifacts/colab" / report["session"] / "retrieved/artifacts" / directory
     rows = validate(read_dataset(study.ROOT / "data/datasets" / study.PAYLOAD))["rows"]
     panel = {y: [r for r in rows if r[2][:4] == str(y)] for y in spec["years"]}
     intervals = [(r[2], r[3]) for group in panel.values() for r in group]
@@ -93,9 +93,18 @@ def audit():
             subtotal = sum(combined[k]["pooled"]["total"][metric] for k in ("march", "other"))
             np.testing.assert_allclose(subtotal, total[metric], atol=1e-9, rtol=0)
         results[arm] = combined
-    return dict(arms=results, evaluation=EVALUATION, bins=BINS, seeds=spec["seeds"],
+    return dict(arms=results, evaluation=identity, bins=BINS, seeds=spec["seeds"],
                 training_performed=False, retired_test_access=False, performance_promotion=False)
 
 
 if __name__ == "__main__":
-    write_once(STUDY/"calibration.json", (json.dumps(audit(), indent=2, sort_keys=True, allow_nan=False)+"\n").encode())
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--trees", action="store_true")
+    if parser.parse_args().trees:
+        directory = study.ROOT / "results/session-trees-2026-12-28"
+        result = audit(directory, "0ffb1daab91269b16947705d7ae75c6a9aea714d36878cb1c5e758a28d65acda", "session_trees")
+    else:
+        directory, result = STUDY, audit()
+    write_once(directory/"calibration.json", (json.dumps(result, indent=2, sort_keys=True, allow_nan=False)+"\n").encode())

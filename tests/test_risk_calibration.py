@@ -21,3 +21,12 @@ def test_march_union_includes_both_edges_once():
                      ("2020-03-31", "2020-04-01"), ("2020-04-01", "2020-04-02")])
     assert masks["march"].tolist() == [True, True, True, False]
     np.testing.assert_array_equal(masks["march"].astype(int)+masks["other"], masks["full"])
+
+
+def test_both_studies_require_exact_report_identity(tmp_path):
+    from rl_stocks.evaluation.risk_calibration import audit
+
+    (tmp_path / "evaluation.json").write_text("{}")
+    for folder in ("session_trees", "session_risk"):
+        with pytest.raises(ValueError, match="registered evaluation"):
+            audit(tmp_path, "invalid", folder)

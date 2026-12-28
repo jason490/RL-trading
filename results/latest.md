@@ -1,8 +1,27 @@
 # Latest research statistics
 
-Latest audit December 28, 2026. Last comparison December 27. Last training run December 27.
+Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Shallow loss probability trees · December 28, 2026
+
+**1 of 3 seeds passed.** The full trees improved Brier error by 7.38%
+versus historical frequencies and 10.75% versus logistic regression.
+The gain over volatility alone was 0.9808%, below the 1% requirement.
+For March 2020 entries and exits, predicted long loss probability averaged
+19.67% against 34.95% observed. No sizing experiment or trading promotion.
+Final fits only. Trading metrics are unavailable for this forecast study.
+
+| Seed | Historical | Full logistic | Volatility trees | Full trees |
+| --- | ---: | ---: | ---: | ---: |
+| 11 | 0.081822 | 0.084593 | 0.076499 | 0.075674 |
+| 23 | 0.081822 | 0.084908 | 0.076507 | 0.075948 |
+| 37 | 0.081822 | 0.085228 | 0.076592 | 0.075724 |
+
+[Results](session-trees-2026-12-28/README.md) · [Dataset and exports](session-trees-2026-12-28/evaluation.json)
+· [Calibration](session-trees-2026-12-28/calibration.json) ·
+[Protocol](../configs/experiments/session_trees.json).
 
 ## Calibration · December 28, 2026
 
@@ -192,13 +211,12 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-db58c14ed9f7` used an estimated
-0.003408 units with 0.00 measured at display precision. The ledger reached
-42.367295 units. Colab confirmed 199.75 units and zero active sessions.
-[Cleanup](session-risk-2026-12-27/cleanup.json) removed 18,418,097 bytes
-of redundant staging. All 18 models and the archive were retained.
+Colab CPU session `rl-stocks-cpu-4c425366146f` used an estimated
+0.009668 units with 0.00 measured at display precision. The ledger reached
+42.376963 units. Colab confirmed 199.75 units and zero active sessions.
+[Cleanup](session-trees-2026-12-28/cleanup.json) removed 19,176,567
+bytes of redundant staging. All 18 models and the archive were retained.
 
-Compare shallow trees with the frozen logistic forecasts, historical
-frequencies and a volatility-only control. Skip sizing with this failed model. Keep
-sentiment disabled, the interrupted PPO/TRPO replay stopped and the
-retired test closed.
+Check shared loss patterns and recent available loss frequencies before
+another fit. Keep sizing and sentiment disabled, the interrupted PPO/TRPO
+replay stopped and the retired test closed.
