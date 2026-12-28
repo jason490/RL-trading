@@ -16,7 +16,8 @@ can provide independent confirmation.
    stocks. Compare accuracy when the existing margin is cleared versus
    when it is missed. Recheck outside June because the [largest gain](../results/monthly-excess-2026-12-28/README.md)
    was unusually concentrated. Do not tune the margin on these results.
-2. **Test one new learned forecast.** Compare a shallow bagged regressor
+2. **Test one new learned forecast.** [Closed with 0/3 passing seeds](../results/payoff-trees-2026-12-28/README.md).
+   Skip step 3 for these trees. Compare a shallow bagged regressor
    with the original separated ridge and an expanding historical mean.
    Predict the difference in executable long and short payoffs per
    instrument. Keep features, annual folds and resamples fixed. The

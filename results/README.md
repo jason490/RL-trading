@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 28 payoff trees](payoff-trees-2026-12-28/README.md)
+failed the paired long-minus-short forecast checks on all three seeds.
+
 [December 28 forecast reliability](forecast-reliability-2026-12-28/README.md)
 compares raw directional accuracy with always predicting long on matched cases.
 

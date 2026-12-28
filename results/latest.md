@@ -4,6 +4,19 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Long versus short payoff trees · December 28, 2026
+
+**Closed with 0/3 passing seeds.** Trees increased squared error by
+1.95% against separated ridge and 1.54% against past means. In 2020
+they picked the better side in 49.09% of cases and got 40.44% of short
+calls right. Continuous simulation was conditional on a forecast pass.
+The [last trading comparison](directional-choice-2026-12-27/README.md)
+remains unchanged.
+
+[Results](payoff-trees-2026-12-28/README.md) ·
+[All seeds](payoff-trees-2026-12-28/evaluation.json) ·
+[Protocol](../configs/experiments/payoff_trees.json).
+
 ## Forecast reliability · December 28, 2026
 
 **Decisive forecasts added just 0.29 percentage points of accuracy**
@@ -296,13 +309,13 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
-0.005195 units with 0.00 measured at display precision. The ledger reached
-42.382158 units. Colab confirmed 199.75 units and zero active sessions.
-[Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
+Colab CPU session `rl-stocks-cpu-1ecad4af7ee4` used an estimated
+0.007217 units with 0.01 measured and charged. The ledger reached
+42.392158 units. Colab confirmed 199.74 units and zero active sessions.
+[Cleanup](payoff-trees-2026-12-28/cleanup.json) removed 21,176,888
 bytes of redundant staging. All nine models and the archive were retained.
 
-Register one [shallow regression comparison](../docs/model-roadmap.md#current-plan--december-28)
-against frozen ridge and eligible historical means. Keep failed models out of sizing,
+Separate common market errors from stock-specific errors on the
+unchanged forecasts before another fit. Keep failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

@@ -33,7 +33,9 @@ confirmed concentrated short profits. The [full replay](results/monthly-excess-2
 found majority short positions on only nine original and eight additional
 dates. [Forecast reliability](results/forecast-reliability-2026-12-28/README.md)
 showed little advantage over predicting long on matched observations.
-Next, register the proposed regression comparison before fitting.
+The [payoff trees](results/payoff-trees-2026-12-28/README.md) missed both
+forecast controls. Skip their trading simulation and examine where the
+forecast errors arose.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
