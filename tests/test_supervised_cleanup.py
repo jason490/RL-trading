@@ -96,3 +96,31 @@ def test_cleanup_requires_verified_shutdown_and_superseded_log(tmp_path, monkeyp
     assert not upload.exists() and not progress.exists()
     assert model.exists() and archive.exists()
     assert json.loads((tmp_path / "cleanup.json").read_text())["logical_bytes"] == 9
+
+
+def test_checkpoint_needs_only_confirmed_models_and_retained_log(tmp_path):
+    from rl_stocks.runtime.colab.supervised_cleanup import verify_checkpoint
+
+    retained = tmp_path / "artifacts"
+    (retained/"example").mkdir(parents=True)
+    (retained/"example/model.json").write_bytes(b"weights")
+    (retained/"bootstrap-log.txt").write_bytes(b"first second")
+    file = tmp_path/"checkpoint-000.tar.gz"
+    models = {"model.json": hashlib.sha256(b"weights").hexdigest()}
+
+    def verify(weights=b"weights", log=b"first", extra=False):
+        with tarfile.open(file, "w:gz") as archive:
+            entries = [("artifacts/example/model.json", weights), ("artifacts/bootstrap-log.txt", log)]
+            if extra:
+                entries.append(("artifacts/unique", b"record"))
+            for name, raw in entries:
+                member = tarfile.TarInfo(name)
+                member.size = len(raw)
+                archive.addfile(member, io.BytesIO(raw))
+        verify_checkpoint(file, retained, "example", models)
+
+    verify()
+    for change in (dict(weights=b"drift"), dict(log=b"other"), dict(extra=True)):
+        with pytest.raises(ValueError):
+            verify(**change)
+    assert file.exists()

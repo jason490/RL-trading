@@ -46,6 +46,35 @@ def verify_upload(root, folder, binding):
     return len(seen)
 
 
+def verify_checkpoint(path, retained, directory, models):
+    """Accept only complete subsets of already verified models and a superseded log."""
+    if path.is_symlink() or not path.is_file():
+        raise ValueError("regular checkpoint required")
+    allowed = {f"artifacts/{directory}/{name}": value for name, value in models.items()}
+    seen = set()
+    with tarfile.open(path, "r:gz") as archive:
+        for member in archive:
+            name = member.name
+            if name in seen:
+                raise ValueError("duplicate checkpoint entry")
+            seen.add(name)
+            if member.isdir() and name in ("artifacts", "artifacts/"+directory):
+                continue
+            if not member.isfile() or name not in {*allowed, "artifacts/bootstrap-log.txt"}:
+                raise ValueError("unexpected checkpoint content")
+            final = retained / Path(name).relative_to("artifacts")
+            if final.is_symlink() or member.size > final.stat().st_size:
+                raise ValueError("checkpoint exceeds retained evidence")
+            data = archive.extractfile(member).read()
+            if name in allowed:
+                if hashlib.sha256(data).hexdigest() != allowed[name] or checksum(final) != allowed[name]:
+                    raise ValueError("checkpoint model differs")
+            elif not final.read_bytes().startswith(data):
+                raise ValueError("checkpoint log not superseded")
+    if not seen.intersection(allowed):
+        raise ValueError("no retained checkpoint models")
+
+
 def audit(root, report_path):
     report = json.loads(report_path.read_bytes())
     sid = report["session"]
@@ -77,6 +106,14 @@ def audit(root, report_path):
             raise ValueError("model verification failed")
     count = verify_upload(root, folder, binding)
     candidates = [folder / "upload.tar.gz"]
+    for snapshot in rows[0].get("retrieved", []):
+        path = Path(snapshot)
+        if path.parent.name != sid or not path.match("checkpoint-[0-9][0-9][0-9].tar.gz"):
+            continue
+        if path.resolve() != folder / path.name or folder / path.name in candidates:
+            raise ValueError("checkpoint must belong to this session")
+        verify_checkpoint(path, retained, subdir, report["model_files"])
+        candidates.append(folder / path.name)
     progress = root / ".runtime" / sid / "bootstrap-progress.txt"
     if progress.exists():
         if progress.is_symlink() or not (retained / "bootstrap-log.txt").read_bytes().startswith(progress.read_bytes()):

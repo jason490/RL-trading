@@ -14,8 +14,11 @@ PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup re
 The command checks the stopped session against the shared ledger, accepted
 archive, model hashes and published evaluation. It compares every staged
 upload member with its retained dataset, source record or Git blob. It can
-remove only that session's verified upload and an optional progress log
-that is a prefix of the retained setup log. It writes an inventory under
+remove that session's verified upload, a superseded progress log and
+ledger-listed checkpoint archives when each model matches a retained
+export and each partial log is a prefix of the final log. Unique or
+unexpected checkpoint entries stop removal. Check before removing
+the temporary checkout if the ledger uses paths through that checkout. It writes an inventory under
 the private runtime directory before deletion and a dated cleanup receipt
 afterward. Keep the private inventory if deletion is interrupted. Check
 each remaining path and hash before recovery. An existing receipt closes
