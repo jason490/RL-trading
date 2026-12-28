@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 28 monthly concentration](monthly-excess-2026-12-28/README.md)
+checks dependence on June 2020 and the three strongest months.
+
 [December 28 stock breadth](breadth-risk-2026-12-28/README.md)
 tested synchronized market inputs and failed the probability gates.
 

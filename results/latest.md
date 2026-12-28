@@ -4,6 +4,20 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Trading gains by month · December 28, 2026
+
+**June 2020 accounted for 14.80 points of the 13.64-point lead** on
+the original 26 instruments for separated ridge without voluntary cash.
+Excluding June's contribution leaves −1.16 points versus holding and
++2.65 points on the 85 additional stocks. Without the three strongest
+monthly contributions all six seed results trail holding. This is an
+arithmetic sensitivity check with all other fills fixed. No new decision,
+fit, charge or staging.
+
+[Report](monthly-excess-2026-12-28/README.md) ·
+[Chart](monthly-excess-2026-12-28/monthly.png) ·
+[All 24 curves](monthly-excess-2026-12-28/diagnostic.json).
+
 ## Cross-stock breadth · December 28, 2026
 
 **0 of 3 seeds passed.** Breadth trees reduced squared risk forecast
@@ -253,7 +267,7 @@ Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
 [Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
 bytes of redundant staging. All nine models and the archive were retained.
 
-Measure the dependence of trading gains on the strongest months using
-the existing account curves. Keep the failed models out of sizing,
+Identify which trading sessions and positions drove June 2020 gains
+across both panels. Keep the failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.
