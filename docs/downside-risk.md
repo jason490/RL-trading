@@ -203,3 +203,37 @@ for another window.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.shared_risk
 ```
+
+## Risk on inherited positions
+
+Check whether the original 2% loss indicator is representative of
+continuous account losses. Reproduce both long-or-short policies, three
+seeds, 22 stocks and four ETFs on the original training window. Select
+the risk forecast for the requested side at each decision, including
+requests later rejected at execution. Use the matching seed's archived
+probabilities. The policy cannot observe these forecasts.
+
+Compare three labels over the same next-open to following-open horizon.
+
+* **Flat entry** starts a separate $100,000 account from cash and
+  liquidates at the second open. This is the original training label.
+* **Inherited with liquidation** starts at the first opening equity
+  after corporate actions and before any opening fill. Use actual
+  inventory, protections, costs, partial exits and borrow. At the second
+  open process corporate actions, gap protection and liquidation on a
+  private copy of the account.
+* **Continuous mark** uses the same initial equity and ends at second
+  opening equity after corporate actions but before fills. All opening
+  executions belong to the window beginning at that open.
+
+Reconcile marked dollar changes plus the final partial session to
+terminal equity. Check all actual fills and published holding and policy
+hashes. Report both kinds of label disagreement, the error of the same
+probabilities on each target, each seed and both stock and ETF groups.
+Split by previous close relative to requested side, long or short request
+and March overlap. The comparison is descriptive, with no training,
+trading change or eligibility decision. Run on the archived artifacts.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.inherited_risk
+```
