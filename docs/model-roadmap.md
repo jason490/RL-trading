@@ -218,3 +218,20 @@ These are descriptive calculations only.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.june_excess
 ```
+
+### Majority short inventory
+
+For each separated long-or-short policy and seed, select every session
+when more than half of the panel held short positions at the preceding
+close. Use the 26 original and 85 additional instruments independently.
+Always keep the original inventory, positions and matched holding paths.
+Compare complete daily contributions across all instruments in the panel,
+even the remaining long accounts. Sum within each seed and average the
+three totals, counting a seed with no qualifying days as zero. Report
+the full set, then exclude June 11 and separately all June 2020 dates.
+This is a fixed description of a rare event, with no search over cutoffs
+or change to execution.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.short_clusters
+```
