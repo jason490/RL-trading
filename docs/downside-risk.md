@@ -237,3 +237,38 @@ trading change or eligibility decision. Run on the archived artifacts.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.inherited_risk
 ```
+
+## Cross-stock breadth
+
+The [shared-risk audit](../results/session-trees-2026-12-28/README.md#shared-stock-losses--december-28-2026)
+showed concurrent stock losses. The [inherited position check](../results/session-trees-2026-12-28/README.md#inherited-position-audit--december-28-2026)
+found the March forecast gap persisted on actual account marks. Test
+whether prices from the latest complete session improve risk predictions
+beyond individual volatility. The [fixed study](../configs/experiments/breadth_risk.json)
+uses 20-session volatility plus four same-time inputs.
+
+* Equal-weight mean of the latest daily log returns of all 22 stocks.
+* Population standard deviation of the same 22 returns.
+* Fraction of the 22 returns strictly below zero.
+* Equal-weight mean of the stocks' 20-session volatilities.
+
+Exclude ETFs from these four aggregates. Every instrument must have its
+completed features available at the same decision timestamp. Keep the
+full 26-symbol evaluation panel, annual dates, historical rates, paired
+block resamples, execution labels and tree settings unchanged. Compare
+to the 18 immutable volatility-only and separated tree exports. Require
+all probability gates against both models and the historical rate.
+A single comparison with no grid search produces nine new exports.
+No action, sizing change or policy promotion follows from a forecast.
+The original retrospective panel has survivorship risk. Require
+independent evidence before considering deployment.
+
+Use the same dataset, ledger, verified CLI and kernel checks as the
+previous study. Check Colab usage before the one-hour, 0.25-unit CPU job.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python -m rl_stocks.runtime.colab.breadth --cli-python "$CLI_PYTHON"
+.venv/bin/python -m rl_stocks.evaluation.breadth_risk "artifacts/colab/$SESSION" --output "$RESULT"
+.venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
+```

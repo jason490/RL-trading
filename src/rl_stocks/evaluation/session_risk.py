@@ -49,16 +49,16 @@ def compare(errors, reference, intervals):
                 without_march_sse_gain=total-march, passed=passed)
 
 
-def gate(losses, intervals, *, references=("volatility", "prior")):
+def gate(losses, intervals, *, references=("volatility", "prior"), candidate="separated"):
     spec = study.protocol()
     if set(losses) != set(spec["seeds"]):
         raise ValueError("all paired seeds required")
 
     def assess(batch):
-        if any(set(row) != {"separated", *references} for row in batch):
+        if any(set(row) != {candidate, *references} for row in batch):
             raise ValueError("all registered forecasts required")
         avg = {k: np.mean([r[k] for r in batch], axis=0) for k in batch[0]}
-        checks = {k: compare(avg["separated"], avg[k], intervals) for k in references}
+        checks = {k: compare(avg[candidate], avg[k], intervals) for k in references}
         return dict(brier={k: float(v.mean()) for k, v in avg.items()}, checks=checks,
                     passed=all(c["passed"] for c in checks.values()))
 

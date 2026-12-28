@@ -1,0 +1,18 @@
+{
+  "schema": "breadth-risk-v1",
+  "parent_protocol": "5eaed863da2dd198126bc5f1289f3424de70ecfc83b1bb1319679dd2dd3b2af2",
+  "reference": "0ffb1daab91269b16947705d7ae75c6a9aea714d36878cb1c5e758a28d65acda",
+  "hypothesis": "Same-time stock breadth and dispersion add loss probability information beyond individual volatility.",
+  "arms": ["breadth"],
+  "features": ["volatility_20", "stock_mean_return_1", "stock_dispersion_1", "stock_fraction_negative_1", "stock_mean_volatility_20"],
+  "fit": "Append four synchronized stock-panel inputs to individual volatility. Exclude all ETFs from each panel summary and include all 22 stocks even when the target is a stock. Use only completed decision-date features. Keep release purge, normalization, sample identities, labels and tree parameters fixed.",
+  "gate": "Reduce pooled Brier loss at least 1% against EACH of frozen volatility trees, frozen separated trees and annual eligible frequencies. Require positive short and long improvement, positive gain after removing any one execution date or March 2020, and lower error in two years against each. All checks apply jointly to mean and two seeds. No retuning, sizing, later data or promotion.",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/breadth-risk-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false
+}

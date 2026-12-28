@@ -37,13 +37,17 @@ def split(rows, year, arm):
     if arm not in spec["arms"] or year not in spec["years"]:
         raise ValueError("unregistered risk fold")
     names = ("volatility_20",) if arm == "volatility" else carry_data.FIELDS
-    probe = [r for r in rows if int(r[2][:4]) == year]
-    first = min(timestamp(r[1]) for r in probe)
-    fit = [r for r in rows if timestamp(r[3]) < first]
 
     def features(r):
         return r[4][1:2] if arm == "volatility" else r[4]
 
+    return split_features(rows, year, features, names)
+
+
+def split_features(rows, year, features, names):
+    probe = [r for r in rows if int(r[2][:4]) == year]
+    first = min(timestamp(r[1]) for r in probe)
+    fit = [r for r in rows if timestamp(r[3]) < first]
     norm = Normalizer.fit(names, [features(r) for r in fit])
 
     def arrays(part):
@@ -57,11 +61,14 @@ def split(rows, year, arm):
 
 
 def folds(data):
-    rows = validate(data)["rows"]
-    spec = protocol()
+    yield from paired_folds(validate(data)["rows"], protocol())
+
+
+def paired_folds(rows, spec, names=None):
     for year in spec["years"]:
         for arm in spec["arms"]:
-            fit, probe, keys, norm = split(rows, year, arm)
+            fit, probe, keys, norm = (split(rows, year, arm) if names is None else
+                                      split_features(rows, year, lambda r: r[4], names))
             for seed in spec["seeds"]:
                 draws = carry_data.samples(len(fit[0]), seed, spec["replicates"], spec["block"])
                 meta = dict(arm=arm, seed=seed, year=year, training_rows=len(fit[0]), probe_rows=len(keys),
