@@ -1,0 +1,2561 @@
+{
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "labels_sha256": "f34eff40cb7d496e078c850924e69488e68188beecca70d6e379673a2577bf76",
+  "payload": "49564db78fcac171a9a37b74a7e7c35f62ff930576997939db8d4062901cc7b1",
+  "performance_promotion": false,
+  "period": [
+    "2018-01-02",
+    "2020-12-02"
+  ],
+  "retired_test_access": false,
+  "scored_per_seed": 81585,
+  "seeds": {
+    "11": {
+      "additional_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5173038593948179,
+            "always_long": 5705,
+            "correct": 5710,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5171847935089798,
+              "always_long": 5673,
+              "correct": 5673,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5171847935089798,
+              "outcome_ties": 1,
+              "rows": 10969
+            },
+            "long_accuracy": 0.5168508787823881,
+            "outcome_ties": 1,
+            "rows": 11038,
+            "short": {
+              "accuracy": 0.5362318840579711,
+              "always_long": 32,
+              "correct": 37,
+              "forecast_ties": 0,
+              "long_accuracy": 0.463768115942029,
+              "outcome_ties": 0,
+              "rows": 69
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5052928037292416,
+            "always_long": 5272,
+            "correct": 5203,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5105575326215895,
+              "always_long": 4304,
+              "correct": 4304,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5105575326215895,
+              "outcome_ties": 0,
+              "rows": 8430
+            },
+            "long_accuracy": 0.5119937845974556,
+            "outcome_ties": 0,
+            "rows": 10297,
+            "short": {
+              "accuracy": 0.4815211569362614,
+              "always_long": 968,
+              "correct": 899,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5184788430637386,
+              "outcome_ties": 0,
+              "rows": 1867
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.5603255100837363,
+            "always_long": 4745,
+            "correct": 4751,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5609639131998562,
+              "always_long": 4679,
+              "correct": 4679,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5609639131998562,
+              "outcome_ties": 0,
+              "rows": 8341
+            },
+            "long_accuracy": 0.5596178794669183,
+            "outcome_ties": 0,
+            "rows": 8479,
+            "short": {
+              "accuracy": 0.5217391304347826,
+              "always_long": 66,
+              "correct": 72,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4782608695652174,
+              "outcome_ties": 0,
+              "rows": 138
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5444710609690132,
+            "always_long": 7003,
+            "correct": 7046,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5553667799320408,
+              "always_long": 5557,
+              "correct": 5557,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5553667799320408,
+              "outcome_ties": 0,
+              "rows": 10006
+            },
+            "long_accuracy": 0.5411482883857507,
+            "outcome_ties": 0,
+            "rows": 12941,
+            "short": {
+              "accuracy": 0.5073253833049404,
+              "always_long": 1446,
+              "correct": 1489,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49267461669505963,
+              "outcome_ties": 0,
+              "rows": 2935
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5324742938956137,
+            "always_long": 4006,
+            "correct": 4091,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5277108433734939,
+              "always_long": 3942,
+              "correct": 3942,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5277108433734939,
+              "outcome_ties": 58,
+              "rows": 7470
+            },
+            "long_accuracy": 0.5214109071977092,
+            "outcome_ties": 58,
+            "rows": 7683,
+            "short": {
+              "accuracy": 0.6995305164319249,
+              "always_long": 64,
+              "correct": 149,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3004694835680751,
+              "outcome_ties": 0,
+              "rows": 213
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5097615684971338,
+            "always_long": 6062,
+            "correct": 6136,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5093354980865128,
+              "always_long": 4392,
+              "correct": 4392,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5093354980865128,
+              "outcome_ties": 5,
+              "rows": 8623
+            },
+            "long_accuracy": 0.503613857273407,
+            "outcome_ties": 5,
+            "rows": 12037,
+            "short": {
+              "accuracy": 0.510837727006444,
+              "always_long": 1670,
+              "correct": 1744,
+              "forecast_ties": 0,
+              "long_accuracy": 0.48916227299355597,
+              "outcome_ties": 0,
+              "rows": 3414
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.535,
+            "always_long": 14456,
+            "correct": 14552,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5337565347274085,
+              "always_long": 14294,
+              "correct": 14294,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5337565347274085,
+              "outcome_ties": 59,
+              "rows": 26780
+            },
+            "long_accuracy": 0.5314705882352941,
+            "outcome_ties": 59,
+            "rows": 27200,
+            "short": {
+              "accuracy": 0.6142857142857143,
+              "always_long": 162,
+              "correct": 258,
+              "forecast_ties": 0,
+              "long_accuracy": 0.38571428571428573,
+              "outcome_ties": 0,
+              "rows": 420
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5211906449326719,
+            "always_long": 18337,
+            "correct": 18385,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5267378691008537,
+              "always_long": 14253,
+              "correct": 14253,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5267378691008537,
+              "outcome_ties": 5,
+              "rows": 27059
+            },
+            "long_accuracy": 0.5198299078667612,
+            "outcome_ties": 5,
+            "rows": 35275,
+            "short": {
+              "accuracy": 0.502921129503408,
+              "always_long": 4084,
+              "correct": 4132,
+              "forecast_ties": 0,
+              "long_accuracy": 0.497078870496592,
+              "outcome_ties": 0,
+              "rows": 8216
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5338737915810307,
+            "always_long": 13980,
+            "correct": 14027,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5333821319875178,
+              "always_long": 13845,
+              "correct": 13845,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5333821319875178,
+              "outcome_ties": 59,
+              "rows": 25957
+            },
+            "long_accuracy": 0.5320849509020324,
+            "outcome_ties": 59,
+            "rows": 26274,
+            "short": {
+              "accuracy": 0.5741324921135647,
+              "always_long": 135,
+              "correct": 182,
+              "forecast_ties": 0,
+              "long_accuracy": 0.42586750788643535,
+              "outcome_ties": 0,
+              "rows": 317
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5227179816620919,
+            "always_long": 17837,
+            "correct": 17901,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5280915800572376,
+              "always_long": 14024,
+              "correct": 14024,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5280915800572376,
+              "outcome_ties": 5,
+              "rows": 26556
+            },
+            "long_accuracy": 0.5208491502657244,
+            "outcome_ties": 5,
+            "rows": 34246,
+            "short": {
+              "accuracy": 0.5041612483745124,
+              "always_long": 3813,
+              "correct": 3877,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49583875162548763,
+              "outcome_ties": 0,
+              "rows": 7690
+            }
+          }
+        }
+      },
+      "etfs": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5575620767494357,
+            "always_long": 244,
+            "correct": 247,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5545454545454546,
+              "always_long": 244,
+              "correct": 244,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5545454545454546,
+              "outcome_ties": 0,
+              "rows": 440
+            },
+            "long_accuracy": 0.5507900677200903,
+            "outcome_ties": 0,
+            "rows": 443,
+            "short": {
+              "accuracy": 1.0,
+              "always_long": 0,
+              "correct": 3,
+              "forecast_ties": 0,
+              "long_accuracy": 0.0,
+              "outcome_ties": 0,
+              "rows": 3
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5151515151515151,
+            "always_long": 286,
+            "correct": 289,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5162037037037037,
+              "always_long": 223,
+              "correct": 223,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5162037037037037,
+              "outcome_ties": 0,
+              "rows": 432
+            },
+            "long_accuracy": 0.5098039215686274,
+            "outcome_ties": 0,
+            "rows": 561,
+            "short": {
+              "accuracy": 0.5116279069767442,
+              "always_long": 63,
+              "correct": 66,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4883720930232558,
+              "outcome_ties": 0,
+              "rows": 129
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.6572327044025157,
+            "always_long": 207,
+            "correct": 209,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6560509554140127,
+              "always_long": 206,
+              "correct": 206,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6560509554140127,
+              "outcome_ties": 0,
+              "rows": 314
+            },
+            "long_accuracy": 0.6509433962264151,
+            "outcome_ties": 0,
+            "rows": 318,
+            "short": {
+              "accuracy": 0.75,
+              "always_long": 1,
+              "correct": 3,
+              "forecast_ties": 0,
+              "long_accuracy": 0.25,
+              "outcome_ties": 0,
+              "rows": 4
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5811594202898551,
+            "always_long": 393,
+            "correct": 401,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5973782771535581,
+              "always_long": 319,
+              "correct": 319,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5973782771535581,
+              "outcome_ties": 0,
+              "rows": 534
+            },
+            "long_accuracy": 0.5695652173913044,
+            "outcome_ties": 0,
+            "rows": 690,
+            "short": {
+              "accuracy": 0.5256410256410257,
+              "always_long": 74,
+              "correct": 82,
+              "forecast_ties": 0,
+              "long_accuracy": 0.47435897435897434,
+              "outcome_ties": 0,
+              "rows": 156
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.599250936329588,
+            "always_long": 157,
+            "correct": 160,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5984251968503937,
+              "always_long": 152,
+              "correct": 152,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5984251968503937,
+              "outcome_ties": 0,
+              "rows": 254
+            },
+            "long_accuracy": 0.5880149812734082,
+            "outcome_ties": 0,
+            "rows": 267,
+            "short": {
+              "accuracy": 0.6153846153846154,
+              "always_long": 5,
+              "correct": 8,
+              "forecast_ties": 0,
+              "long_accuracy": 0.38461538461538464,
+              "outcome_ties": 0,
+              "rows": 13
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5642965204236006,
+            "always_long": 376,
+            "correct": 373,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6013824884792627,
+              "always_long": 261,
+              "correct": 261,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6013824884792627,
+              "outcome_ties": 0,
+              "rows": 434
+            },
+            "long_accuracy": 0.5688350983358548,
+            "outcome_ties": 0,
+            "rows": 661,
+            "short": {
+              "accuracy": 0.4933920704845815,
+              "always_long": 115,
+              "correct": 112,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5066079295154186,
+              "outcome_ties": 0,
+              "rows": 227
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5992217898832685,
+            "always_long": 608,
+            "correct": 616,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5972222222222222,
+              "always_long": 602,
+              "correct": 602,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5972222222222222,
+              "outcome_ties": 0,
+              "rows": 1008
+            },
+            "long_accuracy": 0.5914396887159533,
+            "outcome_ties": 0,
+            "rows": 1028,
+            "short": {
+              "accuracy": 0.7,
+              "always_long": 6,
+              "correct": 14,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3,
+              "outcome_ties": 0,
+              "rows": 20
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5559623430962343,
+            "always_long": 1055,
+            "correct": 1063,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5735714285714286,
+              "always_long": 803,
+              "correct": 803,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5735714285714286,
+              "outcome_ties": 0,
+              "rows": 1400
+            },
+            "long_accuracy": 0.5517782426778243,
+            "outcome_ties": 0,
+            "rows": 1912,
+            "short": {
+              "accuracy": 0.5078125,
+              "always_long": 252,
+              "correct": 260,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4921875,
+              "outcome_ties": 0,
+              "rows": 512
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5973630831643002,
+            "always_long": 585,
+            "correct": 589,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5965092402464066,
+              "always_long": 581,
+              "correct": 581,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5965092402464066,
+              "outcome_ties": 0,
+              "rows": 974
+            },
+            "long_accuracy": 0.5933062880324543,
+            "outcome_ties": 0,
+            "rows": 986,
+            "short": {
+              "accuracy": 0.6666666666666666,
+              "always_long": 4,
+              "correct": 8,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3333333333333333,
+              "outcome_ties": 0,
+              "rows": 12
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5612244897959183,
+            "always_long": 1024,
+            "correct": 1045,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5749456915278783,
+              "always_long": 794,
+              "correct": 794,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5749456915278783,
+              "outcome_ties": 0,
+              "rows": 1381
+            },
+            "long_accuracy": 0.5499462943071965,
+            "outcome_ties": 0,
+            "rows": 1862,
+            "short": {
+              "accuracy": 0.5218295218295218,
+              "always_long": 230,
+              "correct": 251,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4781704781704782,
+              "outcome_ties": 0,
+              "rows": 481
+            }
+          }
+        }
+      },
+      "original_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5296515937731653,
+            "always_long": 1430,
+            "correct": 1429,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5300261096605744,
+              "always_long": 1421,
+              "correct": 1421,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5300261096605744,
+              "outcome_ties": 0,
+              "rows": 2681
+            },
+            "long_accuracy": 0.5300222386953298,
+            "outcome_ties": 0,
+            "rows": 2698,
+            "short": {
+              "accuracy": 0.47058823529411764,
+              "always_long": 9,
+              "correct": 8,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5294117647058824,
+              "outcome_ties": 0,
+              "rows": 17
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.49610481586402266,
+            "always_long": 1459,
+            "correct": 1401,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5080935251798561,
+              "always_long": 1130,
+              "correct": 1130,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5080935251798561,
+              "outcome_ties": 0,
+              "rows": 2224
+            },
+            "long_accuracy": 0.5166430594900849,
+            "outcome_ties": 0,
+            "rows": 2824,
+            "short": {
+              "accuracy": 0.45166666666666666,
+              "always_long": 329,
+              "correct": 271,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5483333333333333,
+              "outcome_ties": 0,
+              "rows": 600
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.5944020356234097,
+            "always_long": 1158,
+            "correct": 1168,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.593863754550182,
+              "always_long": 1142,
+              "correct": 1142,
+              "forecast_ties": 0,
+              "long_accuracy": 0.593863754550182,
+              "outcome_ties": 0,
+              "rows": 1923
+            },
+            "long_accuracy": 0.5893129770992367,
+            "outcome_ties": 0,
+            "rows": 1965,
+            "short": {
+              "accuracy": 0.6190476190476191,
+              "always_long": 16,
+              "correct": 26,
+              "forecast_ties": 0,
+              "long_accuracy": 0.38095238095238093,
+              "outcome_ties": 0,
+              "rows": 42
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5423302598491199,
+            "always_long": 1946,
+            "correct": 1941,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5564516129032258,
+              "always_long": 1518,
+              "correct": 1518,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5564516129032258,
+              "outcome_ties": 0,
+              "rows": 2728
+            },
+            "long_accuracy": 0.5437272981279687,
+            "outcome_ties": 0,
+            "rows": 3579,
+            "short": {
+              "accuracy": 0.4970622796709753,
+              "always_long": 428,
+              "correct": 423,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5029377203290247,
+              "outcome_ties": 0,
+              "rows": 851
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5484949832775919,
+            "always_long": 969,
+            "correct": 984,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5460335842501448,
+              "always_long": 943,
+              "correct": 943,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5460335842501448,
+              "outcome_ties": 0,
+              "rows": 1727
+            },
+            "long_accuracy": 0.540133779264214,
+            "outcome_ties": 0,
+            "rows": 1794,
+            "short": {
+              "accuracy": 0.6119402985074627,
+              "always_long": 26,
+              "correct": 41,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3880597014925373,
+              "outcome_ties": 0,
+              "rows": 67
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5178247734138973,
+            "always_long": 1693,
+            "correct": 1714,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5212253829321662,
+              "always_long": 1191,
+              "correct": 1191,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5212253829321662,
+              "outcome_ties": 0,
+              "rows": 2285
+            },
+            "long_accuracy": 0.5114803625377643,
+            "outcome_ties": 0,
+            "rows": 3310,
+            "short": {
+              "accuracy": 0.5102439024390244,
+              "always_long": 502,
+              "correct": 523,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4897560975609756,
+              "outcome_ties": 0,
+              "rows": 1025
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5545919157503485,
+            "always_long": 3557,
+            "correct": 3581,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5537829726741431,
+              "always_long": 3506,
+              "correct": 3506,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5537829726741431,
+              "outcome_ties": 0,
+              "rows": 6331
+            },
+            "long_accuracy": 0.5508750193588354,
+            "outcome_ties": 0,
+            "rows": 6457,
+            "short": {
+              "accuracy": 0.5952380952380952,
+              "always_long": 51,
+              "correct": 75,
+              "forecast_ties": 0,
+              "long_accuracy": 0.40476190476190477,
+              "outcome_ties": 0,
+              "rows": 126
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5205394831668897,
+            "always_long": 5098,
+            "correct": 5056,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5304684261434296,
+              "always_long": 3839,
+              "correct": 3839,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5304684261434296,
+              "outcome_ties": 0,
+              "rows": 7237
+            },
+            "long_accuracy": 0.524863584886235,
+            "outcome_ties": 0,
+            "rows": 9713,
+            "short": {
+              "accuracy": 0.49151857835218093,
+              "always_long": 1259,
+              "correct": 1217,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5084814216478191,
+              "outcome_ties": 0,
+              "rows": 2476
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5550554573219739,
+            "always_long": 3437,
+            "correct": 3453,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5546122448979592,
+              "always_long": 3397,
+              "correct": 3397,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5546122448979592,
+              "outcome_ties": 0,
+              "rows": 6125
+            },
+            "long_accuracy": 0.5524835235492686,
+            "outcome_ties": 0,
+            "rows": 6221,
+            "short": {
+              "accuracy": 0.5833333333333334,
+              "always_long": 40,
+              "correct": 56,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4166666666666667,
+              "outcome_ties": 0,
+              "rows": 96
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5235624271947474,
+            "always_long": 4958,
+            "correct": 4944,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5322195704057279,
+              "always_long": 3791,
+              "correct": 3791,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5322195704057279,
+              "outcome_ties": 0,
+              "rows": 7123
+            },
+            "long_accuracy": 0.5250450068834057,
+            "outcome_ties": 0,
+            "rows": 9443,
+            "short": {
+              "accuracy": 0.49698275862068964,
+              "always_long": 1167,
+              "correct": 1153,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5030172413793104,
+              "outcome_ties": 0,
+              "rows": 2320
+            }
+          }
+        }
+      }
+    },
+    "23": {
+      "additional_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5180899908172636,
+            "always_long": 5644,
+            "correct": 5642,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5183605341246291,
+              "always_long": 5590,
+              "correct": 5590,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5183605341246291,
+              "outcome_ties": 1,
+              "rows": 10784
+            },
+            "long_accuracy": 0.5182736455463728,
+            "outcome_ties": 1,
+            "rows": 10890,
+            "short": {
+              "accuracy": 0.49056603773584906,
+              "always_long": 54,
+              "correct": 52,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5094339622641509,
+              "outcome_ties": 0,
+              "rows": 106
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5079942556247008,
+            "always_long": 5333,
+            "correct": 5306,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5114467783809299,
+              "always_long": 4334,
+              "correct": 4334,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5114467783809299,
+              "outcome_ties": 0,
+              "rows": 8474
+            },
+            "long_accuracy": 0.5105792245093346,
+            "outcome_ties": 0,
+            "rows": 10445,
+            "short": {
+              "accuracy": 0.4931506849315068,
+              "always_long": 999,
+              "correct": 972,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5068493150684932,
+              "outcome_ties": 0,
+              "rows": 1971
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.5678940474457866,
+            "always_long": 3898,
+            "correct": 3902,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5689885637902866,
+              "always_long": 3831,
+              "correct": 3831,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5689885637902866,
+              "outcome_ties": 0,
+              "rows": 6733
+            },
+            "long_accuracy": 0.5673118905545045,
+            "outcome_ties": 0,
+            "rows": 6871,
+            "short": {
+              "accuracy": 0.5144927536231884,
+              "always_long": 67,
+              "correct": 71,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4855072463768116,
+              "outcome_ties": 0,
+              "rows": 138
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5318578596467111,
+            "always_long": 7850,
+            "correct": 7738,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5465126689945384,
+              "always_long": 6104,
+              "correct": 6104,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5465126689945384,
+              "outcome_ties": 0,
+              "rows": 11169
+            },
+            "long_accuracy": 0.5395559832290879,
+            "outcome_ties": 0,
+            "rows": 14549,
+            "short": {
+              "accuracy": 0.4834319526627219,
+              "always_long": 1746,
+              "correct": 1634,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5165680473372781,
+              "outcome_ties": 0,
+              "rows": 3380
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5382797731568998,
+            "always_long": 4511,
+            "correct": 4556,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5360516561042687,
+              "always_long": 4483,
+              "correct": 4483,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5360516561042687,
+              "outcome_ties": 58,
+              "rows": 8363
+            },
+            "long_accuracy": 0.5329631379962193,
+            "outcome_ties": 58,
+            "rows": 8464,
+            "short": {
+              "accuracy": 0.7227722772277227,
+              "always_long": 28,
+              "correct": 73,
+              "forecast_ties": 0,
+              "long_accuracy": 0.27722772277227725,
+              "outcome_ties": 0,
+              "rows": 101
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5120824449182658,
+            "always_long": 5557,
+            "correct": 5764,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.503572606353743,
+              "always_long": 4581,
+              "correct": 4581,
+              "forecast_ties": 0,
+              "long_accuracy": 0.503572606353743,
+              "outcome_ties": 5,
+              "rows": 9097
+            },
+            "long_accuracy": 0.4936922530206112,
+            "outcome_ties": 5,
+            "rows": 11256,
+            "short": {
+              "accuracy": 0.5479388605836035,
+              "always_long": 976,
+              "correct": 1183,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4520611394163965,
+              "outcome_ties": 0,
+              "rows": 2159
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5376549094375596,
+            "always_long": 14053,
+            "correct": 14100,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5372488408037094,
+              "always_long": 13904,
+              "correct": 13904,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5372488408037094,
+              "outcome_ties": 59,
+              "rows": 25880
+            },
+            "long_accuracy": 0.535862726406101,
+            "outcome_ties": 59,
+            "rows": 26225,
+            "short": {
+              "accuracy": 0.5681159420289855,
+              "always_long": 149,
+              "correct": 196,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4318840579710145,
+              "outcome_ties": 0,
+              "rows": 345
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5188413793103448,
+            "always_long": 18740,
+            "correct": 18808,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5225817675713291,
+              "always_long": 15019,
+              "correct": 15019,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5225817675713291,
+              "outcome_ties": 5,
+              "rows": 28740
+            },
+            "long_accuracy": 0.5169655172413793,
+            "outcome_ties": 5,
+            "rows": 36250,
+            "short": {
+              "accuracy": 0.5045272969374168,
+              "always_long": 3721,
+              "correct": 3789,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49547270306258323,
+              "outcome_ties": 0,
+              "rows": 7510
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5364696580351849,
+            "always_long": 13552,
+            "correct": 13570,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5365210090752809,
+              "always_long": 13420,
+              "correct": 13420,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5365210090752809,
+              "outcome_ties": 59,
+              "rows": 25013
+            },
+            "long_accuracy": 0.5357580549515715,
+            "outcome_ties": 59,
+            "rows": 25295,
+            "short": {
+              "accuracy": 0.5319148936170213,
+              "always_long": 132,
+              "correct": 150,
+              "forecast_ties": 0,
+              "long_accuracy": 0.46808510638297873,
+              "outcome_ties": 0,
+              "rows": 282
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5197444996451384,
+            "always_long": 18265,
+            "correct": 18308,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5239670009245431,
+              "always_long": 14735,
+              "correct": 14735,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5239670009245431,
+              "outcome_ties": 5,
+              "rows": 28122
+            },
+            "long_accuracy": 0.5185237757274663,
+            "outcome_ties": 5,
+            "rows": 35225,
+            "short": {
+              "accuracy": 0.5030268900464593,
+              "always_long": 3530,
+              "correct": 3573,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49697310995354077,
+              "outcome_ties": 0,
+              "rows": 7103
+            }
+          }
+        }
+      },
+      "etfs": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5301507537688442,
+            "always_long": 210,
+            "correct": 211,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5295629820051414,
+              "always_long": 206,
+              "correct": 206,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5295629820051414,
+              "outcome_ties": 0,
+              "rows": 389
+            },
+            "long_accuracy": 0.5276381909547738,
+            "outcome_ties": 0,
+            "rows": 398,
+            "short": {
+              "accuracy": 0.5555555555555556,
+              "always_long": 4,
+              "correct": 5,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4444444444444444,
+              "outcome_ties": 0,
+              "rows": 9
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5429042904290429,
+            "always_long": 320,
+            "correct": 329,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5452631578947369,
+              "always_long": 259,
+              "correct": 259,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5452631578947369,
+              "outcome_ties": 0,
+              "rows": 475
+            },
+            "long_accuracy": 0.528052805280528,
+            "outcome_ties": 0,
+            "rows": 606,
+            "short": {
+              "accuracy": 0.5343511450381679,
+              "always_long": 61,
+              "correct": 70,
+              "forecast_ties": 0,
+              "long_accuracy": 0.46564885496183206,
+              "outcome_ties": 0,
+              "rows": 131
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.6654135338345865,
+            "always_long": 177,
+            "correct": 177,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6654135338345865,
+              "always_long": 177,
+              "correct": 177,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6654135338345865,
+              "outcome_ties": 0,
+              "rows": 266
+            },
+            "long_accuracy": 0.6654135338345865,
+            "outcome_ties": 0,
+            "rows": 266,
+            "short": {
+              "accuracy": null,
+              "always_long": 0,
+              "correct": 0,
+              "forecast_ties": 0,
+              "long_accuracy": null,
+              "outcome_ties": 0,
+              "rows": 0
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5835579514824798,
+            "always_long": 423,
+            "correct": 433,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5986159169550173,
+              "always_long": 346,
+              "correct": 346,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5986159169550173,
+              "outcome_ties": 0,
+              "rows": 578
+            },
+            "long_accuracy": 0.5700808625336927,
+            "outcome_ties": 0,
+            "rows": 742,
+            "short": {
+              "accuracy": 0.5304878048780488,
+              "always_long": 77,
+              "correct": 87,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4695121951219512,
+              "outcome_ties": 0,
+              "rows": 164
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.6014492753623188,
+            "always_long": 165,
+            "correct": 166,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6022304832713755,
+              "always_long": 162,
+              "correct": 162,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6022304832713755,
+              "outcome_ties": 0,
+              "rows": 269
+            },
+            "long_accuracy": 0.5978260869565217,
+            "outcome_ties": 0,
+            "rows": 276,
+            "short": {
+              "accuracy": 0.5714285714285714,
+              "always_long": 3,
+              "correct": 4,
+              "forecast_ties": 0,
+              "long_accuracy": 0.42857142857142855,
+              "outcome_ties": 0,
+              "rows": 7
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5843558282208589,
+            "always_long": 368,
+            "correct": 381,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6012526096033403,
+              "always_long": 288,
+              "correct": 288,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6012526096033403,
+              "outcome_ties": 0,
+              "rows": 479
+            },
+            "long_accuracy": 0.5644171779141104,
+            "outcome_ties": 0,
+            "rows": 652,
+            "short": {
+              "accuracy": 0.5375722543352601,
+              "always_long": 80,
+              "correct": 93,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4624277456647399,
+              "outcome_ties": 0,
+              "rows": 173
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5893617021276596,
+            "always_long": 552,
+            "correct": 554,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5898268398268398,
+              "always_long": 545,
+              "correct": 545,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5898268398268398,
+              "outcome_ties": 0,
+              "rows": 924
+            },
+            "long_accuracy": 0.5872340425531914,
+            "outcome_ties": 0,
+            "rows": 940,
+            "short": {
+              "accuracy": 0.5625,
+              "always_long": 7,
+              "correct": 9,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4375,
+              "outcome_ties": 0,
+              "rows": 16
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5715,
+            "always_long": 1111,
+            "correct": 1143,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5828981723237598,
+              "always_long": 893,
+              "correct": 893,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5828981723237598,
+              "outcome_ties": 0,
+              "rows": 1532
+            },
+            "long_accuracy": 0.5555,
+            "outcome_ties": 0,
+            "rows": 2000,
+            "short": {
+              "accuracy": 0.5341880341880342,
+              "always_long": 218,
+              "correct": 250,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4658119658119658,
+              "outcome_ties": 0,
+              "rows": 468
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5884315906562848,
+            "always_long": 529,
+            "correct": 529,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5894263217097863,
+              "always_long": 524,
+              "correct": 524,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5894263217097863,
+              "outcome_ties": 0,
+              "rows": 889
+            },
+            "long_accuracy": 0.5884315906562848,
+            "outcome_ties": 0,
+            "rows": 899,
+            "short": {
+              "accuracy": 0.5,
+              "always_long": 5,
+              "correct": 5,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5,
+              "outcome_ties": 0,
+              "rows": 10
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5746536685479733,
+            "always_long": 1080,
+            "correct": 1120,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.583167660702452,
+              "always_long": 880,
+              "correct": 880,
+              "forecast_ties": 0,
+              "long_accuracy": 0.583167660702452,
+              "outcome_ties": 0,
+              "rows": 1509
+            },
+            "long_accuracy": 0.5541303232426885,
+            "outcome_ties": 0,
+            "rows": 1949,
+            "short": {
+              "accuracy": 0.5454545454545454,
+              "always_long": 200,
+              "correct": 240,
+              "forecast_ties": 0,
+              "long_accuracy": 0.45454545454545453,
+              "outcome_ties": 0,
+              "rows": 440
+            }
+          }
+        }
+      },
+      "original_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5237724084177708,
+            "always_long": 1343,
+            "correct": 1344,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5239414325286902,
+              "always_long": 1324,
+              "correct": 1324,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5239414325286902,
+              "outcome_ties": 0,
+              "rows": 2527
+            },
+            "long_accuracy": 0.5233826968043648,
+            "outcome_ties": 0,
+            "rows": 2566,
+            "short": {
+              "accuracy": 0.5128205128205128,
+              "always_long": 19,
+              "correct": 20,
+              "forecast_ties": 0,
+              "long_accuracy": 0.48717948717948717,
+              "outcome_ties": 0,
+              "rows": 39
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5043978349120433,
+            "always_long": 1546,
+            "correct": 1491,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5174193548387097,
+              "always_long": 1203,
+              "correct": 1203,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5174193548387097,
+              "outcome_ties": 0,
+              "rows": 2325
+            },
+            "long_accuracy": 0.5230040595399188,
+            "outcome_ties": 0,
+            "rows": 2956,
+            "short": {
+              "accuracy": 0.45641838351822506,
+              "always_long": 343,
+              "correct": 288,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5435816164817749,
+              "outcome_ties": 0,
+              "rows": 631
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.6049908703590993,
+            "always_long": 986,
+            "correct": 994,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6047234307022996,
+              "always_long": 973,
+              "correct": 973,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6047234307022996,
+              "outcome_ties": 0,
+              "rows": 1609
+            },
+            "long_accuracy": 0.6001217285453438,
+            "outcome_ties": 0,
+            "rows": 1643,
+            "short": {
+              "accuracy": 0.6176470588235294,
+              "always_long": 13,
+              "correct": 21,
+              "forecast_ties": 0,
+              "long_accuracy": 0.38235294117647056,
+              "outcome_ties": 0,
+              "rows": 34
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5378108177390413,
+            "always_long": 2118,
+            "correct": 2098,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5532634426783902,
+              "always_long": 1636,
+              "correct": 1636,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5532634426783902,
+              "outcome_ties": 0,
+              "rows": 2957
+            },
+            "long_accuracy": 0.5429377082799283,
+            "outcome_ties": 0,
+            "rows": 3901,
+            "short": {
+              "accuracy": 0.4894067796610169,
+              "always_long": 482,
+              "correct": 462,
+              "forecast_ties": 0,
+              "long_accuracy": 0.510593220338983,
+              "outcome_ties": 0,
+              "rows": 944
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5453133091662351,
+            "always_long": 1045,
+            "correct": 1053,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5439242503945292,
+              "always_long": 1034,
+              "correct": 1034,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5439242503945292,
+              "outcome_ties": 0,
+              "rows": 1901
+            },
+            "long_accuracy": 0.541170378042465,
+            "outcome_ties": 0,
+            "rows": 1931,
+            "short": {
+              "accuracy": 0.6333333333333333,
+              "always_long": 11,
+              "correct": 19,
+              "forecast_ties": 0,
+              "long_accuracy": 0.36666666666666664,
+              "outcome_ties": 0,
+              "rows": 30
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5341947683580208,
+            "always_long": 1617,
+            "correct": 1695,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5276782158502589,
+              "always_long": 1325,
+              "correct": 1325,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5276782158502589,
+              "outcome_ties": 0,
+              "rows": 2511
+            },
+            "long_accuracy": 0.5096123542388906,
+            "outcome_ties": 0,
+            "rows": 3173,
+            "short": {
+              "accuracy": 0.5589123867069486,
+              "always_long": 292,
+              "correct": 370,
+              "forecast_ties": 0,
+              "long_accuracy": 0.44108761329305135,
+              "outcome_ties": 0,
+              "rows": 662
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5522801302931596,
+            "always_long": 3374,
+            "correct": 3391,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5517641212522776,
+              "always_long": 3331,
+              "correct": 3331,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5517641212522776,
+              "outcome_ties": 0,
+              "rows": 6037
+            },
+            "long_accuracy": 0.5495114006514658,
+            "outcome_ties": 0,
+            "rows": 6140,
+            "short": {
+              "accuracy": 0.5825242718446602,
+              "always_long": 43,
+              "correct": 60,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4174757281553398,
+              "outcome_ties": 0,
+              "rows": 103
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5268195413758724,
+            "always_long": 5281,
+            "correct": 5284,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5343256768895163,
+              "always_long": 4164,
+              "correct": 4164,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5343256768895163,
+              "outcome_ties": 0,
+              "rows": 7793
+            },
+            "long_accuracy": 0.5265204386839482,
+            "outcome_ties": 0,
+            "rows": 10030,
+            "short": {
+              "accuracy": 0.5006705409029951,
+              "always_long": 1117,
+              "correct": 1120,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49932945909700494,
+              "outcome_ties": 0,
+              "rows": 2237
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.552173177743954,
+            "always_long": 3252,
+            "correct": 3265,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5518188057652711,
+              "always_long": 3216,
+              "correct": 3216,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5518188057652711,
+              "outcome_ties": 0,
+              "rows": 5828
+            },
+            "long_accuracy": 0.549974632166413,
+            "outcome_ties": 0,
+            "rows": 5913,
+            "short": {
+              "accuracy": 0.5764705882352941,
+              "always_long": 36,
+              "correct": 49,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4235294117647059,
+              "outcome_ties": 0,
+              "rows": 85
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5287662803814993,
+            "always_long": 5143,
+            "correct": 5156,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.535873265252684,
+              "always_long": 4093,
+              "correct": 4093,
+              "forecast_ties": 0,
+              "long_accuracy": 0.535873265252684,
+              "outcome_ties": 0,
+              "rows": 7638
+            },
+            "long_accuracy": 0.5274330837862783,
+            "outcome_ties": 0,
+            "rows": 9751,
+            "short": {
+              "accuracy": 0.5030761949834359,
+              "always_long": 1050,
+              "correct": 1063,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49692380501656414,
+              "outcome_ties": 0,
+              "rows": 2113
+            }
+          }
+        }
+      }
+    },
+    "37": {
+      "additional_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5216022389365051,
+            "always_long": 5958,
+            "correct": 5964,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5215319449346982,
+              "always_long": 5910,
+              "correct": 5910,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5215319449346982,
+              "outcome_ties": 1,
+              "rows": 11332
+            },
+            "long_accuracy": 0.5210774881931083,
+            "outcome_ties": 1,
+            "rows": 11434,
+            "short": {
+              "accuracy": 0.5294117647058824,
+              "always_long": 48,
+              "correct": 54,
+              "forecast_ties": 0,
+              "long_accuracy": 0.47058823529411764,
+              "outcome_ties": 0,
+              "rows": 102
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5034844965155035,
+            "always_long": 5019,
+            "correct": 4985,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5063792889879847,
+              "always_long": 4088,
+              "correct": 4088,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5063792889879847,
+              "outcome_ties": 0,
+              "rows": 8073
+            },
+            "long_accuracy": 0.5069184930815069,
+            "outcome_ties": 0,
+            "rows": 9901,
+            "short": {
+              "accuracy": 0.4907002188183807,
+              "always_long": 931,
+              "correct": 897,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5092997811816192,
+              "outcome_ties": 0,
+              "rows": 1828
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.5616678707812984,
+            "always_long": 5431,
+            "correct": 5442,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.561911733946873,
+              "always_long": 5373,
+              "correct": 5373,
+              "forecast_ties": 0,
+              "long_accuracy": 0.561911733946873,
+              "outcome_ties": 0,
+              "rows": 9562
+            },
+            "long_accuracy": 0.560532562699969,
+            "outcome_ties": 0,
+            "rows": 9689,
+            "short": {
+              "accuracy": 0.5433070866141733,
+              "always_long": 58,
+              "correct": 69,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4566929133858268,
+              "outcome_ties": 0,
+              "rows": 127
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5490580513170232,
+            "always_long": 6317,
+            "correct": 6441,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5546683700628128,
+              "always_long": 5210,
+              "correct": 5210,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5546683700628128,
+              "outcome_ties": 0,
+              "rows": 9393
+            },
+            "long_accuracy": 0.538487767453755,
+            "outcome_ties": 0,
+            "rows": 11731,
+            "short": {
+              "accuracy": 0.5265183917878529,
+              "always_long": 1107,
+              "correct": 1231,
+              "forecast_ties": 0,
+              "long_accuracy": 0.47348160821214713,
+              "outcome_ties": 0,
+              "rows": 2338
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5390731767921481,
+            "always_long": 4259,
+            "correct": 4339,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5350978135788262,
+              "always_long": 4185,
+              "correct": 4185,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5350978135788262,
+              "outcome_ties": 56,
+              "rows": 7821
+            },
+            "long_accuracy": 0.5291340539197416,
+            "outcome_ties": 56,
+            "rows": 8049,
+            "short": {
+              "accuracy": 0.6754385964912281,
+              "always_long": 74,
+              "correct": 154,
+              "forecast_ties": 0,
+              "long_accuracy": 0.32456140350877194,
+              "outcome_ties": 0,
+              "rows": 228
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5187216176848599,
+            "always_long": 5809,
+            "correct": 6054,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.51151355241065,
+              "always_long": 4265,
+              "correct": 4265,
+              "forecast_ties": 0,
+              "long_accuracy": 0.51151355241065,
+              "outcome_ties": 7,
+              "rows": 8338
+            },
+            "long_accuracy": 0.49772941478879273,
+            "outcome_ties": 7,
+            "rows": 11671,
+            "short": {
+              "accuracy": 0.5367536753675367,
+              "always_long": 1544,
+              "correct": 1789,
+              "forecast_ties": 0,
+              "long_accuracy": 0.46324632463246324,
+              "outcome_ties": 0,
+              "rows": 3333
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.5397298779651721,
+            "always_long": 15648,
+            "correct": 15745,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5386731673341459,
+              "always_long": 15468,
+              "correct": 15468,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5386731673341459,
+              "outcome_ties": 57,
+              "rows": 28715
+            },
+            "long_accuracy": 0.5364047716988893,
+            "outcome_ties": 57,
+            "rows": 29172,
+            "short": {
+              "accuracy": 0.6061269146608315,
+              "always_long": 180,
+              "correct": 277,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3938730853391685,
+              "outcome_ties": 0,
+              "rows": 457
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5248776386511725,
+            "always_long": 17145,
+            "correct": 17480,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5256161835374361,
+              "always_long": 13563,
+              "correct": 13563,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5256161835374361,
+              "outcome_ties": 7,
+              "rows": 25804
+            },
+            "long_accuracy": 0.5148184848211873,
+            "outcome_ties": 7,
+            "rows": 33303,
+            "short": {
+              "accuracy": 0.5223363115082011,
+              "always_long": 3582,
+              "correct": 3917,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4776636884917989,
+              "outcome_ties": 0,
+              "rows": 7499
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.5367265539515019,
+            "always_long": 15159,
+            "correct": 15206,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5363395983706138,
+              "always_long": 15010,
+              "correct": 15010,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5363395983706138,
+              "outcome_ties": 57,
+              "rows": 27986
+            },
+            "long_accuracy": 0.5350675938018425,
+            "outcome_ties": 57,
+            "rows": 28331,
+            "short": {
+              "accuracy": 0.5681159420289855,
+              "always_long": 149,
+              "correct": 196,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4318840579710145,
+              "outcome_ties": 0,
+              "rows": 345
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5258939389232347,
+            "always_long": 16658,
+            "correct": 16928,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5276995677519134,
+              "always_long": 13307,
+              "correct": 13307,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5276995677519134,
+              "outcome_ties": 7,
+              "rows": 25217
+            },
+            "long_accuracy": 0.5175059803038305,
+            "outcome_ties": 7,
+            "rows": 32189,
+            "short": {
+              "accuracy": 0.5193631669535284,
+              "always_long": 3351,
+              "correct": 3621,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4806368330464716,
+              "outcome_ties": 0,
+              "rows": 6972
+            }
+          }
+        }
+      },
+      "etfs": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5501165501165501,
+            "always_long": 231,
+            "correct": 236,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5456730769230769,
+              "always_long": 227,
+              "correct": 227,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5456730769230769,
+              "outcome_ties": 0,
+              "rows": 416
+            },
+            "long_accuracy": 0.5384615384615384,
+            "outcome_ties": 0,
+            "rows": 429,
+            "short": {
+              "accuracy": 0.6923076923076923,
+              "always_long": 4,
+              "correct": 9,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3076923076923077,
+              "outcome_ties": 0,
+              "rows": 13
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.542608695652174,
+            "always_long": 299,
+            "correct": 312,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5393013100436681,
+              "always_long": 247,
+              "correct": 247,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5393013100436681,
+              "outcome_ties": 0,
+              "rows": 458
+            },
+            "long_accuracy": 0.52,
+            "outcome_ties": 0,
+            "rows": 575,
+            "short": {
+              "accuracy": 0.5555555555555556,
+              "always_long": 52,
+              "correct": 65,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4444444444444444,
+              "outcome_ties": 0,
+              "rows": 117
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.6685552407932012,
+            "always_long": 231,
+            "correct": 236,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6637931034482759,
+              "always_long": 231,
+              "correct": 231,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6637931034482759,
+              "outcome_ties": 0,
+              "rows": 348
+            },
+            "long_accuracy": 0.6543909348441926,
+            "outcome_ties": 0,
+            "rows": 353,
+            "short": {
+              "accuracy": 1.0,
+              "always_long": 0,
+              "correct": 5,
+              "forecast_ties": 0,
+              "long_accuracy": 0.0,
+              "outcome_ties": 0,
+              "rows": 5
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5633587786259542,
+            "always_long": 369,
+            "correct": 369,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5796545105566219,
+              "always_long": 302,
+              "correct": 302,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5796545105566219,
+              "outcome_ties": 0,
+              "rows": 521
+            },
+            "long_accuracy": 0.5633587786259542,
+            "outcome_ties": 0,
+            "rows": 655,
+            "short": {
+              "accuracy": 0.5,
+              "always_long": 67,
+              "correct": 67,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5,
+              "outcome_ties": 0,
+              "rows": 134
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.608843537414966,
+            "always_long": 177,
+            "correct": 179,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6107142857142858,
+              "always_long": 171,
+              "correct": 171,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6107142857142858,
+              "outcome_ties": 0,
+              "rows": 280
+            },
+            "long_accuracy": 0.6020408163265306,
+            "outcome_ties": 0,
+            "rows": 294,
+            "short": {
+              "accuracy": 0.5714285714285714,
+              "always_long": 6,
+              "correct": 8,
+              "forecast_ties": 0,
+              "long_accuracy": 0.42857142857142855,
+              "outcome_ties": 0,
+              "rows": 14
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5441640378548895,
+            "always_long": 356,
+            "correct": 345,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5819070904645477,
+              "always_long": 238,
+              "correct": 238,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5819070904645477,
+              "outcome_ties": 0,
+              "rows": 409
+            },
+            "long_accuracy": 0.5615141955835962,
+            "outcome_ties": 0,
+            "rows": 634,
+            "short": {
+              "accuracy": 0.47555555555555556,
+              "always_long": 118,
+              "correct": 107,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5244444444444445,
+              "outcome_ties": 0,
+              "rows": 225
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.6050185873605948,
+            "always_long": 639,
+            "correct": 651,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.6024904214559387,
+              "always_long": 629,
+              "correct": 629,
+              "forecast_ties": 0,
+              "long_accuracy": 0.6024904214559387,
+              "outcome_ties": 0,
+              "rows": 1044
+            },
+            "long_accuracy": 0.5938661710037175,
+            "outcome_ties": 0,
+            "rows": 1076,
+            "short": {
+              "accuracy": 0.6875,
+              "always_long": 10,
+              "correct": 22,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3125,
+              "outcome_ties": 0,
+              "rows": 32
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5504291845493562,
+            "always_long": 1024,
+            "correct": 1026,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5670028818443804,
+              "always_long": 787,
+              "correct": 787,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5670028818443804,
+              "outcome_ties": 0,
+              "rows": 1388
+            },
+            "long_accuracy": 0.5493562231759657,
+            "outcome_ties": 0,
+            "rows": 1864,
+            "short": {
+              "accuracy": 0.5021008403361344,
+              "always_long": 237,
+              "correct": 239,
+              "forecast_ties": 0,
+              "long_accuracy": 0.49789915966386555,
+              "outcome_ties": 0,
+              "rows": 476
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.603082851637765,
+            "always_long": 614,
+            "correct": 626,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5994094488188977,
+              "always_long": 609,
+              "correct": 609,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5994094488188977,
+              "outcome_ties": 0,
+              "rows": 1016
+            },
+            "long_accuracy": 0.5915221579961464,
+            "outcome_ties": 0,
+            "rows": 1038,
+            "short": {
+              "accuracy": 0.7727272727272727,
+              "always_long": 5,
+              "correct": 17,
+              "forecast_ties": 0,
+              "long_accuracy": 0.22727272727272727,
+              "outcome_ties": 0,
+              "rows": 22
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5552486187845304,
+            "always_long": 995,
+            "correct": 1005,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5695461200585652,
+              "always_long": 778,
+              "correct": 778,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5695461200585652,
+              "outcome_ties": 0,
+              "rows": 1366
+            },
+            "long_accuracy": 0.5497237569060773,
+            "outcome_ties": 0,
+            "rows": 1810,
+            "short": {
+              "accuracy": 0.5112612612612613,
+              "always_long": 217,
+              "correct": 227,
+              "forecast_ties": 0,
+              "long_accuracy": 0.48873873873873874,
+              "outcome_ties": 0,
+              "rows": 444
+            }
+          }
+        }
+      },
+      "original_stocks": {
+        "2018": {
+          "decisive": {
+            "accuracy": 0.5321872713972202,
+            "always_long": 1457,
+            "correct": 1455,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5330118694362018,
+              "always_long": 1437,
+              "correct": 1437,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5330118694362018,
+              "outcome_ties": 0,
+              "rows": 2696
+            },
+            "long_accuracy": 0.5329188002926115,
+            "outcome_ties": 0,
+            "rows": 2734,
+            "short": {
+              "accuracy": 0.47368421052631576,
+              "always_long": 20,
+              "correct": 18,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5263157894736842,
+              "outcome_ties": 0,
+              "rows": 38
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5007173601147776,
+            "always_long": 1432,
+            "correct": 1396,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5090661831368993,
+              "always_long": 1123,
+              "correct": 1123,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5090661831368993,
+              "outcome_ties": 0,
+              "rows": 2206
+            },
+            "long_accuracy": 0.5136298421807748,
+            "outcome_ties": 0,
+            "rows": 2788,
+            "short": {
+              "accuracy": 0.4690721649484536,
+              "always_long": 309,
+              "correct": 273,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5309278350515464,
+              "outcome_ties": 0,
+              "rows": 582
+            }
+          }
+        },
+        "2019": {
+          "decisive": {
+            "accuracy": 0.5878438331854481,
+            "always_long": 1309,
+            "correct": 1325,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5858951175406871,
+              "always_long": 1296,
+              "correct": 1296,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5858951175406871,
+              "outcome_ties": 0,
+              "rows": 2212
+            },
+            "long_accuracy": 0.5807453416149069,
+            "outcome_ties": 0,
+            "rows": 2254,
+            "short": {
+              "accuracy": 0.6904761904761905,
+              "always_long": 13,
+              "correct": 29,
+              "forecast_ties": 0,
+              "long_accuracy": 0.30952380952380953,
+              "outcome_ties": 0,
+              "rows": 42
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5425531914893617,
+            "always_long": 1795,
+            "correct": 1785,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.555984555984556,
+              "always_long": 1440,
+              "correct": 1440,
+              "forecast_ties": 0,
+              "long_accuracy": 0.555984555984556,
+              "outcome_ties": 0,
+              "rows": 2590
+            },
+            "long_accuracy": 0.5455927051671733,
+            "outcome_ties": 0,
+            "rows": 3290,
+            "short": {
+              "accuracy": 0.4928571428571429,
+              "always_long": 355,
+              "correct": 345,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5071428571428571,
+              "outcome_ties": 0,
+              "rows": 700
+            }
+          }
+        },
+        "2020": {
+          "decisive": {
+            "accuracy": 0.5523408732246187,
+            "always_long": 1032,
+            "correct": 1050,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5493726132024004,
+              "always_long": 1007,
+              "correct": 1007,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5493726132024004,
+              "outcome_ties": 0,
+              "rows": 1833
+            },
+            "long_accuracy": 0.542872172540768,
+            "outcome_ties": 0,
+            "rows": 1901,
+            "short": {
+              "accuracy": 0.6323529411764706,
+              "always_long": 25,
+              "correct": 43,
+              "forecast_ties": 0,
+              "long_accuracy": 0.36764705882352944,
+              "outcome_ties": 0,
+              "rows": 68
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5142054324071184,
+            "always_long": 1630,
+            "correct": 1647,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.516941391941392,
+              "always_long": 1129,
+              "correct": 1129,
+              "forecast_ties": 0,
+              "long_accuracy": 0.516941391941392,
+              "outcome_ties": 0,
+              "rows": 2184
+            },
+            "long_accuracy": 0.5088979082110522,
+            "outcome_ties": 0,
+            "rows": 3203,
+            "short": {
+              "accuracy": 0.5083415112855741,
+              "always_long": 501,
+              "correct": 518,
+              "forecast_ties": 0,
+              "long_accuracy": 0.4916584887144259,
+              "outcome_ties": 0,
+              "rows": 1019
+            }
+          }
+        },
+        "all": {
+          "decisive": {
+            "accuracy": 0.55595877485847,
+            "always_long": 3798,
+            "correct": 3830,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5548138258418632,
+              "always_long": 3740,
+              "correct": 3740,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5548138258418632,
+              "outcome_ties": 0,
+              "rows": 6741
+            },
+            "long_accuracy": 0.5513136884888954,
+            "outcome_ties": 0,
+            "rows": 6889,
+            "short": {
+              "accuracy": 0.6081081081081081,
+              "always_long": 58,
+              "correct": 90,
+              "forecast_ties": 0,
+              "long_accuracy": 0.3918918918918919,
+              "outcome_ties": 0,
+              "rows": 148
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.5202025643788385,
+            "always_long": 4857,
+            "correct": 4828,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5289398280802292,
+              "always_long": 3692,
+              "correct": 3692,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5289398280802292,
+              "outcome_ties": 0,
+              "rows": 6980
+            },
+            "long_accuracy": 0.5233272276694322,
+            "outcome_ties": 0,
+            "rows": 9281,
+            "short": {
+              "accuracy": 0.49369839200347676,
+              "always_long": 1165,
+              "correct": 1136,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5063016079965232,
+              "outcome_ties": 0,
+              "rows": 2301
+            }
+          }
+        },
+        "outside_june": {
+          "decisive": {
+            "accuracy": 0.553127806046094,
+            "always_long": 3682,
+            "correct": 3696,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5529841656516443,
+              "always_long": 3632,
+              "correct": 3632,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5529841656516443,
+              "outcome_ties": 0,
+              "rows": 6568
+            },
+            "long_accuracy": 0.5510326249625861,
+            "outcome_ties": 0,
+            "rows": 6682,
+            "short": {
+              "accuracy": 0.5614035087719298,
+              "always_long": 50,
+              "correct": 64,
+              "forecast_ties": 0,
+              "long_accuracy": 0.43859649122807015,
+              "outcome_ties": 0,
+              "rows": 114
+            }
+          },
+          "uncertain": {
+            "accuracy": 0.523602761077711,
+            "always_long": 4713,
+            "correct": 4703,
+            "forecast_ties": 0,
+            "long": {
+              "accuracy": 0.5317344252705469,
+              "always_long": 3636,
+              "correct": 3636,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5317344252705469,
+              "outcome_ties": 0,
+              "rows": 6838
+            },
+            "long_accuracy": 0.5247160988643954,
+            "outcome_ties": 0,
+            "rows": 8982,
+            "short": {
+              "accuracy": 0.4976679104477612,
+              "always_long": 1077,
+              "correct": 1067,
+              "forecast_ties": 0,
+              "long_accuracy": 0.5023320895522388,
+              "outcome_ties": 0,
+              "rows": 2144
+            }
+          }
+        }
+      }
+    }
+  },
+  "session": "rl-stocks-cpu-6788bb0648f9",
+  "source": "7b7b63f7ef1cdafaee90b91acde04091359ed70ef33ebbc66d45b16b98ffb765",
+  "training_performed": false
+}

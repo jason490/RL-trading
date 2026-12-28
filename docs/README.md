@@ -6,7 +6,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
-| Model research roadmap | [Six recommended steps](model-roadmap.md) | From robust regression and optional features to independent shadow evaluation |
+| Model research roadmap | [Current plan and completed steps](model-roadmap.md) | Forecast reliability, new model comparisons, optional inputs and prospective confirmation |
 | Strategy inputs | [Daily and intraday measurements](strategy-inputs.md) | Optional EMA/SMI fields, confirmed pivots and intraday data needs |
 | Stock transfer | [Frozen replay on additional stocks](stock-transfer.md) | Same dates, new symbols, fixed market context and matched holding |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |

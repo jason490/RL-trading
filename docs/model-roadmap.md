@@ -10,7 +10,8 @@ can provide independent confirmation.
 
 ## Current plan · December 28
 
-1. **Check whether the model can flag its own errors.** Use frozen
+1. **Check whether the model can flag its own errors.** [Completed](../results/forecast-reliability-2026-12-28/README.md)
+   with little advantage over predicting long. Use frozen
    separated ridge forecasts on the original stocks, ETFs and 85 extra
    stocks. Compare accuracy when the existing margin is cleared versus
    when it is missed. Recheck outside June because the [largest gain](../results/monthly-excess-2026-12-28/README.md)

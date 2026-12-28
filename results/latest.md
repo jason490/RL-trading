@@ -4,6 +4,18 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Forecast reliability · December 28, 2026
+
+**Decisive forecasts added just 0.29 percentage points of accuracy**
+over always predicting long on the same additional stocks. The margin
+was 0.37 points on the original stocks and 0.72 points on ETFs.
+Excluding June 2020 reduced the extra-stock margin to 0.14 points.
+These are forecasts of the better side after costs. No new account
+returns, sizing decision, training, Colab charges or temporary staging.
+[Results](forecast-reliability-2026-12-28/README.md) ·
+[All seeds](forecast-reliability-2026-12-28/diagnostic.json) ·
+[Last trading comparison](directional-choice-2026-12-27/README.md).
+
 ## Majority short inventory · December 28, 2026
 
 Separated ridge held most accounts short at the preceding close on
@@ -290,7 +302,7 @@ Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
 [Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
 bytes of redundant staging. All nine models and the archive were retained.
 
-Check whether ensemble disagreement distinguished correct from incorrect
-forecasts on the original and additional stocks. Keep failed models out of sizing,
+Register one [shallow regression comparison](../docs/model-roadmap.md#current-plan--december-28)
+against frozen ridge and eligible historical means. Keep failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

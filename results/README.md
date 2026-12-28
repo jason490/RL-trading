@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 28 forecast reliability](forecast-reliability-2026-12-28/README.md)
+compares raw directional accuracy with always predicting long on matched cases.
+
 [December 28 monthly concentration](monthly-excess-2026-12-28/README.md)
 checks dependence on June 2020 and the three strongest months.
 [June 11 attribution](monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
