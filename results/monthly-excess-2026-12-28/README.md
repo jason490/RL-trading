@@ -95,3 +95,34 @@ was committed at `37ba4df`. Each month and selected day's components
 reconcile to its matched curve. No new training, trades, allocation,
 later data or staging. Check all similarly widespread short positions
 before attributing this outcome to repeatable timing skill.
+
+## How often were most accounts short?
+
+**Nine distinct dates on the original panel and eight on the additional
+stocks** followed a close with more than half of accounts short in at
+least one seed. The dates fell in December 2018 and June 2020, plus
+January 4, 2019 for the original group only. Several dates were consecutive.
+These are very few independent opportunities to assess timing skill.
+
+| Panel | Dates included | Distinct dates | Ahead / seed-days | Model | Holding | Excess | Short contribution |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original | All qualifying | 9 | 16/22 | +11.62 | −9.36 | +20.98 | +10.61 |
+| Original | Except June 11 | 8 | 13/19 | +5.82 | −1.85 | +7.67 | +3.73 |
+| Original | Except June 2020 | 5 | 8/11 | +2.91 | −3.53 | +6.45 | +3.18 |
+| Additional | All qualifying | 8 | 11/17 | +4.11 | −8.40 | +12.51 | +6.43 |
+| Additional | Except June 11 | 7 | 8/14 | +0.76 | −2.18 | +2.94 | +1.46 |
+| Additional | Except June 2020 | 4 | 5/8 | +0.25 | −3.09 | +3.34 | +1.68 |
+
+Each seed-day counts one seed on one qualifying date. Sum contributions
+as points of starting capital across the qualifying dates within each
+seed, then average three seeds. Model includes the remaining long
+accounts, costs and all fills. The original panel lost about 7.34 points
+relative to holding across all other dates combined. Short profits
+persisted in aggregate without June 11, but original seed 11 trailed by
+0.88 points on the remaining qualifying dates.
+
+[All dates, adjacent sessions and seeds](short-clusters.json) reproduced
+twice using the [previous-close rule](../../docs/model-roadmap.md#majority-short-inventory)
+committed at `1e3b0f8`. The three seeds reuse the same prices. These
+counts do not estimate a future win probability. No new training,
+later data, Colab charges, temporary staging or trading changes.

@@ -4,6 +4,17 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Majority short inventory · December 28, 2026
+
+Separated ridge held most accounts short at the preceding close on
+**nine distinct dates** in the original group and **eight** in the
+additional group across all seeds. On those dates excluding June 11,
+net excess totaled +7.67 and +2.94 points respectively, averaged across
+seeds. These clustered events provide little independent evidence.
+[Details](monthly-excess-2026-12-28/README.md#how-often-were-most-accounts-short)
+· [Every seed](monthly-excess-2026-12-28/short-clusters.json).
+Frozen replay only. No new training, trading changes or Colab usage.
+
 ## June 11 attribution · December 28, 2026
 
 **A single session accounted for 97.54% of the original lead and
@@ -279,7 +290,7 @@ Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
 [Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
 bytes of redundant staging. All nine models and the archive were retained.
 
-Check how often the same policy was short across a majority of accounts
-at the preceding close and measure results outside June 11. Keep the failed models out of sizing,
+Check whether ensemble disagreement distinguished correct from incorrect
+forecasts on the original and additional stocks. Keep failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

@@ -29,8 +29,9 @@ did not improve on the full trees. Skip sizing with these forecasts.
 The [monthly check](results/monthly-excess-2026-12-28/README.md) found
 that the original panel's lead disappears without June 2020. The
 [June 11 audit](results/monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
-confirmed concentrated short profits. Check similar calls on all dates
-before another trading fit.
+confirmed concentrated short profits. The [full replay](results/monthly-excess-2026-12-28/README.md#how-often-were-most-accounts-short)
+found majority short positions on only nine original and eight additional
+dates. Check forecast reliability before another fit.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

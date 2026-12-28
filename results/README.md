@@ -7,6 +7,8 @@ entries below preserve earlier findings and the status at the time of each study
 checks dependence on June 2020 and the three strongest months.
 [June 11 attribution](monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
 traces the advantage to short profits and matched holding losses.
+[Majority short positions](monthly-excess-2026-12-28/README.md#how-often-were-most-accounts-short)
+occurred on very few distinct dates.
 
 [December 28 stock breadth](breadth-risk-2026-12-28/README.md)
 tested synchronized market inputs and failed the probability gates.
