@@ -4,6 +4,18 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## June 11 attribution · December 28, 2026
+
+**A single session accounted for 97.54% of the original lead and
+64.70% of the lead on additional stocks.** Separated ridge was already
+short at the previous close in 68/78 and 184/255 accounts across seeds.
+Its net short contributions on June 11 were +6.88 and +4.98 points of
+original capital respectively. Excluding just that day's contribution
+leaves +0.34 and +5.22 points over holding. All later trades remain fixed.
+[All seeds](monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
+· [Daily evidence](monthly-excess-2026-12-28/june.json). No new trade,
+fit, charge or staging.
+
 ## Trading gains by month · December 28, 2026
 
 **June 2020 accounted for 14.80 points of the 13.64-point lead** on
@@ -267,7 +279,7 @@ Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
 [Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
 bytes of redundant staging. All nine models and the archive were retained.
 
-Identify which trading sessions and positions drove June 2020 gains
-across both panels. Keep the failed models out of sizing,
+Check how often the same policy was short across a majority of accounts
+at the preceding close and measure results outside June 11. Keep the failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

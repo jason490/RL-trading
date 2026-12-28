@@ -5,6 +5,8 @@ entries below preserve earlier findings and the status at the time of each study
 
 [December 28 monthly concentration](monthly-excess-2026-12-28/README.md)
 checks dependence on June 2020 and the three strongest months.
+[June 11 attribution](monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
+traces the advantage to short profits and matched holding losses.
 
 [December 28 stock breadth](breadth-risk-2026-12-28/README.md)
 tested synchronized market inputs and failed the probability gates.

@@ -27,8 +27,10 @@ failed on all three seeds. The [tree comparison](results/session-trees-2026-12-2
 also failed. [Cross-stock breadth](results/breadth-risk-2026-12-28/README.md)
 did not improve on the full trees. Skip sizing with these forecasts.
 The [monthly check](results/monthly-excess-2026-12-28/README.md) found
-that the original panel's lead disappears without June 2020. Check
-which sessions and positions drove this before another trading fit.
+that the original panel's lead disappears without June 2020. The
+[June 11 audit](results/monthly-excess-2026-12-28/README.md#june-11-accounted-for-most-of-the-lead)
+confirmed concentrated short profits. Check similar calls on all dates
+before another trading fit.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

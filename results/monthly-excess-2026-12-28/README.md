@@ -61,3 +61,37 @@ and [original cash controls](../eligible-carry-2026-12-25/README.md).
 The next check is whether the June advantage was concentrated in a single
 session, shared across symbols and attributable to short profits or avoided
 long losses. No new training, later data, selection, Colab use or staging.
+
+## June 11 accounted for most of the lead
+
+June 11, 2020 was the largest June contribution in all six paths. It
+accounted for 97.54% of the original panel's full-period advantage and
+64.70% on the 85 additional stocks. Excluding only that day's contribution
+leaves +0.34 and +5.22 points respectively. Removing the strongest
+three June days leaves −4.45 and +0.93 points. These calculations keep
+all other decisions and positions fixed.
+
+| Panel | Seed | Model | Long | Short | Holding | Excess | Already short | Positive short P&L |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original | 11 | +6.29 | −0.72 | +7.02 | −7.50 | +13.80 | 24/26 | 24/26 |
+| Original | 23 | +3.48 | −2.22 | +5.70 | −7.50 | +10.99 | 19/26 | 19/26 |
+| Original | 37 | +7.62 | −0.31 | +7.93 | −7.50 | +15.13 | 25/26 | 25/26 |
+| Original | Mean | +5.80 | −1.08 | +6.88 | −7.50 | +13.30 | 68/78 | 68/78 |
+| Additional | 11 | +3.84 | −1.35 | +5.19 | −6.22 | +10.06 | 66/85 | 65/85 |
+| Additional | 23 | +1.66 | −2.38 | +4.03 | −6.22 | +7.88 | 50/85 | 49/85 |
+| Additional | 37 | +4.56 | −1.15 | +5.71 | −6.22 | +10.78 | 68/85 | 67/85 |
+| Additional | Mean | +3.35 | −1.63 | +4.98 | −6.22 | +9.57 | 184/255 | 181/255 |
+
+All P&L columns are June 11 changes as points of initial capital, rounded
+independently. These differ from one-day returns on the prior close.
+Already short counts use June 10 closing inventory. Mean rows pool
+account counts over seeds. Across the whole month shorts contributed
++7.20 and +5.75 points respectively. The model did earn net short
+profits, but the matching losses from holding also made the gap large.
+
+[All June days and component totals](june.json) reproduced twice from
+unchanged trading and holding histories. The [method](../../docs/model-roadmap.md#june-attribution)
+was committed at `37ba4df`. Each month and selected day's components
+reconcile to its matched curve. No new training, trades, allocation,
+later data or staging. Check all similarly widespread short positions
+before attributing this outcome to repeatable timing skill.
