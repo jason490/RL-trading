@@ -201,3 +201,20 @@ the average path. No parameter search, new fit or promotion.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.monthly_excess
 ```
+
+### June attribution
+
+On the two frozen separated ridge long-or-short panels check all
+22 sessions in June 2020. Choose each panel's largest daily excess
+after averaging across the three seeds, then report all seeds on that
+common date and over the month. Reconcile the original account and
+passive hashes and the published monthly contributions. Separate marked
+net long and short gains from holding movements. Report how many accounts
+were short at the previous close, requested shorts, earned short profits
+and led holding. Subtract the single largest and three largest June
+contributions from the full result without changing any later fills.
+These are descriptive calculations only.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.june_excess
+```

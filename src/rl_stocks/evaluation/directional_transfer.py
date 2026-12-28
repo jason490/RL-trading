@@ -21,7 +21,7 @@ def verify(result, reference, symbols, *, repeat):
         raise ValueError("unmatched transfer paths")
 
 
-def scenarios():
+def scenarios(*, only=None):
     """Yield the two panels and a complete request table for each frozen comparison."""
     prior = transfer.STUDY / "transfer.json"
     if checksum(choice.OUTPUT) != REFERENCE or checksum(prior) != PRIOR:
@@ -43,6 +43,8 @@ def scenarios():
     del extra
     for arm in spec["arms"]:
         for label, policy in (("cash", None), ("directional", choice.directional)):
+            if only is not None and only != f"{label}-{arm}":
+                continue
             report, tables = transfer.forecasts(arm, data, original, rows, choice=policy)
             for seed in spec["seeds"]:
                 name = f"{arm}-{seed}"
