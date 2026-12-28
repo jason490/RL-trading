@@ -46,7 +46,12 @@ def main():
                   SESSION_RISK_PAYLOAD: "session_risk_runner",
                   SWING_PAYLOAD: "carry_runner",
                   MOMENTUM_PAYLOAD: "carry_runner", HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
-        if os.environ.get("RL_BREADTH_RISK"):
+        if os.environ.get("RL_PAYOFF_TREES"):
+            from rl_stocks.training.supervised.payoff_trees_spec import PROTOCOL
+            if os.environ["RL_PAYOFF_TREES"] != PROTOCOL or payload != CARRY_PAYLOAD:
+                raise ValueError("verified tree study and original carry payload required")
+            worker = "payoff_trees_runner"
+        elif os.environ.get("RL_BREADTH_RISK"):
             from rl_stocks.training.supervised.breadth_spec import PROTOCOL
             if os.environ["RL_BREADTH_RISK"] != PROTOCOL or payload != SESSION_RISK_PAYLOAD:
                 raise ValueError("verified breadth study and original risk dataset required")

@@ -292,3 +292,40 @@ the profitability of a continuous account.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.forecast_reliability
 ```
+
+## Payoff tree comparison
+
+The [registered study](../configs/experiments/payoff_trees.json) keeps the
+[original separated inputs and outcomes](eligible-carry.md) for 22 stocks
+and four ETFs. Fit one squared-error regression tree per 20-session
+block resample. Limit depth to four levels of splits, require 500
+training observations per leaf and average all 16 trees equally. Each
+seed has one final ensemble for each execution year. Reuse the corresponding
+ridge training data, normalizer and bootstrap samples without refitting
+ridge. Compare with the long-minus-short training mean available before
+the first prediction in the year.
+
+The prediction is a payoff difference. A correct sign means the higher
+of two net payoffs from flat was predicted correctly. It can still be
+a loss. Report short calls and correct signs for all three predictors.
+Require the [current forecast criteria](#current-plan--december-28) on
+19,110 labeled rows per seed. Remove labels when either entry or
+scheduled exit touches an excluded date or month. Apply both references
+jointly, averaging paired squared errors across seeds for the mean check.
+Close a failure before any continuous simulation. No exposure changes,
+further features, later splits or checkpoint selection in this study.
+
+Use the existing official CLI interpreter and one metered Colab CPU job
+with the default Python check, a one-hour timeout, 900-second retrieval
+reserve and 0.25-unit job limit. Recheck all nine portable model exports
+and their native predictions, verify shutdown and retain a cleanup receipt.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python -m rl_stocks.runtime.colab.payoff_trees --cli-python "$COLAB_CLI_PYTHON"
+.venv/bin/python -m rl_stocks.evaluation.payoff_trees "artifacts/colab/$SESSION" --output "$REPORT"
+.venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$REPORT"
+```
+
+Use the recorded session ID and a new dated evaluation path. Review the
+cleanup audit before repeating its command with `--remove`.

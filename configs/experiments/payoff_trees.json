@@ -1,0 +1,19 @@
+{
+  "schema": "payoff-trees-v1",
+  "hypothesis": "A shallow regression tree ensemble can capture nonlinear relations between completed overnight and daytime features and the next executable long minus short payoff better than ridge or the historical mean.",
+  "parent_protocol": "919200e6d65dd8417e394959c59ccf9875b169c53b610a23706818d977bed112",
+  "payload": "49564db78fcac171a9a37b74a7e7c35f62ff930576997939db8d4062901cc7b1",
+  "reference": "7b7b63f7ef1cdafaee90b91acde04091359ed70ef33ebbc66d45b16b98ffb765",
+  "params": {"max_depth": 4, "min_samples_leaf": 500, "criterion": "squared_error", "splitter": "best"},
+  "fit": "Use only separated folds with unchanged normalizers, 19 fields and 16 shared 20-session bootstrap resamples. One scalar tree per draw with random state seed plus zero-based draw index. Predict mean net long minus net short payoff from flat. No tuning or selection.",
+  "evaluation": "Score all 19110 complete rows of the original 26 instruments on execution dates 2018-01-02 through 2020-12-01. Use the original annual fitted ridge spreads and fold training mean spreads. Record sign, short calls and squared errors by seed and year. Omit the terminal unlabeled day.",
+  "gate": "Require pooled squared error improvement >=1% over each control, lower error in >=2 years and positive improvement after deleting any single date and separately any calendar month touching entry or scheduled exit. Average squared losses across seeds before applying the same checks. Require the mean and at least two seeds to pass jointly. No trading evaluation unless passed. No promotion or later data.",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/payoff-trees-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false
+}
