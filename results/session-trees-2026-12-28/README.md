@@ -103,3 +103,42 @@ twice. Date and within-date errors reconcile to the pooled loss. See
 the [method](../../docs/downside-risk.md#shared-stock-losses) committed
 at `250a5eb`. These are the same frozen annual models and periods.
 No new fits, trades, changes to the failed gate, charges or staging.
+
+## Inherited position audit · December 28, 2026
+
+**The starting-position assumption explains little of the March risk
+gap.** For the separated policy, the 2% loss rate over trades touching
+March was 34.89% from cash and 34.95% on the continuous account. Across
+all dates, the flat label and the continuous mark disagreed in 418 of
+57,330 windows (0.73%). Of 4,473 marked losses, 65 were absent from
+the flat labels. Another 353 flat losses did not occur on the actual
+path. These events are pooled across the same three seeds.
+
+Each row uses the requested side, even if protection subsequently
+prevented the request. The middle rate starts with actual holdings and
+liquidates at the next open. The continuous rate values the account
+before opening fills, leaving those fills for the next interval.
+
+| Policy and group | Windows | From cash | Inherited with liquidation | Continuous mark |
+| --- | ---: | ---: | ---: | ---: |
+| Daily, all | 57,330 | 8.57% | 8.29% | 8.11% |
+| Separated, all | 57,330 | 8.30% | 7.99% | 7.80% |
+| Separated, stocks | 48,510 | 8.65% | 8.35% | 8.14% |
+| Separated, ETFs | 8,820 | 6.43% | 5.99% | 5.94% |
+| Separated, long requests | 55,305 | 8.38% | 8.05% | 7.86% |
+| Separated, short requests | 2,025 | 6.37% | 6.37% | 6.12% |
+| Separated, March overlap | 1,794 | 34.89% | 34.95% | 34.95% |
+| Separated, other dates | 55,536 | 7.45% | 7.12% | 6.93% |
+
+On the separated policy, the full trees' Brier error was 0.068812
+against continuous marks versus 0.068839 for volatility alone. On
+stocks alone the full model was slightly worse, 0.071641 versus
+0.071625. Predicting the two hypothetical directions and forecasting
+losses on the requested side are distinct tasks. These differences
+do not qualify the forecasts or reopen the trading decision.
+
+[Method](../../docs/downside-risk.md#risk-on-inherited-positions)
+committed at `7d1c660`. [All six paths and event counts](inherited-risk.json)
+reproduced twice with exact policy, holding, event and opening balance
+checks. No change to positions, fit, cost model or retired-test isolation.
+No additional units or redundant staging.

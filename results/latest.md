@@ -4,6 +4,15 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Inherited position audit · December 28, 2026
+
+[Actual opening balances](session-trees-2026-12-28/README.md#inherited-position-audit--december-28-2026)
+and simulated flat entries disagreed on 418 of 57,330 loss labels for
+separated ridge. The loss rate for trades touching March moved from
+34.89% to 34.95%. The starting position explains little of the gap.
+[All six paths](session-trees-2026-12-28/inherited-risk.json). No new
+model, trading decisions, charges or staging.
+
 ## Shared stock risk · December 28, 2026
 
 [Long losses of 2% or more](session-trees-2026-12-28/README.md#shared-stock-losses--december-28-2026)
@@ -226,6 +235,7 @@ Colab CPU session `rl-stocks-cpu-4c425366146f` used an estimated
 [Cleanup](session-trees-2026-12-28/cleanup.json) removed 19,176,567
 bytes of redundant staging. All 18 models and the archive were retained.
 
-Before another fit, check how well the one-session flat-entry risk
-target represents losses on the continuous policy's inherited positions. Keep sizing and sentiment disabled, the interrupted PPO/TRPO
+Next, compare synchronized cross-stock price dispersion and breadth
+with individual volatility for predicting net losses. Keep the failed
+models out of sizing, sentiment disabled, the interrupted PPO/TRPO
 replay stopped and the retired test closed.

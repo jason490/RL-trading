@@ -1,0 +1,2668 @@
+{
+  "cells": {
+    "daily-11": {
+      "all": {
+        "count": 19110,
+        "flat_only": 121,
+        "inventory_flips": 119,
+        "liquidation_flips": 34,
+        "marked_events": 1549,
+        "marked_only": 32,
+        "rates": {
+          "flat": 0.08571428571428572,
+          "liquidated": 0.08283621140763998,
+          "marked": 0.08105703819989535
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07962189838179036,
+            "liquidated": 0.07703755807208988,
+            "marked": 0.07544029325987298,
+            "predicted": 0.051057382210481804
+          },
+          "separated": {
+            "flat": 0.07484936759888909,
+            "liquidated": 0.07237293051431878,
+            "marked": 0.07090996721617882,
+            "predicted": 0.07563153017764081
+          },
+          "volatility": {
+            "flat": 0.07504479465703552,
+            "liquidated": 0.0725294275236456,
+            "marked": 0.0710760309186593,
+            "predicted": 0.07386469431038334
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 17,
+        "inventory_flips": 20,
+        "liquidation_flips": 1,
+        "marked_events": 183,
+        "marked_only": 4,
+        "rates": {
+          "flat": 0.06666666666666667,
+          "liquidated": 0.06258503401360545,
+          "marked": 0.06224489795918367
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06252879986445034,
+            "liquidated": 0.05886344880586602,
+            "marked": 0.058557839926933905,
+            "predicted": 0.0510273340281071
+          },
+          "separated": {
+            "flat": 0.05954546845934176,
+            "liquidated": 0.055693301433514,
+            "marked": 0.0554217815316507,
+            "predicted": 0.0522318680212093
+          },
+          "volatility": {
+            "flat": 0.05986114959373482,
+            "liquidated": 0.05611465479127022,
+            "marked": 0.05583220999349916,
+            "predicted": 0.05449296038750575
+          }
+        }
+      },
+      "flat": {
+        "count": 1037,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 82,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.08003857280617165,
+          "liquidated": 0.08003857280617165,
+          "marked": 0.07907425265188042
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07453593849026306,
+            "liquidated": 0.07453593849026306,
+            "marked": 0.07366743044033837,
+            "predicted": 0.050985391456443846
+          },
+          "separated": {
+            "flat": 0.06804294109865708,
+            "liquidated": 0.06804294109865708,
+            "marked": 0.06754169297412962,
+            "predicted": 0.08015074801526002
+          },
+          "volatility": {
+            "flat": 0.06856138411362855,
+            "liquidated": 0.06856138411362855,
+            "marked": 0.0680709277931773,
+            "predicted": 0.0729953181548298
+          }
+        }
+      },
+      "long": {
+        "count": 18949,
+        "flat_only": 119,
+        "inventory_flips": 118,
+        "liquidation_flips": 33,
+        "marked_events": 1526,
+        "marked_only": 32,
+        "rates": {
+          "flat": 0.08512322550002639,
+          "liquidated": 0.08227347089556176,
+          "marked": 0.08053195419283339
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07909801412521313,
+            "liquidated": 0.07653872842602004,
+            "marked": 0.07497482691809895,
+            "predicted": 0.05102600369088564
+          },
+          "separated": {
+            "flat": 0.07437633977686088,
+            "liquidated": 0.07192205906566061,
+            "marked": 0.07049242327626201,
+            "predicted": 0.07519551159859184
+          },
+          "volatility": {
+            "flat": 0.0745869366684663,
+            "liquidated": 0.07208410750729681,
+            "marked": 0.07065670276775429,
+            "predicted": 0.0729814181266884
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 4,
+        "inventory_flips": 12,
+        "liquidation_flips": 0,
+        "marked_events": 213,
+        "marked_only": 8,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.35618729096989965,
+          "marked": 0.35618729096989965
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3165968536207128,
+            "liquidated": 0.32260682087195297,
+            "marked": 0.32260682087195297,
+            "predicted": 0.05075494796980207
+          },
+          "separated": {
+            "flat": 0.24954953855929823,
+            "liquidated": 0.25322738822566815,
+            "marked": 0.25322738822566815,
+            "predicted": 0.19002708804614998
+          },
+          "volatility": {
+            "flat": 0.24873715343090436,
+            "liquidated": 0.2520946646995324,
+            "marked": 0.2520946646995324,
+            "predicted": 0.2006362680499983
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 117,
+        "inventory_flips": 107,
+        "liquidation_flips": 34,
+        "marked_events": 1336,
+        "marked_only": 24,
+        "rates": {
+          "flat": 0.07719317199654278,
+          "liquidated": 0.07400605012964563,
+          "marked": 0.07216940363007779
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0719668085355892,
+            "liquidated": 0.06910484312209429,
+            "marked": 0.06745598127240411,
+            "predicted": 0.05106715185589701
+          },
+          "separated": {
+            "flat": 0.06920596319988713,
+            "liquidated": 0.06653072190847462,
+            "marked": 0.06502049996446778,
+            "predicted": 0.07193616805548392
+          },
+          "volatility": {
+            "flat": 0.06943394598877851,
+            "liquidated": 0.06672886508678409,
+            "marked": 0.06522851887236705,
+            "predicted": 0.0697695451586823
+          }
+        }
+      },
+      "reverse": {
+        "count": 18,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 3,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.16666666666666666,
+          "liquidated": 0.16666666666666666,
+          "marked": 0.16666666666666666
+        },
+        "scores": {
+          "history": {
+            "flat": 0.15216083350336954,
+            "liquidated": 0.15216083350336954,
+            "marked": 0.15216083350336954,
+            "predicted": 0.053237651660985916
+          },
+          "separated": {
+            "flat": 0.1378615694612329,
+            "liquidated": 0.1378615694612329,
+            "marked": 0.1378615694612329,
+            "predicted": 0.15145326869628065
+          },
+          "volatility": {
+            "flat": 0.1382963969795184,
+            "liquidated": 0.1382963969795184,
+            "marked": 0.1382963969795184,
+            "predicted": 0.1552326083718898
+          }
+        }
+      },
+      "same": {
+        "count": 18055,
+        "flat_only": 120,
+        "inventory_flips": 119,
+        "liquidation_flips": 33,
+        "marked_events": 1464,
+        "marked_only": 32,
+        "rates": {
+          "flat": 0.08595956798670729,
+          "liquidated": 0.08291332040985877,
+          "marked": 0.08108557186374965
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07984169564433953,
+            "liquidated": 0.07710634569593874,
+            "marked": 0.07546563189290949,
+            "predicted": 0.051059343415789375
+          },
+          "separated": {
+            "flat": 0.07517747862892059,
+            "liquidated": 0.07255633696809871,
+            "marked": 0.07103667846229313,
+            "predicted": 0.07529637536230176
+          },
+          "volatility": {
+            "flat": 0.07535411439626057,
+            "liquidated": 0.07269176790392709,
+            "marked": 0.07118161526382845,
+            "predicted": 0.07383350741590547
+          }
+        }
+      },
+      "short": {
+        "count": 161,
+        "flat_only": 2,
+        "inventory_flips": 1,
+        "liquidation_flips": 1,
+        "marked_events": 23,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.15527950310559005,
+          "liquidated": 0.14906832298136646,
+          "marked": 0.14285714285714285
+        },
+        "scores": {
+          "history": {
+            "flat": 0.14128079762329354,
+            "liquidated": 0.13574763858996153,
+            "marked": 0.13022365791997176,
+            "predicted": 0.05475049753860406
+          },
+          "separated": {
+            "flat": 0.13052268560890584,
+            "liquidated": 0.12543853971073748,
+            "marked": 0.12005307353595261,
+            "predicted": 0.1269490211987539
+          },
+          "volatility": {
+            "flat": 0.1289326892247246,
+            "liquidated": 0.12494165727391553,
+            "marked": 0.1204291311143049,
+            "predicted": 0.17782246080004646
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 104,
+        "inventory_flips": 99,
+        "liquidation_flips": 33,
+        "marked_events": 1366,
+        "marked_only": 28,
+        "rates": {
+          "flat": 0.08917748917748917,
+          "liquidated": 0.08651824366110081,
+          "marked": 0.08447742733457018
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08272973447585219,
+            "liquidated": 0.08034194157503965,
+            "marked": 0.07850983022949826,
+            "predicted": 0.05106284551636811
+          },
+          "separated": {
+            "flat": 0.07763189471517043,
+            "liquidated": 0.07540559034719235,
+            "marked": 0.07372600097700212,
+            "predicted": 0.07988601420608289
+          },
+          "volatility": {
+            "flat": 0.07780545739581747,
+            "liquidated": 0.07551393165680477,
+            "marked": 0.07384763472323387,
+            "predicted": 0.07738682775090655
+          }
+        }
+      }
+    },
+    "daily-23": {
+      "all": {
+        "count": 19110,
+        "flat_only": 119,
+        "inventory_flips": 116,
+        "liquidation_flips": 34,
+        "marked_events": 1549,
+        "marked_only": 31,
+        "rates": {
+          "flat": 0.08566195709052853,
+          "liquidated": 0.08283621140763998,
+          "marked": 0.08105703819989535
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07957733454908857,
+            "liquidated": 0.07703961059754436,
+            "marked": 0.07544234578532746,
+            "predicted": 0.05104485154145896
+          },
+          "separated": {
+            "flat": 0.07510973925612488,
+            "liquidated": 0.0726467322341511,
+            "marked": 0.07119692653122509,
+            "predicted": 0.07761190493578744
+          },
+          "volatility": {
+            "flat": 0.07503733808976101,
+            "liquidated": 0.07256519794275773,
+            "marked": 0.0711132351861275,
+            "predicted": 0.07449430481307334
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 17,
+        "inventory_flips": 20,
+        "liquidation_flips": 1,
+        "marked_events": 183,
+        "marked_only": 4,
+        "rates": {
+          "flat": 0.06666666666666667,
+          "liquidated": 0.06258503401360545,
+          "marked": 0.06224489795918367
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06252879986445034,
+            "liquidated": 0.05886344880586602,
+            "marked": 0.058557839926933905,
+            "predicted": 0.0510273340281071
+          },
+          "separated": {
+            "flat": 0.059678462765983084,
+            "liquidated": 0.05580737268431669,
+            "marked": 0.055519770615820405,
+            "predicted": 0.05383464685773587
+          },
+          "volatility": {
+            "flat": 0.05984438443006829,
+            "liquidated": 0.05610168081738538,
+            "marked": 0.05581806582501699,
+            "predicted": 0.054974739452008585
+          }
+        }
+      },
+      "flat": {
+        "count": 1041,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 84,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.08165225744476465,
+          "liquidated": 0.08165225744476465,
+          "marked": 0.08069164265129683
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07598329015732344,
+            "liquidated": 0.07598329015732344,
+            "marked": 0.07511811931412275,
+            "predicted": 0.050981864893583334
+          },
+          "separated": {
+            "flat": 0.06980031520837468,
+            "liquidated": 0.06980031520837468,
+            "marked": 0.06919627708606717,
+            "predicted": 0.0812803629492422
+          },
+          "volatility": {
+            "flat": 0.06951151342495919,
+            "liquidated": 0.06951151342495919,
+            "marked": 0.06901872880943832,
+            "predicted": 0.07393644486831082
+          }
+        }
+      },
+      "long": {
+        "count": 19011,
+        "flat_only": 118,
+        "inventory_flips": 116,
+        "liquidation_flips": 33,
+        "marked_events": 1535,
+        "marked_only": 31,
+        "rates": {
+          "flat": 0.0853190258271527,
+          "liquidated": 0.08247856504129189,
+          "marked": 0.08074272789437693
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07927365717066534,
+            "liquidated": 0.07672271799261002,
+            "marked": 0.0751639167894331,
+            "predicted": 0.05102585574387694
+          },
+          "separated": {
+            "flat": 0.0748295189490746,
+            "liquidated": 0.07235368578985527,
+            "marked": 0.07094204298383948,
+            "predicted": 0.0774628404289013
+          },
+          "volatility": {
+            "flat": 0.07476456512001513,
+            "liquidated": 0.0722795512749132,
+            "marked": 0.07085789286129852,
+            "predicted": 0.07406314993643968
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 4,
+        "inventory_flips": 12,
+        "liquidation_flips": 0,
+        "marked_events": 213,
+        "marked_only": 8,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.35618729096989965,
+          "marked": 0.35618729096989965
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3165968536207128,
+            "liquidated": 0.32260682087195297,
+            "marked": 0.32260682087195297,
+            "predicted": 0.05075494796980207
+          },
+          "separated": {
+            "flat": 0.24875524851793038,
+            "liquidated": 0.25235082481405446,
+            "marked": 0.25235082481405446,
+            "predicted": 0.2007621533872044
+          },
+          "volatility": {
+            "flat": 0.24842959205317627,
+            "liquidated": 0.2517176026293501,
+            "marked": 0.2517176026293501,
+            "predicted": 0.2026678746218734
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 115,
+        "inventory_flips": 104,
+        "liquidation_flips": 34,
+        "marked_events": 1336,
+        "marked_only": 23,
+        "rates": {
+          "flat": 0.07713915298184962,
+          "liquidated": 0.07400605012964563,
+          "marked": 0.07216940363007779
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07192080514087601,
+            "liquidated": 0.06910696195103959,
+            "marked": 0.06745810010134941,
+            "predicted": 0.05105421640402653
+          },
+          "separated": {
+            "flat": 0.06950040398502723,
+            "liquidated": 0.06684168429968794,
+            "marked": 0.0653450449855719,
+            "predicted": 0.07363373679760965
+          },
+          "volatility": {
+            "flat": 0.06943618381847091,
+            "liquidated": 0.06677797138687061,
+            "marked": 0.06527910533894477,
+            "predicted": 0.07035386646250819
+          }
+        }
+      },
+      "reverse": {
+        "count": 11,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 1,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.09090909090909091,
+          "liquidated": 0.09090909090909091,
+          "marked": 0.09090909090909091
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08467532654316379,
+            "liquidated": 0.08467532654316379,
+            "marked": 0.08467532654316379,
+            "predicted": 0.05286703650770508
+          },
+          "separated": {
+            "flat": 0.09520557596553182,
+            "liquidated": 0.09520557596553182,
+            "marked": 0.09520557596553182,
+            "predicted": 0.11763078766840306
+          },
+          "volatility": {
+            "flat": 0.10982281388947614,
+            "liquidated": 0.10982281388947614,
+            "marked": 0.10982281388947614,
+            "predicted": 0.1425633340399661
+          }
+        }
+      },
+      "same": {
+        "count": 18058,
+        "flat_only": 118,
+        "inventory_flips": 116,
+        "liquidation_flips": 33,
+        "marked_events": 1464,
+        "marked_only": 31,
+        "rates": {
+          "flat": 0.08588991028906856,
+          "liquidated": 0.08289954590763096,
+          "marked": 0.08107210100786355
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07978141707760183,
+            "liquidated": 0.07709585363126173,
+            "marked": 0.07545541240223898,
+            "predicted": 0.051047372588408226
+          },
+          "separated": {
+            "flat": 0.07540357335901027,
+            "liquidated": 0.07279707960610746,
+            "marked": 0.07129763430222033,
+            "predicted": 0.07737604977452568
+          },
+          "volatility": {
+            "flat": 0.07533469899585592,
+            "liquidated": 0.07271854005194006,
+            "marked": 0.0712103985360221,
+            "predicted": 0.07448499995544802
+          }
+        }
+      },
+      "short": {
+        "count": 99,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 14,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.15151515151515152,
+          "liquidated": 0.15151515151515152,
+          "marked": 0.1414141414141414
+        },
+        "scores": {
+          "history": {
+            "flat": 0.13789259355114758,
+            "liquidated": 0.13789259355114758,
+            "marked": 0.12890915023934607,
+            "predicted": 0.05469262030743749
+          },
+          "separated": {
+            "flat": 0.12892052973423332,
+            "liquidated": 0.12892052973423332,
+            "marked": 0.12014229137312357,
+            "predicted": 0.10623680736419483
+          },
+          "volatility": {
+            "flat": 0.1274180141285403,
+            "liquidated": 0.1274180141285403,
+            "marked": 0.12014669919949941,
+            "predicted": 0.15728910642602661
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 102,
+        "inventory_flips": 96,
+        "liquidation_flips": 33,
+        "marked_events": 1366,
+        "marked_only": 27,
+        "rates": {
+          "flat": 0.0891156462585034,
+          "liquidated": 0.08651824366110081,
+          "marked": 0.08447742733457018
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0826770681281137,
+            "liquidated": 0.08034436728694042,
+            "marked": 0.07851225594139902,
+            "predicted": 0.05104803654388657
+          },
+          "separated": {
+            "flat": 0.07791542589069611,
+            "liquidated": 0.07570843397048463,
+            "marked": 0.07404731851584412,
+            "predicted": 0.08193504276816045
+          },
+          "volatility": {
+            "flat": 0.07779969330061423,
+            "liquidated": 0.07555856469282544,
+            "marked": 0.07389417506996578,
+            "predicted": 0.07804331669690329
+          }
+        }
+      }
+    },
+    "daily-37": {
+      "all": {
+        "count": 19110,
+        "flat_only": 120,
+        "inventory_flips": 116,
+        "liquidation_flips": 34,
+        "marked_events": 1550,
+        "marked_only": 30,
+        "rates": {
+          "flat": 0.08581894296180011,
+          "liquidated": 0.08288854003139717,
+          "marked": 0.08110936682365254
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07972068337088951,
+            "liquidated": 0.07708892591813542,
+            "marked": 0.07549166110591853,
+            "predicted": 0.0510340772743833
+          },
+          "separated": {
+            "flat": 0.07495364586530003,
+            "liquidated": 0.07243154404635826,
+            "marked": 0.07096342008909938,
+            "predicted": 0.07561178688991128
+          },
+          "volatility": {
+            "flat": 0.07523906595719224,
+            "liquidated": 0.07268700063243075,
+            "marked": 0.07123242184987542,
+            "predicted": 0.0723641796550998
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 17,
+        "inventory_flips": 20,
+        "liquidation_flips": 1,
+        "marked_events": 183,
+        "marked_only": 4,
+        "rates": {
+          "flat": 0.06666666666666667,
+          "liquidated": 0.06258503401360545,
+          "marked": 0.06224489795918367
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06252879986445034,
+            "liquidated": 0.05886344880586602,
+            "marked": 0.058557839926933905,
+            "predicted": 0.0510273340281071
+          },
+          "separated": {
+            "flat": 0.05929555829524671,
+            "liquidated": 0.055482561574082885,
+            "marked": 0.05518759824676763,
+            "predicted": 0.051901047195153586
+          },
+          "volatility": {
+            "flat": 0.05979477773460006,
+            "liquidated": 0.056036927467168,
+            "marked": 0.05575400205487369,
+            "predicted": 0.053635474969752704
+          }
+        }
+      },
+      "flat": {
+        "count": 1044,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 87,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.0842911877394636,
+          "liquidated": 0.0842911877394636,
+          "marked": 0.08333333333333333
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07835579043318697,
+            "liquidated": 0.07835579043318697,
+            "marked": 0.07749310571309893,
+            "predicted": 0.05097651731458519
+          },
+          "separated": {
+            "flat": 0.07145035316179538,
+            "liquidated": 0.07145035316179538,
+            "marked": 0.07087819536603684,
+            "predicted": 0.07991862438235109
+          },
+          "volatility": {
+            "flat": 0.07193867632532516,
+            "liquidated": 0.07193867632532516,
+            "marked": 0.07143504639430866,
+            "predicted": 0.07195547957786651
+          }
+        }
+      },
+      "long": {
+        "count": 19066,
+        "flat_only": 119,
+        "inventory_flips": 116,
+        "liquidation_flips": 33,
+        "marked_events": 1544,
+        "marked_only": 30,
+        "rates": {
+          "flat": 0.08564984789677961,
+          "liquidated": 0.08271268226161754,
+          "marked": 0.0809818525123256
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07957095653160287,
+            "liquidated": 0.07693312558005924,
+            "marked": 0.07537882107604182,
+            "predicted": 0.05102453613609619
+          },
+          "separated": {
+            "flat": 0.0747955315623284,
+            "liquidated": 0.072267609304908,
+            "marked": 0.07084270623526119,
+            "predicted": 0.07560671272111866
+          },
+          "volatility": {
+            "flat": 0.07509706891644286,
+            "liquidated": 0.07253911400423309,
+            "marked": 0.07111898515880698,
+            "predicted": 0.0721582671576549
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 4,
+        "inventory_flips": 12,
+        "liquidation_flips": 0,
+        "marked_events": 213,
+        "marked_only": 8,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.35618729096989965,
+          "marked": 0.35618729096989965
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3165968536207128,
+            "liquidated": 0.32260682087195297,
+            "marked": 0.32260682087195297,
+            "predicted": 0.05075494796980207
+          },
+          "separated": {
+            "flat": 0.24778214385931321,
+            "liquidated": 0.2514484052137103,
+            "marked": 0.2514484052137103,
+            "predicted": 0.19916183643622434
+          },
+          "volatility": {
+            "flat": 0.25223386219300303,
+            "liquidated": 0.2557715249843158,
+            "marked": 0.2557715249843158,
+            "predicted": 0.18767417345301562
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 116,
+        "inventory_flips": 104,
+        "liquidation_flips": 34,
+        "marked_events": 1337,
+        "marked_only": 22,
+        "rates": {
+          "flat": 0.07730121002592913,
+          "liquidated": 0.07406006914433881,
+          "marked": 0.07222342264477095
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07206878461281939,
+            "liquidated": 0.06915787032271715,
+            "marked": 0.06750900847302697,
+            "predicted": 0.051043094091806566
+          },
+          "separated": {
+            "flat": 0.06937070281212263,
+            "liquidated": 0.06664869600303087,
+            "marked": 0.06513314669322011,
+            "predicted": 0.07162070382872421
+          },
+          "volatility": {
+            "flat": 0.06952153742710285,
+            "liquidated": 0.06677275335701874,
+            "marked": 0.06527118677671233,
+            "predicted": 0.06863927817005477
+          }
+        }
+      },
+      "reverse": {
+        "count": 4,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 0,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.0,
+          "liquidated": 0.0,
+          "marked": 0.0
+        },
+        "scores": {
+          "history": {
+            "flat": 0.002846098422206327,
+            "liquidated": 0.002846098422206327,
+            "marked": 0.002846098422206327,
+            "predicted": 0.053319177424446834
+          },
+          "separated": {
+            "flat": 0.013013499399834863,
+            "liquidated": 0.013013499399834863,
+            "marked": 0.013013499399834863,
+            "predicted": 0.10093668484627333
+          },
+          "volatility": {
+            "flat": 0.01966546750290298,
+            "liquidated": 0.01966546750290298,
+            "marked": 0.01966546750290298,
+            "predicted": 0.1386414289015174
+          }
+        }
+      },
+      "same": {
+        "count": 18062,
+        "flat_only": 119,
+        "inventory_flips": 116,
+        "liquidation_flips": 33,
+        "marked_events": 1463,
+        "marked_only": 30,
+        "rates": {
+          "flat": 0.08592625401395194,
+          "liquidated": 0.0828258221680877,
+          "marked": 0.08099878197320341
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07981660002279718,
+            "liquidated": 0.07703214177220861,
+            "marked": 0.07539206383434499,
+            "predicted": 0.05103689823537482
+          },
+          "separated": {
+            "flat": 0.07516985659325488,
+            "liquidated": 0.07250141645595129,
+            "marked": 0.07098117971115864,
+            "predicted": 0.07535723933515917
+          },
+          "volatility": {
+            "flat": 0.07544213877135934,
+            "liquidated": 0.07274199657469277,
+            "marked": 0.07123212995490254,
+            "predicted": 0.07237312516964116
+          }
+        }
+      },
+      "short": {
+        "count": 44,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 6,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.1590909090909091,
+          "liquidated": 0.1590909090909091,
+          "marked": 0.13636363636363635
+        },
+        "scores": {
+          "history": {
+            "flat": 0.1446000451399626,
+            "liquidated": 0.1446000451399626,
+            "marked": 0.12438729768840918,
+            "predicted": 0.055168425969427594
+          },
+          "separated": {
+            "flat": 0.14346744814841192,
+            "liquidated": 0.14346744814841192,
+            "marked": 0.12327092775452808,
+            "predicted": 0.07781051648536597
+          },
+          "volatility": {
+            "flat": 0.13676896547827064,
+            "liquidated": 0.13676896547827064,
+            "marked": 0.12038660257512265,
+            "predicted": 0.161589808661559
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 103,
+        "inventory_flips": 96,
+        "liquidation_flips": 33,
+        "marked_events": 1367,
+        "marked_only": 26,
+        "rates": {
+          "flat": 0.08930117501546073,
+          "liquidated": 0.08658008658008658,
+          "marked": 0.08453927025355597
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08284648037206027,
+            "liquidated": 0.08040264902945712,
+            "marked": 0.07857053768391574,
+            "predicted": 0.051035303319160785
+          },
+          "separated": {
+            "flat": 0.077800570878037,
+            "liquidated": 0.0755131772231356,
+            "marked": 0.0738317513331597,
+            "predicted": 0.07992283047077632
+          },
+          "volatility": {
+            "flat": 0.07804711836129989,
+            "liquidated": 0.07571428666247852,
+            "marked": 0.07404667999442119,
+            "predicted": 0.07576939868879926
+          }
+        }
+      }
+    },
+    "separated-11": {
+      "all": {
+        "count": 19110,
+        "flat_only": 123,
+        "inventory_flips": 108,
+        "liquidation_flips": 38,
+        "marked_events": 1496,
+        "marked_only": 21,
+        "rates": {
+          "flat": 0.0836211407639979,
+          "liquidated": 0.08027210884353742,
+          "marked": 0.078283621140764
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0777420336619396,
+            "liquidated": 0.0747334759980625,
+            "marked": 0.07294833953244477,
+            "predicted": 0.051141021641890105
+          },
+          "separated": {
+            "flat": 0.07321646368774107,
+            "liquidated": 0.07044406984556674,
+            "marked": 0.06881289518554877,
+            "predicted": 0.0755262208082755
+          },
+          "volatility": {
+            "flat": 0.07344334333133279,
+            "liquidated": 0.07059079090871688,
+            "marked": 0.06896585139288935,
+            "predicted": 0.07400086248383989
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 17,
+        "inventory_flips": 18,
+        "liquidation_flips": 1,
+        "marked_events": 177,
+        "marked_only": 2,
+        "rates": {
+          "flat": 0.0653061224489796,
+          "liquidated": 0.06054421768707483,
+          "marked": 0.06020408163265306
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06129643448920226,
+            "liquidated": 0.05701919646067213,
+            "marked": 0.05671358758174002,
+            "predicted": 0.05112694371657288
+          },
+          "separated": {
+            "flat": 0.05843679218593805,
+            "liquidated": 0.054110341176279345,
+            "marked": 0.05383882127441602,
+            "predicted": 0.052513921084333746
+          },
+          "volatility": {
+            "flat": 0.05871571634884262,
+            "liquidated": 0.054462217058499414,
+            "marked": 0.05417977226072836,
+            "predicted": 0.05467483842804441
+          }
+        }
+      },
+      "flat": {
+        "count": 973,
+        "flat_only": 4,
+        "inventory_flips": 0,
+        "liquidation_flips": 4,
+        "marked_events": 89,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.09558067831449127,
+          "liquidated": 0.09558067831449127,
+          "marked": 0.09146968139773895
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0884905104057855,
+            "liquidated": 0.0884905104057855,
+            "marked": 0.08479844458851733,
+            "predicted": 0.051040835937834005
+          },
+          "separated": {
+            "flat": 0.08142581894728032,
+            "liquidated": 0.08142581894728032,
+            "marked": 0.07854099566475875,
+            "predicted": 0.07921227139549004
+          },
+          "volatility": {
+            "flat": 0.08169429206225819,
+            "liquidated": 0.08169429206225819,
+            "marked": 0.07873050101202252,
+            "predicted": 0.07149903499033756
+          }
+        }
+      },
+      "long": {
+        "count": 18473,
+        "flat_only": 120,
+        "inventory_flips": 105,
+        "liquidation_flips": 37,
+        "marked_events": 1455,
+        "marked_only": 20,
+        "rates": {
+          "flat": 0.08417690683700536,
+          "liquidated": 0.08076652411627781,
+          "marked": 0.07876360093108861
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07824617245824991,
+            "liquidated": 0.07518209524543527,
+            "marked": 0.07338354617543652,
+            "predicted": 0.0510161361655752
+          },
+          "separated": {
+            "flat": 0.07353891889328597,
+            "liquidated": 0.07070604602977036,
+            "marked": 0.06906556058080142,
+            "predicted": 0.07498072676546984
+          },
+          "volatility": {
+            "flat": 0.07376483830725578,
+            "liquidated": 0.07084882349393412,
+            "marked": 0.06920718015307088,
+            "predicted": 0.07303814475485948
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 5,
+        "inventory_flips": 10,
+        "liquidation_flips": 0,
+        "marked_events": 209,
+        "marked_only": 5,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.3494983277591973,
+          "marked": 0.3494983277591973
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3165968536207128,
+            "liquidated": 0.3165968536207128,
+            "marked": 0.3165968536207128,
+            "predicted": 0.05075494796980207
+          },
+          "separated": {
+            "flat": 0.24954953855929823,
+            "liquidated": 0.24931218355859042,
+            "marked": 0.24931218355859042,
+            "predicted": 0.19002708804614998
+          },
+          "volatility": {
+            "flat": 0.24873715343090436,
+            "liquidated": 0.2483077612306181,
+            "marked": 0.2483077612306181,
+            "predicted": 0.2006362680499983
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 118,
+        "inventory_flips": 98,
+        "liquidation_flips": 38,
+        "marked_events": 1287,
+        "marked_only": 16,
+        "rates": {
+          "flat": 0.0750324114088159,
+          "liquidated": 0.0715751944684529,
+          "marked": 0.06952247191011236
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07002621784866463,
+            "liquidated": 0.0669204736310387,
+            "marked": 0.06507767124026756,
+            "predicted": 0.05115349312287048
+          },
+          "separated": {
+            "flat": 0.06752031098823852,
+            "liquidated": 0.06466602684641008,
+            "marked": 0.06298215974653197,
+            "predicted": 0.07182745683851266
+          },
+          "volatility": {
+            "flat": 0.06778076238710504,
+            "liquidated": 0.0648499337213521,
+            "marked": 0.06317250318183913,
+            "predicted": 0.06991011202313531
+          }
+        }
+      },
+      "reverse": {
+        "count": 221,
+        "flat_only": 0,
+        "inventory_flips": 1,
+        "liquidation_flips": 1,
+        "marked_events": 32,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.14479638009049775,
+          "liquidated": 0.1493212669683258,
+          "marked": 0.14479638009049775
+        },
+        "scores": {
+          "history": {
+            "flat": 0.13267364073934507,
+            "liquidated": 0.13673920682106633,
+            "marked": 0.13267364073934507,
+            "predicted": 0.05283744036762249
+          },
+          "separated": {
+            "flat": 0.11719977865167308,
+            "liquidated": 0.12088828903145837,
+            "marked": 0.11719977865167308,
+            "predicted": 0.09920511852412227
+          },
+          "volatility": {
+            "flat": 0.12241077934855836,
+            "liquidated": 0.1262611198522162,
+            "marked": 0.12241077934855836,
+            "predicted": 0.09901816431541603
+          }
+        }
+      },
+      "same": {
+        "count": 17916,
+        "flat_only": 119,
+        "inventory_flips": 107,
+        "liquidation_flips": 33,
+        "marked_events": 1375,
+        "marked_only": 21,
+        "rates": {
+          "flat": 0.08221701272605492,
+          "liquidated": 0.0785889707524001,
+          "marked": 0.07674704175039071
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07648069446592104,
+            "liquidated": 0.07322148331048725,
+            "marked": 0.07156804014718669,
+            "predicted": 0.05112553672068335
+          },
+          "separated": {
+            "flat": 0.0722280725694914,
+            "liquidated": 0.06922541532915408,
+            "marked": 0.06768770301027052,
+            "predicted": 0.07503394777765693
+          },
+          "volatility": {
+            "flat": 0.07239121247204512,
+            "liquidated": 0.06930105830551812,
+            "marked": 0.0677762815582377,
+            "predicted": 0.07382813723525755
+          }
+        }
+      },
+      "short": {
+        "count": 637,
+        "flat_only": 3,
+        "inventory_flips": 3,
+        "liquidation_flips": 1,
+        "marked_events": 41,
+        "marked_only": 1,
+        "rates": {
+          "flat": 0.06750392464678179,
+          "liquidated": 0.06593406593406594,
+          "marked": 0.06436420722135008
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06312200856894082,
+            "liquidated": 0.06172351782425251,
+            "marked": 0.06032734688568367,
+            "predicted": 0.05476270045502242
+          },
+          "separated": {
+            "flat": 0.0638652627269385,
+            "liquidated": 0.06284676050366154,
+            "marked": 0.0614855987232214,
+            "predicted": 0.09134554804963904
+          },
+          "volatility": {
+            "flat": 0.06411998902956614,
+            "liquidated": 0.06310784593741665,
+            "marked": 0.06196731734762496,
+            "predicted": 0.1019196766242708
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 106,
+        "inventory_flips": 90,
+        "liquidation_flips": 37,
+        "marked_events": 1319,
+        "marked_only": 19,
+        "rates": {
+          "flat": 0.08695114409400123,
+          "liquidated": 0.08385899814471243,
+          "marked": 0.08157081014223871
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0807321426024373,
+            "liquidated": 0.07795425409576986,
+            "marked": 0.07590011261439109,
+            "predicted": 0.05114358126467505
+          },
+          "separated": {
+            "flat": 0.07590367668806888,
+            "liquidated": 0.07341383869452808,
+            "marked": 0.07153545407848198,
+            "predicted": 0.07971027530353762
+          },
+          "volatility": {
+            "flat": 0.07612109369178553,
+            "liquidated": 0.07352325888148369,
+            "marked": 0.07165422941691862,
+            "predicted": 0.07751468503943904
+          }
+        }
+      }
+    },
+    "separated-23": {
+      "all": {
+        "count": 19110,
+        "flat_only": 114,
+        "inventory_flips": 103,
+        "liquidation_flips": 34,
+        "marked_events": 1503,
+        "marked_only": 23,
+        "rates": {
+          "flat": 0.08341182626896912,
+          "liquidated": 0.080429094714809,
+          "marked": 0.07864992150706436
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0775540040831611,
+            "liquidated": 0.07487413079018097,
+            "marked": 0.0732768659779641,
+            "predicted": 0.05114329824626243
+          },
+          "separated": {
+            "flat": 0.07345884178770284,
+            "liquidated": 0.0709464373271282,
+            "marked": 0.06949105310134963,
+            "predicted": 0.07758437224589701
+          },
+          "volatility": {
+            "flat": 0.07330403612384524,
+            "liquidated": 0.07076796114363902,
+            "marked": 0.0693130565816509,
+            "predicted": 0.07473081422275636
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 15,
+        "inventory_flips": 16,
+        "liquidation_flips": 1,
+        "marked_events": 177,
+        "marked_only": 2,
+        "rates": {
+          "flat": 0.06462585034013606,
+          "liquidated": 0.06054421768707483,
+          "marked": 0.06020408163265306
+        },
+        "scores": {
+          "history": {
+            "flat": 0.060684917626687415,
+            "liquidated": 0.057017027030857405,
+            "marked": 0.0567114181519253,
+            "predicted": 0.05110487503278277
+          },
+          "separated": {
+            "flat": 0.058131444365322256,
+            "liquidated": 0.054309832579243114,
+            "marked": 0.05402223051074683,
+            "predicted": 0.05386355139393633
+          },
+          "volatility": {
+            "flat": 0.05809608801153058,
+            "liquidated": 0.05440452870799749,
+            "marked": 0.0541209137156291,
+            "predicted": 0.05513966466566608
+          }
+        }
+      },
+      "flat": {
+        "count": 975,
+        "flat_only": 1,
+        "inventory_flips": 0,
+        "liquidation_flips": 1,
+        "marked_events": 69,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.07179487179487179,
+          "liquidated": 0.07179487179487179,
+          "marked": 0.07076923076923076
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06712846809504079,
+            "liquidated": 0.06712846809504079,
+            "marked": 0.06620473184091576,
+            "predicted": 0.051056517203249205
+          },
+          "separated": {
+            "flat": 0.06347175696198319,
+            "liquidated": 0.06347175696198319,
+            "marked": 0.06282683010524256,
+            "predicted": 0.07958880710087762
+          },
+          "volatility": {
+            "flat": 0.062445238393072276,
+            "liquidated": 0.062445238393072276,
+            "marked": 0.06191909604973153,
+            "predicted": 0.07345950662772592
+          }
+        }
+      },
+      "long": {
+        "count": 18447,
+        "flat_only": 113,
+        "inventory_flips": 102,
+        "liquidation_flips": 33,
+        "marked_events": 1460,
+        "marked_only": 22,
+        "rates": {
+          "flat": 0.08407871198568873,
+          "liquidated": 0.08093456930666233,
+          "marked": 0.07914566054100938
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07815706400839,
+            "liquidated": 0.07533258212877722,
+            "marked": 0.0737261220174531,
+            "predicted": 0.051021840034842766
+          },
+          "separated": {
+            "flat": 0.07385768619675147,
+            "liquidated": 0.07120883564145383,
+            "marked": 0.06974825414002388,
+            "predicted": 0.07723567158432969
+          },
+          "volatility": {
+            "flat": 0.07370548095286913,
+            "liquidated": 0.07103424182030081,
+            "marked": 0.06956606997655292,
+            "predicted": 0.07387388439000431
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 5,
+        "inventory_flips": 10,
+        "liquidation_flips": 0,
+        "marked_events": 209,
+        "marked_only": 5,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.3494983277591973,
+          "marked": 0.3494983277591973
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3165968536207128,
+            "liquidated": 0.3165968536207128,
+            "marked": 0.3165968536207128,
+            "predicted": 0.05075494796980207
+          },
+          "separated": {
+            "flat": 0.24875524851793038,
+            "liquidated": 0.24855713874937668,
+            "marked": 0.24855713874937668,
+            "predicted": 0.2007621533872044
+          },
+          "volatility": {
+            "flat": 0.24842959205317627,
+            "liquidated": 0.24786138675695882,
+            "marked": 0.24786138675695882,
+            "predicted": 0.2026678746218734
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 109,
+        "inventory_flips": 93,
+        "liquidation_flips": 34,
+        "marked_events": 1294,
+        "marked_only": 18,
+        "rates": {
+          "flat": 0.07481633535004321,
+          "liquidated": 0.07173725151253241,
+          "marked": 0.06990060501296456
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06983211428068402,
+            "liquidated": 0.06706567204705985,
+            "marked": 0.06541681019736967,
+            "predicted": 0.05115584326923798
+          },
+          "separated": {
+            "flat": 0.06779617696355224,
+            "liquidated": 0.06520901298343196,
+            "marked": 0.06370661494137125,
+            "predicted": 0.07360531470902894
+          },
+          "volatility": {
+            "flat": 0.06764689035646516,
+            "liquidated": 0.06504724655219751,
+            "marked": 0.06354534366868451,
+            "predicted": 0.0705980159233467
+          }
+        }
+      },
+      "reverse": {
+        "count": 190,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 10,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.05263157894736842,
+          "liquidated": 0.05263157894736842,
+          "marked": 0.05263157894736842
+        },
+        "scores": {
+          "history": {
+            "flat": 0.049901171528834186,
+            "liquidated": 0.049901171528834186,
+            "marked": 0.049901171528834186,
+            "predicted": 0.05243601670974189
+          },
+          "separated": {
+            "flat": 0.05311381551583171,
+            "liquidated": 0.05311381551583171,
+            "marked": 0.05311381551583171,
+            "predicted": 0.08045399492244348
+          },
+          "volatility": {
+            "flat": 0.05533465385416349,
+            "liquidated": 0.05533465385416349,
+            "marked": 0.05533465385416349,
+            "predicted": 0.08835386635029706
+          }
+        }
+      },
+      "same": {
+        "count": 17945,
+        "flat_only": 113,
+        "inventory_flips": 103,
+        "liquidation_flips": 33,
+        "marked_events": 1424,
+        "marked_only": 23,
+        "rates": {
+          "flat": 0.08436890498746169,
+          "liquidated": 0.08119253273892449,
+          "marked": 0.07935358038450822
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07841323706024327,
+            "liquidated": 0.07555938481009837,
+            "marked": 0.07390861369203246,
+            "predicted": 0.05113432610967155
+          },
+          "separated": {
+            "flat": 0.07421687815976927,
+            "liquidated": 0.07154136691755243,
+            "marked": 0.0700265388947435,
+            "predicted": 0.07744508262248381
+          },
+          "volatility": {
+            "flat": 0.07408428189808558,
+            "liquidated": 0.07138356343212067,
+            "marked": 0.06986279233182334,
+            "predicted": 0.07465564815983756
+          }
+        }
+      },
+      "short": {
+        "count": 663,
+        "flat_only": 1,
+        "inventory_flips": 1,
+        "liquidation_flips": 1,
+        "marked_events": 43,
+        "marked_only": 1,
+        "rates": {
+          "flat": 0.06485671191553545,
+          "liquidated": 0.06636500754147813,
+          "marked": 0.06485671191553545
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06077474851649864,
+            "liquidated": 0.062118396486885455,
+            "marked": 0.06077697734982912,
+            "predicted": 0.05452269436399754
+          },
+          "separated": {
+            "flat": 0.06236158264182061,
+            "liquidated": 0.06364559011089141,
+            "marked": 0.06233481243706054,
+            "predicted": 0.0872864553589174
+          },
+          "volatility": {
+            "flat": 0.062134424116297785,
+            "liquidated": 0.06335909290475507,
+            "marked": 0.06227333094702499,
+            "predicted": 0.09857362662815232
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 99,
+        "inventory_flips": 87,
+        "liquidation_flips": 33,
+        "marked_events": 1326,
+        "marked_only": 21,
+        "rates": {
+          "flat": 0.08682745825602968,
+          "liquidated": 0.08404452690166976,
+          "marked": 0.08200371057513915
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08062111071161086,
+            "liquidated": 0.07812087692823981,
+            "marked": 0.07628876558269841,
+            "predicted": 0.05115028428507692
+          },
+          "separated": {
+            "flat": 0.07624564131904478,
+            "liquidated": 0.07397127455401639,
+            "marked": 0.07230356629964108,
+            "predicted": 0.08189724876443531
+          },
+          "volatility": {
+            "flat": 0.07606911759881155,
+            "liquidated": 0.07374313067739202,
+            "marked": 0.07207526437547307,
+            "predicted": 0.0782928414149546
+          }
+        }
+      }
+    },
+    "separated-37": {
+      "all": {
+        "count": 19110,
+        "flat_only": 116,
+        "inventory_flips": 101,
+        "liquidation_flips": 36,
+        "marked_events": 1474,
+        "marked_only": 21,
+        "rates": {
+          "flat": 0.08210361067503924,
+          "liquidated": 0.07901622187336473,
+          "marked": 0.0771323914181057
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07637960844622557,
+            "liquidated": 0.07360506539696463,
+            "marked": 0.07191456786843518,
+            "predicted": 0.05115999615297074
+          },
+          "separated": {
+            "flat": 0.07229802578870351,
+            "liquidated": 0.06970177817626798,
+            "marked": 0.06813341041904597,
+            "predicted": 0.07532709562248756
+          },
+          "volatility": {
+            "flat": 0.07241707011565,
+            "liquidated": 0.06978887942166427,
+            "marked": 0.06823872501712445,
+            "predicted": 0.07268173914158736
+          }
+        }
+      },
+      "etfs": {
+        "count": 2940,
+        "flat_only": 17,
+        "inventory_flips": 17,
+        "liquidation_flips": 2,
+        "marked_events": 170,
+        "marked_only": 2,
+        "rates": {
+          "flat": 0.06292517006802721,
+          "liquidated": 0.058503401360544216,
+          "marked": 0.05782312925170068
+        },
+        "scores": {
+          "history": {
+            "flat": 0.05916165181204648,
+            "liquidated": 0.05518815233728435,
+            "marked": 0.05457953713033645,
+            "predicted": 0.05117205299774944
+          },
+          "separated": {
+            "flat": 0.05653706646183862,
+            "liquidated": 0.05250474722464579,
+            "marked": 0.05190839598345352,
+            "predicted": 0.051634967180382026
+          },
+          "volatility": {
+            "flat": 0.056765556810597244,
+            "liquidated": 0.05283191180443114,
+            "marked": 0.05225665071224954,
+            "predicted": 0.05397942316394652
+          }
+        }
+      },
+      "flat": {
+        "count": 945,
+        "flat_only": 3,
+        "inventory_flips": 0,
+        "liquidation_flips": 3,
+        "marked_events": 75,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.08253968253968254,
+          "liquidated": 0.08253968253968254,
+          "marked": 0.07936507936507936
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07674323144471949,
+            "liquidated": 0.07674323144471949,
+            "marked": 0.07390065108869033,
+            "predicted": 0.05104588739989418
+          },
+          "separated": {
+            "flat": 0.07043057990406922,
+            "liquidated": 0.07043057990406922,
+            "marked": 0.0678438731907892,
+            "predicted": 0.07796595733897665
+          },
+          "volatility": {
+            "flat": 0.07005716869836529,
+            "liquidated": 0.07005716869836529,
+            "marked": 0.06759579705502468,
+            "predicted": 0.07019038802168966
+          }
+        }
+      },
+      "long": {
+        "count": 18385,
+        "flat_only": 112,
+        "inventory_flips": 99,
+        "liquidation_flips": 33,
+        "marked_events": 1434,
+        "marked_only": 20,
+        "rates": {
+          "flat": 0.08300244764753875,
+          "liquidated": 0.07979330976339408,
+          "marked": 0.07799836823497416
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07719028781523807,
+            "liquidated": 0.07430633254347432,
+            "marked": 0.07269445494360506,
+            "predicted": 0.051028851630044066
+          },
+          "separated": {
+            "flat": 0.0728396598613727,
+            "liquidated": 0.07014608280754059,
+            "marked": 0.06866029495787417,
+            "predicted": 0.07476599856301482
+          },
+          "volatility": {
+            "flat": 0.07296812869940247,
+            "liquidated": 0.07024199600313988,
+            "marked": 0.06876533017255824,
+            "predicted": 0.07174610218780035
+          }
+        }
+      },
+      "march": {
+        "count": 598,
+        "flat_only": 4,
+        "inventory_flips": 9,
+        "liquidation_flips": 0,
+        "marked_events": 209,
+        "marked_only": 5,
+        "rates": {
+          "flat": 0.34782608695652173,
+          "liquidated": 0.3494983277591973,
+          "marked": 0.3494983277591973
+        },
+        "scores": {
+          "history": {
+            "flat": 0.31509570959329,
+            "liquidated": 0.31659820140609995,
+            "marked": 0.31659820140609995,
+            "predicted": 0.05076774311979194
+          },
+          "separated": {
+            "flat": 0.24684416605853984,
+            "liquidated": 0.24784060038366412,
+            "marked": 0.24784060038366412,
+            "predicted": 0.1991743848237245
+          },
+          "volatility": {
+            "flat": 0.25109795272736823,
+            "liquidated": 0.2518431487472539,
+            "marked": 0.2518431487472539,
+            "predicted": 0.18772866042479552
+          }
+        }
+      },
+      "other": {
+        "count": 18512,
+        "flat_only": 112,
+        "inventory_flips": 92,
+        "liquidation_flips": 36,
+        "marked_events": 1265,
+        "marked_only": 16,
+        "rates": {
+          "flat": 0.07351987899740708,
+          "liquidated": 0.07027873811581677,
+          "marked": 0.06833405358686258
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06866827371816028,
+            "liquidated": 0.065755568025883,
+            "marked": 0.0640104617288758,
+            "predicted": 0.05117266724814365
+          },
+          "separated": {
+            "flat": 0.06665959710021159,
+            "liquidated": 0.06394729375102906,
+            "marked": 0.06232826242861589,
+            "predicted": 0.07132641071851503
+          },
+          "volatility": {
+            "flat": 0.06664507531218158,
+            "liquidated": 0.06390791285637135,
+            "marked": 0.06230768323932534,
+            "predicted": 0.06896533578552866
+          }
+        }
+      },
+      "reverse": {
+        "count": 268,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 11,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.041044776119402986,
+          "liquidated": 0.041044776119402986,
+          "marked": 0.041044776119402986
+        },
+        "scores": {
+          "history": {
+            "flat": 0.03947799474394426,
+            "liquidated": 0.03947799474394426,
+            "marked": 0.03947799474394426,
+            "predicted": 0.05261215402788362
+          },
+          "separated": {
+            "flat": 0.04470383310719831,
+            "liquidated": 0.04470383310719831,
+            "marked": 0.04470383310719831,
+            "predicted": 0.0947068545992197
+          },
+          "volatility": {
+            "flat": 0.04501195863787516,
+            "liquidated": 0.04501195863787516,
+            "marked": 0.04501195863787516,
+            "predicted": 0.09463483783882237
+          }
+        }
+      },
+      "same": {
+        "count": 17897,
+        "flat_only": 113,
+        "inventory_flips": 101,
+        "liquidation_flips": 33,
+        "marked_events": 1388,
+        "marked_only": 21,
+        "rates": {
+          "flat": 0.08269542381404704,
+          "liquidated": 0.07939878191875734,
+          "marked": 0.07755489746884953
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07691299441809987,
+            "liquidated": 0.07395040193492525,
+            "marked": 0.07229542236663167,
+            "predicted": 0.05114427589042287
+          },
+          "separated": {
+            "flat": 0.072809842294242,
+            "liquidated": 0.07003762952821178,
+            "marked": 0.06849954660948446,
+            "predicted": 0.07489755437379524
+          },
+          "volatility": {
+            "flat": 0.07295205791893423,
+            "liquidated": 0.07014573707398437,
+            "marked": 0.06862048398867406,
+            "predicted": 0.07248454946496248
+          }
+        }
+      },
+      "short": {
+        "count": 725,
+        "flat_only": 4,
+        "inventory_flips": 2,
+        "liquidation_flips": 3,
+        "marked_events": 40,
+        "marked_only": 1,
+        "rates": {
+          "flat": 0.05931034482758621,
+          "liquidated": 0.05931034482758621,
+          "marked": 0.05517241379310345
+        },
+        "scores": {
+          "history": {
+            "flat": 0.055821897826508524,
+            "liquidated": 0.05582189782650852,
+            "marked": 0.05213770734843782,
+            "predicted": 0.0544856403653941
+          },
+          "separated": {
+            "flat": 0.05856293278729238,
+            "liquidated": 0.05843482556116855,
+            "marked": 0.05477234525165786,
+            "predicted": 0.08955574312373807
+          },
+          "volatility": {
+            "flat": 0.058442984512492406,
+            "liquidated": 0.05829846790383108,
+            "marked": 0.054884744627261894,
+            "predicted": 0.09640820175589654
+          }
+        }
+      },
+      "stocks": {
+        "count": 16170,
+        "flat_only": 99,
+        "inventory_flips": 84,
+        "liquidation_flips": 34,
+        "marked_events": 1304,
+        "marked_only": 19,
+        "rates": {
+          "flat": 0.08559059987631416,
+          "liquidated": 0.08274582560296846,
+          "marked": 0.08064316635745207
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07951014601607631,
+            "liquidated": 0.07695359504417923,
+            "marked": 0.0750663916389986,
+            "predicted": 0.05115780399937461
+          },
+          "separated": {
+            "flat": 0.07516365475722438,
+            "liquidated": 0.07282851107656292,
+            "marked": 0.07108341304369914,
+            "predicted": 0.07963475533923403
+          },
+          "volatility": {
+            "flat": 0.07526279980747778,
+            "liquidated": 0.07287196444297937,
+            "marked": 0.0711445567089199,
+            "predicted": 0.07608216022843114
+          }
+        }
+      }
+    }
+  },
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "performance_promotion": false,
+  "policy": "99550c3e5609edfdb7138ef3b2c19f7f39eb9d97174be0ce099722cabc9f62ee",
+  "pooled": {
+    "daily": {
+      "all": {
+        "count": 57330,
+        "flat_only": 360,
+        "inventory_flips": 351,
+        "liquidation_flips": 102,
+        "marked_events": 4648,
+        "marked_only": 93,
+        "rates": {
+          "flat": 0.08573172858887144,
+          "liquidated": 0.08285365428222571,
+          "marked": 0.08107448107448108
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07963997210058948,
+            "liquidated": 0.07705536486258988,
+            "marked": 0.075458100050373,
+            "predicted": 0.05104543700877469
+          },
+          "separated": {
+            "flat": 0.07497091757343799,
+            "liquidated": 0.07248373559827605,
+            "marked": 0.07102343794550109,
+            "predicted": 0.07628507400111319
+          },
+          "volatility": {
+            "flat": 0.07510706623466291,
+            "liquidated": 0.07259387536627804,
+            "marked": 0.07114056265155407,
+            "predicted": 0.0735743929261855
+          }
+        }
+      },
+      "etfs": {
+        "count": 8820,
+        "flat_only": 51,
+        "inventory_flips": 60,
+        "liquidation_flips": 3,
+        "marked_events": 549,
+        "marked_only": 12,
+        "rates": {
+          "flat": 0.06666666666666667,
+          "liquidated": 0.06258503401360545,
+          "marked": 0.06224489795918367
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06252879986445033,
+            "liquidated": 0.058863448805866025,
+            "marked": 0.0585578399269339,
+            "predicted": 0.05102733402810711
+          },
+          "separated": {
+            "flat": 0.05950649650685719,
+            "liquidated": 0.05566107856397119,
+            "marked": 0.05537638346474624,
+            "predicted": 0.05265585402469959
+          },
+          "volatility": {
+            "flat": 0.059833437252801054,
+            "liquidated": 0.056084421025274535,
+            "marked": 0.05580142595779661,
+            "predicted": 0.054367724936422356
+          }
+        }
+      },
+      "flat": {
+        "count": 3122,
+        "flat_only": 3,
+        "inventory_flips": 0,
+        "liquidation_flips": 3,
+        "marked_events": 253,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.08199871877001921,
+          "liquidated": 0.08199871877001921,
+          "marked": 0.08103779628443306
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07629590598347971,
+            "liquidated": 0.07629590598347971,
+            "marked": 0.07543045801957335,
+            "predicted": 0.05098124803682879
+          },
+          "separated": {
+            "flat": 0.06976836218838559,
+            "liquidated": 0.06976836218838559,
+            "marked": 0.06920912748972159,
+            "predicted": 0.08044978455386301
+          },
+          "volatility": {
+            "flat": 0.07000756530584716,
+            "liquidated": 0.07000756530584716,
+            "marked": 0.06951192736957348,
+            "predicted": 0.07296140445668248
+          }
+        }
+      },
+      "long": {
+        "count": 57026,
+        "flat_only": 356,
+        "inventory_flips": 350,
+        "liquidation_flips": 99,
+        "marked_events": 4605,
+        "marked_only": 93,
+        "rates": {
+          "flat": 0.08536457054676815,
+          "liquidated": 0.08248868936976116,
+          "marked": 0.08075263914705573
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07931469195387583,
+            "liquidated": 0.07673192805056592,
+            "marked": 0.07517293550294223,
+            "predicted": 0.05102546370876874
+          },
+          "separated": {
+            "flat": 0.07466757008978268,
+            "liquidated": 0.07218148312688105,
+            "marked": 0.07075942806630572,
+            "predicted": 0.07608886110574839
+          },
+          "volatility": {
+            "flat": 0.0748167103845312,
+            "liquidated": 0.0723013897178103,
+            "marked": 0.07087833326851149,
+            "predicted": 0.07306682841426931
+          }
+        }
+      },
+      "march": {
+        "count": 1794,
+        "flat_only": 12,
+        "inventory_flips": 36,
+        "liquidation_flips": 0,
+        "marked_events": 639,
+        "marked_only": 24,
+        "rates": {
+          "flat": 0.3494983277591973,
+          "liquidated": 0.35618729096989965,
+          "marked": 0.35618729096989965
+        },
+        "scores": {
+          "history": {
+            "flat": 0.31659685362071277,
+            "liquidated": 0.32260682087195297,
+            "marked": 0.32260682087195297,
+            "predicted": 0.050754947969802074
+          },
+          "separated": {
+            "flat": 0.24869564364551394,
+            "liquidated": 0.25234220608447766,
+            "marked": 0.25234220608447766,
+            "predicted": 0.19665035928985958
+          },
+          "volatility": {
+            "flat": 0.2498002025590279,
+            "liquidated": 0.25319459743773276,
+            "marked": 0.25319459743773276,
+            "predicted": 0.1969927720416291
+          }
+        }
+      },
+      "other": {
+        "count": 55536,
+        "flat_only": 348,
+        "inventory_flips": 315,
+        "liquidation_flips": 102,
+        "marked_events": 4009,
+        "marked_only": 69,
+        "rates": {
+          "flat": 0.07721117833477384,
+          "liquidated": 0.07402405646787669,
+          "marked": 0.07218740996830884
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0719854660964282,
+            "liquidated": 0.06912322513195035,
+            "marked": 0.06747436328226016,
+            "predicted": 0.05105482078391003
+          },
+          "separated": {
+            "flat": 0.06935902333234566,
+            "liquidated": 0.06667370073706447,
+            "marked": 0.06516623054775325,
+            "predicted": 0.07239686956060593
+          },
+          "volatility": {
+            "flat": 0.06946388907811742,
+            "liquidated": 0.06675986327689115,
+            "marked": 0.0652596036626747,
+            "predicted": 0.06958756326374842
+          }
+        }
+      },
+      "reverse": {
+        "count": 33,
+        "flat_only": 0,
+        "inventory_flips": 0,
+        "liquidation_flips": 0,
+        "marked_events": 4,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.12121212121212122,
+          "liquidated": 0.12121212121212122,
+          "marked": 0.12121212121212122
+        },
+        "scores": {
+          "history": {
+            "flat": 0.11156690874922057,
+            "liquidated": 0.11156690874922057,
+            "marked": 0.11156690874922057,
+            "predicted": 0.0531239951872815
+          },
+          "separated": {
+            "flat": 0.10850980556128428,
+            "liquidated": 0.10850980556128428,
+            "marked": 0.10850980556128428,
+            "predicted": 0.13405588606880542
+          },
+          "volatility": {
+            "flat": 0.11442569601294487,
+            "liquidated": 0.11442569601294487,
+            "marked": 0.11442569601294487,
+            "predicted": 0.1489984648709004
+          }
+        }
+      },
+      "same": {
+        "count": 54175,
+        "flat_only": 357,
+        "inventory_flips": 351,
+        "liquidation_flips": 99,
+        "marked_events": 4391,
+        "marked_only": 93,
+        "rates": {
+          "flat": 0.08592524227041994,
+          "liquidated": 0.08287955699123212,
+          "marked": 0.08105214582371943
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07981323625394825,
+            "liquidated": 0.07707810874209746,
+            "marked": 0.07543769779348503,
+            "predicted": 0.05104786996771376
+          },
+          "separated": {
+            "flat": 0.07525030095338327,
+            "liquidated": 0.07261827247832954,
+            "marked": 0.07110515879666165,
+            "predicted": 0.07600987948069014
+          },
+          "volatility": {
+            "flat": 0.07537699013160948,
+            "liquidated": 0.07271743807836527,
+            "marked": 0.07120805116008047,
+            "predicted": 0.07356377466365874
+          }
+        }
+      },
+      "short": {
+        "count": 304,
+        "flat_only": 4,
+        "inventory_flips": 1,
+        "liquidation_flips": 3,
+        "marked_events": 43,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.15460526315789475,
+          "liquidated": 0.1513157894736842,
+          "marked": 0.14144736842105263
+        },
+        "scores": {
+          "history": {
+            "flat": 0.14065781962194812,
+            "liquidated": 0.13772742947600583,
+            "marked": 0.1289508417667787,
+            "predicted": 0.05479213900265257
+          },
+          "separated": {
+            "flat": 0.13187451495149033,
+            "liquidated": 0.12918192452515775,
+            "marked": 0.12054787008693038,
+            "predicted": 0.11309177324806174
+          },
+          "volatility": {
+            "flat": 0.12957362120049362,
+            "liquidated": 0.1274599496739138,
+            "marked": 0.12033099948506225,
+            "predicted": 0.1687861490331997
+          }
+        }
+      },
+      "stocks": {
+        "count": 48510,
+        "flat_only": 309,
+        "inventory_flips": 291,
+        "liquidation_flips": 99,
+        "marked_events": 4099,
+        "marked_only": 81,
+        "rates": {
+          "flat": 0.08919810348381776,
+          "liquidated": 0.0865388579674294,
+          "marked": 0.08449804164089879
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08275109432534206,
+            "liquidated": 0.0803629859638124,
+            "marked": 0.078530874618271,
+            "predicted": 0.051048728459805154
+          },
+          "separated": {
+            "flat": 0.07778263049463452,
+            "liquidated": 0.0755424005136042,
+            "marked": 0.07386835694200197,
+            "predicted": 0.08058129581500656
+          },
+          "volatility": {
+            "flat": 0.07788408968591055,
+            "liquidated": 0.07559559433736959,
+            "marked": 0.07392949659587363,
+            "predicted": 0.07706651437886972
+          }
+        }
+      }
+    },
+    "separated": {
+      "all": {
+        "count": 57330,
+        "flat_only": 353,
+        "inventory_flips": 312,
+        "liquidation_flips": 108,
+        "marked_events": 4473,
+        "marked_only": 65,
+        "rates": {
+          "flat": 0.08304552590266875,
+          "liquidated": 0.07990580847723705,
+          "marked": 0.07802197802197802
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07722521539710876,
+            "liquidated": 0.07440422406173605,
+            "marked": 0.072713257792948,
+            "predicted": 0.05114810534704109
+          },
+          "separated": {
+            "flat": 0.07299111042138247,
+            "liquidated": 0.07036409511632098,
+            "marked": 0.06881245290198146,
+            "predicted": 0.07614589622555336
+          },
+          "volatility": {
+            "flat": 0.07305481652360933,
+            "liquidated": 0.07038254382467339,
+            "marked": 0.06883921099722158,
+            "predicted": 0.07380447194939453
+          }
+        }
+      },
+      "etfs": {
+        "count": 8820,
+        "flat_only": 49,
+        "inventory_flips": 51,
+        "liquidation_flips": 4,
+        "marked_events": 524,
+        "marked_only": 6,
+        "rates": {
+          "flat": 0.06428571428571428,
+          "liquidated": 0.05986394557823129,
+          "marked": 0.05941043083900227
+        },
+        "scores": {
+          "history": {
+            "flat": 0.06038100130931206,
+            "liquidated": 0.05640812527627129,
+            "marked": 0.056001514288000584,
+            "predicted": 0.0511346239157017
+          },
+          "separated": {
+            "flat": 0.05770176767103297,
+            "liquidated": 0.05364164032672274,
+            "marked": 0.05325648258953878,
+            "predicted": 0.052670813219550694
+          },
+          "volatility": {
+            "flat": 0.05785912039032348,
+            "liquidated": 0.05389955252364269,
+            "marked": 0.05351911222953567,
+            "predicted": 0.054597975419219014
+          }
+        }
+      },
+      "flat": {
+        "count": 2893,
+        "flat_only": 8,
+        "inventory_flips": 0,
+        "liquidation_flips": 8,
+        "marked_events": 233,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.08330452817144833,
+          "liquidated": 0.08330452817144833,
+          "marked": 0.08053923263048739
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0774538115218645,
+            "liquidated": 0.0774538115218645,
+            "marked": 0.07497221410588752,
+            "predicted": 0.05104777090687192
+          },
+          "separated": {
+            "flat": 0.07178333317766428,
+            "liquidated": 0.07178333317766428,
+            "marked": 0.0697507806082674,
+            "predicted": 0.07893206245299014
+          },
+          "volatility": {
+            "flat": 0.07140569582778358,
+            "liquidated": 0.07140569582778358,
+            "marked": 0.06942755767375888,
+            "predicted": 0.0717322836806526
+          }
+        }
+      },
+      "long": {
+        "count": 55305,
+        "flat_only": 345,
+        "inventory_flips": 306,
+        "liquidation_flips": 103,
+        "marked_events": 4349,
+        "marked_only": 62,
+        "rates": {
+          "flat": 0.08375372931922972,
+          "liquidated": 0.08049905071874153,
+          "marked": 0.07863665129735105
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07786544336076617,
+            "liquidated": 0.07494116104891518,
+            "marked": 0.07326873836891737,
+            "predicted": 0.051022265685340844
+          },
+          "separated": {
+            "flat": 0.07341278966709128,
+            "liquidated": 0.07068760350424881,
+            "marked": 0.06915855108092726,
+            "predicted": 0.07566148237656055
+          },
+          "volatility": {
+            "flat": 0.0734801900610438,
+            "liquidated": 0.07070894262327566,
+            "marked": 0.06918000410537263,
+            "predicted": 0.07288739322161898
+          }
+        }
+      },
+      "march": {
+        "count": 1794,
+        "flat_only": 14,
+        "inventory_flips": 29,
+        "liquidation_flips": 0,
+        "marked_events": 627,
+        "marked_only": 15,
+        "rates": {
+          "flat": 0.34894091415830547,
+          "liquidated": 0.3494983277591973,
+          "marked": 0.3494983277591973
+        },
+        "scores": {
+          "history": {
+            "flat": 0.3160964722782385,
+            "liquidated": 0.3165973028825085,
+            "marked": 0.3165973028825085,
+            "predicted": 0.050759213019798695
+          },
+          "separated": {
+            "flat": 0.24838298437858947,
+            "liquidated": 0.24856997423054375,
+            "marked": 0.24856997423054375,
+            "predicted": 0.19665454208569294
+          },
+          "volatility": {
+            "flat": 0.249421566070483,
+            "liquidated": 0.2493374322449436,
+            "marked": 0.2493374322449436,
+            "predicted": 0.19701093436555572
+          }
+        }
+      },
+      "other": {
+        "count": 55536,
+        "flat_only": 339,
+        "inventory_flips": 283,
+        "liquidation_flips": 108,
+        "marked_events": 3846,
+        "marked_only": 50,
+        "rates": {
+          "flat": 0.07445620858542207,
+          "liquidated": 0.0711970613656007,
+          "marked": 0.0692523768366465
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0695088686158363,
+            "liquidated": 0.06658057123466053,
+            "marked": 0.06483498105550435,
+            "predicted": 0.05116066788008403
+          },
+          "separated": {
+            "flat": 0.06732536168400077,
+            "liquidated": 0.06460744452695705,
+            "marked": 0.06300567903883969,
+            "predicted": 0.07225306075535223
+          },
+          "volatility": {
+            "flat": 0.06735757601858393,
+            "liquidated": 0.06460169770997365,
+            "marked": 0.06300851002994966,
+            "predicted": 0.06982448791067024
+          }
+        }
+      },
+      "reverse": {
+        "count": 679,
+        "flat_only": 0,
+        "inventory_flips": 1,
+        "liquidation_flips": 1,
+        "marked_events": 53,
+        "marked_only": 0,
+        "rates": {
+          "flat": 0.0780559646539028,
+          "liquidated": 0.07952871870397643,
+          "marked": 0.0780559646539028
+        },
+        "scores": {
+          "history": {
+            "flat": 0.07272783473527367,
+            "liquidated": 0.0740510896749797,
+            "marked": 0.07272783473527367,
+            "predicted": 0.052636192600247926
+          },
+          "separated": {
+            "flat": 0.07065302400995128,
+            "liquidated": 0.07185355537067668,
+            "marked": 0.07065302400995128,
+            "predicted": 0.09218266165196784
+          },
+          "volatility": {
+            "flat": 0.07309215225813402,
+            "liquidated": 0.07434535586830837,
+            "marked": 0.07309215225813402,
+            "predicted": 0.0943039550236639
+          }
+        }
+      },
+      "same": {
+        "count": 53758,
+        "flat_only": 345,
+        "inventory_flips": 311,
+        "liquidation_flips": 99,
+        "marked_events": 4187,
+        "marked_only": 65,
+        "rates": {
+          "flat": 0.08309460917444846,
+          "liquidated": 0.07972766844004613,
+          "marked": 0.07788608207150563
+        },
+        "scores": {
+          "history": {
+            "flat": 0.0772697184083902,
+            "liquidated": 0.07424457008886608,
+            "marked": 0.07259150738636345,
+            "predicted": 0.05113470931836595
+          },
+          "separated": {
+            "flat": 0.07308563886811484,
+            "liquidated": 0.07026890557757003,
+            "marked": 0.06873870890412818,
+            "predicted": 0.07579340278047524
+          },
+          "volatility": {
+            "flat": 0.07314309278405955,
+            "liquidated": 0.07027742964403746,
+            "marked": 0.06875383144345504,
+            "predicted": 0.07365706489656595
+          }
+        }
+      },
+      "short": {
+        "count": 2025,
+        "flat_only": 8,
+        "inventory_flips": 6,
+        "liquidation_flips": 5,
+        "marked_events": 124,
+        "marked_only": 3,
+        "rates": {
+          "flat": 0.0637037037037037,
+          "liquidated": 0.0637037037037037,
+          "marked": 0.06123456790123457
+        },
+        "scores": {
+          "history": {
+            "flat": 0.05973987834522103,
+            "liquidated": 0.05973987834522103,
+            "marked": 0.057542466062585,
+            "predicted": 0.05458492632992117
+          },
+          "separated": {
+            "flat": 0.06147458168857969,
+            "liquidated": 0.06152872158824721,
+            "marked": 0.05936012708143956,
+            "predicted": 0.08937577667915675
+          },
+          "volatility": {
+            "flat": 0.061437392579010396,
+            "liquidated": 0.061468229969513365,
+            "marked": 0.05953177255460718,
+            "predicted": 0.09885091098130887
+          }
+        }
+      },
+      "stocks": {
+        "count": 48510,
+        "flat_only": 304,
+        "inventory_flips": 261,
+        "liquidation_flips": 104,
+        "marked_events": 3949,
+        "marked_only": 59,
+        "rates": {
+          "flat": 0.08645640074211502,
+          "liquidated": 0.08354978354978355,
+          "marked": 0.08140589569160998
+        },
+        "scores": {
+          "history": {
+            "flat": 0.08028779977670816,
+            "liquidated": 0.07767624202272962,
+            "marked": 0.07575175661202936,
+            "predicted": 0.051150556516375525
+          },
+          "separated": {
+            "flat": 0.07577099092144601,
+            "liquidated": 0.07340454144170247,
+            "marked": 0.07164081114060739,
+            "predicted": 0.08041409313573566
+          },
+          "volatility": {
+            "flat": 0.07581767036602494,
+            "liquidated": 0.0733794513339517,
+            "marked": 0.07162468350043719,
+            "predicted": 0.07729656222760826
+          }
+        }
+      }
+    }
+  },
+  "retired_test_access": false,
+  "risk": "0ffb1daab91269b16947705d7ae75c6a9aea714d36878cb1c5e758a28d65acda",
+  "training_performed": false
+}
