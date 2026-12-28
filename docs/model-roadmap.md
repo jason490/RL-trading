@@ -330,3 +330,20 @@ export PYTHONPATH=src
 
 Use the recorded session ID and a new dated evaluation path. Review the
 cleanup audit before repeating its command with `--remove`.
+
+### Payoff forecast error attribution
+
+Replay the failed payoff trees and matched ridge forecasts. Subtract
+the eligible training mean from prediction and target. For each date
+split both into their panel mean and the residual for each instrument.
+The two components' squared errors sum to the original error. Within
+each component compare squared prediction movement away from history
+with twice its product with the realized deviation. The latter must
+exceed the former to improve on history. Reconcile each fold's totals
+to the published losses. Report all 26 instruments, the original 22
+stocks alone and the full panel excluding entries or exits in March
+2020. No scale fitting, trade changes or model selection.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.payoff_tree_errors
+```
