@@ -183,3 +183,21 @@ Prioritize these steps in order.
    stock and ETF requirements, short reporting and multi-seed checks.
    Require independent prospective confirmation for any surviving model.
    Leave sentiment and order submission disabled.
+
+## Monthly concentration of trading gains
+
+Use the existing 36 month endpoints of all four original and additional
+stock comparisons. The original group includes all four ETFs. Use
+January 2018 through December 2, 2020 with December 2020 partial. Take
+first differences of cumulative model excess over matched holding.
+Retain the original equal initial capital and all subsequent positions.
+Count positive months, calendar quarters and overlapping twelve-month
+windows. Remove the largest one and three monthly contributions, the
+strongest calendar quarter, March 2020 and all of 2020 separately.
+These are arithmetic sensitivity checks on fixed paths. They cannot
+estimate a new path without the excluded trades. Report every seed and
+the average path. No parameter search, new fit or promotion.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.monthly_excess
+```
