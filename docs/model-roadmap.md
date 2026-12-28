@@ -8,6 +8,39 @@ was encouraging for separated ridge, especially on declines. It used
 familiar dates and the model lagged on its original stocks. Neither panel
 can provide independent confirmation.
 
+## Current plan · December 28
+
+1. **Check whether the model can flag its own errors.** Use frozen
+   separated ridge forecasts on the original stocks, ETFs and 85 extra
+   stocks. Compare accuracy when the existing margin is cleared versus
+   when it is missed. Recheck outside June because the [largest gain](../results/monthly-excess-2026-12-28/README.md)
+   was unusually concentrated. Do not tune the margin on these results.
+2. **Test one new learned forecast.** Compare a shallow bagged regressor
+   with the original separated ridge and an expanding historical mean.
+   Predict the difference in executable long and short payoffs per
+   instrument. Keep features, annual folds and resamples fixed. The
+   [previous tree study](../results/session-trees-2026-12-28/README.md)
+   predicted the probability of a large loss, a different question.
+   Register model parameters and data hashes before starting a CPU fit.
+   Require at least 1% less squared error versus both controls, lower
+   error in two years and a positive advantage after omitting any one
+   date and separately the strongest month. Apply jointly to the mean
+   and at least two of three seeds. Close a failure without tuning.
+3. **Trade only in simulation after a forecast pass.** Preserve the
+   long-or-short decision rule. Compare net returns with ridge, always
+   long, cash and matched holding, including stock, ETF, median and
+   drawdown gates. Check dependence on the strongest month. Report the
+   additional stocks and short-side outcomes separately. No promotion
+   based on reused market dates.
+4. **Check new sources independently.** [Strategy measurements](strategy-inputs.md)
+   remain inputs only. Revisit noise bands when matched intraday bars
+   exist. Keep news disabled until [publication and issuer checks](sentiment.md)
+   pass. Compare missingness alone before testing tone.
+5. **Confirm on new dates.** Only a qualified frozen candidate proceeds
+   to [prospective shadow evaluation](#6-prospective-confirmation).
+   Record data gaps, drift and actual forecast misses as outcomes
+   arrive. An uncertainty estimate alone cannot detect overfitting.
+
 ## Sequence and decisions
 
 | Step | Status | Deliverable | Decision |
@@ -234,4 +267,27 @@ or change to execution.
 
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.short_clusters
+```
+
+## Forecast reliability
+
+Use all 16 paired predictions from each frozen annual separated ridge
+fit. A forecast is decisive if the absolute mean long-minus-short payoff
+exceeds the ensemble standard deviation of that difference plus six
+basis points. This is exactly when both possible prior positions imply
+the same direction. Score the sign of the predicted mean even when the
+policy would retain its prior request. Count ties separately and give
+neither side a win on a tie. Compare against always predicting the long
+side on the same observations. Report results separately by predicted
+side, year, seed and panel, then repeat excluding labels touching June
+2020 at entry or exit. Do not fit or choose any thresholds.
+
+Use the original [open-to-open labels](eligible-carry.md#what-can-be-predicted).
+Reconstruct complete pairs from flat with costs for all 111 instruments.
+Check every original payoff against the frozen dataset. Omit the last
+entry without an observed exit. These forecast checks cannot measure
+the profitability of a continuous account.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.forecast_reliability
 ```
