@@ -67,3 +67,39 @@ upload and a duplicate checkpoint of 11 exports, totaling 19,176,567
 bytes. Removed the temporary checkout. Independent replay of the old
 logistic control matched every field except the updated evaluator source
 hash. Its 11,124-byte temporary copy was removed.
+
+## Shared stock losses · December 28, 2026
+
+Among the 22 original stocks, long trades lost at least 2% in 8.92%
+of cases. Given a loss on one stock, a distinct stock also lost at
+least 2% on the same trade dates 38.99% of the time. For shorts the
+rates were 9.58% and 30.75%. During trades touching March 2020, the
+two long rates rose to 35.38% and 74.12%. These are same-date outcomes.
+They would have been unknown when placing the trades.
+
+A strictly lagged rate from the last 20 released stock panels improved
+on the annual historical reference overall. It lagged both tree models
+in every year for each direction. Lower scores are better.
+
+| Stocks only | Annual frequency | Recent frequency | Volatility trees | Full trees |
+| --- | ---: | ---: | ---: | ---: |
+| Long, all 735 dates | 0.082793 | 0.079934 | 0.077935 | 0.077810 |
+| Short, all 735 dates | 0.088334 | 0.084486 | 0.082238 | 0.081046 |
+| Long, 23 dates touching March | 0.320421 | 0.254538 | 0.251724 | 0.250720 |
+| Short, 23 dates touching March | 0.242414 | 0.215087 | 0.205877 | 0.197084 |
+| Long, other dates | 0.075117 | 0.074294 | 0.072321 | 0.072225 |
+| Short, other dates | 0.083357 | 0.080267 | 0.078244 | 0.077298 |
+
+The recent rate beat annual frequencies in 2018 and 2020 and fell
+behind in 2019. Most long losses involving a majority of stocks
+occurred in 2020, accounting for 24 of 29 such dates. That year also
+accounted for 15 of 22 majority-loss dates on shorts. For the full
+trees, common date errors made up about 66% of long Brier loss on
+March trades. There is substantial shared variation, but the simple
+recent rate alone offered no forecasting advantage over the trees.
+
+[All years, seeds and error components](shared-risk.json) reproduced
+twice. Date and within-date errors reconcile to the pooled loss. See
+the [method](../../docs/downside-risk.md#shared-stock-losses) committed
+at `250a5eb`. These are the same frozen annual models and periods.
+No new fits, trades, changes to the failed gate, charges or staging.

@@ -5,6 +5,8 @@ entries below preserve earlier findings and the status at the time of each study
 
 [December 28 loss probability trees](session-trees-2026-12-28/README.md)
 improved error but missed the volatility comparison and seed requirement.
+The [shared-loss audit](session-trees-2026-12-28/README.md#shared-stock-losses--december-28-2026)
+checks stock-only risk and recent loss frequencies.
 
 [December 27 downside probability](session-risk-2026-12-27/README.md)
 failed the historical frequency comparison on all three seeds.

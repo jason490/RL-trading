@@ -4,6 +4,15 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Shared stock risk · December 28, 2026
+
+[Long losses of 2% or more](session-trees-2026-12-28/README.md#shared-stock-losses--december-28-2026)
+occurred in 8.92% of trades and on 38.99% of distinct peer trades given
+a loss on the same date. The lagged 20-date frequency beat historical
+rates overall but trailed both tree models in every year on both sides.
+[All seed and date comparisons](session-trees-2026-12-28/shared-risk.json).
+No fit, trading change, Colab charge or redundant files.
+
 ## Shallow loss probability trees · December 28, 2026
 
 **1 of 3 seeds passed.** The full trees improved Brier error by 7.38%
@@ -217,6 +226,6 @@ Colab CPU session `rl-stocks-cpu-4c425366146f` used an estimated
 [Cleanup](session-trees-2026-12-28/cleanup.json) removed 19,176,567
 bytes of redundant staging. All 18 models and the archive were retained.
 
-Check shared loss patterns and recent available loss frequencies before
-another fit. Keep sizing and sentiment disabled, the interrupted PPO/TRPO
+Before another fit, check how well the one-session flat-entry risk
+target represents losses on the continuous policy's inherited positions. Keep sizing and sentiment disabled, the interrupted PPO/TRPO
 replay stopped and the retired test closed.
