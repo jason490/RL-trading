@@ -46,6 +46,11 @@ def main():
                   SESSION_RISK_PAYLOAD: "session_risk_runner",
                   SWING_PAYLOAD: "carry_runner",
                   MOMENTUM_PAYLOAD: "carry_runner", HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
+        if os.environ.get("RL_SESSION_TREES"):
+            from rl_stocks.training.supervised.session_trees_spec import PROTOCOL
+            if os.environ["RL_SESSION_TREES"] != PROTOCOL or payload != SESSION_RISK_PAYLOAD:
+                raise ValueError("verified tree study and original risk dataset required")
+            worker = "session_trees_runner"
         commands[-1] = [str(root / ".venv/bin/python"), "-m",
                         "rl_stocks.training.supervised." + worker]
         if payload == PEER_PAYLOAD:

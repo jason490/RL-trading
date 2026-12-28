@@ -1,0 +1,17 @@
+{
+  "schema": "session-trees-v1",
+  "hypothesis": "Bagged shallow trees avoid extrapolating log odds in extreme markets and improve executable loss probabilities over linear logistic models and eligible frequencies.",
+  "parent_protocol": "de87f2531674ab727db150714131fbdbe1741aa7a65ce47f0e141e7c373a4b9a",
+  "reference": "5a097ff934d0926c77bcf179ed23927c40d1d3fc95b83912f407e435b320e3f8",
+  "params": {"max_depth": 4, "min_samples_leaf": 500, "criterion": "gini", "splitter": "best"},
+  "fit": "For each arm and side, fit one unweighted decision tree on each of the 16 paired 20-date block draws from the original fixed study. Use all available columns at each split, random state equal to seed plus replicate index. Average positive-class leaf probabilities. No probability clipping or selection.",
+  "gate": "Preserve every original session risk forecast gate, with the same 1% improvement, both sides, two years and deletion checks required against the original separated logistic model as well as the matched volatility-only trees and historical frequencies. Require seed mean plus at least two of three paired seeds jointly. No sizing, tuning or promotion.",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/session-trees-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false
+}

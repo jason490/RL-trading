@@ -49,16 +49,16 @@ def compare(errors, reference, intervals):
                 without_march_sse_gain=total-march, passed=passed)
 
 
-def gate(losses, intervals):
+def gate(losses, intervals, *, references=("volatility", "prior")):
     spec = study.protocol()
     if set(losses) != set(spec["seeds"]):
         raise ValueError("all paired seeds required")
 
     def assess(batch):
-        if any(set(row) != {"prior", "volatility", "separated"} for row in batch):
-            raise ValueError("all three forecasts required")
+        if any(set(row) != {"separated", *references} for row in batch):
+            raise ValueError("all registered forecasts required")
         avg = {k: np.mean([r[k] for r in batch], axis=0) for k in batch[0]}
-        checks = {k: compare(avg["separated"], avg[k], intervals) for k in ("volatility", "prior")}
+        checks = {k: compare(avg["separated"], avg[k], intervals) for k in references}
         return dict(brier={k: float(v.mean()) for k, v in avg.items()}, checks=checks,
                     passed=all(c["passed"] for c in checks.values()))
 
@@ -70,6 +70,10 @@ def gate(losses, intervals):
 
 
 def evaluate(data, payload, folder):
+    return score_panel(data, payload, folder, check_record)
+
+
+def score_panel(data, payload, folder, restore, *, logistic=None):
     spec = study.protocol()
     if digest(data) != spec["dataset"]:
         raise ValueError("locked price dataset required")
@@ -78,10 +82,11 @@ def evaluate(data, payload, folder):
     if (len(intervals) != 735*26 or [intervals[0][0], intervals[-1][0]] != spec["period"]
             or intervals != sorted(intervals)):
         raise ValueError("complete execution panel required")
-    losses = {s: {"prior": [], "volatility": [], "separated": []} for s in spec["seeds"]}
+    references = ("volatility", "prior") if logistic is None else ("volatility", "prior", "logistic")
+    losses = {s: {k: [] for k in (*references, "separated")} for s in spec["seeds"]}
     cells = {}
     for name, meta, _, (xp, y), _ in folds(payload):
-        predicted = check_record(json.loads((folder/(name+".json")).read_bytes()), meta, xp)
+        predicted = restore(json.loads((folder/(name+".json")).read_bytes()), meta, xp)
         ids = [r[:4] for r in rows if int(r[2][:4]) == meta["year"]]
         if digest(ids) != meta["keys_sha256"]:
             raise ValueError("misaligned predictions")
@@ -91,11 +96,13 @@ def evaluate(data, payload, folder):
         losses[seed][arm].append(error)
         if arm == "volatility":
             losses[seed]["prior"].append(prior)
+        elif logistic is not None:
+            losses[seed]["logistic"].append((logistic(name, meta, xp)-y)**2)
         cells[name] = dict(rows=len(y), training_rows=meta["training_rows"], brier=float(error.mean()),
                            prior_brier=float(prior.mean()), side_brier=error.mean(axis=0).tolist(),
                            observed=y.mean(axis=0).tolist(), predicted=predicted.mean(axis=0).tolist())
     paired = {s: {k: np.concatenate(v) for k, v in batch.items()} for s, batch in losses.items()}
-    return dict(cells=cells, gates=gate(paired, intervals), columns=["short", "long"],
+    return dict(cells=cells, gates=gate(paired, intervals, references=references), columns=["short", "long"],
                 trading_evaluated=False, performance_promotion=False,
                 development_evaluated=False, retired_test_access=False)
 

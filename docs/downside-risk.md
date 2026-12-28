@@ -147,3 +147,33 @@ include their lower boundary and the top group includes 100%. The
 March group includes trades entering or exiting during March 2020.
 The complement excludes all such outcomes. These checks never adjust
 the probabilities used for scoring.
+
+## Shallow tree probability study
+
+The [calibration audit](../results/session-risk-2026-12-27/README.md#calibration-audit--december-28-2026)
+found severe overconfidence in the highest predicted risk band, including
+outside March. A tree assigns a new example the observed loss frequency
+in its leaf. That provides a way to test nonlinear risk estimates without
+extrapolating a linear relationship between each input and log odds.
+
+Use the [fixed comparison](../configs/experiments/session_trees.json).
+Keep exactly the 64,896 label pairs, annual release cutoffs, 19 fields,
+volatility-only arm, preprocessing, resamples and seeds from the one-session
+logistic study. Each side uses 16 trees, maximum depth four and at least
+500 sampled observations per leaf. Average the leaf probabilities without
+adjustment. Verify prediction parity from the exported arrays. Compare the
+full trees to the matched volatility-only trees, eligible historical
+frequencies and the frozen full logistic forecasts. Apply all original
+probability checks against all three references jointly. No selection or
+sizing on this evidence. Failure closes this hypothesis.
+
+Use the existing session risk dataset and the same operating checks as above.
+The job identifies its worker by both protocol and payload, verifies the
+actual kernel, and caps the CPU allocation at one hour and 0.25 units.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python -m rl_stocks.runtime.colab.session_trees --cli-python "$CLI_PYTHON"
+.venv/bin/python -m rl_stocks.evaluation.session_trees "artifacts/colab/$SESSION" --output "$RESULT"
+.venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
+```

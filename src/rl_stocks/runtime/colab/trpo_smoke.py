@@ -68,6 +68,7 @@ class TrpoSmokeJob(ColabJob):
     runtime_sha256 = RUNTIME_SHA256
     kind = "trpo-native-engineering-smoke"
     training_performed = True
+    worker_options = ()
 
     def configuration(self):
         return runtime_spec(self.root)
@@ -222,7 +223,7 @@ class TrpoSmokeJob(ColabJob):
             try:
                 self.operation(["exec", "-s", self.session, "--timeout", str(window),
                                 "--env", "RL_ALLOCATION_DEADLINE=" + str(active["deadline"]),
-                                "-f", str(self.root / self.worker_script)], window)
+                                *self.worker_options, "-f", str(self.root / self.worker_script)], window)
             except TransportLost:
                 # A failed output stream does not authorize another worker or allocation.
                 active["awaiting_same_worker_export"] = True
