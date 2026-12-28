@@ -168,7 +168,8 @@ Prioritize these steps in order.
    peak, trough or declining stock as a model input.
 2. **Test whether risk is predictable.** [Closed with 0/3 passing seeds](../results/session-risk-2026-12-27/README.md).
    The [tree follow-up](../results/session-trees-2026-12-28/README.md)
-   also failed with one passing seed. Both models are ineligible for sizing. If losses are concentrated in a
+   also failed with one passing seed. The [breadth comparison](../results/breadth-risk-2026-12-28/README.md)
+   failed with zero passing seeds. Keep all three out of sizing. If losses are concentrated in a
    common period, evaluate a learned one-session downside forecast against
    a past-only constant and a volatility-only model. Use net executable
    payoffs for both sides and retain earlier folds for training. This is a

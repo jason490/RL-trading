@@ -24,7 +24,8 @@ before any new sizing or prospective study. The [drawdown audit](results/drawdow
 confirmed a shared trough month and predominantly long losses.
 The [session risk experiment](results/session-risk-2026-12-27/README.md)
 failed on all three seeds. The [tree comparison](results/session-trees-2026-12-28/README.md)
-also failed. Skip sizing with either forecast.
+also failed. [Cross-stock breadth](results/breadth-risk-2026-12-28/README.md)
+did not improve on the full trees. Skip sizing with these forecasts.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent

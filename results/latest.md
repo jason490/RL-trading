@@ -4,6 +4,24 @@ Latest comparison and training verified December 28, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
 
+## Cross-stock breadth · December 28, 2026
+
+**0 of 3 seeds passed.** Breadth trees reduced squared risk forecast
+error by 6.49% versus annual historical frequencies and 0.0304% versus
+volatility alone. Error increased by 0.96% versus the earlier full trees.
+The short-side error rose by 0.36% versus volatility alone. No trading,
+sizing, checkpoint selection or account performance metrics in this study.
+
+| Seed | Historical | Volatility | Earlier full trees | Breadth |
+| --- | ---: | ---: | ---: | ---: |
+| 11 | 0.081822 | 0.076499 | 0.075674 | 0.076691 |
+| 23 | 0.081822 | 0.076507 | 0.075948 | 0.076495 |
+| 37 | 0.081822 | 0.076592 | 0.075724 | 0.076343 |
+
+[Results](breadth-risk-2026-12-28/README.md) ·
+[All folds and dataset](breadth-risk-2026-12-28/evaluation.json) ·
+[Protocol](../configs/experiments/breadth_risk.json).
+
 ## Inherited position audit · December 28, 2026
 
 [Actual opening balances](session-trees-2026-12-28/README.md#inherited-position-audit--december-28-2026)
@@ -229,13 +247,13 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-4c425366146f` used an estimated
-0.009668 units with 0.00 measured at display precision. The ledger reached
-42.376963 units. Colab confirmed 199.75 units and zero active sessions.
-[Cleanup](session-trees-2026-12-28/cleanup.json) removed 19,176,567
-bytes of redundant staging. All 18 models and the archive were retained.
+Colab CPU session `rl-stocks-cpu-6ada77e3bf7c` used an estimated
+0.005195 units with 0.00 measured at display precision. The ledger reached
+42.382158 units. Colab confirmed 199.75 units and zero active sessions.
+[Cleanup](breadth-risk-2026-12-28/cleanup.json) removed 18,429,556
+bytes of redundant staging. All nine models and the archive were retained.
 
-Next, compare synchronized cross-stock price dispersion and breadth
-with individual volatility for predicting net losses. Keep the failed
-models out of sizing, sentiment disabled, the interrupted PPO/TRPO
-replay stopped and the retired test closed.
+Measure the dependence of trading gains on the strongest months using
+the existing account curves. Keep the failed models out of sizing,
+sentiment disabled, the interrupted PPO/TRPO replay stopped and the
+retired test closed.
