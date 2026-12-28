@@ -182,3 +182,24 @@ Compare calibration on the frozen probability trees using
 `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.risk_calibration --trees`.
 It checks the same bins, labels and dates as the logistic study. Run
 without the flag to reproduce the original logistic report.
+
+## Shared stock losses
+
+On the same 735 execution dates, use all 22 original stocks and exclude
+ETFs from both the peer count and the recent stock rate. For each side
+measure how often a distinct stock also loses at least 2% given a loss
+on the first stock on that date. Count all ordered pairs equally. This
+is an ex-post description of common shocks.
+
+For the forecast check take the mean over the last 20 complete panels
+whose outcomes were released strictly before the decision. This matches
+the original block length. Compare with the eligible annual frequency and
+both frozen tree forecasts, retaining every year, seed, March and its
+complement. Split Brier error into squared date-average residual and
+within-date residual variance. Compare the same legs separately. These
+diagnostics cannot change sizing or qualify a failed model. Do not search
+for another window.
+
+```bash
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.shared_risk
+```
