@@ -136,3 +136,14 @@ export PYTHONPATH=src
 .venv/bin/python -m rl_stocks.evaluation.session_risk "artifacts/colab/$SESSION" --output "$RESULT"
 .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
 ```
+
+### Inspecting probability calibration
+
+Run `PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.risk_calibration`
+with the archived session-risk models and immutable payload. The
+[diagnostic](../results/session-risk-2026-12-27/calibration.json)
+counts each prediction with its seed, side and observed label. Groups
+include their lower boundary and the top group includes 100%. The
+March group includes trades entering or exiting during March 2020.
+The complement excludes all such outcomes. These checks never adjust
+the probabilities used for scoring.

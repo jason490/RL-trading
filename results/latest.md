@@ -1,8 +1,15 @@
 # Latest research statistics
 
-Latest comparison verified December 27, 2026. Last training run December 27.
+Latest audit December 28, 2026. Last comparison December 27. Last training run December 27.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Calibration · December 28, 2026
+
+[Verified forecasts](session-risk-2026-12-27/README.md#calibration-audit--december-28-2026)
+averaged 88.49% risk against 29.83% observed when the model predicted
+at least 75%. Overconfidence persisted outside March. [All bins](session-risk-2026-12-27/calibration.json)
+reconcile to the original errors. No trading, fit, staging or charge.
 
 ## One-session downside risk · December 27, 2026
 
@@ -191,7 +198,7 @@ Colab CPU session `rl-stocks-cpu-db58c14ed9f7` used an estimated
 [Cleanup](session-risk-2026-12-27/cleanup.json) removed 18,418,097 bytes
 of redundant staging. All 18 models and the archive were retained.
 
-Inspect calibration of the frozen probabilities and the concentration
-of errors during March 2020. Skip sizing with this failed model. Keep
+Compare shallow trees with the frozen logistic forecasts, historical
+frequencies and a volatility-only control. Skip sizing with this failed model. Keep
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

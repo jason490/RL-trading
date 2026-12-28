@@ -50,3 +50,34 @@ The cumulative ledger reached 42.367295 units. Colab confirmed shutdown,
 zero active sessions and a 199.75 balance. Retained all 18 verified
 exports and the archive. [Cleanup](cleanup.json) removed 18,418,097
 bytes of redundant upload staging. Removed the temporary source checkout.
+
+## Calibration audit · December 28, 2026
+
+The separated model's highest risk estimates were overconfident. Across
+both sides, forecasts averaging 88.49% in the highest band corresponded
+to a 29.83% observed loss rate. These errors alone added 230.04 to summed
+squared error versus historical loss rates. Gains at lower probabilities
+partly offset that error.
+
+| Predicted risk | Forecasts | Mean forecast | Observed loss rate | Excess squared error |
+| --- | ---: | ---: | ---: | ---: |
+| Below 5% | 59,617 | 3.09% | 3.58% | −9.93 |
+| 5% to under 10% | 30,455 | 6.99% | 9.85% | −17.82 |
+| 10% to under 25% | 16,165 | 14.94% | 16.50% | −71.48 |
+| 25% to under 50% | 4,324 | 34.41% | 25.72% | −42.61 |
+| 50% to under 75% | 1,756 | 62.15% | 29.27% | +29.83 |
+| 75% or higher | 2,343 | 88.49% | 29.83% | +230.04 |
+
+Counts include the same outcomes across three seeds. Error sums are
+averaged across seeds. For March entries or exits the overall forecast
+was 58.67% against 31.27% observed. Long risk averaged 55.04% against
+34.95% observed and short risk 62.30% against 27.59%. Outside March
+the overall forecast was 8.04% versus 8.11% observed, yet the highest
+band still averaged 86.26% versus 30.55%. The volatility model also
+overestimated risk in the highest band, predicting 88.69% against 26.88%.
+
+[All bins and both sides](calibration.json) reconcile to every annual
+error and both pooled scores. This is a descriptive check of fixed
+probabilities. No recalibration, trade, later data, new training, charge
+or redundant files. Compare a separate model with bounded leaf estimates
+before considering further sizing work.
