@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 29 lagged VIX](vix-risk-2026-12-29/README.md) improved on
+volatility alone and failed the stronger downside comparison.
+
 [December 29 shared payoff errors](payoff-trees-2026-12-28/README.md#what-drove-the-extra-error)
 localizes the tree model’s misses to shared moves.
 

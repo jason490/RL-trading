@@ -1,8 +1,20 @@
 # Latest research statistics
 
-Latest diagnostic verified December 29, 2026. Last training completed December 28.
+Latest comparison and training verified December 29, 2026.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Lagged VIX and downside risk · December 29, 2026
+
+**0/3 seeds passed.** VIX reduced probability error by 1.22% over
+realized volatility alone, but just 0.25% over the stronger price
+model. Short-side error rose 0.21% versus the stronger model.
+No sizing or trading. The [last trading comparison](directional-choice-2026-12-27/README.md)
+remains unchanged.
+
+[Report](vix-risk-2026-12-29/README.md) ·
+[All seeds](vix-risk-2026-12-29/evaluation.json) ·
+[Protocol](../configs/experiments/vix_risk.json).
 
 ## Shared forecast errors · December 29, 2026
 
@@ -319,13 +331,13 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-1ecad4af7ee4` used an estimated
-0.007217 units with 0.01 measured and charged. The ledger reached
-42.392158 units. Colab confirmed 199.74 units and zero active sessions.
-[Cleanup](payoff-trees-2026-12-28/cleanup.json) removed 21,176,888
-bytes of redundant staging. All nine models and the archive were retained.
+Colab CPU session `rl-stocks-cpu-ba759079bbb8` used an estimated
+0.004691 units with 0.00 measured. The ledger reached 42.396848 units.
+Colab confirmed 199.74 units and zero active sessions.
+[Cleanup](vix-risk-2026-12-29/cleanup.json) removed 9,918,104 bytes
+of redundant staging. All nine models and the archive were retained.
 
-Check whether the existing lagged VIX source can improve individual
-loss forecasts over realized volatility. Keep failed models out of sizing,
+Check the registered forward campaign's collection and observation
+times before any new signal. Keep these risk models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

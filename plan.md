@@ -37,6 +37,8 @@ The [payoff trees](results/payoff-trees-2026-12-28/README.md) missed both
 forecast controls. The [error attribution](results/payoff-trees-2026-12-28/README.md#what-drove-the-extra-error)
 found common market moves accounted for 96.79% of the extra squared
 error versus ridge. Keep these models out of trading.
+The [lagged VIX comparison](results/vix-risk-2026-12-29/README.md)
+passed against volatility alone but failed the full set of risk checks.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
