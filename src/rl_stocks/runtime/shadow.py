@@ -9,7 +9,7 @@ from rl_stocks.core.files import write_once
 from rl_stocks.data.validation.bars import timestamp
 from rl_stocks.inference.shadow.protocol import register, read_protocol
 from rl_stocks.inference.shadow.journal import transaction, records
-from rl_stocks.inference.shadow.runner import tick
+from rl_stocks.inference.shadow.runner import next_session, tick
 from rl_stocks.inference.shadow.collect import collect
 from rl_stocks.reporting.shadow import report
 
@@ -48,6 +48,12 @@ def ready(root, now=None):
         return {'status': 'review_due', 'settled_sessions': settled}
     if journal and journal[-1]['session'] == str(last.date()):
         return {'status': 'already_recorded', 'session': str(last.date())}
+    # Empty campaigns may have waited for data. Never attempt to backfill a
+    # missed entry. A gap after trading has begun still requires manual review.
+    if current >= timestamp(next_session(str(last.date()))[1]):
+        if journal:
+            raise ValueError('missed next-session decision deadline')
+        return {'status': 'waiting_for_forward_close'}
     return {'status': 'ready'}
 
 

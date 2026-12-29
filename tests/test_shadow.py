@@ -251,3 +251,79 @@ class ShadowTests(unittest.TestCase):
             provider.raw_source = [{'rows':[{'date':'2026-10-15','Stock Splits':2.}]}]
             with self.assertRaisesRegex(ValueError, 'split requires'):
                 collect(self.campaign, self.root/'collected', now='2026-10-15T21:30:00+00:00', provider=provider)
+
+    def test_collector_accepts_retrieval_during_request_and_pins_completion(self):
+        from rl_stocks.inference.shadow.collect import collect
+        from rl_stocks.data.storage.immutable import load
+        from rl_stocks.inference.shadow.runner import merged_bars
+        from rl_stocks.data.validation.bars import timestamp
+        from rl_stocks.core.contracts import Capabilities
+        from types import SimpleNamespace
+
+        start = '2026-10-15T21:00:00+00:00'
+        end = '2026-10-15T21:00:10+00:00'
+        bars = [replace(b, retrieved_time='2026-10-15T21:00:05+00:00')
+                for b in self.bars if b.session == '2026-10-15']
+        protocol = read_protocol(self.campaign)
+        settings = dict(protocol, feed_contract=dict(protocol['feed_contract'], provider='yahoo'))
+        provider = SimpleNamespace(capabilities=Capabilities('yahoo'), bars=lambda request: bars)
+        with patch('rl_stocks.inference.shadow.collect.read_protocol', return_value=settings):
+            with patch('rl_stocks.inference.shadow.collect.utcnow', side_effect=[start, end]):
+                path = collect(self.campaign, self.root/'collected', provider=provider)
+            with patch('rl_stocks.inference.shadow.collect.utcnow', side_effect=[end, start]):
+                with self.assertRaisesRegex(ValueError, 'backwards'):
+                    collect(self.campaign, self.root/'collected', provider=provider)
+            with self.assertRaisesRegex(ValueError, 'no completed'):
+                collect(self.campaign, self.root/'collected', provider=provider, now=start)
+        items, receipt = load(path)
+        self.assertEqual(items, bars)
+        self.assertEqual((receipt['requested_at'], receipt['observed_at']), (start, end))
+        with self.assertRaisesRegex(ValueError, 'receipt completion'):
+            merged_bars(protocol, [path], timestamp('2026-10-15T21:00:06+00:00'))
+        merged = merged_bars(protocol, [path], timestamp(end))
+        self.assertEqual({b.available_time for b in merged if b.session == '2026-10-15'},
+                         {b.available_time for b in bars})
+        for change, message in [
+                ({'campaign': 'other'}, 'campaign'),
+                ({'correction_policy': {'id': 'other'}}, 'correction policy'),
+                ({'observed_at': start}, 'receipt completion'),
+                ({'requested_at': '2026-10-15T20:10:00+00:00'}, 'receipt completion')]:
+            other = put(self.root/'receipts', bars, {**receipt, **change})
+            with self.assertRaisesRegex(ValueError, message):
+                merged_bars(protocol, [other], timestamp(end))
+
+    def test_bulk_warmup_preserves_market_time_and_cannot_refresh_stale_bars(self):
+        from rl_stocks.inference.shadow.runner import merged_bars
+        from rl_stocks.data.validation.bars import timestamp
+        received = '2026-10-18T19:00:00+00:00'
+        incoming = [replace(b, retrieved_time=received) for b in self.bars
+                    if '2026-10-15' <= b.session <= '2026-10-16']
+        path = put(self.root/'receipts', incoming, {})
+        protocol = read_protocol(self.campaign)
+        bars = merged_bars(protocol, [path], timestamp(received))
+        self.assertEqual([b for b in bars if b.session >= '2026-10-15'],
+                         sorted(incoming, key=lambda b: (b.symbol, b.session)))
+        with self.assertRaisesRegex(ValueError, 'stale current bar'):
+            tick(self.campaign, path, now=received, policy_loader=FakePolicy)
+        self.assertEqual(self.journal(), [])
+
+    def test_slow_decision_and_late_batch_roll_back_before_open(self):
+        stamp = '2026-10-15T21:30:00+00:00'
+        late = '2026-10-16T13:30:00+00:00'
+        snap = self.snapshot_at('2026-10-15')
+        for times in ([stamp, late], [stamp]*5+[late]):
+            with patch('rl_stocks.inference.shadow.runner.utcnow', side_effect=times):
+                with self.assertRaisesRegex(ValueError, 'next-session decision'):
+                    tick(self.campaign, snap, policy_loader=FakePolicy)
+            self.assertEqual(self.journal(), [])
+        end = '2026-10-15T21:30:17+00:00'
+        with patch('rl_stocks.inference.shadow.runner.utcnow', side_effect=[stamp]+[end]*5):
+            tick(self.campaign, snap, policy_loader=FakePolicy)
+        self.assertEqual({d['recorded_at'] for d in self.journal()[0]['decisions']}, {end})
+
+    def test_empty_campaign_skips_expired_close_but_active_campaign_halts(self):
+        status = ready(self.campaign, '2026-10-16T14:00:00+00:00')
+        self.assertEqual(status['status'], 'waiting_for_forward_close')
+        self.step('2026-10-15')
+        with self.assertRaisesRegex(ValueError, 'missed next-session'):
+            ready(self.campaign, '2026-10-19T14:00:00+00:00')

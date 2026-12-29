@@ -39,17 +39,24 @@ def collect(root, output, *, now=None, provider=None):
     if getattr(provider, 'correction_policy', None) != policy_id:
         raise ValueError('provider correction policy differs from registered campaign')
     received = provider.bars(request)
+    # The provider's retrieval clock advances while fetching a multi-symbol batch.
+    # Keep the request window fixed at its start, then validate the finished receipt.
+    observed = timestamp(now or utcnow())
+    if observed < current:
+        raise ValueError('collection clock moved backwards')
     # Restated split-adjusted prices cannot be mixed with existing positions.
     for response in getattr(provider, 'raw_source', []):
         for row in response['rows']:
             if row.get('Stock Splits', 0) and row['date'][:10] >= last:
                 raise ValueError('new Yahoo split requires adjustment audit; shadow halted')
-    complete = [b for b in received if timestamp(b.available_time) <= current
-                and timestamp(b.retrieved_time) <= current]
+    complete = [b for b in received if request.start <= date.fromisoformat(b.session) < request.end
+                and timestamp(b.available_time) <= current
+                and timestamp(b.retrieved_time) <= observed]
     if not complete:
         raise ValueError('no completed available bars')
     return put(output, complete, {'kind': 'shadow-receipt', 'campaign': Path(root).name,
-                                 'observed_at': current.isoformat(), 'request': {
+                                 'requested_at': current.isoformat(),
+                                 'observed_at': observed.isoformat(), 'request': {
                                      'symbols': request.symbols, 'start': str(request.start),
                                      'end': str(request.end)},
                                  'capabilities': asdict(provider.capabilities),

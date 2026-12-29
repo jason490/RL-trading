@@ -26,12 +26,12 @@ class YahooProvider:
         result = []
         self.raw_source=[]
         self.corrections=[]
-        retrieved = utcnow()
         calendar = xc.get_calendar("XNYS", start=str(request.start), end=str(request.end))
         for symbol in request.symbols:
             frame = yf.Ticker(symbol).history(start=str(request.start), end=str(request.end),
                 interval="1d", auto_adjust=False, back_adjust=False, actions=True,
                 repair=False, raise_errors=True, timeout=30)
+            retrieved = utcnow()
             if frame.empty:
                 raise ValueError(f"no Yahoo bars for {symbol}; no fallback")
             self.raw_source.append({"symbol":symbol,"retrieved_time":retrieved,

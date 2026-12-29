@@ -26,9 +26,10 @@ becomes prospective evidence.
 
 ## Freeze the campaign
 
-Use the existing Python 3.13 environment matched to the last inspected Colab
-kernel (3.13.16). Before dependency changes or new training, inspect Colab again
-and follow [setup](setup.md); this workflow needs no new dependencies or Colab VM.
+Check the interpreter with `.venv/bin/python --version`. The December 29
+Colab check returned Python 3.13.18. Before dependency changes or new
+training, recheck the default kernel and follow [setup](setup.md).
+Frozen inference uses the existing Python 3.13 environment without a Colab VM.
 Resolve the downloaded frozen directories and the original immutable snapshot:
 
 ```bash
@@ -74,7 +75,20 @@ today. Bars not yet complete/available are excluded. Original raw responses and
 normalized receipts are stored immutably under `data/shadow/`; source snapshots,
 request range and receipt times remain recoverable. No provider substitution is
 allowed. Yahoo is unofficial and can revise history; the adapter's publication
-lag is reconstructed, while new bars also use their actual retrieval timestamps.
+lag is reconstructed. Three times determine whether a download can be used.
+
+1. Request start fixes the last eligible close and excludes any bar whose
+   reconstructed publication time is later. This publication time also governs
+   freshness, weekly confirmation and zone age. Downloading a month of warmup
+   together must preserve its session order.
+2. Each Yahoo response has its own UTC retrieval time. The whole batch must
+   finish before inference starts. The receipt pins the request and completion
+   clocks, campaign and correction policy. The reader rejects mismatches.
+3. Each prediction is timestamped when the model returns. The transaction
+   checks the next open again after writing the batch and rolls back if the
+   deadline has arrived. If the process misses a window before its first
+   decision, it waits for the next eligible close. A missed session after a
+   decision halts the campaign for manual review.
 
 For a previously collected canonical immutable snapshot, run without a provider:
 

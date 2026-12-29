@@ -31,6 +31,20 @@ class YahooCorrectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'unknown Yahoo correction'):
             YahooProvider(correction_policy='allow-all')
 
+    def test_retrieval_is_recorded_after_each_response(self):
+        stamps = ['2026-10-16T21:00:05+00:00', '2026-10-16T21:00:19+00:00']
+        provider = YahooProvider()
+        finished = []
+        def download(**kwargs):
+            finished.append(stamps[len(finished)])
+            return self.frame.assign(High=774.)
+        with patch('yfinance.Ticker') as ticker, patch(
+                'rl_stocks.data.providers.yahoo.adapter.utcnow', side_effect=lambda: finished[-1]):
+            ticker.return_value.history.side_effect = download
+            bars = provider.bars(replace(self.request, symbols=('SPY', 'QQQ')))
+        self.assertEqual([b.retrieved_time for b in bars], stamps)
+        self.assertEqual([r['retrieved_time'] for r in provider.raw_source], stamps)
+
     def test_exact_opt_in_repairs_high_and_keeps_raw_response(self):
         provider, bars = self.fetch(SPY_HIGH_POLICY['id'])
         validate(bars)

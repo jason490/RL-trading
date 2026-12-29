@@ -1,10 +1,10 @@
 """One atomic after-close observation/settlement cycle; never submits orders."""
-from dataclasses import asdict, replace
+from dataclasses import asdict
 from datetime import date, timedelta
 import json
 from pathlib import Path
 import numpy as np
-from rl_stocks.core.contracts import canonical, utcnow
+from rl_stocks.core.contracts import canonical, digest, utcnow
 from rl_stocks.data.storage.immutable import load
 from rl_stocks.data.validation.bars import timestamp
 from rl_stocks.environment.accounting.portfolio import Portfolio
@@ -31,9 +31,25 @@ def economic(bar):
 
 
 def merged_bars(protocol, snapshots, now):
+    """Admit only fully received batches, preserving each bar's market clock.
+
+    The receipt time gates the entire decision. Replacing individual publication
+    times with one download timestamp would erase the ordering of warmup bars.
+    """
     values = {}
+    campaign = digest(protocol)
     for index, path in enumerate([protocol['snapshot'], *snapshots]):
-        bars, _ = load(path)
+        bars, provenance = load(path)
+        if index and provenance.get('kind') == 'shadow-receipt':
+            if (provenance.get('campaign') != campaign
+                    or provenance.get('correction_policy') != protocol.get('receipt_correction_policy')):
+                raise ValueError('receipt campaign or correction policy mismatch')
+            requested = timestamp(provenance['requested_at'])
+            batch_time = timestamp(provenance['observed_at'])
+            if not requested <= batch_time <= now or any(
+                    timestamp(b.retrieved_time) > batch_time or timestamp(b.available_time) > requested
+                    for b in bars):
+                raise ValueError('invalid receipt completion time')
         for bar in bars:
             if bar.symbol not in protocol['required_symbols']:
                 raise ValueError('unexpected snapshot symbol')
@@ -48,9 +64,7 @@ def merged_bars(protocol, snapshots, now):
                 if economic(values[key]) != economic(bar):
                     raise ValueError(f'revised observed history: {key}; manual audit required')
             else:
-                # A feed's reconstructed publication lag is not proof of our receipt.
-                values[key] = replace(bar, available_time=max(
-                    timestamp(bar.available_time), timestamp(bar.retrieved_time)).isoformat()) if index else bar
+                values[key] = bar
     return sorted(values.values(), key=lambda b: (b.symbol, b.session))
 
 
@@ -143,7 +157,6 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
         for arm in protocol['arms']:
             manifest_path = Path(arm['bundle'])/'manifest.json'
             manifest = json.loads(manifest_path.read_text())
-            from rl_stocks.core.contracts import digest
             if digest(manifest) != arm['manifest_sha256']:
                 raise ValueError('registered manifest changed')
             policy = policy_loader(arm['bundle'], manifest['feature_schema'], protocol['feed_contract']['feed'])
@@ -184,16 +197,19 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
                 action = [float(x) for x in action]
                 if len(action) != 4 or not all(np.isfinite(action)):
                     raise ValueError('invalid policy action')
+                recorded = timestamp(now or utcnow())
+                if recorded < current or recorded >= timestamp(execution_open):
+                    raise ValueError('prediction outside next-session decision window')
                 proposal = None
                 rejection = None
                 try:
-                    proposal = asdict(decode(action, symbol, current.isoformat(), execution_open,
+                    proposal = asdict(decode(action, symbol, recorded.isoformat(), execution_open,
                                              bar.close, atr, sim.portfolio.equity(bar.close),
                                              sim.portfolio.quantity))
                 except GeometryError:
                     rejection = 'nonpositive_protective_price'
                 pending = {'decision_session': session, 'execution_session': following,
-                           'execution_open': execution_open, 'recorded_at': current.isoformat(),
+                           'execution_open': execution_open, 'recorded_at': recorded.isoformat(),
                            'action': action, 'atr': atr}
                 record['decisions'].append({**pending, 'arm': arm['name'], 'symbol': symbol,
                                            'bundle_id': arm['bundle_id'], 'proposal': proposal,
@@ -220,6 +236,11 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
         if snapshot not in snapshots:
             snapshots.append(snapshot)
         set_value(db, 'snapshots', snapshots)
+        # A slow prediction or write must never carry an uncommitted signal into the open.
+        finished = timestamp(now or utcnow())
+        if (finished >= timestamp(execution_open)
+                or any(timestamp(d['recorded_at']) > finished for d in record['decisions'])):
+            raise ValueError('batch missed next-session decision deadline')
         return {'status': 'recorded', 'session': session, 'decisions': len(record['decisions']),
                 'settlements': len(record['settlements']),
                 'settled_sessions': settled+bool(record['settlements'])}
