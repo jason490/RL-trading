@@ -39,12 +39,24 @@ PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.shadow prepare \
   --snapshot data/raw/fced493827a124d4fb499d1c0e40009dc2420e19cd8712441ef65372d589457a \
   --output .runtime/forward-shadow-config.json
 
+PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.shadow_parity \
+  .runtime/forward-shadow-config.json --datasets data/datasets \
+  --output .runtime/shadow-software-acceptance.json
+
 PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.shadow init \
   .runtime/forward-shadow-config.json --output artifacts/shadow
 ```
 
-The command prints the content-addressed campaign directory. Set `CAMPAIGN` to
-that exact path for later commands. `prepare` only resolves bundle IDs; `init`
+The parity check requires the original data snapshots, datasets and downloaded
+bundles. It verifies the recipe and checks the same November 30, 2023
+development row as the October check. The code rebuilds features and ATR
+from the price history through that day, compares flat observations to the
+training environment and predicts twice. The result includes action and
+normalizer hashes. No environment transition, return or ranking enters it.
+Stop before registration on any mismatch. Keep each acceptance file immutable.
+
+`init` prints the content-addressed campaign directory. Set `CAMPAIGN` to
+that exact path for later commands. `prepare` only resolves bundle IDs. `init`
 verifies checksums, identity, feed, seed, common universe/bootstrap and simulator
 settings through actual frozen-policy loading. A changed manifest, normalization,
 feature implementation or protocol is rejected. The registration stores an
