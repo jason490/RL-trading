@@ -1,8 +1,18 @@
 # Latest research statistics
 
-Latest comparison and training verified December 28, 2026.
+Latest diagnostic verified December 29, 2026. Last training completed December 28.
 **No model has passed multi-seed and prospective confirmation.**
 No trading approval. Owned Colab shutdown verified.
+
+## Shared forecast errors · December 29, 2026
+
+**96.79% of the trees’ extra squared error versus ridge came from
+the movement shared by all 26 instruments.** The share was 96.31%
+after excluding March 2020. Neither model explained much of the
+difference between stocks on the same day.
+[Breakdown](payoff-trees-2026-12-28/README.md#what-drove-the-extra-error)
+· [All folds](payoff-trees-2026-12-28/components.json).
+Verified frozen replay only. No new trades, training, charges or staging.
 
 ## Long versus short payoff trees · December 28, 2026
 
@@ -315,7 +325,7 @@ Colab CPU session `rl-stocks-cpu-1ecad4af7ee4` used an estimated
 [Cleanup](payoff-trees-2026-12-28/cleanup.json) removed 21,176,888
 bytes of redundant staging. All nine models and the archive were retained.
 
-Separate common market errors from stock-specific errors on the
-unchanged forecasts before another fit. Keep failed models out of sizing,
+Check whether the existing lagged VIX source can improve individual
+loss forecasts over realized volatility. Keep failed models out of sizing,
 sentiment disabled, the interrupted PPO/TRPO replay stopped and the
 retired test closed.

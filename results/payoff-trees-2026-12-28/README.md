@@ -66,3 +66,36 @@ removed 21,176,888 bytes of duplicate upload and partial log data.
 The temporary checkout was removed. The nine exports and final archive
 are retained. The [evaluation](evaluation.json) reproduced byte for byte
 after cleanup.
+
+## What drove the extra error?
+
+**96.79% of the extra squared error versus ridge came from forecasting
+the movement shared by all 26 instruments.** This share was 96.20% on
+stocks alone and 96.31% excluding entries or scheduled exits in March
+2020. ETFs and the March shock do not explain the result on their own.
+
+The table shows reductions in squared error relative to the same
+historical mean forecast. Positive numbers indicate improvement.
+Pool squared errors over all 735 entry dates and three seeds. Excluding
+March leaves 712 dates.
+
+| Sample | Shared, ridge | Shared, trees | Within date, ridge | Within date, trees |
+| --- | ---: | ---: | ---: | ---: |
+| Full panel | +0.65% | −3.04% | +0.14% | +0.01% |
+| 22 stocks | +0.60% | −3.11% | +0.14% | +0.01% |
+| Outside March 2020 | +0.91% | −2.78% | +0.14% | +0.01% |
+| 2018 | −0.63% | −1.69% | +0.19% | +0.04% |
+| 2019 | +1.32% | −0.45% | −0.04% | −0.005% |
+| 2020 | +0.95% | −3.79% | +0.18% | +0.01% |
+
+Trees moved their common forecast farther from the historical mean
+than ridge. On the full panel those deviations had a negative summed
+product with the actual deviations. Their magnitude and direction both
+contributed to the miss. In 2018 and 2019 the product was positive,
+but too small to offset the cost of forecast movement. Both models
+added little information about differences between instruments.
+
+The [component audit](components.json) reproduced every published mean
+squared error for both models and the reference. The [method](../../docs/model-roadmap.md#payoff-forecast-error-attribution)
+was committed at `32d8190`. Repeat verification on December 29 matched
+the original file. No new fit, decision, later data, charge or staging.

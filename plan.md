@@ -34,8 +34,9 @@ found majority short positions on only nine original and eight additional
 dates. [Forecast reliability](results/forecast-reliability-2026-12-28/README.md)
 showed little advantage over predicting long on matched observations.
 The [payoff trees](results/payoff-trees-2026-12-28/README.md) missed both
-forecast controls. Skip their trading simulation and examine where the
-forecast errors arose.
+forecast controls. The [error attribution](results/payoff-trees-2026-12-28/README.md#what-drove-the-extra-error)
+found common market moves accounted for 96.79% of the extra squared
+error versus ridge. Keep these models out of trading.
 
 The [December 26 frozen replay](results/stock-transfer-2026-12-26/README.md)
 checked 85 stocks outside the fitting panel. Different dates and independent
