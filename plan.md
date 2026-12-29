@@ -6,8 +6,14 @@ dated outcome, checks for overfitting and cleanup of redundant research outputs.
 Promotion requires robust multi-seed results and independent prospective evidence.
 `plan.html` remains preserved. Earlier status entries below are historical.
 
-Start with the [current research plan](docs/model-roadmap.md#current-plan--december-28)
-for the next comparison and stopping criteria. The [Huber comparison](results/robust-panel-2026-12-26/README.md)
+Start with the [current research plan](docs/model-roadmap.md#current-plan--december-29)
+for the next comparison and stopping criteria. Verify the original frozen
+shadow campaign independently of new model research. First investigate the
+gap between requested and executed positions in the matched simulations.
+
+### Recent studies
+
+The [Huber comparison](results/robust-panel-2026-12-26/README.md)
 closed with no passing seeds. The [EMA/SMI comparison](results/ema-smi-2026-12-27/README.md)
 also failed its joint gate. The [SwingTrend comparison](results/swingtrend-2026-12-27/README.md)
 verified confirmation timing and failed the joint gate. The cached

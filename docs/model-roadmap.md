@@ -8,7 +8,34 @@ was encouraging for separated ridge, especially on declines. It used
 familiar dates and the model lagged on its original stocks. Neither panel
 can provide independent confirmation.
 
-## Current plan · December 28
+## Current plan · December 29
+
+The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)
+leads the recent matched simulations on mean return. Its three-seed average beat
+holding on 61 of 85 additional stocks (71.8%). All three seeds beat holding on
+40 of those stocks (47.1%). These are proportions of stocks over a single
+period. They do not estimate the probability of a winning trade. On the
+original panel the average maximum drawdown was 2.56 points worse than
+holding. Most of the lead came from
+[one market event](../results/monthly-excess-2026-12-28/README.md).
+
+| Order | Work | Evidence required to continue |
+| --- | --- | --- |
+| 1 | Restore [forward observation](shadow-inference.md) for the nine previously frozen PPO/SAC models | Verify their original inputs, immutable weights, executable prices and actual receipt times. Keep all nine, skip missed dates, and wait for 126 settled sessions before review. This historical comparison is separate from candidate confirmation. |
+| 2 | Audit the difference between requesting a direction and executing it | Attribute costs, crossovers, protective exits and mandatory exits on the existing paths. Locate where a different learned objective could help. Close the diagnosis without fitting or adjusting the existing margin. |
+| 3 | Test one independent learned decision model if that audit supports it | Fix training inputs, cost treatment, trials and thresholds before fitting on Colab. Compare with the frozen separated model, cash, always long and matched holding. Require results to survive the strongest day and month, the stock and ETF gates, median stock excess and drawdown limits. |
+| 4 | Check transfer and timing | Test frozen weights on the 85 other stocks. Report stock breadth, performance by year, net short contribution and actual forecast errors. A failed development comparison ends that hypothesis. |
+| 5 | Confirm any qualifying candidate on new dates | Freeze all seeds and a new prospective registration. Repeated development history cannot establish how the model trades today. Keep the retired test closed and preserve every stop. |
+
+Keep [strategy features](strategy-inputs.md) isolated by family. The
+EMA/SMI and SwingTrend studies failed. Noise bands need aligned five-minute
+data. The current frozen models receive no news. [Sentiment](sentiment.md)
+requires verified company identity, original publication times and sufficient
+historical coverage before a separate comparison. Track missing inputs and
+unusual values as data warnings. To tell whether accuracy has deteriorated,
+compare recorded predictions with subsequently observed outcomes.
+
+## Earlier plan · December 28
 
 1. **Check whether the model can flag its own errors.** [Completed](../results/forecast-reliability-2026-12-28/README.md)
    with little advantage over predicting long. Use frozen
@@ -312,7 +339,7 @@ the first prediction in the year.
 The prediction is a payoff difference. A correct sign means the higher
 of two net payoffs from flat was predicted correctly. It can still be
 a loss. Report short calls and correct signs for all three predictors.
-Require the [current forecast criteria](#current-plan--december-28) on
+Require the [original forecast criteria](#earlier-plan--december-28) on
 19,110 labeled rows per seed. Remove labels when either entry or
 scheduled exit touches an excluded date or month. Apply both references
 jointly, averaging paired squared errors across seeds for the mean check.
