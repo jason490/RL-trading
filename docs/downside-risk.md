@@ -272,3 +272,47 @@ export PYTHONPATH=src
 .venv/bin/python -m rl_stocks.evaluation.breadth_risk "artifacts/colab/$SESSION" --output "$RESULT"
 .venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT" --remove
 ```
+
+## Lagged implied volatility
+
+The [shared forecast errors](../results/payoff-trees-2026-12-28/README.md#what-drove-the-extra-error)
+and [concurrent losses](../results/session-trees-2026-12-28/README.md#shared-stock-losses--december-28-2026)
+motivate a separate question about the probability of losing at least
+2% from the next open to the following open. The earlier
+[recurrent PPO comparison](../results/vix-context-2026-10-25/README.md)
+tested direct policy performance and remains closed.
+
+The [registered probability study](../configs/experiments/vix_risk.json)
+adds the previous session's log VIX close and its log change from 20
+sessions earlier to each instrument's 20-session realized volatility.
+Use the [audited Yahoo snapshot](../results/vix-source-2026-10-25/README.md)
+only through the last training decision. Require the exact prior and
+21st-prior XNYS observations. Assume availability at the current XNYS
+close plus 15 minutes. Never fill a missing session. The source retains
+current historical values. Original publication times and revisions
+remain unverified.
+
+Freeze all 64,896 short and long label pairs, 2,496 decision times,
+fold-local scaling, label purge, block samples, annual seeds and
+shallow-tree parameters. The comparison scores the original 22 stocks
+and four ETFs over 735 dates per seed. Require at least 1% lower
+Brier error against **each** of eligible training frequencies, the
+volatility-only trees and the separated price trees. Also require both
+sides to improve, lower error in at least two years, positive improvement
+after removing any single date and after removing March 2020, counting
+both endpoints. The mean and at least two of three seeds must pass
+jointly. No tuning, selection, sizing or orders.
+
+Build the immutable payload locally. Send only the derived training
+rows alongside code and configuration to a metered CPU job. Use the
+existing one-hour timeout, 0.25-unit job limit, 900-second retrieval
+reserve and verified Python and shutdown checks. Use a new dated report
+path. Review the staging audit before adding `--remove`.
+
+```bash
+export PYTHONPATH=src
+.venv/bin/python -m rl_stocks.training.supervised.vix_risk_data
+.venv/bin/python -m rl_stocks.runtime.colab.vix_risk --cli-python "$CLI_PYTHON"
+.venv/bin/python -m rl_stocks.evaluation.vix_risk "artifacts/colab/$SESSION" --output "$RESULT"
+.venv/bin/python -m rl_stocks.runtime.colab.supervised_cleanup "$RESULT"
+```

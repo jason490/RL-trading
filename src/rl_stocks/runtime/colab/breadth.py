@@ -7,8 +7,8 @@ from rl_stocks.training.supervised.breadth_spec import PAYLOAD, PROTOCOL, protoc
 from rl_stocks.training.supervised.session_trees_runner import check_record
 
 
-def cells(data):
-    for key, meta, (_, y), (xp, _), samples in folds(data):
+def cells(data, generate=folds):
+    for key, meta, (_, y), (xp, _), samples in generate(data):
         counts = y[samples].sum(axis=1)
         if (counts == 0).any() or (counts == len(y)).any():
             raise ValueError("both classes required in every sample")

@@ -34,7 +34,9 @@ can provide independent confirmation.
    drawdown gates. Check dependence on the strongest month. Report the
    additional stocks and short-side outcomes separately. No promotion
    based on reused market dates.
-4. **Check new sources independently.** [Strategy measurements](strategy-inputs.md)
+4. **Check new sources independently.** Start with the [lagged VIX risk comparison](downside-risk.md#lagged-implied-volatility)
+   using a fixed realized-volatility control and paired loss labels.
+   [Strategy measurements](strategy-inputs.md)
    remain inputs only. Revisit noise bands when matched intraday bars
    exist. Keep news disabled until [publication and issuer checks](sentiment.md)
    pass. Compare missingness alone before testing tone.

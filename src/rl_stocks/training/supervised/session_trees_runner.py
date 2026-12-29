@@ -15,7 +15,7 @@ def check_record(record, meta, xp):
     spec = study.protocol()
     if canonical(meta) != canonical(record["metadata"]):
         raise ValueError("risk fold changed")
-    width = {"volatility": 1, "separated": 19, "breadth": 5}[meta["arm"]]
+    width = {"volatility": 1, "separated": 19, "breadth": 5, "vix": 3}[meta["arm"]]
     trees = record["trees"]
     if len(trees) != 2 or any(len(side) != spec["replicates"] for side in trees):
         raise ValueError("two complete sets of trees required")

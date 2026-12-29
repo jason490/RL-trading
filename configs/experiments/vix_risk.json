@@ -1,0 +1,21 @@
+{
+  "schema": "vix-risk-v1",
+  "parent_protocol": "5eaed863da2dd198126bc5f1289f3424de70ecfc83b1bb1319679dd2dd3b2af2",
+  "risk_payload": "d73c01891c40f1a14b996019fc1816ca66c63f2128e557446dc447bbfacef1ee",
+  "reference": "0ffb1daab91269b16947705d7ae75c6a9aea714d36878cb1c5e758a28d65acda",
+  "source": "62cb5200876bcc8eddfb9ee413b12fbbc6c3058ed4b092ff4c4eb205c9bfd87e",
+  "hypothesis": "Lagged implied volatility adds information about one-session net downside beyond individual realized volatility and the previous price trees.",
+  "arms": ["vix"],
+  "features": ["volatility_20", "vix_log_level", "vix_log_change20"],
+  "timing": "Require previous and 21st prior XNYS closes and decision at or after the current session close plus 15 minutes. Current-vintage historical publication timing assumed. No stale or missing values. No trading eligibility.",
+  "fit": "One comparison. Append the two previously audited VIX coordinates to realized volatility. Preserve the 64896 risk labels, 19,110 forecast pairs, fold-local training normalization, resamples and shallow tree settings. No tuning.",
+  "gate": "Require >=1% less pooled Brier loss versus each of history, volatility trees and separated trees, positive short and long improvement, improvement in at least two years and after deleting any single date or March 2020 touching entry or exit. Apply jointly to the mean and two seeds. No sizing, later data or promotion.",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/vix-risk-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false
+}

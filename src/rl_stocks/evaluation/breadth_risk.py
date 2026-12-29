@@ -17,9 +17,11 @@ from rl_stocks.training.supervised.session_trees_runner import check_record
 REFERENCES = ("prior", "volatility", "separated")
 
 
-def controls():
+def controls(spec=None):
+    if spec is None:
+        spec = study.protocol()
     path = ROOT / "evaluation.json"
-    if checksum(path) != study.protocol()["reference"]:
+    if checksum(path) != spec["reference"]:
         raise ValueError("registered tree evaluation required")
     report = json.loads(path.read_bytes())
     folder = study.ROOT / "artifacts/colab" / report["session"] / "retrieved/artifacts/session_trees"
@@ -43,24 +45,30 @@ def paired(record, arm, meta, y, expected):
 
 
 def evaluate(data, payload, folder):
-    spec = study.protocol()
+    return evaluate_features(data, payload, folder, study.protocol(), folds, "breadth")
+
+
+def evaluate_features(data, payload, folder, spec, generate, candidate):
+    if spec["arms"] != [candidate]:
+        raise ValueError("single registered feature arm required")
     if digest(data) != spec["dataset"]:
         raise ValueError("original dataset required")
-    report, archive = controls()
+    report, archive = controls(spec)
     rows = [r for r in payload["rows"] if int(r[2][:4]) in spec["years"]]
     intervals = [(r[2][:10], r[3][:10]) for r in rows]
     if (len(rows) != 735*26 or intervals != sorted(intervals)
             or [intervals[0][0], intervals[-1][0]] != spec["period"]):
         raise ValueError("matched sessions required")
-    losses = {s: {k: [] for k in ("breadth", *REFERENCES)} for s in spec["seeds"]}
+    losses = {s: {k: [] for k in (candidate, *REFERENCES)} for s in spec["seeds"]}
     cells = {}
-    for name, meta, _, (xp, y), _ in folds(payload):
+    for name, meta, _, (xp, y), _ in generate(payload):
         seed, year = meta["seed"], meta["year"]
-        if digest([r[:4] for r in rows if r[2][:4] == str(year)]) != meta["keys_sha256"]:
+        if (meta["arm"] != candidate or
+                digest([r[:4] for r in rows if r[2][:4] == str(year)]) != meta["keys_sha256"]):
             raise ValueError("changed risk keys")
         p = check_record(json.loads((folder/(name+".json")).read_bytes()), meta, xp)
         errors = (p-y)**2
-        losses[seed]["breadth"].append(errors)
+        losses[seed][candidate].append(errors)
         losses[seed]["prior"].append((np.asarray(meta["prior"])-y)**2)
         for arm in ("volatility", "separated"):
             key = f"{year}-{arm}-{seed}"
@@ -70,7 +78,7 @@ def evaluate(data, payload, folder):
                            side_brier=errors.mean(axis=0).tolist(), predicted=p.mean(axis=0).tolist(),
                            observed=y.mean(axis=0).tolist(), training_rows=meta["training_rows"], rows=len(y))
     panel = {s: {k: np.concatenate(v) for k, v in batch.items()} for s, batch in losses.items()}
-    checks = gate(panel, intervals, references=REFERENCES, candidate="breadth")
+    checks = gate(panel, intervals, references=REFERENCES, candidate=candidate)
     return dict(cells=cells, gates=checks, reference=spec["reference"], columns=["short", "long"],
                 trading_evaluated=False, development_evaluated=False, retired_test_access=False,
                 performance_promotion=False)
