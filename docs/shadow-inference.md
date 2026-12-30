@@ -157,6 +157,13 @@ ID, actual recording time, source snapshot, target session and action. Fills are
 not assumed on that decision bar. A later completed bar settles only a signal
 already journaled before that bar's open for that exact session.
 
+The daily journal keeps the oldest publication time and latest retrieval time
+for the required instruments. Each request includes a hash of its normalized
+inputs, the largest absolute coordinate and its name, and the count exceeding
+five in absolute value. These are descriptive checks for unusual model inputs.
+They never change exposure or choose a checkpoint. Large values by themselves
+cannot determine if a prediction is correct.
+
 Settlement reuses whole-share sizing, exposure caps, long/short costs, gaps,
 protective exits, partial targets, reversals, corporate actions and the 20-session
 holding cap from training. It persists cash, quantity, basis, age, costs,
@@ -178,6 +185,9 @@ Review outages, restore all input receipts and preserve the journal. Once a
 necessary pre-open decision window has passed, do not backdate a decision; archive
 the interrupted campaign and register a new one, with separate results. No process
 can reconstruct an actually missed prospective decision after the fact.
+Missing account state, a pending request that differs from the original journal,
+or a missing buy-and-hold account also halts the batch. The final session
+settles the previously recorded requests and creates no further requests.
 
 ## Tracking and visual reports
 
@@ -187,6 +197,15 @@ arm, buy-and-hold and cash. `report.csv` stores compact per-arm/session returns;
 recorded decisions, simulated fills and rejections. `journal.sqlite3` is the
 canonical state; reports can be regenerated. Keep its WAL/SHM files with the
 journal while active; use a SQLite-aware backup or stop writers before copying.
+
+Before the first matched settlement, return and drawdown fields are null.
+Thereafter the report shows every symbol, separate stock and broad ETF means,
+median excess, counts ahead of holding, fees and drawdown. Long and short
+contributions include the current mark and must reconcile to equity on every
+settlement. Declining stocks count as successful only when both the net result
+and short contribution are positive. The classification is retrospective
+and never affects the registered family review. The report rejects duplicate
+or missing accounts, unmatched decision times and changed actions.
 
 Returns average separate stock accounts equally; this is not a shared-capital
 portfolio, annualized performance or executable allocation. Buy-and-hold uses the

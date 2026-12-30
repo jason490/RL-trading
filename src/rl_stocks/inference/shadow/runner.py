@@ -97,6 +97,29 @@ def observation(policy, features, sim, price, atr=None):
     return policy.normalizer.transform(features, policy.manifest['names'])+state
 
 
+def input_summary(policy, obs):
+    """Describe the frozen features before the account state, without changing a decision."""
+    names = policy.manifest['names']
+    values = np.asarray(obs[:len(names)], dtype=float)
+    if values.shape != (len(names),) or not np.isfinite(values).all():
+        raise ValueError('invalid normalized input')
+    maximum = int(np.argmax(np.abs(values)))
+    return {'count': len(names), 'max_abs': float(abs(values[maximum])),
+            'max_feature': names[maximum], 'over_five': int((np.abs(values) > 5).sum()),
+            'sha256': digest(values.tolist())}
+
+
+def check_previous(day, protocol):
+    """Match every outstanding request to its immutable journal record."""
+    accounts = {(arm['name'], s): arm['bundle_id'] for arm in protocol['arms']
+                for s in protocol['symbols']}
+    requests = {(d['arm'], d['symbol']): d for d in day['decisions']}
+    if (set(accounts) != set(requests) or len(accounts) != len(day['decisions'])
+            or any(requests[k]['bundle_id'] != v for k, v in accounts.items())):
+        raise ValueError('incomplete or changed journal decisions')
+    return requests
+
+
 def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
     """Use only a previously journaled signal for this session's simulated fills."""
     root = Path(root)
@@ -110,6 +133,8 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
         settled = sum(bool(r['settlements']) for r in previous_records)
         if settled >= protocol['review_sessions']:
             return {'status': 'review_due', 'settled_sessions': settled}
+        final = bool(previous_records) and settled + 1 == protocol['review_sessions']
+        prior = check_previous(previous_records[-1], protocol) if previous_records else {}
         snapshots = get(db, 'snapshots', [])
         bars = merged_bars(protocol, [*snapshots, snapshot], current)
         by_symbol = {}
@@ -145,13 +170,18 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
         start = min(max(b.session for b in bootstrap if b.symbol == s)
                     for s in protocol['required_symbols'])
         calendar = xc.get_calendar('XNYS', start=start, end=session)
-        expected = {str(s.date()) for s in calendar.sessions if start < str(s.date()) <= session}
+        expected = {str(s.date()): (timestamp(calendar.session_open(s).isoformat()),
+                                    timestamp(calendar.session_close(s).isoformat()))
+                    for s in calendar.sessions if start < str(s.date()) <= session}
         for symbol in protocol['required_symbols']:
-            bar = by_symbol[symbol][session]
-            if timestamp(bar.open_time) != timestamp(calendar.session_open(session).isoformat()) or timestamp(bar.event_time) != timestamp(calendar.session_close(session).isoformat()):
-                raise ValueError('bar does not match exchange open/close')
-            if not expected <= set(by_symbol[symbol]):
+            if not expected.keys() <= set(by_symbol[symbol]):
                 raise ValueError(f'missing forward context sessions: {symbol}')
+            if {s for s in by_symbol[symbol] if s > start} != expected.keys():
+                raise ValueError(f'unexpected forward context sessions: {symbol}')
+            for day, times in expected.items():
+                bar = by_symbol[symbol][day]
+                if (timestamp(bar.open_time), timestamp(bar.event_time)) != times:
+                    raise ValueError('bar does not match exchange open/close')
         features_cache = {}
         policies = []
         for arm in protocol['arms']:
@@ -160,13 +190,18 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
             if digest(manifest) != arm['manifest_sha256']:
                 raise ValueError('registered manifest changed')
             policy = policy_loader(arm['bundle'], manifest['feature_schema'], protocol['feed_contract']['feed'])
-            feature_key = (manifest['feature_schema'], tuple(manifest['names']))
+            feature_key = (manifest['feature_schema'], tuple(manifest['names']),
+                           digest(manifest['data_manifest']))
             if feature_key not in features_cache:
                 features_cache[feature_key] = latest_features(bars, manifest, session)
             policies.append((arm, policy, features_cache[feature_key]))
         config = SimulationConfig(**protocol['simulation'])
         record = {'session': session, 'observed_at': current.isoformat(),
                   'snapshot': snapshot, 'snapshot_id': Path(snapshot).name,
+                  'latest_retrieval': max(by_symbol[s][session].retrieved_time
+                                          for s in protocol['required_symbols']),
+                  'oldest_available': min(by_symbol[s][session].available_time
+                                          for s in protocol['required_symbols']),
                   'decisions': [], 'settlements': [], 'baselines': []}
         for arm, policy, features in policies:
             for symbol in protocol['symbols']:
@@ -175,7 +210,17 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
                 sim = restore_sim(value.get('sim'), config)
                 bar = by_symbol[symbol][session]
                 pending = value.get('pending')
+                if bool(pending) != bool(previous_records):
+                    raise ValueError('missing or unexpected pending decision')
                 if pending:
+                    committed = prior[arm['name'], symbol]
+                    fields = ('decision_session', 'execution_session', 'execution_open',
+                              'recorded_at', 'action', 'atr')
+                    if (not value.get('sim') or pending != {k: committed[k] for k in fields}
+                            or timestamp(pending['execution_open']) != timestamp(bar.open_time)):
+                        raise ValueError('pending decision differs from committed action')
+                    if pending['decision_session'] != previous_records[-1]['session']:
+                        raise ValueError('pending decision does not match last journal session')
                     if pending['execution_session'] != session or timestamp(pending['recorded_at']) >= timestamp(bar.open_time):
                         raise ValueError('signal not recorded before matching execution open')
                     previous = by_symbol[symbol][pending['decision_session']]
@@ -185,8 +230,13 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
                                 symbol=symbol, session=session, price=bar.close,
                                 events=list(sim.portfolio.events))
                     record['settlements'].append(info)
+                if final:
+                    set_value(db, key, {'sim': save_sim(sim), 'pending': None,
+                                        'memory': value.get('memory')})
+                    continue
                 vector, atr = features[symbol]
                 obs = observation(policy, vector, sim, bar.close, atr)
+                inputs = input_summary(policy, obs)
                 memory = value.get('memory')
                 if policy.manifest['metadata']['algorithm'] == 'recurrent_ppo':
                     state = tuple(np.array(x, dtype=np.float32) for x in memory) if memory else None
@@ -213,12 +263,15 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
                            'action': action, 'atr': atr}
                 record['decisions'].append({**pending, 'arm': arm['name'], 'symbol': symbol,
                                            'bundle_id': arm['bundle_id'], 'proposal': proposal,
+                                           'inputs': inputs,
                                            'rejected': rejection})
                 set_value(db, key, {'sim': save_sim(sim), 'pending': pending, 'memory': memory})
         # One independent buy-and-hold account per stock; same initial equity/costs.
         if previous_records:
             for symbol in protocol['symbols']:
                 value = get(db, 'baseline:'+symbol)
+                if bool(value) != bool(settled):
+                    raise ValueError('missing or unexpected baseline state')
                 p = Portfolio(**value) if value else Portfolio(cash=config.initial_equity)
                 bar = by_symbol[symbol][session]
                 p.corporate_action(bar)
@@ -228,6 +281,8 @@ def tick(root, snapshot, *, now=None, policy_loader=FrozenPolicy):
                 p.age += 1
                 record['baselines'].append({'symbol': symbol, 'session': session,
                                             'equity': p.equity(bar.close), 'costs': p.costs,
+                                            'open': bar.open, 'close': bar.close,
+                                            'dividend': bar.dividend, 'split': bar.split,
                                             'cash_equity': config.initial_equity})
                 value = asdict(p)
                 value['events'] = []

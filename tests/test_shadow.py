@@ -327,3 +327,96 @@ class ShadowTests(unittest.TestCase):
         self.step('2026-10-15')
         with self.assertRaisesRegex(ValueError, 'missed next-session'):
             ready(self.campaign, '2026-10-19T14:00:00+00:00')
+
+    def test_empty_journal_unavailable_then_complete_group_review_without_extra_requests(self):
+        path = self.root/'forward.html'
+        for count in (0, 4):
+            if count:
+                self.step('2026-10-15')
+            value = report(self.campaign, path)
+            self.assertEqual(value['decisions_recorded'], count)
+            self.assertEqual(value['settled_sessions'], 0)
+            self.assertIsNone(value['arms'][0]['return_pct'])
+            self.assertIsNone(value['buy_hold_return_pct'])
+            self.assertIsNone(value['families'][0]['research_review_passed'])
+            self.assertIn('Returns are unavailable', path.read_text())
+        entry = self.journal()[0]
+        self.assertEqual(entry['decisions'][0]['inputs']['count'], len(NAMES))
+        self.assertEqual(len(entry['decisions'][0]['inputs']['sha256']), 64)
+        self.step('2026-10-16')
+        result = report(self.campaign, path)
+        self.assertIsNone(result['families'][0]['research_review_passed'])
+        self.assertIsNone(result['arms'][0]['stocks'])
+        self.assertEqual(result['arms'][0]['etfs']['count'], 2)
+        for details in result['arms'][0]['by_symbol'].values():
+            self.assertAlmostEqual(details['long_pp']+details['short_pp'], details['return_pct'])
+            self.assertAlmostEqual(details['holding_pct']+details['excess_pp'], details['return_pct'])
+            self.assertGreater(details['holding_costs'], 0)
+        with patch.object(FakePolicy, 'predict', side_effect=AssertionError):
+            final = self.step('2026-10-19')
+        self.assertEqual((final['decisions'], final['settlements']), (0, 4))
+        with transaction(self.campaign/'journal.sqlite3') as db:
+            self.assertIsNone(get(db, 'stream:sac-11:SPY')['pending'])
+        result = report(self.campaign, path)
+        self.assertEqual(result['settled_sessions'], 2)
+        self.assertTrue(result['review_due'])
+        self.assertFalse(result['families'][0]['research_review_passed'])  # only two seeds
+        self.assertEqual(self.step('2026-10-20')['status'], 'review_due')
+
+    def test_missing_or_mutated_pending_decision_cannot_change_history(self):
+        from rl_stocks.inference.shadow.journal import set_value
+        self.step('2026-10-15')
+        for pending in (None, {'action': [1.]*4}):
+            with transaction(self.campaign/'journal.sqlite3') as db:
+                key = 'stream:sac-23:QQQ'
+                state = get(db, key)
+                state['pending'] = pending
+                set_value(db, key, state)
+            with self.assertRaisesRegex(ValueError, 'pending decision'):
+                self.step('2026-10-16')
+            self.assertEqual(len(self.journal()), 1)
+
+    def test_broken_settlement_or_baseline_fails_before_report(self):
+        from rl_stocks.reporting.shadow_accounts import summarize
+        from rl_stocks.inference.shadow.journal import set_value
+        self.step('2026-10-15')
+        self.step('2026-10-16')
+        protocol = read_protocol(self.campaign)
+        for key in ('settlements', 'baselines', 'decisions'):
+            rows = self.journal()
+            rows[1][key].pop()
+            with self.assertRaisesRegex(ValueError, 'incomplete'):
+                summarize(protocol, rows)
+        rows = self.journal()
+        rows[1]['settlements'][0]['raw_action'][0] = 0.
+        with self.assertRaisesRegex(ValueError, 'unmatched forward'):
+            summarize(protocol, rows)
+        with transaction(self.campaign/'journal.sqlite3') as db:
+            set_value(db, 'baseline:SPY', None)
+        with self.assertRaisesRegex(ValueError, 'baseline state'):
+            self.step('2026-10-19')
+        self.assertEqual(len(self.journal()), 2)
+
+    def test_warmup_session_before_first_decision_requires_valid_clock(self):
+        damaged = [replace(b, open_time=b.open_time.replace('13:30', '13:31'))
+                   if b.session == '2026-10-15' else b
+                   for b in self.bars if '2026-10-15' <= b.session <= '2026-10-16']
+        path = put(self.root/'receipts', damaged, {})
+        with self.assertRaisesRegex(ValueError, 'exchange open/close'):
+            tick(self.campaign, path, now='2026-10-16T21:30:00+00:00', policy_loader=FakePolicy)
+        self.assertEqual(self.journal(), [])
+
+    def test_short_attribution_on_declining_stock_is_reporting_only(self):
+        from rl_stocks.reporting.shadow_accounts import summarize
+        self.step('2026-10-15')
+        self.step('2026-10-16')
+        with patch('rl_stocks.reporting.shadow_accounts.UNIVERSE', ('QQQ',)):
+            with patch('rl_stocks.reporting.shadow_accounts.account', return_value=dict(
+                    return_pct=10., holding_pct=-5., excess_pp=15., max_drawdown_pct=-2.,
+                    holding_drawdown_pct=-5., costs=10., holding_costs=3., long_pp=9., short_pp=1.)):
+                summary = summarize(read_protocol(self.campaign), self.journal())
+        self.assertEqual(summary['arms'][0]['declining_stocks_report_only'],
+                         {'count': 1, 'profitable_and_short': 1})
+        self.assertEqual(summary['arms'][0]['stocks']['median_excess_pp'], 15.)
+        self.assertFalse(summary['review_due'])
+        self.assertIsNone(summary['families'][0]['research_review_passed'])

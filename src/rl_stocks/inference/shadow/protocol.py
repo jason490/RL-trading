@@ -19,7 +19,10 @@ def implementation_id():
     paths = [*root.glob('features/**/*.py'), *root.glob('environment/**/*.py'),
              *root.glob('risk/**/*.py'), *root.glob('inference/**/*.py'),
              *root.glob('data/providers/yahoo/*.py'),
-             root/'data/generation/datasets.py', root/'data/validation/bars.py']
+             root/'data/generation/datasets.py', root/'data/validation/bars.py',
+             root/'runtime/shadow.py', root/'evaluation/direction.py',
+             root/'reporting/shadow.py', root/'reporting/shadow_accounts.py',
+             root/'data/storage/immutable.py', root/'core/contracts.py']
     return digest({str(p.relative_to(root)): hashlib.sha256(p.read_bytes()).hexdigest()
                    for p in sorted(paths)})
 
