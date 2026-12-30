@@ -1,5 +1,5 @@
 from copy import deepcopy
-from dataclasses import replace
+from dataclasses import asdict, replace
 
 import numpy as np
 import pytest
@@ -7,7 +7,7 @@ import pytest
 from rl_stocks.core.contracts import Bar
 from rl_stocks.environment.execution.simulator import Simulator
 from rl_stocks.evaluation.policy_gates import concentration, gates
-from rl_stocks.evaluation.policy_trees import reference
+from rl_stocks.evaluation.policy_trees import accounts, reference, summarize
 from rl_stocks.models.policy_trees import fit_tree, predict, validate_tree
 from rl_stocks.runtime.colab.policy_trees import PolicyTreesJob
 from rl_stocks.training.supervised import policy_trees_spec as study
@@ -64,6 +64,20 @@ def test_holding_exit_and_partial_block_mark():
     assert trace[-1]["quantity"] < 0 and len(trace) == 22
     with pytest.raises(ValueError):
         cycle(sim, bars(23), [1.]*23, 0, 20, MENU[0])
+
+
+def test_risk_and_costs_reported_for_both_accounts():
+    series = bars(23)
+    episode = dict(symbol="ABC", bars=[asdict(b) for b in series], atr=[1.]*23)
+    actions = {("key", series[i].available_time, series[i+1].available_time): MENU[-1]
+               for i in (0, 20)}
+    run = accounts(episode, "key", actions, Simulator().config)
+    report = summarize({"key": run})
+    assert report["risk"]["costs"] > report["holding_risk"]["costs"] > 0
+    assert report["risk"]["turnover"] > report["holding_risk"]["turnover"]
+    for name in ("risk", "holding_risk"):
+        assert report[name]["annualization_sessions"] == 252
+        assert report[name]["risk_free_rate"] == 0. and report[name]["volatility"] > 0.
 
 
 def test_purge_equal_release_and_preserve_censored_terminal_inputs():

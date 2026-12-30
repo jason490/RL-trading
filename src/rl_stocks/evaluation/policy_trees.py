@@ -111,6 +111,11 @@ def summarize(runs):
     result = stock_transfer.describe(runs)
     counts = [sector_diagnostics.execution(r) for r in runs.values()]
     result["execution"] = {k: mean(r[k] for r in counts) for k in counts[0]}
+    for name, observed in (("risk", list(runs.values())),
+                           ("holding_risk", [r["baselines"]["buy_hold"] for r in runs.values()])):
+        result[name] = {k: mean(r["metrics"][k] for r in observed)
+                        for k in ("volatility", "sharpe", "turnover", "costs")}
+        result[name].update(annualization_sessions=252, risk_free_rate=0.)
     return result
 
 

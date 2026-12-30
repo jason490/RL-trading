@@ -107,3 +107,7 @@ audit and repeat its command with `--remove` for verified duplicates.
 Keep the model JSONs, completion manifest, original archive, ledger,
 evaluation and cleanup records. The report stores monthly equity changes,
 annual returns, all symbol outcomes and the 17-arm choice counts.
+
+Risk summaries give mean daily return volatility, Sharpe ratio (252 sessions
+per year and zero risk-free rate), total traded notional per initial dollar
+and average costs in dollars for both the model and the matched holding.
