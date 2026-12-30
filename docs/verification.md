@@ -6,6 +6,17 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Always-long execution gap · December 30, 2026
+
+[The no-fit diagnostic](../results/execution-gap-2026-12-30/README.md)
+replayed matched holding and four always-long variants on the original
+26-symbol panel. Training always-long under the current simulator
+reproduced the earlier 43.28% versus 56.45% holding path. The Colab CPU
+replay in Python 3.13.18 matched the local file byte for byte. Focused
+execution-gap tests passed. The first owned session stopped after a
+decision-reader bug; the second completed. Both sessions stopped. No
+candidate advanced.
+
 ## Learned protection and sector comparison · December 30, 2026
 
 [Nine Colab models](../results/policy-trees-2026-12-30/README.md) verified

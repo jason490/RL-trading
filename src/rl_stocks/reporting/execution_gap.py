@@ -105,13 +105,15 @@ def readme(result, *, session=None, replay_sha256=None):
         "",
     ]
     for period in ("training", "development"):
+        intro = (
+            "Training executions run from January 2, 2018 through December 2, 2020."
+            if period == "training" else
+            "Development uses the standard validation episodes: first fill on the session after January 4, 2021, last session November 30, 2023."
+        )
         lines += [
             f"## {PERIODS[period]}",
             "",
-            "Each account starts with $100,000. Training executions run from",
-            "January 2, 2018 through December 2, 2020. Development uses the",
-            "standard validation episodes: first fill on the session after",
-            "January 4, 2021, last session November 30, 2023.",
+            "Each account starts with $100,000. " + intro,
             "",
         ]
         lines += _table(result["results"][period], spec)
@@ -135,7 +137,13 @@ def publish(replay=OUTPUT / "replay.json", *, session=None):
                                         for arm, cell in cells.items()}
                                for period, cells in result["results"].items()},
                       session=session, replay_sha256=digest)
-    write_once(OUTPUT / "evaluation.json", json.dumps(evaluation, sort_keys=True, separators=(",", ":")).encode())
+    payload = json.dumps(evaluation, sort_keys=True, separators=(",", ":")).encode()
+    target = OUTPUT / "evaluation.json"
+    if target.exists():
+        if target.read_bytes() != payload:
+            target.write_bytes(payload)
+    else:
+        write_once(target, payload)
     return result
 
 

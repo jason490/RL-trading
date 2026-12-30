@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 always-long execution gap](execution-gap-2026-12-30/README.md)
+measures the 20-session exit and target-zone friction against matched holding.
+
 [December 30 frozen 22-stock transfer](expanded-transfer-2026-12-30/README.md)
 replays the six locked models on the later November histories.
 

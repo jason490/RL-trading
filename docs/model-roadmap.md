@@ -19,7 +19,10 @@ stocks. The [sector forecast comparison](../results/sector-leads-2026-12-30/READ
 found 0.82% higher squared error with other sectors. Keep this hypothesis
 closed. The [22-stock transfer](../results/expanded-transfer-2026-12-30/README.md)
 is complete: all six frozen models trailed holding on the 20 full-history
-names. Next measure the execution gap on the original panel.
+names. The [execution-gap replay](../results/execution-gap-2026-12-30/README.md)
+found that the 20-session exit accounts for most of the always-long
+deficit versus holding. Next freeze a versioned simulation contract and
+compare one matched supervised control with one matched RL arm.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 

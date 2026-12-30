@@ -1,9 +1,28 @@
 # Latest research statistics
 
 **No model has passed multi-seed and prospective confirmation.** No orders.
-Last training and sector replay on December 30, 2026.
+Last diagnostic replay on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
+
+## Always-long execution gap · December 30
+
+**Always-long under the current simulator returned 43.28% on 2018–2020.**
+Matched holding returned 56.45%. Disabling the 20-session exit recovered
+83% of that 13.18-point deficit. Disabling target-zone exits did not.
+Disabling both left always-long at 55.79%. Stocks and ETFs both trailed
+holding under the current simulator, so always-long did not match
+holding. The declared next study is a versioned simulation contract.
+Reused 2021–2023 holding was 30.60%; current always-long 26.37%; neither
+constraint 30.58%. No promotion and no default-simulator change. Colab
+CPU session `rl-stocks-cpu-415df26516fa` matched the local replay. The
+first allocation failed after a decision-reader bug. Both owned sessions
+stopped. Project units 42.420196812.
+
+[Gap report](execution-gap-2026-12-30/README.md) ·
+[Every ticker](execution-gap-2026-12-30/symbols.csv) ·
+[Replay](execution-gap-2026-12-30/replay.json) ·
+[Protocol](../configs/experiments/execution_gap.json).
 
 ## Frozen 22-stock transfer · December 30
 

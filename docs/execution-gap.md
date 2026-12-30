@@ -35,6 +35,20 @@ when current always-long does not match holding and disabling that
 constraint, or both, recovers at least half of the 2018–2020 all-panel
 net deficit. Reused 2021–2023 results cannot choose the next study.
 
+## Result
+
+The [December 30 replay](../results/execution-gap-2026-12-30/README.md)
+found that always-long under the current simulator returned 43.28% on
+2018–2020 versus 56.45% for matched holding. Disabling the 20-session
+exit recovered 83% of that 13.18-point deficit. Disabling target-zone
+exits did not recover the gap. Disabling both recovered 95% and left
+always-long 0.67 points behind holding. Always-long did not match
+holding. The declared next study is a versioned simulation contract.
+Reused 2021–2023 results stayed exploratory. Colab CPU session
+`rl-stocks-cpu-415df26516fa` matched the local replay. The first
+allocation stopped after the decision reader expected group summaries
+at the wrong level. Both owned sessions stopped.
+
 ## Interpretation
 
 These paths characterize friction. They are not a learned model, a
