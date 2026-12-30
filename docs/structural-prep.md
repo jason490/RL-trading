@@ -62,6 +62,7 @@ quarantined unpinned closed-study modules, added a derived panel cache and
 unified CLI, and reproduced closed studies without refitting. Hash-pinned
 files stay at their original paths. The original `dataset.json` identity
 stays unchanged. Fitting still requires an owned Colab CPU worker.
+Current commands and wrappers are in [CLI usage](cli.md).
 
 The [December 30 cleanup](../results/pre-rewrite-cleanup-2026-12-30/README.md)
 removed verified duplicate staging and caches while leaving this freeze

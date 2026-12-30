@@ -85,6 +85,7 @@ The current freeze, closed-study registry and remaining pinned Colab imports
 are recorded in [structural-prep.md](structural-prep.md). The Section 8
 rewrite keeps those contracts and records reproduction in
 [structural-rewrite-2026-12-30](../results/structural-rewrite-2026-12-30/README.md).
+Current commands and wrappers are in [CLI usage](cli.md).
 
 ## Why `src/rl_stocks/` exists
 

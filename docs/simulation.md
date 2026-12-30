@@ -2,6 +2,11 @@
 
 The pure-Python simulator is independently testable before Gymnasium/SB3 installation. It models a single instrument per episode, default $100,000 cash, whole shares, signed long/short holdings, at most 100% approved target notional and a maximum 20-session holding period. Closed studies keep that default contract. The [execution-gap diagnostic](execution-gap.md) uses a separate versioned config and does not change `SimulationConfig`. The [open-hold comparison](open-hold-compare.md) uses another versioned contract that disables the forced exit while keeping the 20-session age scale.
 
+`PortfolioKernel` in `portfolio/kernel.py` wraps the frozen simulator and
+current accounting. `advance(action, previous, bar, atr)` uses the same
+fill, cost and holding rules. `rl-stocks backtest` uses that wrapper for
+an always-long versus holding diagnostic. See [CLI usage](cli.md).
+
 ## Accounting source of truth
 
 Marked equity is cash + signed quantity × current price. A buy consumes cash; a sale credits cash, including short-sale proceeds. Basis is weighted when adding in the same direction, retained for reductions, reset when flat, and reset to the new fill when reversing. Every trade records the signed change and resulting holdings. Repeating an unchanged desired target does not submit another order-sized addition.

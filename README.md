@@ -29,7 +29,7 @@ Use the committed dependency lock; regenerating it is a separate, reviewed depen
 Start with **SPY, QQQ, IWM and DIA**. Yahoo retrieval needs internet access but no API key. These explicit dates download development history only; `--end` is exclusive.
 
 ```bash
-.venv/bin/python -m rl_stocks.runtime.local ingest \
+.venv/bin/rl-stocks ingest \
   --provider yahoo --start 2010-01-01 --end 2024-01-01 --full-range
 ```
 
@@ -48,11 +48,13 @@ This requests 132 stocks, four broad ETFs and eleven sector ETFs. Short listing 
 Replace `SNAPSHOT_HASH` with the directory printed by ingestion:
 
 ```bash
-.venv/bin/python -m rl_stocks.runtime.local dataset \
+.venv/bin/rl-stocks dataset \
   data/raw/SNAPSHOT_HASH --development-only
 ```
 
 This prints a dataset directory under `data/datasets/`. Training ends in 2020; validation covers 2021–2023. Normalization fits training rows only, and split ends are purged. Quality checks reject missing coverage or unverified adjustments; investigate failures rather than bypassing them. Keep the retired 2024+ test history out of ongoing tuning. See [datasets](docs/datasets.md).
+
+The same commands remain available as `.venv/bin/python -m rl_stocks.runtime.local`. After a dataset exists, [CLI usage](docs/cli.md) documents `build-panel`, `backtest`, `diagnose` and `shadow`. Closed studies still read the original `dataset.json`.
 
 For a wider snapshot, pass the same `--universe` when building the dataset. Some symbols need a separately audited complete-case or historical-membership workflow; the quick start does not automatically admit every downloaded stock.
 
@@ -75,6 +77,7 @@ Use [training](docs/training.md) and [evaluation](docs/evaluation.md) to design 
 
 - [Latest statistics](results/latest.md) and [supervised models](docs/non-rl-models.md).
 - [Documentation index](docs/README.md): category guides and operating procedures.
+- [CLI usage](docs/cli.md): unified commands, panel cache and rewrite wrappers.
 - [Capability overview](docs/capabilities.md): implemented components and pending work.
 - [Verification](docs/verification.md): checks actually performed and artifact evidence.
 - [Research results](results/README.md): completed comparisons, including failed experiments.

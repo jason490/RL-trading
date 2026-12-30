@@ -2,7 +2,7 @@
 
 The system includes local research, verified CPU/A100 training and a budget-controlled Colab backend. Completed checks and remote execution status are recorded in [verification.md](verification.md). `plan.md` retains the research roadmap; `plan.html` is preserved.
 
-Read [architecture](architecture.md), [setup](setup.md), [data providers](providers.md), [datasets](datasets.md), then [simulation](simulation.md) and [training](training.md). Each guide owns one category; cross-links point to the category responsible for further detail.
+Read [architecture](architecture.md), [setup](setup.md), [CLI usage](cli.md), [data providers](providers.md), [datasets](datasets.md), then [simulation](simulation.md) and [training](training.md). Each guide owns one category; cross-links point to the category responsible for further detail.
 
 | Category | Guide | What it covers |
 | --- | --- | --- |
@@ -34,8 +34,9 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 | CrossQ implementation feasibility | [crossq-feasibility.md](crossq-feasibility.md) | Untrained installed-source, geometry, normalization, optimizer/replay and serialization audit before fixed algorithm research |
 | Project operating guidance | [project-guidance.md](project-guidance.md) | Research requirements, agent workflow, runtime policies and primary references |
 | System architecture | [architecture.md](architecture.md) | Ownership, data flow, boundaries and extension rules |
-| Structural preparation | [structural-prep.md](structural-prep.md) | Frozen contracts, closed-study registry and Colab-check isolation for the rewrite |
+| Structural preparation | [structural-prep.md](structural-prep.md) | Frozen contracts, closed-study registry, rewrite boundary and remaining pinned Colab imports |
 | Installation and dependencies | [setup.md](setup.md) | Python 3.13, pins, hash-lock generation and optional SDKs |
+| Unified CLI and rewrite platform | [cli.md](cli.md) | `rl-stocks` commands, derived panel cache, feature and portfolio wrappers |
 | Shared contracts | [contracts.md](contracts.md) | Canonical bars, capability types, feature/action schemas and diagnostics |
 | Provider access | [providers.md](providers.md) | Synthetic, files, Yahoo, Alpaca, audit status and entitlements |
 | Storage and accumulation | [storage.md](storage.md) | Immutable identities, source chunks, cursor recovery and revisions |

@@ -6,6 +6,16 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Post-rewrite usage docs and unused-file cleanup · December 30, 2026
+
+Getting-started and category guides now document the unified `rl-stocks`
+CLI, derived panel cache and rewrite wrappers. Unused tracked `improve.md`
+was removed. Focused rewrite tests passed. The 216-test standard suite
+passed. Compileall and the offline audit passed. `rl-stocks diagnose`,
+`shadow` and `build-panel` ran against the original dataset. No Colab
+session was allocated. No fitting, promotion or orders.
+[Cleanup record](../results/post-rewrite-docs-2026-12-30/README.md).
+
 ## Section 8 structural rewrite · December 30, 2026
 
 The compatibility-preserving rewrite kept the frozen simulator, original

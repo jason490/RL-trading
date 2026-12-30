@@ -57,7 +57,12 @@ RL_UV_BIN=.venv/bin/uv bash scripts/lock.sh
 .venv/bin/uv pip sync --python .venv/bin/python requirements.lock
 .venv/bin/uv pip install --python .venv/bin/python --no-deps -e .
 .venv/bin/python -m pip check
+.venv/bin/rl-stocks --help
 ```
+
+The editable install registers the `rl-stocks` console script from
+`rl_stocks.runtime.cli`. [CLI usage](cli.md) lists the current commands.
+`python -m rl_stocks.runtime.local` remains the compatibility entry.
 
 The lock script resolves runtime plus Yahoo/Alpaca/development extras and generates hashes for transitive packages. It uses `RL_UV_BIN` so a working project-local uv executable can replace a restricted Snap executable. Once generated, preserve/review `requirements.lock` in the repository and include it in runtime payloads and frozen bundles. Never label the direct-only `requirements.txt` as a fully resolved lock.
 

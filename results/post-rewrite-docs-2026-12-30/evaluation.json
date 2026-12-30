@@ -1,0 +1,10 @@
+{
+  "schema": "post-rewrite-docs-evaluation-v1",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "training_performed": false,
+  "development_evaluated": false,
+  "retired_test_access": false,
+  "performance_promotion": false,
+  "cli": "rl_stocks.runtime.cli:main",
+  "removed_files": ["improve.md"]
+}

@@ -55,6 +55,22 @@ Market features are normalized. Portfolio-state components remain raw scaled rat
 
 `dataset.json` stores feature schema/name order, normalizer, symbol/split episodes, ATR in executable units and a manifest with snapshot identity, source provenance/coverage, exact split boundaries, purge length, universe, weekly flag, override status and survivorship caveat. Loading checks the directory hash against exact canonical bytes.
 
+## Derived panel cache
+
+`build_panel(...)` in `data/panel_store.py` reads a verified `dataset.json`
+and writes a derived content-addressed cache under `data/panels/<sha>/`.
+The cache stores `manifest.json`, `bars.parquet`, `prices.npy`,
+`features.npy`, `masks.npy` and `cash_rate.npy`. `cash_rate` is unused
+zeros. Sessions on or after 2024-01-01 are rejected. Closed studies keep
+reading the original `dataset.json`; the panel identity is separate from
+the original dataset hash. Build or reload it with:
+
+```bash
+.venv/bin/rl-stocks build-panel data/datasets/DATASET_HASH
+```
+
+See [CLI usage](cli.md#derived-panel-cache).
+
 [Configured universes](sectors-universe.md) distinguish tradable symbols from context ETFs and retain dated sector metadata in the manifest. The default fixed ETF universe was selected retrospectively. Evaluations on these four liquid ETFs are not evidence about arbitrary current stock constituents or historical universe survival. Retain unsuccessful experiments and freeze research choices before opening the final test. Changing a feature schema or provider/feed requires a new dataset identity and new inference bundle.
 
 ## Historical-universe evidence is a separate gate

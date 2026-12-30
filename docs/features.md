@@ -2,6 +2,13 @@
 
 The default schema is `daily-indicators-v1`; adding completed weekly context produces `daily-indicators-v1-weekly`. The ordered names are part of the bundle contract. Features use the completed daily bar, available under its source's recorded availability assumption. Neither centered windows nor future bar values are used.
 
+`FeaturePipeline` in `features/pipeline.py` wraps the current `assemble()`
+families and keeps those names and values. `prefix_invariant(bars)` checks
+that a prefix recomputation matches the full series. Closed-study schemas
+stay unchanged. The default feature-set record is
+[`configs/feature_sets/daily_indicators_v1.json`](../configs/feature_sets/daily_indicators_v1.json).
+See [CLI usage](cli.md#platform-wrappers).
+
 | Feature | Implementation | Formula / scaling | Warmup |
 | --- | --- | --- | --- |
 | `return_1` | `features/price/indicators.py` | log(close_t / close_t-1) | One earlier close |

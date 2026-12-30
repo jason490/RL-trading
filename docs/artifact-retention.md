@@ -334,6 +334,14 @@ builders. Removed664 local pyc/pyo files (4,291,513 bytes), with source, budget
 ledger and plan.html hashes unchanged by deletion. No research evidence or
 recovery tools were removed. [Inventory and checks](../results/code-cleanup-2026-11-08/README.md).
 
+## Post-rewrite unused-file cleanup — 2026-12-30
+
+After documenting the rewrite commands, cleanup removed unused tracked
+`improve.md`. `plan.md`, `plan.html`, historical study scripts, closed-study
+results, the original dataset, the usage ledger, the frozen forward
+checkout, unique models and `.runtime` recovery records remain.
+[Inventory](../results/post-rewrite-docs-2026-12-30/cleanup.json).
+
 ## Pre-rewrite cleanup — 2026-12-30
 
 Before a later structural rewrite, cleanup promoted six unique December 30

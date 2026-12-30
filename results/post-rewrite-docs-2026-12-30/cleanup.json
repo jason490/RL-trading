@@ -1,0 +1,28 @@
+{
+  "schema": "post-rewrite-docs-cleanup-v1",
+  "training_performed": false,
+  "orders": false,
+  "colab_sessions_active": 0,
+  "removed": [
+    {
+      "path": "improve.md",
+      "sha256": "f5e27ced721a88aeec9bd3b6b34213002cbb468eadf62a977cb9da34321f07d8",
+      "bytes": 71596,
+      "reason": "unused root audit; no remaining guide, test or module reference"
+    }
+  ],
+  "absent": ["update.md"],
+  "retained": {
+    "plan.md": true,
+    "plan.html": true,
+    "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+    "panel": "data/panels/b1ba98f453c71351656707bb32f06e170cc7704eb5f7ad0a212237c7864e5e92",
+    "ledger": ".runtime/usage-ledger.json",
+    "forward_checkout": ".runtime/forward-source-dec30",
+    "forward_revision": "8e2f96de13c120d7ab5cd063f250789ceb0be78b",
+    "venv": ".venv",
+    "runtime_python": ".runtime/python",
+    "historical_scripts": true,
+    "runtime_recovery_records": true
+  }
+}

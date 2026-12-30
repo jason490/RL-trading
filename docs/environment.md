@@ -2,6 +2,11 @@
 
 `environment/trading/env.py` defines `TradingEnv(gymnasium.Env)`. It consumes already generated, local episodes plus a frozen normalizer. Reset/step contain no provider retrieval, authentication, provisioning or broker calls.
 
+`portfolio/gym_env.py` defines `PortfolioTradingEnv`, a subclass that keeps
+the same action space, holding contract and `TradingEnv` reset/step
+semantics. After reset and step it exposes `kernel.simulator` from
+`PortfolioKernel`. See [CLI usage](cli.md#platform-wrappers).
+
 ## Constructor
 
 `TradingEnv(episodes, normalizer, names, config=SimulationConfig(), random_start=False, episode_steps=None)` requires at least one episode, a matching ordered feature schema and a single chronological split. Training can choose random symbols/starts within training only. Evaluation creates one deterministic environment for each validation/test episode.

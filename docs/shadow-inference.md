@@ -5,6 +5,10 @@ record the active source version. Use its pinned checkout for this campaign
 if the main research checkout has changed. Do not register a new campaign
 merely to continue an existing one.
 
+`rl-stocks shadow` verifies that frozen checkout and registration without
+mutating them. Campaign prepare/run/report commands stay in this guide.
+See [CLI usage](cli.md#freeze-and-forward-checks).
+
 ## Purpose and limits
 
 This workflow freezes existing research policies and observes their decisions on

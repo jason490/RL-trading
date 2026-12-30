@@ -5,6 +5,17 @@ Last completed comparison on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Post-rewrite usage docs and unused-file cleanup · December 30
+
+Getting-started and category guides now document the unified `rl-stocks`
+CLI, derived panel cache and rewrite wrappers. Unused tracked `improve.md`
+was removed. Closed study results are unchanged. No Colab allocation,
+fitting, promotion or orders. The last completed comparison remains the
+failed seed-11 open-hold screen.
+
+[Cleanup record](post-rewrite-docs-2026-12-30/README.md) ·
+[CLI usage](../docs/cli.md).
+
 ## Section 8 structural rewrite · December 30
 
 Engineering evidence, not a new trading result. Closed studies were

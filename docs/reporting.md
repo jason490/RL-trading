@@ -20,7 +20,7 @@ HTML embeds Plotly JavaScript when available rather than relying on a third-part
 ## Comparisons
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local compare artifacts/runs --output artifacts/comparison.html
+.venv/bin/rl-stocks compare artifacts/runs --output artifacts/comparison.html
 ```
 
 The comparison reads only run metadata under `runs/*/metadata.json`. It groups by dataset, simulation config, requested transition budget, smoke/long mode and selection metric. Per algorithm/group it lists completed/failed runs, seeds, mean selected validation score and sample standard deviation if more than one completed score exists. A single seed has no variability estimate. All run metadata remains visible, including failures.
