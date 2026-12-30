@@ -35,6 +35,16 @@ historical coverage before a separate comparison. Track missing inputs and
 unusual values as data warnings. To tell whether accuracy has deteriorated,
 compare recorded predictions with subsequently observed outcomes.
 
+### Execution and sector audit
+
+[Verified on December 30](../results/sector-diagnostics-2026-12-29/README.md).
+Thirty-one of roughly 37 flat closes per additional stock followed the
+holding limit on average. The policy switched requested direction fewer
+than eight times. Leave the mandatory exit intact. A penalty on voluntary
+reversals alone misses the main source of flat closes. Investigate whether
+a model can learn when retaining market exposure improves the contribution
+over holding across many dates. Keep the strongest day and month checks.
+
 ## Earlier plan · December 28
 
 1. **Check whether the model can flag its own errors.** [Completed](../results/forecast-reliability-2026-12-28/README.md)

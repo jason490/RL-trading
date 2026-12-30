@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 29 sector and stock comparison](sector-diagnostics-2026-12-29/README.md)
+checks all 111 assets and execution histories, with a [ticker table](sector-diagnostics-2026-12-29/symbols.csv)
+and a separate test of sector information in SAC.
+
 [December 29 lagged VIX](vix-risk-2026-12-29/README.md) improved on
 volatility alone and failed the stronger downside comparison.
 

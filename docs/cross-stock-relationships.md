@@ -1,23 +1,33 @@
 # Cross-stock relationships
 
-## Current policy and new optional component
+## Which models have sector information?
 
-Current accepted policies trade one symbol per episode. Shared weights can learn
-patterns common across stocks, but their21-field observations do not contain a
-synchronized stock panel, peer returns or pairwise correlations. Adding stocks to
-the training pool does not by itself expose contemporaneous relationships.
-Earlier SPY-context experiments failed their fixed gates; they remain closed.
+See the [matched sector analysis](sector-diagnostics.md) to separate the
+inputs a model receives, its reaction to them and the returns it earned.
+
+* Basic SAC and PPO operate on the current symbol and account. Training
+  shared weights across symbols does not expose prices of other stocks.
+* Separated ridge also observes synchronized averages of overnight and
+  intraday moves in the original 26 instruments. Those averages omit
+  sector identity. Grouping its performance by sector is a reporting step.
+* Combined SAC uses 55 measurements from 11 sector ETFs, including SPY-relative
+  returns and cross-sector ranks. It has no issuer-sector labels. Exchanging
+  two sector blocks [changed the direction of 17.67% of requests](../results/sector-diagnostics-2026-12-29/README.md#can-a-model-tell-sectors-apart)
+  across the frozen policies. This measures sensitivity on historical
+  observations. Whether the changes help on subsequent dates remains open.
+
+## Optional correlations
 
 `features/market/relationships.py` now implements a separate, disabled component:
 
 | Coordinate | Meaning |
 | --- | --- |
-| stock_market_correlation_20 | Pearson correlation of20 completed daily log returns with SPY |
+| stock_market_correlation_20 | Pearson correlation of 20 completed daily log returns with SPY |
 | stock_sector_correlation_20 | Same calculation against an explicitly supplied sector proxy |
-| sector_return_20 | Sum of the sector proxy's20 log returns |
-| relative_sector_return_20 | Stock minus sector20-session log return |
+| sector_return_20 | Sum of the sector proxy's 20 log returns |
+| relative_sector_return_20 | Stock minus sector 20-session log return |
 
-Twenty returns require21 aligned closes. Split factors make returns continuous
+Twenty returns require 21 aligned closes. Split factors make returns continuous
 when raw corporate-action bars are used. Exact session windows must agree across
 stock, market and sector. Every contributing bar must be available at decision
 time. Known gaps or constant-return series produce missing readiness, not a zero

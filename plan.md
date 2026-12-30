@@ -8,8 +8,9 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 
 Start with the [current research plan](docs/model-roadmap.md#current-plan--december-29)
 for the next comparison and stopping criteria. Verify the original frozen
-shadow campaign independently of new model research. First investigate the
-gap between requested and executed positions in the matched simulations.
+shadow campaign independently of new model research. The [sector and execution audit](results/sector-diagnostics-2026-12-29/README.md)
+verified 1,665 accounts. The main weakness is concentration in June 2020.
+The leading model failed the drawdown limit on the original panel.
 
 ### Recent studies
 

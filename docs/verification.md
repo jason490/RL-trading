@@ -6,6 +6,17 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Sector and execution audit · December 30, 2026
+
+[December 29 results](../results/sector-diagnostics-2026-12-29/README.md)
+reproduced across two local replays of 15 model and seed combinations.
+All 1,665 account paths and 137 group summaries agreed. The sector
+sensitivity check reproduced all 55 swaps per seed. All 375 focused tests
+passed again on December 30. Chromium verified the offline report on desktop
+and mobile, including group selection, filtering and individual results.
+The last checked Colab CPU kernel used Python 3.13.18. This diagnostic
+required no Colab allocation.
+
 ## SwingTrend comparison — 2026-12-27
 
 The [SwingTrend comparison](../results/swingtrend-2026-12-27/README.md)

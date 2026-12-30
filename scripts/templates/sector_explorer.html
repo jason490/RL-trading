@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matched returns by stock and sector</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#172c43;background:#f6f8fc;--muted:#465f76;--line:#dbe3ec;--accent:#07665e}
+*{box-sizing:border-box}body{margin:0}main{max-width:1230px;padding:26px 28px 54px;margin:auto}
+header{padding:12px 0 16px;border-bottom:1px solid #c7d5df}
+small,.tag{font-size:.77rem;color:var(--muted);font-weight:670;letter-spacing:.035em}
+.tag{color:var(--accent);text-transform:uppercase;letter-spacing:.11em}
+h1,h2,p{margin:0}h1{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;letter-spacing:-.04em;line-height:1.2;margin:7px 0}
+p{color:var(--muted)}h2{font-size:1.25rem;letter-spacing:-.02em;margin:2px 0 5px}
+nav,.filters,.title{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+nav{margin:22px 0 16px;gap:7px}
+button,input,select{border:1px solid #a6b8c9;border-radius:7px;color:inherit;background:white;font:inherit;padding:8px 12px;min-height:42px}
+button,select{cursor:pointer}button:hover{background:#e8f3f3}button[aria-pressed=true]{background:#0d384f;color:white;border-color:#0d384f}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #efae5a;outline-offset:2px}
+label{display:grid;gap:4px;color:var(--muted);font-size:.85rem;font-weight:600}label>*{font-size:.95rem;color:#162e43;font-weight:500}
+input{max-width:155px}.filters{margin:12px 0 16px}
+#summary{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.stat{padding:14px 17px;background:white}.stat span,.stat b{display:block}.stat span{font-size:.82rem;color:var(--muted)}
+.stat b{font-weight:650;font-size:1.55rem;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+.title{align-items:baseline;justify-content:space-between;margin:22px 0 9px}
+.frame{overflow:auto;background:white;border:1px solid var(--line);border-radius:9px}
+table{border-collapse:separate;border-spacing:0;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:.91rem}
+th,td{text-align:right;padding:11px;border-bottom:1px solid #e8edf1}
+th{color:#465f76;background:#f0f4f7;font-size:.8rem;font-weight:620}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;z-index:1;background:#fff;font-weight:650}
+th:first-child{background:#f0f4f7}tr:last-child td{border-bottom:0}tr:hover td{background:#f0f6fa}
+td.high{font-weight:760;color:#135652;background:#e6f4f0}.gain{color:#03675d}.loss{color:#a4431b}
+td.pick{background:#ebf2fa;font-weight:670}td button{border:0;background:transparent;color:#154d76;min-height:26px;text-decoration:underline;text-underline-offset:3px;padding:0 3px}
+.note{font-size:.85rem;color:var(--muted);margin:10px 0 0}.foot{padding-top:16px;border-top:1px solid #c7d5df;margin-top:22px;font-size:.9rem}
+[hidden]{display:none!important}
+@media(max-width:720px){main{padding:15px 14px 28px}#summary{grid-template-columns:repeat(2,1fr)}.stat{padding:10px}.filters{gap:8px}th,td{padding:8px}nav button{flex:auto;font-size:.9rem}p{font-size:.9rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="tag">Research · 2 Jan 2018 to 2 Dec 2020</div>
+<h1>Where did the models beat holding?</h1>
+<p>Net total returns on separate $100,000 accounts. Each result averages three seeds, with fees, impact and short borrowing included.</p>
+</header>
+<nav aria-label="Comparison groups">
+<button data-panel="transfer" aria-pressed="true">85 additional stocks</button>
+<button data-panel="original" aria-pressed="false">22 original stocks</button>
+<button data-panel="etfs" aria-pressed="false">4 ETFs</button>
+</nav>
+<section id="summary" aria-live="polite"></section>
+<p class="note" id="scope"></p>
+<div class="filters">
+<label>Focus model<select id="focus"></select></label>
+<label id="sectorLabel">Sector<select id="sector"></select></label>
+<label>Find a ticker<input type="search" id="ticker" autocomplete="off" placeholder="e.g. MSFT"></label>
+<label>Order by<select id="sort"><option value="excess">Lead over holding</option><option value="without_june">Lead without June</option><option value="net">Net return</option><option value="ticker">Ticker A–Z</option></select></label>
+</div>
+<section id="sectorView">
+<div class="title"><h2>Sector averages</h2><small>Choose a sector to filter the stocks below</small></div>
+<div class="frame" id="sectorTable"></div>
+</section>
+<div class="title"><h2 id="stockTitle">Stock comparison</h2><small id="count" aria-live="polite"></small></div>
+<div class="frame" id="assetTable"></div>
+<p class="note">Green shading marks the highest net return in each row, including holding. The last two columns show the focus model's lead in percentage points. The June check removes that month's contribution to excess and leaves later trades unchanged.</p>
+<div class="title"><h2 id="detailTitle">Account detail</h2><small>Select a ticker above</small></div>
+<div class="frame" id="details"></div>
+<p id="detailNote" class="note"></p>
+<p class="foot"><b>How to read this.</b> L/S permits long or short requests. The other variants can also request cash. Separated ridge uses individual and panel overnight and intraday returns. All model variants use the same execution constraints. Every account continues through the three annual folds. Short contribution includes the mark on open positions.</p>
+<p class="note">The additional stocks were excluded from model fitting. All groups share market dates. Sectors are retrospective research categories. Rankings describe this sample and must never be used to switch models by stock. No model passed independent prospective confirmation.</p>
+</main>
+<script type="application/json" id="source">__AUDIT__</script>
+<script>
+"use strict";
+const {labels,groups,rows,seeds}=JSON.parse(document.querySelector("#source").textContent);
+const $=id=>document.getElementById(id), arms=Object.keys(labels).filter(x=>x!=="holding");
+let panel="transfer", selected="DE";
+const title=s=>s.replaceAll("_"," ").replace(/^./,x=>x.toUpperCase());
+const pct=v=>v.toFixed(2)+"%", pp=v=>(v>0?"+":"")+v.toFixed(2), sign=v=>v>=0?"gain":"loss";
+const focus=()=>$("focus").value;
+function tag(kind,txt,cls){
+  const node=document.createElement(kind);
+  if(txt!==undefined)node.textContent=txt;
+  if(cls)node.className=cls;
+  return node;
+}
+function control(name,callback){
+  const b=tag("button",name);b.addEventListener("click",callback);return b;
+}
+function table(id,columns,body){
+  const t=tag("table"),head=t.createTHead().insertRow(), lines=t.createTBody();
+  for(const name of columns){const h=tag("th",name);h.scope="col";head.append(h);}
+  for(const cells of body){
+    const tr=lines.insertRow();
+    for(const entry of cells){
+      const td=tr.insertCell();
+      if(entry instanceof Node)td.append(entry);
+      else if(Array.isArray(entry)){td.textContent=entry[0];td.className=entry[1];}
+      else td.textContent=entry;
+    }
+  }
+  $(id).replaceChildren(t);
+}
+function options(){
+  $("sector").replaceChildren(new Option("All sectors",""));
+  for(const k of Object.keys(groups).filter(x=>x.startsWith(panel+"/"))){
+    $("sector").add(new Option(title(k.split("/")[1]),k));
+  }
+  $("sectorLabel").hidden=$("sectorView").hidden=panel==="etfs";
+}
+function comparison(id,keys,sectors){
+  const columns=[sectors?"Sector":"Ticker",...Object.values(labels),"Lead","Excl. Jun"];
+  const lines=keys.map(key=>{
+    const candidates=rows[key], r=candidates[focus()];
+    const values=[...arms.map(a=>candidates[a].net),r.holding], best=Math.max(...values);
+    const button=sectors?control(title(key.split("/")[1]),()=>{
+      $("sector").value=key;$("ticker").value="";render();
+      $("stockTitle").scrollIntoView({block:"start"});
+    }):control(key,()=>{selected=key;detail();$("detailTitle").scrollIntoView({block:"center"});});
+    return [button,...values.map(v=>[pct(v),v===best?"high":""]),[pp(r.excess),sign(r.excess)],
+            [pp(r.without_june),sign(r.without_june)]];
+  });
+  table(id,columns,lines);
+}
+function detail(){
+  if(!selected){
+    $("details").replaceChildren();$("detailTitle").textContent="No matching ticker";
+    $("detailNote").textContent="Clear the ticker filter or select another group.";return;
+  }
+  const group=Object.keys(groups).find(k=>k.startsWith(panel+"/")&&groups[k].includes(selected));
+  $("detailTitle").textContent=selected+(group?" · "+title(group.split("/")[1]):" · Broad ETF");
+  const lines=arms.map(a=>{
+    const r=rows[selected][a];
+    return [[labels[a],a===focus()?"pick":""],...r.seed_net.map(pct),pct(r.net),
+            [pp(r.excess),sign(r.excess)],pct(r.drawdown),pp(r.short),"$"+Math.round(r.costs).toLocaleString("en-US")];
+  });
+  const r=rows[selected][focus()];
+  lines.push(["Hold","—","—","—",pct(r.holding),"0.00",pct(r.holding_drawdown),"—","—"]);
+  table("details",["Model",...seeds.map(s=>"Seed "+s),"Mean","Lead (pp)","Drawdown","Short (pp)","Mean costs"],lines);
+  $("detailNote").textContent=labels[focus()]+" beat holding in "+r.seed_net.filter(x=>x>r.holding).length+
+    " of 3 seeds. Annual net returns vs holding for 2018, 2019 and partial 2020 were "+
+    Object.values(r.annual).map(x=>pct(x[0])+" vs "+pct(x[1])).join(", ")+".";
+}
+function render(){
+  const arm=focus(), group=$("sector").value||panel, r=rows[group][arm];
+  const metrics=[["Mean return",pct(r.net)],["Holding",pct(r.holding)],["Lead over holding",pp(r.excess)+" pp"],["Ahead in all seeds",r.ahead_all+" / "+r.n]];
+  $("summary").replaceChildren(...metrics.map(([name,value])=>{
+    const div=tag("div",undefined,"stat");div.append(tag("span",name),tag("b",value));return div;
+  }));
+  $("scope").textContent=labels[arm]+" · "+(group===panel?"Selected group":title(group.split("/")[1]))+
+    " · The three-seed mean beat holding on "+r.ahead+" of "+r.n+". Ticker search filters the table only.";
+  const order=$("sort").value, search=$("ticker").value.trim().toUpperCase();
+  function sortKeys(a,b){return order==="ticker"?a.localeCompare(b):rows[b][arm][order]-rows[a][arm][order]||a.localeCompare(b);}
+  comparison("sectorTable",Object.keys(groups).filter(s=>s.startsWith(panel+"/")).sort(sortKeys),true);
+  const keys=groups[group].filter(s=>s.includes(search)).sort(sortKeys);
+  $("count").textContent=keys.length+" of "+groups[group].length+" shown";
+  $("stockTitle").textContent=panel==="etfs"?"ETF comparison":"Stock comparison";
+  comparison("assetTable",keys,false);
+  if(!keys.includes(selected))selected=keys[0];detail();
+}
+for(const a of arms)$("focus").add(new Option(labels[a],a));
+$("focus").value="directional-separated";
+for(const b of document.querySelectorAll("nav button"))b.addEventListener("click",()=>{
+  panel=b.dataset.panel;
+  for(const item of document.querySelectorAll("nav button"))item.setAttribute("aria-pressed",String(item===b));
+  $("ticker").value="";options();render();
+});
+for(const id of ["focus","sector","sort"])$(id).addEventListener("change",render);
+$("ticker").addEventListener("input",render);
+options();render();
+</script>
+</body>
+</html>

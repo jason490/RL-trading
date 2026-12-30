@@ -1,0 +1,15 @@
+{
+  "schema": "sector-diagnostics-v1",
+  "purpose": "Descriptive sensitivity and breadth audits. No fitting, selection, or promotion. Retrospective classifications are for reporting only.",
+  "period": ["2018-01-02", "2020-12-02"],
+  "seeds": [11, 23, 37],
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "universe_sha256": "27974f5ca09e5aae80c9e9b5d5467eefb2e2efdeaf8db024217f5a20436940b9",
+  "source_sha256": "d979068385258d83303253e4dd571ac8e1e060fcd5bb6a920da526fb7e634fd9",
+  "recipe_sha256": "e3f858693bfc49611d78054ffcea455b7f595e50a7f9c0a5935d1baf0e4cbd01",
+  "arms": ["one", "cash-daily", "directional-daily", "cash-separated", "directional-separated"],
+  "comparisons": "All five ridge variants previously replayed on the same 111 assets. Verify path checksums before aggregation. Compare equal-weight net returns across seeds, each of four ETFs, original and transfer stocks separately, and all 11 sector groups on both panels. Include holding in every ranking. No switching among observed winners.",
+  "sensitivity": "Mean matched excess after excluding each individual instrument and retrospective sector, without refitting. Report losses and gains outside the strongest month and previously identified June 11 and June 2020. Remove contributions only, leaving later inventory unchanged. Include year-by-year returns on opening equity, seed agreement, drawdown, exposure, short attribution and costs.",
+  "execution": "Check all matched requests, closing inventory, protections, rejections, switches and fees including borrow. Reconcile contributions to total modeled costs. No counterfactual savings claim.",
+  "sector_probe": "Three combined SAC bundles. Use only train rows with all 11 proxies ready in 2019 and 2020 through December 2. Hold flat account state, symbol inputs and market benchmark fixed. Swap each unordered pair of complete five-channel raw sector blocks before frozen normalization. Compare absolute signed exposure differences, sign flips and protection changes. For every pair use a disjoint third and fourth sector swap to check nonadditivity across two pairs. Verify a double swap leaves predictions unchanged. Report all pairs and seeds, no trade replay or forecasting claim."
+}
