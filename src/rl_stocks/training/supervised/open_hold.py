@@ -73,7 +73,8 @@ def replay_supervised(episode, models, *, development=False):
     bars = [Bar(**b) for b in episode["bars"]]
     rows = []
     for i, (before, after) in enumerate(zip(bars, bars[1:])):
-        model = models if development else models[int(before.session[:4])]
+        year = int(before.session[:4])
+        model = models if development else models[year if year in models else 2018]
         action = action_from_forecast(forecast(model, episode["features"][i]))
         row = sim.advance(action, before, after, episode["atr"][i])
         row["session"] = after.session

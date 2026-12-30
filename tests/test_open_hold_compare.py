@@ -7,7 +7,8 @@ from rl_stocks.environment.execution.open_hold import OpenHoldConfig, open_hold_
 from rl_stocks.environment.execution.simulator import SimulationConfig, Simulator
 from rl_stocks.environment.observations.state import portfolio_state
 from rl_stocks.evaluation.open_hold_compare import passes, protocol, select_checkpoint
-from rl_stocks.training.supervised.open_hold import action_from_forecast, fit_ridge, forecast
+from rl_stocks.training.supervised.open_hold import (
+    action_from_forecast, fit_ridge, forecast, replay_supervised)
 
 
 def bar(day, close=100.):
@@ -59,6 +60,19 @@ def test_ridge_actions_follow_the_declared_sign_rule():
     assert action_from_forecast(0.2)[0] == 1.0
     assert action_from_forecast(-0.2)[0] == -1.0
     assert action_from_forecast(0.0)[0] == 0.0
+    episode = dict(
+        symbol="ABC",
+        bars=[dict(symbol=b.symbol, session=b.session, open_time=b.open_time,
+                   event_time=b.event_time, available_time=b.available_time,
+                   retrieved_time=b.retrieved_time, provider=b.provider, feed=b.feed,
+                   revision=b.revision, open=b.open, high=b.high, low=b.low,
+                   close=b.close, volume=b.volume)
+              for b in (bar(0), bar(1), bar(2))],
+        features=[[0.1, 0.2, 1.0, 1.0, 50.0, 0.02, 1.0] for _ in range(3)],
+        atr=[2., 2., 2.])
+    episode["bars"][0]["session"] = "2017-12-29"
+    replay = replay_supervised(episode, {2018: model, 2019: model, 2020: model})
+    assert len(replay["rows"]) == 2
 
 
 def test_protocol_and_screen_gates_are_frozen():
