@@ -10,6 +10,12 @@ can provide independent confirmation.
 
 ## Current plan · December 29
 
+The [sector and execution audit](../results/sector-diagnostics-2026-12-29/README.md)
+found 30.68 mandatory exits per additional stock and only 7.63 changes of
+requested direction. Step 3 tests [whole-trade policy trees](policy-trees.md)
+on fixed 20-session cycles. The [forward observation](../results/forward-shadow-2026-12-30/README.md)
+remains separate.
+
 The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)
 leads the recent matched simulations on mean return. Its three-seed average beat
 holding on 61 of 85 additional stocks (71.8%). All three seeds beat holding on

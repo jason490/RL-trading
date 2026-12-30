@@ -11,6 +11,8 @@ for the next comparison and stopping criteria. The [original frozen policies](re
 have a separate registration. The first warmup check failed on missing closes. The [sector and execution audit](results/sector-diagnostics-2026-12-29/README.md)
 verified 1,665 accounts. The main weakness is concentration in June 2020.
 The leading model failed the drawdown limit on the original panel.
+The next [direct policy comparison](docs/policy-trees.md) scores all
+17 combinations of cash or direction and independent protection choices.
 
 ### Recent studies
 

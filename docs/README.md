@@ -7,6 +7,7 @@ Read [architecture](architecture.md), [setup](setup.md), [data providers](provid
 | Category | Guide | What it covers |
 | --- | --- | --- |
 | Model research roadmap | [Current plan and completed steps](model-roadmap.md) | Forecast reliability, new model comparisons, optional inputs and prospective confirmation |
+| Direct policy learning | [Whole-trade policy trees](policy-trees.md) | Exposure and protective action scores, 20-session cycles and concentration checks |
 | Strategy inputs | [Daily and intraday measurements](strategy-inputs.md) | Optional EMA/SMI fields, confirmed pivots and intraday data needs |
 | Stock transfer | [Frozen replay on additional stocks](stock-transfer.md) | Same dates, new symbols, fixed market context and matched holding |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |
