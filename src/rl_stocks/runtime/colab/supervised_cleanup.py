@@ -12,6 +12,28 @@ from rl_stocks.core.files import write_once
 from rl_stocks.inference.bundle import checksum
 
 
+MODEL_DIRECTORIES = {
+    "breadth-risk": "breadth",
+    "direction-classifiers": "classifiers",
+    "downside-risk": "downside",
+    "eligible-carry": "carry",
+    "ema-smi": "momentum",
+    "holding-horizon": "horizon",
+    "panel-payoffs": "panel",
+    "payoff-distribution": "distribution",
+    "payoff-trees": "payoff_trees",
+    "peer-payoffs": "peer",
+    "policy-trees": "policy_trees",
+    "position-payoffs": "payoffs",
+    "robust-panel": "robust",
+    "sector-leads": "sector_leads",
+    "session-risk": "session_risk",
+    "session-trees": "session_trees",
+    "swingtrend": "swing",
+    "vix-risk": "vix_risk",
+}
+
+
 def verify_upload(root, folder, binding):
     upload = folder / "upload.tar.gz"
     if upload.is_symlink() or checksum(upload) != binding["upload_sha256"]:
@@ -98,8 +120,7 @@ def audit(root, report_path):
             or accepted["archive_sha256"] != checksum(folder / "artifacts.tar.gz")
             or accepted["completion"]["files"] != report["model_files"] or not report["model_files"]):
         raise ValueError("verified training, replay, download and shutdown required")
-    subdir = {"policy-trees": "policy_trees", "vix-risk": "vix_risk", "payoff-trees": "payoff_trees", "breadth-risk": "breadth", "session-trees": "session_trees", "session-risk": "session_risk", "swingtrend": "swing", "ema-smi": "momentum", "robust-panel": "robust", "panel-payoffs": "panel", "holding-horizon": "horizon", "peer-payoffs": "peer", "eligible-carry": "carry", "position-payoffs": "payoffs", "downside-risk": "downside",
-              "payoff-distribution": "distribution", "direction-classifiers": "classifiers"}[rows[0]["kind"]]
+    subdir = MODEL_DIRECTORIES[rows[0]["kind"]]
     retained = folder / "retrieved/artifacts"
     for name, value in report["model_files"].items():
         if Path(name).name != name or checksum(retained / subdir / name) != value:

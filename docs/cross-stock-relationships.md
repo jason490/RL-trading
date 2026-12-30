@@ -4,6 +4,8 @@
 
 See the [matched sector analysis](sector-diagnostics.md) to separate the
 inputs a model receives, its reaction to them and the returns it earned.
+The [sector forecast study](sector-leads.md) tests whether a sector ETF's
+future return is easier to predict when other sectors' prices are known.
 
 * Basic SAC and PPO operate on the current symbol and account. Training
   shared weights across symbols does not expose prices of other stocks.

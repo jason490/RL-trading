@@ -16,7 +16,7 @@ requested direction. Step 3 tests [whole-trade policy trees](policy-trees.md)
 on fixed 20-session cycles. Steps 3 and 4 [closed on December 30](../results/policy-trees-2026-12-30/README.md).
 All seeds failed. Only four of 11 sector winners carried over to other
 stocks. Before placing any weight on sector differences, measure whether
-information across sector ETFs predicts future outcomes beyond a market
+[information across sector ETFs](sector-leads.md) predicts future outcomes beyond a market
 and own-sector model. The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 

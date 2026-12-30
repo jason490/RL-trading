@@ -37,6 +37,7 @@ def main():
         from rl_stocks.training.supervised.peer_spec import PAYLOAD as PEER_PAYLOAD
         from rl_stocks.training.supervised.policy_trees_spec import PAYLOAD as POLICY_PAYLOAD
         from rl_stocks.training.supervised.robust_spec import PAYLOAD as ROBUST_PAYLOAD
+        from rl_stocks.training.supervised.sector_leads_spec import PAYLOAD as LEADS_PAYLOAD
         from rl_stocks.training.supervised.session_risk_spec import PAYLOAD as SESSION_RISK_PAYLOAD
         from rl_stocks.training.supervised.swing_spec import PAYLOAD as SWING_PAYLOAD
         from rl_stocks.training.supervised.vix_risk_spec import PAYLOAD as VIX_RISK_PAYLOAD
@@ -47,6 +48,7 @@ def main():
                   ROBUST_PAYLOAD: "carry_runner", PANEL_PAYLOAD: "carry_runner", PEER_PAYLOAD: "carry_runner",
                   SESSION_RISK_PAYLOAD: "session_risk_runner", VIX_RISK_PAYLOAD: "vix_risk_runner",
                   SWING_PAYLOAD: "carry_runner", POLICY_PAYLOAD: "policy_trees_runner",
+                  LEADS_PAYLOAD: "sector_leads_runner",
                   MOMENTUM_PAYLOAD: "carry_runner", HORIZON_PAYLOAD: "carry_runner"}.get(payload, "direction_runner")
         if os.environ.get("RL_PAYOFF_TREES"):
             from rl_stocks.training.supervised.payoff_trees_spec import PROTOCOL
