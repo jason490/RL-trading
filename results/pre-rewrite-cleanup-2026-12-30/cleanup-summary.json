@@ -1,0 +1,651 @@
+{
+  "colab_sessions_active": 0,
+  "copied_claims": [
+    {
+      "bytes": 654,
+      "from": ".runtime/open-hold-src/.runtime/open-hold-compare-v1-claim.json",
+      "sha256": "cf8019b898e3e4ee848d9a35f81292ef90d527571ebd39fce609d6133e56619d",
+      "to": ".runtime/open-hold-compare-v1-claim.json"
+    },
+    {
+      "bytes": 655,
+      "from": ".runtime/open-hold-src-v2/.runtime/open-hold-compare-v2-claim.json",
+      "sha256": "96716dc69f8cd260b3e964ec3beb5f97ead4dcc463cefeffb2e6d0709285f5d3",
+      "to": ".runtime/open-hold-compare-v2-claim.json"
+    },
+    {
+      "bytes": 655,
+      "from": ".runtime/open-hold-src-v3/.runtime/open-hold-compare-v3-claim.json",
+      "sha256": "2438698313be99c17b523582d7c48ce85594553eec7869c3fc228699d396b093",
+      "to": ".runtime/open-hold-compare-v3-claim.json"
+    },
+    {
+      "bytes": 655,
+      "from": ".runtime/open-hold-src-v4/.runtime/open-hold-compare-v4-claim.json",
+      "sha256": "ed07fbf2aa50c1a85ddeda800fc0fe238c0c4ccfeb281875d149e7562770359e",
+      "to": ".runtime/open-hold-compare-v4-claim.json"
+    },
+    {
+      "bytes": 657,
+      "from": ".runtime/execution-gap-src/.runtime/execution-gap-v1-claim.json",
+      "sha256": "7e98725d5176103b16a9d916d543ae8aaab4d7d63e48705add25232f9266fbab",
+      "to": ".runtime/execution-gap-v1-claim.json"
+    },
+    {
+      "bytes": 656,
+      "from": ".runtime/execution-gap-src-v2/.runtime/execution-gap-v2-claim.json",
+      "sha256": "59108d161f20478cd99aebc6e59a391b662d2498b7ac16546829dd205a26a830",
+      "to": ".runtime/execution-gap-v2-claim.json"
+    }
+  ],
+  "copied_recovery": [
+    {
+      "files": 4,
+      "from": ".runtime/open-hold-src/.runtime/rl-stocks-cpu-6c1394db6b15",
+      "to": ".runtime/rl-stocks-cpu-6c1394db6b15"
+    },
+    {
+      "files": 4,
+      "from": ".runtime/open-hold-src-v2/.runtime/rl-stocks-cpu-e211eb88ad85",
+      "to": ".runtime/rl-stocks-cpu-e211eb88ad85"
+    },
+    {
+      "files": 4,
+      "from": ".runtime/open-hold-src-v3/.runtime/rl-stocks-cpu-6370961bba71",
+      "to": ".runtime/rl-stocks-cpu-6370961bba71"
+    },
+    {
+      "files": 4,
+      "from": ".runtime/open-hold-src-v4/.runtime/rl-stocks-cpu-a351f82bbfe0",
+      "to": ".runtime/rl-stocks-cpu-a351f82bbfe0"
+    },
+    {
+      "files": 4,
+      "from": ".runtime/execution-gap-src/.runtime/rl-stocks-cpu-11999f040c86",
+      "to": ".runtime/rl-stocks-cpu-11999f040c86"
+    },
+    {
+      "files": 4,
+      "from": ".runtime/execution-gap-src-v2/.runtime/rl-stocks-cpu-415df26516fa",
+      "to": ".runtime/rl-stocks-cpu-415df26516fa"
+    }
+  ],
+  "forward_head": "8e2f96de13c120d7ab5cd063f250789ceb0be78b",
+  "kept": [
+    ".runtime/usage-ledger.json",
+    ".runtime/python",
+    ".runtime/forward-source-dec30",
+    ".venv",
+    "data/",
+    "artifacts/colab/rl-stocks-cpu-4f2bbd67c096/upload.tar.gz",
+    "artifacts/colab/rl-stocks-cpu-5cf97c89f1b7/upload.tar.gz",
+    "non-exact checkpoint archives",
+    "artifacts.tar.gz acceptance archives",
+    "tracked source, results, docs and configs"
+  ],
+  "logical_bytes_removed": 3340749899,
+  "observed_free_space_delta_bytes": 1623347200,
+  "promoted_sessions": [
+    {
+      "bytes": 49440154,
+      "files": 5,
+      "from": ".runtime/open-hold-src/artifacts/colab/rl-stocks-cpu-6c1394db6b15",
+      "to": "artifacts/colab/rl-stocks-cpu-6c1394db6b15"
+    },
+    {
+      "bytes": 49453844,
+      "files": 5,
+      "from": ".runtime/open-hold-src-v2/artifacts/colab/rl-stocks-cpu-e211eb88ad85",
+      "to": "artifacts/colab/rl-stocks-cpu-e211eb88ad85"
+    },
+    {
+      "bytes": 49453295,
+      "files": 5,
+      "from": ".runtime/open-hold-src-v3/artifacts/colab/rl-stocks-cpu-6370961bba71",
+      "to": "artifacts/colab/rl-stocks-cpu-6370961bba71"
+    },
+    {
+      "bytes": 66602,
+      "files": 8,
+      "from": ".runtime/open-hold-src-v4/artifacts/colab/rl-stocks-cpu-a351f82bbfe0",
+      "to": "artifacts/colab/rl-stocks-cpu-a351f82bbfe0"
+    },
+    {
+      "bytes": 49440775,
+      "files": 5,
+      "from": ".runtime/execution-gap-src/artifacts/colab/rl-stocks-cpu-11999f040c86",
+      "to": "artifacts/colab/rl-stocks-cpu-11999f040c86"
+    },
+    {
+      "bytes": 49546257,
+      "files": 9,
+      "from": ".runtime/execution-gap-src-v2/artifacts/colab/rl-stocks-cpu-415df26516fa",
+      "to": "artifacts/colab/rl-stocks-cpu-415df26516fa"
+    }
+  ],
+  "protected_sha256": {
+    ".runtime/usage-ledger.json": "a02118084e5dca14c9b1a7fc4942166afea655a2598e61f003629a3c3deeeb75",
+    "artifacts/colab/rl-stocks-cpu-4f2bbd67c096/upload.tar.gz": "9705fbda40da87929a2a85073e60dd8d968a723237c137214a679f9690fdea81",
+    "artifacts/colab/rl-stocks-cpu-5cf97c89f1b7/upload.tar.gz": "301e87fc454a7579d4090f3572f85807ac57e7143e24a9043ea8e3473c08710c",
+    "data/datasets/cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b/dataset.json": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+    "plan.html": "26c4bf4b910013bf47231d47b74ccf82ece9fe05296cd5eefddccc300d3a365f",
+    "results/execution-gap-2026-12-30/replay.json": "fb683c143a6b7b329b2098719c0ccea82d01d02ecfeecf9112144e2c19cfc873",
+    "results/expanded-transfer-2026-12-30/replay.json": "646bbfe720b34f39fee191071af7e88e5b58c1226ea4b07b79c32965e3fff47a",
+    "results/open-hold-compare-2026-12-30/evaluation.json": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c"
+  },
+  "protected_unchanged": true,
+  "removed_caches": [
+    {
+      "bytes": 3806651,
+      "files": 442,
+      "kind": "pycache",
+      "path": "tests/__pycache__"
+    },
+    {
+      "bytes": 1665050,
+      "files": 251,
+      "kind": "pycache",
+      "path": "scripts/__pycache__"
+    },
+    {
+      "bytes": 7471,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/risk/__pycache__"
+    },
+    {
+      "bytes": 672,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/td3/__pycache__"
+    },
+    {
+      "bytes": 10946,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/sac/__pycache__"
+    },
+    {
+      "bytes": 14615,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/recurrent_sac/__pycache__"
+    },
+    {
+      "bytes": 10494,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/ppo/__pycache__"
+    },
+    {
+      "bytes": 4955,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/tqc/__pycache__"
+    },
+    {
+      "bytes": 9580,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/crossq/__pycache__"
+    },
+    {
+      "bytes": 13638,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/registry/__pycache__"
+    },
+    {
+      "bytes": 10533,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/recurrent_ppo/__pycache__"
+    },
+    {
+      "bytes": 155,
+      "files": 1,
+      "kind": "pycache",
+      "path": "src/rl_stocks/rl/__pycache__"
+    },
+    {
+      "bytes": 32927,
+      "files": 8,
+      "kind": "pycache",
+      "path": "src/rl_stocks/models/__pycache__"
+    },
+    {
+      "bytes": 15183,
+      "files": 7,
+      "kind": "pycache",
+      "path": "src/rl_stocks/core/__pycache__"
+    },
+    {
+      "bytes": 295179,
+      "files": 60,
+      "kind": "pycache",
+      "path": "src/rl_stocks/training/supervised/__pycache__"
+    },
+    {
+      "bytes": 5672,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/training/history/__pycache__"
+    },
+    {
+      "bytes": 1074954,
+      "files": 116,
+      "kind": "pycache",
+      "path": "src/rl_stocks/training/__pycache__"
+    },
+    {
+      "bytes": 686852,
+      "files": 81,
+      "kind": "pycache",
+      "path": "src/rl_stocks/runtime/colab/__pycache__"
+    },
+    {
+      "bytes": 22234,
+      "files": 5,
+      "kind": "pycache",
+      "path": "src/rl_stocks/runtime/__pycache__"
+    },
+    {
+      "bytes": 1560,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/rewards/__pycache__"
+    },
+    {
+      "bytes": 14626,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/trading/__pycache__"
+    },
+    {
+      "bytes": 20280,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/sampling/__pycache__"
+    },
+    {
+      "bytes": 4191,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/accounting/__pycache__"
+    },
+    {
+      "bytes": 19315,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/execution/__pycache__"
+    },
+    {
+      "bytes": 164,
+      "files": 1,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/__pycache__"
+    },
+    {
+      "bytes": 8528,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/environment/observations/__pycache__"
+    },
+    {
+      "bytes": 5924,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/momentum/__pycache__"
+    },
+    {
+      "bytes": 2764,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/trend/__pycache__"
+    },
+    {
+      "bytes": 4367,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/price/__pycache__"
+    },
+    {
+      "bytes": 21464,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/fundamentals/__pycache__"
+    },
+    {
+      "bytes": 5437,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/registry/__pycache__"
+    },
+    {
+      "bytes": 19315,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/market_structure/__pycache__"
+    },
+    {
+      "bytes": 762,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/volume/__pycache__"
+    },
+    {
+      "bytes": 19800,
+      "files": 5,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/market/__pycache__"
+    },
+    {
+      "bytes": 11134,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/sectors/__pycache__"
+    },
+    {
+      "bytes": 9706,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/__pycache__"
+    },
+    {
+      "bytes": 3197,
+      "files": 3,
+      "kind": "pycache",
+      "path": "src/rl_stocks/features/timeframes/__pycache__"
+    },
+    {
+      "bytes": 16679,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/treasury/__pycache__"
+    },
+    {
+      "bytes": 3107,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/synthetic/__pycache__"
+    },
+    {
+      "bytes": 12536,
+      "files": 5,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/yahoo/__pycache__"
+    },
+    {
+      "bytes": 6531,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/alphavantage/__pycache__"
+    },
+    {
+      "bytes": 2917,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/files/__pycache__"
+    },
+    {
+      "bytes": 16258,
+      "files": 5,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/alpaca/__pycache__"
+    },
+    {
+      "bytes": 117719,
+      "files": 16,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/sec/__pycache__"
+    },
+    {
+      "bytes": 7727,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/providers/__pycache__"
+    },
+    {
+      "bytes": 30500,
+      "files": 6,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/validation/__pycache__"
+    },
+    {
+      "bytes": 2599,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/storage/__pycache__"
+    },
+    {
+      "bytes": 6199,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/accumulation/__pycache__"
+    },
+    {
+      "bytes": 25381,
+      "files": 5,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/universe/historical/__pycache__"
+    },
+    {
+      "bytes": 11065,
+      "files": 4,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/universe/__pycache__"
+    },
+    {
+      "bytes": 87605,
+      "files": 12,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/generation/__pycache__"
+    },
+    {
+      "bytes": 157,
+      "files": 1,
+      "kind": "pycache",
+      "path": "src/rl_stocks/data/__pycache__"
+    },
+    {
+      "bytes": 163329,
+      "files": 23,
+      "kind": "pycache",
+      "path": "src/rl_stocks/inference/__pycache__"
+    },
+    {
+      "bytes": 44335,
+      "files": 6,
+      "kind": "pycache",
+      "path": "src/rl_stocks/inference/shadow/__pycache__"
+    },
+    {
+      "bytes": 364956,
+      "files": 50,
+      "kind": "pycache",
+      "path": "src/rl_stocks/reporting/__pycache__"
+    },
+    {
+      "bytes": 756704,
+      "files": 81,
+      "kind": "pycache",
+      "path": "src/rl_stocks/evaluation/__pycache__"
+    },
+    {
+      "bytes": 306,
+      "files": 2,
+      "kind": "pycache",
+      "path": "src/rl_stocks/__pycache__"
+    },
+    {
+      "bytes": 72139,
+      "files": 5,
+      "kind": "tool-cache",
+      "path": ".pytest_cache"
+    },
+    {
+      "bytes": 9777,
+      "files": 5,
+      "kind": "tool-cache",
+      "path": ".ruff_cache"
+    }
+  ],
+  "removed_empty_dirs": [
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/action-initialization"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/causal-sampling"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/execution-observations"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/exposure-architecture"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/input-clipping"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/l2-crossover-2026-10-23"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/market-context"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/recurrent-capacity"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/recurrent-cash"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/recurrent-l2"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/recurrent-screen-progress"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/regularization-80k-replay-2026-10-21"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/squashed-actions"
+    },
+    {
+      "bytes": 0,
+      "kind": "empty-dir",
+      "path": "artifacts/training-history"
+    }
+  ],
+  "removed_staging": [
+    {
+      "bytes": 1022295573,
+      "kind": "staging-worktree",
+      "path": ".runtime/expanded-transfer-src"
+    },
+    {
+      "bytes": 316460440,
+      "kind": "staging-worktree",
+      "path": ".runtime/open-hold-src"
+    },
+    {
+      "bytes": 316481570,
+      "kind": "staging-worktree",
+      "path": ".runtime/open-hold-src-v2"
+    },
+    {
+      "bytes": 316486745,
+      "kind": "staging-worktree",
+      "path": ".runtime/open-hold-src-v3"
+    },
+    {
+      "bytes": 267092843,
+      "kind": "staging-worktree",
+      "path": ".runtime/open-hold-src-v4"
+    },
+    {
+      "bytes": 316273974,
+      "kind": "staging-worktree",
+      "path": ".runtime/execution-gap-src"
+    },
+    {
+      "bytes": 316376397,
+      "kind": "staging-worktree",
+      "path": ".runtime/execution-gap-src-v2"
+    }
+  ],
+  "removed_uploads": [
+    {
+      "bytes": 49435961,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-6c1394db6b15/upload.tar.gz",
+      "sha256": "d5d608561d6dd20e0a62905af107279b1aeb841a2cdb71764b6e443cb81a2876"
+    },
+    {
+      "bytes": 49436682,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-e211eb88ad85/upload.tar.gz",
+      "sha256": "442c70c001457ee9810f9e9d3343515c862a7318b4fbe6ecd5bcf2b6584033f1"
+    },
+    {
+      "bytes": 49436073,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-6370961bba71/upload.tar.gz",
+      "sha256": "4b7297dabfceba32833a0efab686efa1122f3f37096802114ecf1a8de1bd19bf"
+    },
+    {
+      "bytes": 49436780,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-11999f040c86/upload.tar.gz",
+      "sha256": "ff7a0fcb875d23b5963aa6f76659810230db6fccee8e74a3b8f26a79454d0da8"
+    },
+    {
+      "bytes": 49436950,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-415df26516fa/upload.tar.gz",
+      "sha256": "f77d2a1fb70a15718fd76a989e5a735e6a2c515753768e3a5bd39954fe9a7c99"
+    },
+    {
+      "bytes": 106240450,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-7b9d10575d1c/upload.tar.gz",
+      "sha256": "19e37e4f0f900be8dd2fecfeaaff00ab66bd172853b3c7eb0588ce1cad4e508f"
+    },
+    {
+      "bytes": 106240640,
+      "kind": "upload",
+      "path": "artifacts/colab/rl-stocks-cpu-b81c4f8901e5/upload.tar.gz",
+      "sha256": "c2201c75494fda13c1c59216d33c9bfb93c628278fe39cc022c499cc4289c4bd"
+    }
+  ],
+  "rewrite_started": false,
+  "schema": "pre-rewrite-cleanup-v1",
+  "training_performed": false,
+  "when": "2026-12-30T15:56:12Z",
+  "workspace_bytes_after": 22184725920
+}

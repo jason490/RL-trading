@@ -5,6 +5,9 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 30 pre-rewrite cleanup](pre-rewrite-cleanup-2026-12-30/README.md)
+removed verified duplicate staging, uploads and regenerable caches.
+
 [December 30 open-hold supervised and PPO comparison](open-hold-compare-2026-12-30/README.md)
 closed the seed-11 screen after the versioned contract without the forced 20-session exit.
 

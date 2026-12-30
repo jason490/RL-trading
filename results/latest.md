@@ -5,6 +5,16 @@ Last completed comparison on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Pre-rewrite cleanup · December 30
+
+Removed verified duplicate staging checkouts, upload archives and
+regenerable caches. Unique December 30 sessions now live under
+`artifacts/colab/`. Closed study results are unchanged. Observed free
+space increased by 1.62 GiB. No Colab allocation, rewrite, fitting or
+orders.
+
+[Cleanup record](pre-rewrite-cleanup-2026-12-30/README.md).
+
 ## Open-hold supervised and PPO comparison · December 30
 
 **Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.

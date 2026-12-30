@@ -333,3 +333,14 @@ Generated Python cache files are excluded from the standard Colab source upload
 builders. Removed664 local pyc/pyo files (4,291,513 bytes), with source, budget
 ledger and plan.html hashes unchanged by deletion. No research evidence or
 recovery tools were removed. [Inventory and checks](../results/code-cleanup-2026-11-08/README.md).
+
+## Pre-rewrite cleanup — 2026-12-30
+
+Before a later structural rewrite, cleanup promoted six unique December 30
+Colab sessions from temporary source checkouts into `artifacts/colab/`,
+then removed seven verified staging worktrees, seven duplicate upload
+archives, regenerable caches and empty leftover artifact directories.
+Observed free space increased by 1,623,347,200 bytes. Datasets, frozen
+bundles, the usage ledger, the forward checkout, unique models, compact
+curves, acceptance archives and non-exact checkpoint archives remain.
+[Inventory](../results/pre-rewrite-cleanup-2026-12-30/cleanup-summary.json).

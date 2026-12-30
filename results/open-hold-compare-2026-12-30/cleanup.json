@@ -8,7 +8,7 @@
   "retained": [
     "results/open-hold-compare-2026-12-30/evaluation.json",
     "results/open-hold-compare-2026-12-30/completion.json",
-    ".runtime/open-hold-src-v4/artifacts/colab/rl-stocks-cpu-a351f82bbfe0/retrieved/artifacts/evaluation.json",
+    "artifacts/colab/rl-stocks-cpu-a351f82bbfe0/retrieved/artifacts/evaluation.json",
     ".runtime/usage-ledger.json"
   ],
   "evaluation_sha256": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c",

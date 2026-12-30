@@ -6,6 +6,16 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Pre-rewrite cleanup · December 30, 2026
+
+Verified staging, upload and cache cleanup completed. Six unique December
+30 sessions were promoted to `artifacts/colab/`. Protected dataset,
+ledger, published replay and retained TRPO upload hashes were unchanged.
+Focused freeze tests passed. The 205-test standard suite passed.
+Compileall and the offline audit passed. No Colab session was allocated.
+No rewrite, fitting, promotion or orders.
+[Cleanup record](../results/pre-rewrite-cleanup-2026-12-30/README.md).
+
 ## Structural preparation · December 30, 2026
 
 The repository freeze, closed-study registry and Colab-check isolation

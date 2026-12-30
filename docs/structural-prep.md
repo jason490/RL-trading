@@ -61,3 +61,7 @@ A later structural rewrite may quarantine legacy studies, change storage,
 or consolidate the CLI. That work must keep this freeze, the registry, and
 closed-study reproduction intact. This preparation does not start that
 rewrite, fit a model, or open retired-test bars.
+
+The [December 30 cleanup](../results/pre-rewrite-cleanup-2026-12-30/README.md)
+removed verified duplicate staging and caches while leaving this freeze
+and the closed-study record in place.
