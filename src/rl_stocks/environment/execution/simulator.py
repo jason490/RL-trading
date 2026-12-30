@@ -101,7 +101,7 @@ class Simulator:
         self.protect(bar)
         if p.quantity:
             p.age+=1
-            if p.age>=c.max_holding:
+            if getattr(c,"holding_limit",True) and p.age>=c.max_holding:
                 self.trade(0,bar.close,bar.event_time,"holding_limit")
         borrowed=p.borrow(bar.close,c.borrow_rate)
         equity=p.equity(bar.close)

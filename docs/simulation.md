@@ -1,6 +1,6 @@
 # Portfolio accounting and execution simulation
 
-The pure-Python simulator is independently testable before Gymnasium/SB3 installation. It models a single instrument per episode, default $100,000 cash, whole shares, signed long/short holdings, at most 100% approved target notional and a maximum 20-session holding period. Closed studies keep that default contract. The [execution-gap diagnostic](execution-gap.md) uses a separate versioned config and does not change `SimulationConfig`.
+The pure-Python simulator is independently testable before Gymnasium/SB3 installation. It models a single instrument per episode, default $100,000 cash, whole shares, signed long/short holdings, at most 100% approved target notional and a maximum 20-session holding period. Closed studies keep that default contract. The [execution-gap diagnostic](execution-gap.md) uses a separate versioned config and does not change `SimulationConfig`. The [open-hold comparison](open-hold-compare.md) uses another versioned contract that disables the forced exit while keeping the 20-session age scale.
 
 ## Accounting source of truth
 

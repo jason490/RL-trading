@@ -1,0 +1,46 @@
+{
+  "schema": "open-hold-compare-v1",
+  "hypothesis": "After the execution-gap diagnosis, removing the 20-session forced exit lets a matched seven-feature supervised ridge and a matched PPO policy be compared with matched holding on the original panel.",
+  "parent_replay": "fb683c143a6b7b329b2098719c0ccea82d01d02ecfeecf9112144e2c19cfc873",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "features": ["return_1", "volatility_20", "ema_20_ratio", "ema_50_ratio", "rsi_14", "atr_14_ratio", "relative_volume_20"],
+  "panel": "original-26",
+  "simulation": {
+    "schema": "open-hold-v1",
+    "holding_limit": false,
+    "max_holding": 20,
+    "age_scale": 20.0,
+    "target_zones": true,
+    "stops": true,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0
+  },
+  "training": ["2018-01-02", "2020-12-02"],
+  "development": ["2021-01-04", "2023-11-30"],
+  "supervised": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "target": "next-session close-to-close return",
+    "folds": "Expanding annual fits for 2018, 2019 and 2020. Each fit uses original-panel training rows whose decision session is strictly before that year. Development uses one fit on original-panel training rows through 2020-12-02.",
+    "action": "Long if the forecast is positive, short if negative, cash if exactly zero. Protective coordinates stay [1, 1, 1]."
+  },
+  "rl": {
+    "algorithm": "ppo",
+    "seed_screen": 11,
+    "steps": 49152,
+    "checkpoints": [16384, 32768, 49152],
+    "observation_profile": "legacy",
+    "selection": "Selected weights are the checkpoint with the highest 2018-2020 mean net return. Final weights are the 49152-step checkpoint. Ties keep the earlier checkpoint."
+  },
+  "references": ["holding", "always_long"],
+  "screen_gates": {
+    "minimum_stock_excess_pp": -2.0,
+    "minimum_etf_excess_pp": -2.0,
+    "minimum_median_stock_excess_pp": -2.0,
+    "maximum_drawdown_gap_pp": 2.0
+  },
+  "decision": "Score the seed-11 screen on 2018-2020 only. Both the supervised control and PPO selected and final weights must meet stock and ETF mean excess of at least -2 points, median stock excess of at least -2 points, and mean drawdown no worse than holding by more than 2 points. Reused 2021-2023 results are exploratory and cannot pass the screen. If seed 11 fails, close without seeds 23 or 37. A pass freezes the candidate for later confirmation. No promotion and no orders.",
+  "closed": "Keep the default SimulationConfig frozen. Do not reopen the 20-session contract for this study, retune after seeing results, or open retired 2024+ bars."
+}

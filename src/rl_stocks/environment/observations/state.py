@@ -23,7 +23,7 @@ def portfolio_state(sim, price, atr=None, profile='legacy'):
     denominator = max(equity, 1e-8)
     # Preserve the original operation order, including float32 conversion downstream.
     values = [p.quantity*price/denominator, p.cash/denominator,
-              p.age/config.max_holding, (price-p.basis)*p.quantity/denominator,
+              p.age/getattr(config,"age_scale",config.max_holding), (price-p.basis)*p.quantity/denominator,
               equity/config.initial_equity-1]
     if profile == 'execution_masked':
         values += [0.] * len(EXECUTION_FIELDS)
