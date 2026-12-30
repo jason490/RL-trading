@@ -27,7 +27,8 @@ def runtime():
     study = protocol()
     if (spec["protocol"] != PROTOCOL or spec["dataset"] != study["dataset"]
             or spec["accelerator"] != "CPU" or spec["automatic_retry"] is not False
-            or spec["claim"] != ".runtime/expanded-transfer-v1-claim.json"):
+            or spec["timeout_seconds"] != 3600
+            or spec["claim"] != ".runtime/expanded-transfer-v2-claim.json"):
         raise ValueError("fixed expanded-transfer runtime required")
     return spec
 
@@ -157,6 +158,7 @@ class ExpandedTransferJob(ExpiringSupervisedJob):
     kind = "expanded-transfer"
     training_performed = False
     download_timeout = 180
+    runtime_sha256 = digest(json.loads(RUNTIME.read_bytes()))
 
     def configuration(self):
         return runtime()

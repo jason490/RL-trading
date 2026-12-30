@@ -14,6 +14,8 @@ def test_runtime_keeps_the_frozen_protocol_and_default_simulator():
     assert spec["protocol"] == PROTOCOL
     assert spec["dataset"] == study["dataset"]
     assert spec["automatic_retry"] is False
+    assert spec["timeout_seconds"] == 3600
+    assert spec["claim"] == ".runtime/expanded-transfer-v2-claim.json"
     assert SimulationConfig().max_holding == 20
     with pytest.raises(ValueError, match="simulation limits"):
         SimulationConfig(max_holding=21)
