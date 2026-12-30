@@ -16,9 +16,11 @@ described the engineering change. Usage commands lived only in code.
 [README](../../README.md), [setup](../../docs/setup.md),
 [datasets](../../docs/datasets.md), [features](../../docs/features.md),
 [storage](../../docs/storage.md), [simulation](../../docs/simulation.md),
-[environment](../../docs/environment.md) and
-[capabilities](../../docs/capabilities.md) now point to the current
-commands and wrappers.
+[environment](../../docs/environment.md),
+[capabilities](../../docs/capabilities.md),
+[research loop](../../docs/research-loop.md),
+[model roadmap](../../docs/model-roadmap.md) and
+[plan](../../plan.md) now point to the current commands and wrappers.
 
 ## Cleanup
 

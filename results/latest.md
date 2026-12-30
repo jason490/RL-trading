@@ -8,10 +8,11 @@ The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 ## Post-rewrite usage docs and unused-file cleanup · December 30
 
 Getting-started and category guides now document the unified `rl-stocks`
-CLI, derived panel cache and rewrite wrappers. Unused tracked `improve.md`
-was removed. Closed study results are unchanged. No Colab allocation,
-fitting, promotion or orders. The last completed comparison remains the
-failed seed-11 open-hold screen.
+CLI, derived panel cache and rewrite wrappers. The research loop, model
+roadmap, plan and remaining command guides now point to those commands.
+Unused tracked `improve.md` was removed. Earlier study results are
+unchanged. No Colab allocation, fitting, promotion or orders. The last
+completed comparison remains the failed seed-11 open-hold screen.
 
 [Cleanup record](post-rewrite-docs-2026-12-30/README.md) ·
 [CLI usage](../docs/cli.md).

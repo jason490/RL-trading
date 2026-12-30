@@ -20,8 +20,9 @@ PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local --help
 ```
 
 Closed-study module commands in the category guides still work. Compatibility
-shims re-export the moved modules from their original import paths. See
-[architecture](architecture.md) and
+shims re-export the moved modules from their original import paths. The
+[research loop](research-loop.md) keeps the same screening, seed and
+retired-test rules. See [architecture](architecture.md) and
 [structural preparation](structural-prep.md).
 
 ## Commands

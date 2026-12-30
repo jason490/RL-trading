@@ -87,7 +87,7 @@ Read [architecture](architecture.md), [setup](setup.md), [CLI usage](cli.md), [d
 | Research evaluation | [evaluation.md](evaluation.md) | Baselines, portfolio metrics and final-test isolation |
 | Fixed-policy direction replay | [direction-replay.md](direction-replay.md) | Universal sign filters, counterfactual paths, immutable inputs and paired phase reuse |
 | Short-side performance | [short-side.md](short-side.md) | Reconciled long/short P&L, falling-stock reports and positive-return requirements |
-| Autonomous improvement research | [research-loop.md](research-loop.md) | Bounded experiments, stock/ETF gates, token efficiency and prospective confirmation |
+| Autonomous improvement research | [research-loop.md](research-loop.md) | Bounded experiments, stock/ETF gates, rewrite operating pointers, token efficiency and prospective confirmation |
 | PPO action initialization | [action-initialization.md](action-initialization.md) | Factorial exploration/protection screen, matched controls, promotion and bounded Colab operations |
 | Causal training sampling | [training-sampling.md](training-sampling.md) | Training-only downtrend starts, readiness-matched controls, universe factorial study and actual transition balance |
 | Visual and run reports | [reporting.md](reporting.md) | Plotly/SVG reports, trade diagnostics and seed comparisons |

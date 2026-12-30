@@ -49,7 +49,7 @@ in the content-addressed schema/manifest. Masked normalized columns stay zero.
 Original first7 features and their fitted statistics must agree across arms.
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local dataset SNAPSHOT \
+.venv/bin/rl-stocks dataset SNAPSHOT \
  --output data/datasets --universe UNIVERSE.json --development-only \
  --session-context full
 ```

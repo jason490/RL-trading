@@ -135,14 +135,14 @@ cursor verifies cached content instead of silently refreshing it.
 Run with the reviewed Python 3.13 environment from the repository root:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local ingest-sectors \
+.venv/bin/rl-stocks ingest-sectors \
   --universe configs/universes/sector_research.json
 
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local ingest --provider yahoo \
+.venv/bin/rl-stocks ingest --provider yahoo \
   --universe configs/universes/sector_research.json --full-range
 
 # Replace both hashes with the directories printed above.
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local dataset data/raw/BAR_HASH \
+.venv/bin/rl-stocks dataset data/raw/BAR_HASH \
   --universe configs/universes/sector_research.json --sector-rotation \
   --sectors data/sectors/SECTOR_HASH --supply-demand d1 w1
 ```

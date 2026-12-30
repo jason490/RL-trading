@@ -9,11 +9,13 @@ orders have been submitted. `plan.html` is preserved.
 ## Post-rewrite usage docs and unused-file cleanup · December 30, 2026
 
 Getting-started and category guides now document the unified `rl-stocks`
-CLI, derived panel cache and rewrite wrappers. Unused tracked `improve.md`
-was removed. Focused rewrite tests passed. The 216-test standard suite
-passed. Compileall and the offline audit passed. `rl-stocks diagnose`,
-`shadow` and `build-panel` ran against the original dataset. No Colab
-session was allocated. No fitting, promotion or orders.
+CLI, derived panel cache and rewrite wrappers. The research loop, model
+roadmap, plan and remaining command guides now point to those commands.
+Unused tracked `improve.md` was removed. Focused rewrite tests passed.
+The 216-test standard suite passed. Compileall and the offline audit
+passed. `rl-stocks diagnose`, `shadow` and `build-panel` ran against the
+original dataset. No Colab session was allocated. No fitting, promotion
+or orders.
 [Cleanup record](../results/post-rewrite-docs-2026-12-30/README.md).
 
 ## Section 8 structural rewrite · December 30, 2026

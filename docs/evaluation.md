@@ -2,6 +2,11 @@
 
 Evaluation uses deterministic predictions, frozen preprocessing and fresh single-symbol environments. Validation selects checkpoints; the held-out test audits an already frozen choice. Training reward alone is never presented as portfolio performance.
 
+`rl-stocks backtest` replays always-long versus matched holding on train or
+validation through the frozen simulator. It is a local diagnostic. It does
+not train, open the retired test, or replace a declared study protocol.
+See [CLI usage](cli.md).
+
 ## Baselines
 
 Every evaluation episode includes cash/no-trade and cost-aware buy-and-hold on the same local bar interval. Buy-and-hold enters at the first next-session open, buys affordable whole shares, pays the same fee/adverse-fill defaults, processes splits/dividends and marks the last close. Cash earns zero. Neither baseline is subject to the learned stop/zone/max-holding action rules; buy-and-hold is a benchmark holding strategy, not another learned swing policy.

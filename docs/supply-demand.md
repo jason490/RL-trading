@@ -168,7 +168,7 @@ TA-Lib's initial seed and is not a claim of exact library parity.
 ## Building a dataset
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local dataset data/raw/SNAPSHOT_HASH \
+.venv/bin/rl-stocks dataset data/raw/SNAPSHOT_HASH \
   --supply-demand d1 w1 --zone-config configs/features/supply_demand.json
 ```
 

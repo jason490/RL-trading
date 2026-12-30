@@ -42,6 +42,18 @@ Use the [operating sequence](#efficient-order-of-work) and
 [token guidance](#token-efficient-operation) below. Dated notes describe what
 was known at the time. The latest snapshot supersedes their pending actions.
 
+## Current operating pointers
+
+Start each cycle from [latest statistics](../results/latest.md) and the
+[current plan](model-roadmap.md#current-plan--december-29). The
+[Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
+kept the frozen simulator, original dataset identity, seeds 11/23/37,
+2018–2020 screening, exploratory 2021–2023 results and retired 2024+
+isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
+prints the freeze identity and the latest snapshot header. Closed studies
+still read the original `dataset.json`. The last completed comparison
+remains the seed-11 open-hold screen.
+
 ## Historical engineering notes
 
 Latest local engineering acceptance (2026-11-08): all four frozen PPO/TRPO actors
@@ -398,7 +410,9 @@ orders remain outside this authorization.
 1. Diagnose existing saved paths before training again. Reuse immutable raw
    snapshots and selected/final reports. Include short-side attribution and
    causal constant/trend baselines under the same execution rules to distinguish
-   model failures from execution constraints.
+   model failures from execution constraints. `rl-stocks diagnose` and
+   `rl-stocks backtest` are local freeze and always-long checks; they do not
+   replace a declared study.
 2. Predeclare each bounded experiment with one hypothesis, dataset identities,
    costs, action/reward contracts, seeds, steps, checkpoint cadence, promotion
    gate and maximum cost/duration. Keep negative results in the registry.
@@ -438,9 +452,9 @@ because one selected validation result clears a gate.
 
 ## Token-efficient operation
 
-- Read `AGENTS.md`, this guide and the current experiment's compact protocol,
-  status and summary first. Search targeted functions instead of repeatedly
-  dumping whole files, historical conversations or large manifests.
+- Read `AGENTS.md`, this guide, [CLI usage](cli.md) and the current experiment's
+  compact protocol, status and summary first. Search targeted functions instead
+  of repeatedly dumping whole files, historical conversations or large manifests.
 - Persist exact hypotheses, source revision, dataset hashes, run IDs, owned
   session IDs, deadlines, usage and next action in machine-readable local state.
   Keep credentials and authenticated logs out of tracked results.

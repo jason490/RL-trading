@@ -55,7 +55,7 @@ contract; this feature does not modify existing models or make inference train.
 ## Build and inspect
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.local dataset \
+.venv/bin/rl-stocks dataset \
   data/raw/universe-expansion/SNAPSHOT_ID --output data/datasets \
   --universe configs/universes/sector_research.json --development-only \
   --trend-context full

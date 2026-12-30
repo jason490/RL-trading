@@ -1,6 +1,6 @@
 # Agent guidance
 
-Read [docs/project-guidance.md](docs/project-guidance.md) for research and operating requirements before changes; use [docs/README.md](docs/README.md) for category guides and verification, and [plan.md](plan.md) for milestones.
+Read [docs/project-guidance.md](docs/project-guidance.md) for research and operating requirements before changes; use [docs/README.md](docs/README.md) for category guides and verification, [docs/cli.md](docs/cli.md) for current commands, and [plan.md](plan.md) for milestones.
 
 **Research goal** — Seek robust net returns comparable to or better than holding the same stocks and ETFs. Follow the [research protocol](docs/research-loop.md#research-goal). Read [the latest statistics](results/latest.md) first, refresh them after every study or stop, and clean up verified redundant outputs. Limit overfitting with fixed chronological comparisons, multi-seed checks and prospective confirmation. Preserve failed results and retired-test isolation.
 

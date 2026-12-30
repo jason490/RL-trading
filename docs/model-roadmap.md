@@ -27,7 +27,11 @@ declared screen: the supervised ridge beat holding on 2018–2020 net
 return and missed the ETF drawdown gate, and PPO trailed holding. The
 hypothesis is closed without seeds 23 or 37.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
-remains separate.
+remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
+and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are
+engineering evidence. They leave this research sequence and the last
+completed open-hold comparison in place. Current commands are in
+[CLI usage](cli.md).
 
 The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)
 leads the recent matched simulations on mean return. Its three-seed average beat
