@@ -77,6 +77,8 @@ directories; checksummed public release assets provide durable distribution.
 Private controller state, logs, ledgers and temporary exports stay in ignored
 `.runtime/`. Preserve retained artifact paths and historical evidence when
 organizing code; move files only with their imports, references and checks.
+The current freeze, closed-study registry and remaining pinned Colab imports
+are recorded in [structural-prep.md](structural-prep.md).
 
 ## Why `src/rl_stocks/` exists
 

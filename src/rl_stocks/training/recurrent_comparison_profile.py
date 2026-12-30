@@ -21,7 +21,7 @@ from rl_stocks.training.recurrent_comparison_starts import load_start,lineage
 from rl_stocks.training.recurrent_loop import validate_dataset,_atomic_json
 from rl_stocks.training.recurrent_payload import RecurrentPayloadStore
 from rl_stocks.training.recurrent_sac_checkpoint import save_checkpoint
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.sac_update_worker import preserved_rng
 
 

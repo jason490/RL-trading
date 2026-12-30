@@ -39,7 +39,7 @@ def check_horizons(record, meta, xp):
 
 def run(root, *, peer_study=False, horizon_study=False, panel_study=False, robust_study=False,
         momentum_study=False, swing_study=False):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.linear_model import Ridge

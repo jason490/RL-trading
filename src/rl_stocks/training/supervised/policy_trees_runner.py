@@ -37,7 +37,7 @@ def route(tree, row):
 
 
 def fit_record(meta, x, y, xp, samples, params):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     trees = [fit_tree(x, y, ids, params, panel_size=26) for ids in samples]

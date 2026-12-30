@@ -13,7 +13,7 @@ from rl_stocks.rl.sac.task_factory import create_task_sac
 from rl_stocks.rl.sac.task_policy import check_role
 from rl_stocks.training.checkpoint_export import export_artifacts
 from rl_stocks.training.recurrent_loop import _atomic_json
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.sac_update_worker import preserved_rng
 from rl_stocks.training.task_conditioning import PROTOCOL_SHA256, protocol, validate_type_manifest
 from rl_stocks.training.task_environment import build_task_environment

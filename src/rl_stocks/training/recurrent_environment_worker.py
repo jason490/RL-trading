@@ -7,7 +7,7 @@ from rl_stocks.training.recurrent_sac_checkpoint import load_checkpoint
 from rl_stocks.core.contracts import canonical, digest
 from rl_stocks.training.recurrent_environment_spec import protocol, validate_view, PROTOCOL_SHA256
 from rl_stocks.training.recurrent_loop import LoopConfig, run_colab_training
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.checkpoint_export import export_artifacts
 
 INPUT_ID = '1e25385c771013865a2c05ec9b31af9b1e7399aadaa482562ac0535478a92906'

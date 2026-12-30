@@ -42,7 +42,7 @@ def check_record(record, meta, xp):
 
 
 def run(root):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.ensemble import RandomForestRegressor

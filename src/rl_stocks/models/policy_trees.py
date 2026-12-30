@@ -7,7 +7,7 @@ import numpy as np
 
 def fit_tree(x, y, sample, params, panel_size):
     """Greedy empirical policy learning. Only the owned Colab worker can fit."""
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     minimum = math.ceil(params["min_fraction"] * len(sample))

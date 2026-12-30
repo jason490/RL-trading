@@ -14,7 +14,7 @@ from rl_stocks.rl.recurrent_sac.prediction import FrozenRecurrentActor
 from rl_stocks.training.crossq_state import model_record
 from rl_stocks.training.distributional_critics import restore_global_rng
 from rl_stocks.training.recurrent_sac_checkpoint import load_checkpoint, save_checkpoint
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.recurrent_sac_smoke import PROTOCOL_SHA256, prepare_smoke, protocol
 from rl_stocks.training.sac_update_worker import preserved_rng
 from rl_stocks.training.shared_initialization import tensor_fingerprint

@@ -1,0 +1,44 @@
+{
+  "schema": "structural-prep-freeze-v1",
+  "purpose": "Reproduction evidence for a later structural rewrite. This freeze is not a new research hypothesis, fitting protocol, or promotion claim.",
+  "simulator": {
+    "path": "src/rl_stocks/environment/execution/simulator.py",
+    "sha256": "276d6367bc098854dc255279cba5f53ab1c0b825576f2ad157db3e659f7063bc",
+    "schema": "SimulationConfig",
+    "max_holding": 20,
+    "rejects_max_holding_above": 20
+  },
+  "dataset": {
+    "hash": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+    "generation_path": "src/rl_stocks/data/generation/datasets.py",
+    "generation_sha256": "77bc38e996b42c0e685acfdd01c3abea659537be11e43ea5dd9bfdc39e9cb8eb"
+  },
+  "research_protocol": {
+    "seeds": [11, 23, 37],
+    "screening": ["2018-01-02", "2020-12-02"],
+    "development_exploratory": ["2021-01-04", "2023-11-30"],
+    "retired_test_closed": true,
+    "retired_test_start": "2024-01-01"
+  },
+  "protocols": {
+    "open_hold_compare": {
+      "path": "configs/experiments/open_hold_compare.json",
+      "sha256": "35e9c6c61f69460fdf8e66e06310496296ba41b8cfd74f91a865dd2259e543dc"
+    },
+    "execution_gap": {
+      "path": "configs/experiments/execution_gap.json",
+      "sha256": "245fe4e426132dbf413a6f23b2dfcc147fc451ab6bb0a67ba41f19f3775f22a3"
+    },
+    "expanded_transfer": {
+      "path": "configs/experiments/expanded_transfer.json",
+      "sha256": "a7e9154410b1dead5bf091cff9a590f03d69742ebee4fdca8b4a3362e0e46c1e"
+    }
+  },
+  "pinned_colab_imports": [
+    "src/rl_stocks/training/recurrent_sac_learner.py",
+    "src/rl_stocks/training/recurrent_loop.py",
+    "src/rl_stocks/training/recurrent_comparison_worker.py",
+    "src/rl_stocks/training/supervised/boosting_runner.py"
+  ],
+  "closed": "No simulator mutation, dataset regeneration, protocol-hash edit, fitting, promotion, or orders."
+}

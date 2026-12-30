@@ -34,7 +34,7 @@ def penalty_vector(width, spec):
 
 
 def fit_huber(x, y, ridge, spec):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     design = np.column_stack((np.ones(len(x)), x))

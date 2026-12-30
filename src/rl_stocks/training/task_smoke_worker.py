@@ -22,7 +22,7 @@ from rl_stocks.training.checkpoint_export import export_artifacts
 from rl_stocks.training.curves import curve_record, render_curve
 from rl_stocks.training.native_post_updates import post_update_checkpoints
 from rl_stocks.training.recurrent_loop import _atomic_json
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.sac_update_worker import preserved_rng
 from rl_stocks.training.task_conditioning import PROTOCOL_SHA256, protocol, validate_type_manifest
 from rl_stocks.training.task_environment import build_task_environment

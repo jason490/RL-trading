@@ -35,7 +35,7 @@ def folds(data):
 
 
 def run(root):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
     from rl_stocks.training.supervised.forest_spec import verify_forest_environment
 
     require_colab_cpu()

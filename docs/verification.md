@@ -6,6 +6,13 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Structural preparation · December 30, 2026
+
+The repository freeze, closed-study registry and Colab-check isolation
+passed. Focused freeze tests passed. The 205-test standard suite passed.
+194 related pytest checks passed. Compileall and the offline audit passed.
+No Colab session was allocated. No fitting, promotion or orders.
+
 ## Open-hold supervised and PPO comparison · December 30, 2026
 
 [The seed-11 screen](../results/open-hold-compare-2026-12-30/README.md)

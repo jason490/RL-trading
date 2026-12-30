@@ -7,7 +7,7 @@ import torch
 from stable_baselines3 import SAC
 
 from rl_stocks.evaluation.offpolicy_fit import fingerprint
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.sac_update_worker import preserved_rng
 from rl_stocks.training.task_reference_assets import check_model
 from rl_stocks.training.task_reference_runtime import checksum, execution_spec

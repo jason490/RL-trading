@@ -16,7 +16,7 @@ from rl_stocks.training.supervised.forest_spec import verify_forest_environment
 
 
 def train(root, *, study, folds, directory, check_record, encode=None, classes=None, fit_record=None):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.exceptions import ConvergenceWarning
@@ -54,7 +54,7 @@ def train(root, *, study, folds, directory, check_record, encode=None, classes=N
 
 
 def fit_logistic(x, y, xp, samples, params, classes, meta, encode):
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
 
     require_colab_cpu()
     from sklearn.linear_model import LogisticRegression

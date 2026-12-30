@@ -13,7 +13,7 @@ import traceback
 
 def replay(root):
     sys.path.insert(0, str(root / "src"))
-    from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+    from rl_stocks.runtime.colab.guard import require_colab_cpu
     require_colab_cpu()  # Before reading datasets/bundles or constructing accounts.
     from rl_stocks.training.dependencies import verify_environment
     verify_environment()

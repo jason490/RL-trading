@@ -19,7 +19,7 @@ from rl_stocks.inference.canonical_actor import encode32
 from rl_stocks.inference.canonical_tanh_export import export_policy
 from rl_stocks.inference.canonical_tanh_policy import CanonicalTanhPolicy
 from rl_stocks.training.checkpoint_export import export_artifacts
-from rl_stocks.training.recurrent_sac_learner import require_colab_cpu
+from rl_stocks.runtime.colab.guard import require_colab_cpu
 from rl_stocks.training.sac_update_worker import preserved_rng
 from rl_stocks.training.task_backend import task_execution_backend
 from rl_stocks.training.trpo_audit import UpdateAudit
