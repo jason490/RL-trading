@@ -1,0 +1,16 @@
+{
+  "schema": "execution-gap-v1",
+  "hypothesis": "Measure how much of the always-long versus matched-holding gap on the original 26-symbol panel comes from the 20-session exit and target-zone exits. These paths characterize friction. They do not promote a rule or change gates.",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "action": [1.0, 1.0, 1.0, 1.0],
+  "training": ["2018-01-02", "2020-12-02"],
+  "development": ["2021-01-04", "2023-11-30"],
+  "arms": ["holding", "current", "no_holding_limit", "no_target_zones", "neither"],
+  "groups": ["stocks", "etfs", "all"],
+  "match_tolerance_pp": 2.0,
+  "gap_share": 0.5,
+  "acceptance": "Use the original immutable daily dataset and the original 26 evaluation symbols. Replay matched buy-and-hold and the fixed always-long request under the frozen default simulator, then under diagnostic variants that disable the holding limit, the target-zone exits, or both. Stops, costs, whole shares and the 100% cap stay active. Keep 2018-2020 and reused 2021-2023 separate. Do not fit, select, or open retired 2024+ bars.",
+  "report": "Record net return, drawdown, flat sessions, holding-limit exits, target exits, costs, and short-side diagnostics for every arm, group and period. Declining stocks are reporting-only.",
+  "decision": "Always-long matches holding when 2018-2020 stock and ETF mean net returns are each within 2 points of matched holding and mean drawdown is no worse by more than 2 points. The gap is mainly the holding limit or target zones when current always-long does not match holding and disabling that constraint, or both, recovers at least half of the 2018-2020 all-panel net deficit versus holding. Reused 2021-2023 results are exploratory and cannot choose the next study.",
+  "closed": "No promotion, no default-simulator mutation, no threshold change after seeing results, and no orders."
+}
