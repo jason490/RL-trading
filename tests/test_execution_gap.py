@@ -74,7 +74,7 @@ def test_decision_uses_training_only_and_the_declared_gap_share():
     spec = dict(match_tolerance_pp=2.0, gap_share=0.5)
     def cell(net, holding=50., drawdown=-20., holding_drawdown=-20.):
         row = dict(net=net, holding=holding, drawdown=drawdown, holding_drawdown=holding_drawdown)
-        return {group: dict(row) for group in ("stocks", "etfs", "all")}
+        return dict(groups={group: dict(row) for group in ("stocks", "etfs", "all")})
     matched = {"training": {"current": cell(49.), "no_holding_limit": cell(49.),
                             "no_target_zones": cell(49.), "neither": cell(49.)}}
     assert decide(matched, spec)["next_study"] == "sector-regime-composites"

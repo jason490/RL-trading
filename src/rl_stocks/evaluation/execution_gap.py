@@ -132,7 +132,7 @@ def summarize(runs):
 
 
 def decide(results, spec):
-    current = results["training"]["current"]
+    current = results["training"]["current"]["groups"]
     holding = current["all"]["holding"]
     matched = all(
         abs(current[group]["net"] - current[group]["holding"]) <= spec["match_tolerance_pp"]
@@ -141,7 +141,7 @@ def decide(results, spec):
     deficit = holding - current["all"]["net"]
     recovered = {}
     for arm in ("no_holding_limit", "no_target_zones", "neither"):
-        recovered[arm] = (results["training"][arm]["all"]["net"] - current["all"]["net"]) / deficit if deficit else 0.
+        recovered[arm] = (results["training"][arm]["groups"]["all"]["net"] - current["all"]["net"]) / deficit if deficit else 0.
     mainly = (not matched) and any(value >= spec["gap_share"] for value in recovered.values())
     if matched:
         next_study = "sector-regime-composites"
