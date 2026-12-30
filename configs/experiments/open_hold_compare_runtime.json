@@ -7,7 +7,7 @@
   "preferred_execution_seconds": 1800,
   "snapshot_seconds": 300,
   "maximum_units": 0.25,
-  "claim": ".runtime/open-hold-compare-v3-claim.json",
+  "claim": ".runtime/open-hold-compare-v4-claim.json",
   "accelerator": "CPU",
   "automatic_retry": false,
   "performance_allocation": false

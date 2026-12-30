@@ -14,7 +14,7 @@ from rl_stocks.environment.trading.env import TradingEnv
 from rl_stocks.rl.registry.factory import create
 from rl_stocks.training.supervised.open_hold import original_episodes
 
-CHECKPOINTS = (16384, 32768, 49152)
+from rl_stocks.evaluation.open_hold_spec import CHECKPOINTS
 
 
 def train(data, output, *, seed=11):

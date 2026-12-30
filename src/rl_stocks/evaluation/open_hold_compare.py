@@ -2,41 +2,23 @@
 
 from pathlib import Path
 from statistics import mean, median
-import json
 
 from rl_stocks.core.contracts import UNIVERSE, Bar, canonical
 from rl_stocks.core.files import write_once
 from rl_stocks.data.generation.datasets import normalizer_from, read_dataset
 from rl_stocks.environment.execution.open_hold import open_hold_config
-from rl_stocks.environment.execution.simulator import SimulationConfig, Simulator
+from rl_stocks.environment.execution.simulator import Simulator
 from rl_stocks.environment.trading.env import TradingEnv
 from rl_stocks.evaluation.direction import declining_stock_summary, directional_attribution
 from rl_stocks.evaluation.metrics import metrics
 from rl_stocks.evaluation.runner import baselines
 from rl_stocks.evaluation.training_fit import training_window
-from rl_stocks.inference.bundle import checksum
-from rl_stocks.training.open_hold_ppo import CHECKPOINTS, train
+from rl_stocks.evaluation.open_hold_spec import CHECKPOINTS, OUTPUT, PROTOCOL, protocol
 from rl_stocks.training.supervised.carry_spec import ROOT
 from rl_stocks.training.supervised.open_hold import (
     annual_models, development_model, original_episodes, replay_supervised)
 
-PROTOCOL = "35e9c6c61f69460fdf8e66e06310496296ba41b8cfd74f91a865dd2259e543dc"
-OUTPUT = ROOT / "results/open-hold-compare-2026-12-30"
 ACTION = (1.0, 1.0, 1.0, 1.0)
-
-
-def protocol():
-    path = ROOT / "configs/experiments/open_hold_compare.json"
-    if checksum(path) != PROTOCOL:
-        raise ValueError("fixed open-hold comparison protocol required")
-    spec = json.loads(path.read_bytes())
-    if (spec["dataset"] != "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b"
-            or spec["simulation"]["schema"] != "open-hold-v1"
-            or spec["rl"]["steps"] != 49152 or spec["rl"]["seed_screen"] != 11):
-        raise ValueError("declared open-hold comparison contract required")
-    if SimulationConfig().max_holding != 20:
-        raise ValueError("frozen default simulator required")
-    return spec
 
 
 def panels(data, spec):
@@ -171,6 +153,7 @@ def run(output=OUTPUT, *, seed=11):
     train_eps = original_episodes(data, "train")
     models = annual_models(train_eps)
     dev_model = development_model(train_eps)
+    from rl_stocks.training.open_hold_ppo import train
     saved = train(data, ROOT / "artifacts/open-hold-compare" / f"seed-{seed}", seed=seed)
     from stable_baselines3 import PPO
     loaded = {steps: PPO.load(path, device="cpu") for steps, path in saved.items()}

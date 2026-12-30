@@ -6,7 +6,8 @@ from rl_stocks.core.contracts import Bar
 from rl_stocks.environment.execution.open_hold import OpenHoldConfig, open_hold_config
 from rl_stocks.environment.execution.simulator import SimulationConfig, Simulator
 from rl_stocks.environment.observations.state import portfolio_state
-from rl_stocks.evaluation.open_hold_compare import passes, protocol, select_checkpoint
+from rl_stocks.evaluation.open_hold_compare import passes, select_checkpoint
+from rl_stocks.evaluation.open_hold_spec import protocol
 from rl_stocks.training.supervised.open_hold import (
     action_from_forecast, fit_ridge, forecast, replay_supervised)
 

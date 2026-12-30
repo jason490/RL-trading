@@ -6,7 +6,7 @@ import tarfile
 
 from rl_stocks.core.contracts import canonical, digest
 from rl_stocks.data.generation.datasets import read_dataset
-from rl_stocks.evaluation.open_hold_compare import PROTOCOL, protocol
+from rl_stocks.evaluation.open_hold_spec import PROTOCOL, protocol
 from rl_stocks.inference.bundle import checksum
 from rl_stocks.runtime.colab.bounded_archive import extract_artifacts
 from rl_stocks.runtime.colab.supervised import ExpiringSupervisedJob, launch
@@ -22,7 +22,7 @@ def runtime():
     if (spec["protocol"] != PROTOCOL or spec["dataset"] != study["dataset"]
             or spec["accelerator"] != "CPU" or spec["automatic_retry"] is not False
             or spec["timeout_seconds"] != 3600
-            or spec["claim"] != ".runtime/open-hold-compare-v3-claim.json"):
+            or spec["claim"] != ".runtime/open-hold-compare-v4-claim.json"):
         raise ValueError("fixed open-hold comparison runtime required")
     return spec
 

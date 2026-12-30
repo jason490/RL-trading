@@ -37,7 +37,7 @@ def main():
         target.write_bytes(evaluation.read_bytes())
         from rl_stocks.core.contracts import canonical
         from rl_stocks.core.provenance import repository_state, source_identity
-        from rl_stocks.evaluation.open_hold_compare import PROTOCOL, protocol
+        from rl_stocks.evaluation.open_hold_spec import PROTOCOL, protocol
         from rl_stocks.inference.bundle import checksum
         source = repository_state(root)
         completion = {
