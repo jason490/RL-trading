@@ -13,6 +13,16 @@ passed. Yahoo lacked the December 29 close for all 37 symbols in the warmup
 request. Zero decisions, zero settled sessions, no returns yet. The first
 eligible collection is December 30 at 21:15 UTC. No backfill or orders.
 
+## Sector forecasts · December 30
+
+**0/3 passed.** Other sectors increased squared error by 0.82% over each
+sector plus SPY. Error rose 0.829%, 0.874% and 0.757% for seeds 11, 23
+and 37. Only XLP and XLF improved on the mean. The separate all-11
+comparison worsened by 13.32%. One final fit per fold, no trading.
+
+[Forecast study](sector-leads-2026-12-30/README.md) · [All pairs](sector-leads-2026-12-30/pairs.csv) ·
+[Errors and data identity](sector-leads-2026-12-30/evaluation.json) · [Protocol](../configs/experiments/sector_leads.json).
+
 ## Policy trees · December 30
 
 **0/3 passed.** Separated ridge still led on mean return across the six
@@ -148,14 +158,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-a5ac0247bd9c` stopped and verified.
-Estimated charge 0.002909 units with 0.00 measured. The ledger reached
-42.399758 units. Colab confirmed 199.74 units and zero active assignments.
-[Cleanup](policy-trees-2026-12-30/cleanup.json) removed the 9,387,714-byte
-upload after checking all 1,015 members. Retained nine models and archive.
+Colab CPU session `rl-stocks-cpu-cf4eae2a65b7` stopped and verified.
+Estimated charge 0.004151 units with 0.00 measured. The ledger reached
+42.403909 units. Colab confirmed 199.74 units and zero active assignments.
+[Cleanup](sector-leads-2026-12-30/cleanup.json) removed the 11,187,673-byte
+duplicate upload. Retained 12 paired exports and archive.
 
-Check whether other sector ETFs improve forecasts over own-sector and
-market inputs on later training dates. Keep the failed risk models
+Check the 22 November stocks with frozen models, separating the two
+shorter histories. Keep the failed risk models
 out of sizing, sentiment disabled, the interrupted PPO/TRPO replay stopped and
 the retired test closed. Any new model must pass the time concentration and
 drawdown checks before prospective confirmation.

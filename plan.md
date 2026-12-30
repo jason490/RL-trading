@@ -12,8 +12,8 @@ have a separate registration. The first warmup check failed on missing closes. T
 verified 1,665 accounts. The main weakness is concentration in June 2020.
 The leading model failed the drawdown limit on the original panel.
 The [direct policy comparison](results/policy-trees-2026-12-30/README.md)
-failed across three seeds. Test whether other sector ETFs contribute
-forecast information before using sector connections for trading.
+failed across three seeds. [Cross-sector inputs](results/sector-leads-2026-12-30/README.md)
+also failed. The next comparison checks the frozen models on the 22 November additions.
 
 ### Recent studies
 

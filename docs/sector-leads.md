@@ -1,5 +1,9 @@
 # Can another sector improve a forecast?
 
+[The completed comparison](../results/sector-leads-2026-12-30/README.md)
+failed on all three seeds. To regenerate the public chart and source
+table use `PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.sector_leads`.
+
 The [sector comparison](../results/policy-trees-2026-12-30/README.md)
 groups existing account returns by sector. It found the same winning model
 on both sets of stocks in four of 11 cases. That is a different question

@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 cross-sector forecasts](sector-leads-2026-12-30/README.md)
+compares each sector and SPY to all-sector predictions on the same dates.
+
 [December 30 policy trees and six-model comparison](policy-trees-2026-12-30/README.md)
 includes [ticker results](policy-trees-2026-12-30/symbols.csv), [sector winners](policy-trees-2026-12-30/sectors.csv)
 and [all nine annual fits](policy-trees-2026-12-30/evaluation.json).

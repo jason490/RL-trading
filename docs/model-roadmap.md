@@ -15,9 +15,10 @@ found 30.68 mandatory exits per additional stock and only 7.63 changes of
 requested direction. Step 3 tests [whole-trade policy trees](policy-trees.md)
 on fixed 20-session cycles. Steps 3 and 4 [closed on December 30](../results/policy-trees-2026-12-30/README.md).
 All seeds failed. Only four of 11 sector winners carried over to other
-stocks. Before placing any weight on sector differences, measure whether
-[information across sector ETFs](sector-leads.md) predicts future outcomes beyond a market
-and own-sector model. The [forward observation](../results/forward-shadow-2026-12-30/README.md)
+stocks. The [sector forecast comparison](../results/sector-leads-2026-12-30/README.md)
+found 0.82% higher squared error with other sectors. Keep this hypothesis
+closed. Check all six models on the additional 22 stock histories.
+The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 
 The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)

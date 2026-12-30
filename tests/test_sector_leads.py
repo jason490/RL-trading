@@ -125,3 +125,18 @@ def test_extended_panel_is_never_eligible_and_two_seeds_must_pass():
     wrong[2019, 11]["y"][0, 1] = .1
     with pytest.raises(ValueError):
         assess(wrong, SPEC, "main")
+
+
+def test_all_sector_outputs_and_no_model_selection():
+    from rl_stocks.reporting.sector_leads import OUTPUT, influences, load_report, table
+
+    report = load_report()
+    assert not report["passed"] and not report["trading_evaluated"]
+    assert table(report) == (OUTPUT / "pairs.csv").read_text()
+    for panel, n in (("main", 72), ("extended", 110)):
+        rows = list(influences(report, panel))
+        assert len(rows) == len({(v["source"], v["target"]) for v in rows}) == n
+        assert all(v["source"] != v["target"] and v["helpful_folds"] <= v["folds"] for v in rows)
+    checks = report["panels"]["main"]["results"]["mean"]["comparisons"]["own"]
+    assert all(v < 0 for v in checks["annual_skill"].values())
+    assert sum(v > 0 for v in checks["sector_skill"].values()) == 2
