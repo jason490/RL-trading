@@ -1,0 +1,17 @@
+{
+  "schema": "expanded-transfer-v1",
+  "hypothesis": "Check the breadth and timing dependence of the six frozen models on all 22 additional November stocks. Report any changes in ranking without reselecting a model.",
+  "prior": "93d9f42ead39b5aabb46bb44e6264e35bec6d515e9c9ed8a65cd94f256bcd428",
+  "ridge": "3ee8e64c21349dedcd7cc69387d8bebecf9125c6f1c8347a2a8ba49c47dd9cdd",
+  "receipt": "c6bb2799005519ef21a64daa1aa9a23dd590eb3ae375c893cb2c97ddc0a18edf",
+  "universe_sha256": "82291de71f3ead893c31c3e508e1db0c5b7e92b2538568a0b7478762dab165ed",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "seeds": [11, 23, 37],
+  "arms": ["one", "cash-daily", "directional-daily", "cash-separated", "directional-separated", "policy"],
+  "complete": ["2018-01-02", "2020-12-02"],
+  "shorter": ["2019-08-06", "2020-12-02"],
+  "shorter_symbols": ["DOW", "FOX"],
+  "acceptance": "Verify the 22 saved stock snapshots against source OHLCV, corporate actions, point-in-time ordering and XNYS dates from their actual first bar through 2020-12-02. Require no missing sessions within observed history, no prelisting fill, matching SPY timestamps, 50-bar indicator and 20-completed-return warmup, exact verified market context and no overlap with either published stock group. Stop on a failed check. No issuer sector inputs.",
+  "evaluation": "Use frozen annual fits and controls from the policy and sector reports. Verify model files and original predictions before transfer. Run the six models in identical separate $100000 accounts and match each with holding. Report 20 with full dates separately from the two starting on the August 2019 policy anchor, preserving annual transitions. No pooling different dates. All model parameters, protections and costs unchanged.",
+  "report": "Show all seeds and symbols, direction, drawdown, costs, risk, monthly equity, performance with best stock and best month removed, and declines with both net and short profit. Rank repeated sector winners descriptively only. This is a frozen diagnostic with no trading selection, fitting, threshold changes, promotion or later split access."
+}

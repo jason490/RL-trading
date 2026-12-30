@@ -45,7 +45,10 @@ def sensitivity(dates, increments):
 
 def average(rows):
     output = {field: mean(r[field] for r in rows) for field in SCALARS}
-    output["annual"] = {y: np.mean([r["annual"][y] for r in rows], axis=0).tolist() for y in YEARS}
+    years = tuple(sorted(rows[0]["annual"]))
+    if years not in (YEARS, YEARS[1:]) or any(tuple(sorted(r["annual"])) != years for r in rows):
+        raise ValueError("matching full or shorter execution years required")
+    output["annual"] = {y: np.mean([r["annual"][y] for r in rows], axis=0).tolist() for y in years}
     output["execution"] = {k: mean(r["execution"][k] for r in rows) for k in rows[0]["execution"]}
     return output
 

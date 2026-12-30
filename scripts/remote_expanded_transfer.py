@@ -1,0 +1,69 @@
+"""Replay the frozen 22-stock transfer diagnostic in the inspected Colab kernel."""
+
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tarfile
+import traceback
+
+
+def main():
+    if sys.version_info[:2] != (3, 13) or not os.environ.get("COLAB_RELEASE_TAG"):
+        raise RuntimeError("inspect and match Colab Python before transfer setup")
+    root = Path("/content/rl-stocks")
+    deadline = float(os.environ["RL_ALLOCATION_DEADLINE"])
+    root.mkdir(exist_ok=False)
+    output = root / "artifacts"
+    output.mkdir()
+    try:
+        with tarfile.open("/content/research-upload.tar.gz") as archive:
+            archive.extractall(root, filter="data")
+        sys.path[:0] = [str(root / "src"), str(root / "scripts")]
+        from remote_trpo_smoke import remaining
+        from rl_stocks.runtime.colab.jobs import bootstrap_commands, bootstrap_environment
+        env = bootstrap_environment(os.environ, root)
+        env.update(OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1")
+        commands = bootstrap_commands(shutil.which("uv"), root, sys.executable)
+        commands[-1] = [str(root / ".venv/bin/python"), "-m",
+                        "rl_stocks.evaluation.expanded_transfer"]
+        for command in commands:
+            with (output / "bootstrap-log.txt").open("a") as log:
+                subprocess.run(command, cwd=root, env=env, stdout=log,
+                               stderr=subprocess.STDOUT, check=True, timeout=remaining(deadline))
+        replay = root / "results/expanded-transfer-2026-12-30/replay.json"
+        target = output / "replay.json"
+        target.write_bytes(replay.read_bytes())
+        from rl_stocks.core.contracts import canonical
+        from rl_stocks.core.provenance import repository_state, source_identity
+        from rl_stocks.data.validation.expanded_transfer import PROTOCOL, protocol
+        from rl_stocks.inference.bundle import checksum
+        source = repository_state(root)
+        completion = {
+            "schema": "expanded-transfer-completion-v1",
+            "python": list(sys.version_info[:3]),
+            "source": source,
+            "source_hash": source_identity(),
+            "protocol": PROTOCOL,
+            "dataset": protocol()["dataset"],
+            "execution": "Colab CPU",
+            "training_performed": False,
+            "development_evaluated": False,
+            "retired_test_access": False,
+            "files": {"replay.json": checksum(target)},
+        }
+        (output / "completion.json").write_bytes(canonical(completion))
+    except BaseException:
+        (output / "failure.txt").write_text(traceback.format_exc())
+        raise
+    finally:
+        tmp = Path("/content/research-artifacts.partial.tar.gz")
+        with tarfile.open(tmp, "w:gz", compresslevel=1) as archive:
+            archive.add(output, arcname="artifacts")
+        tmp.replace("/content/research-artifacts.tar.gz")
+        Path("/content/research-artifacts.ready").touch()
+
+
+if __name__ == "__main__":
+    main()
