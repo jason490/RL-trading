@@ -22,7 +22,7 @@ def runtime():
     if (spec["protocol"] != PROTOCOL or spec["dataset"] != study["dataset"]
             or spec["accelerator"] != "CPU" or spec["automatic_retry"] is not False
             or spec["timeout_seconds"] != 3600
-            or spec["claim"] != ".runtime/open-hold-compare-v2-claim.json"):
+            or spec["claim"] != ".runtime/open-hold-compare-v3-claim.json"):
         raise ValueError("fixed open-hold comparison runtime required")
     return spec
 

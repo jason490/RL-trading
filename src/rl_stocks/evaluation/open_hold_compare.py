@@ -4,8 +4,6 @@ from pathlib import Path
 from statistics import mean, median
 import json
 
-from stable_baselines3 import PPO
-
 from rl_stocks.core.contracts import UNIVERSE, Bar, canonical
 from rl_stocks.core.files import write_once
 from rl_stocks.data.generation.datasets import normalizer_from, read_dataset
@@ -174,6 +172,7 @@ def run(output=OUTPUT, *, seed=11):
     models = annual_models(train_eps)
     dev_model = development_model(train_eps)
     saved = train(data, ROOT / "artifacts/open-hold-compare" / f"seed-{seed}", seed=seed)
+    from stable_baselines3 import PPO
     loaded = {steps: PPO.load(path, device="cpu") for steps, path in saved.items()}
     training_scores = {}
     checkpoint_training = {}
