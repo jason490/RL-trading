@@ -1,17 +1,17 @@
-"""Locked identities for the one-session downside probability study."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.session_risk_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised import carry_spec
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = carry_spec.ROOT
-PROTOCOL = "de87f2531674ab727db150714131fbdbe1741aa7a65ce47f0e141e7c373a4b9a"
-PAYLOAD = "d73c01891c40f1a14b996019fc1816ca66c63f2128e557446dc447bbfacef1ee"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/session_risk.json").read_bytes())
-    if digest(spec) != PROTOCOL or spec["parent"] != carry_spec.PAYLOAD:
-        raise ValueError("fixed session risk protocol required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

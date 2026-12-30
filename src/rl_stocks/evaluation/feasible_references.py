@@ -1,42 +1,17 @@
-"""Three ex-ante constant requests on fixed fitted history; no learning or selection."""
-from dataclasses import dataclass, field
-import json
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import numpy as np
+_TARGET = 'rl_stocks.legacy_studies.evaluation.feasible_references'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.evaluation.offpolicy_fit import ROOT
+def __getattr__(name):
+    return getattr(_mod, name)
 
-PROTOCOL_SHA256 = '67248a9cfa7c99852bdf4a88fe6d7c7584ab14a1ef3b6537b20df20d19d21051'
-SOURCE_FILES = ('configs/experiments/feasible_references.json',
-                'src/rl_stocks/evaluation/feasible_references.py',
-                'scripts/diagnose_feasible_references.py',
-                'src/rl_stocks/evaluation/offpolicy_fit.py',
-                'src/rl_stocks/evaluation/training_fit.py',
-                'src/rl_stocks/evaluation/runner.py',
-                'src/rl_stocks/risk/decisions.py',
-                'src/rl_stocks/environment/execution/simulator.py')
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    value = json.loads((ROOT/SOURCE_FILES[0]).read_text())
-    if digest(value) != PROTOCOL_SHA256:
-        raise ValueError('fixed three-reference training-only protocol required')
-    return value
-
-
-@dataclass(frozen=True)
-class FixedReference:
-    name: str
-    action: tuple = field(init=False)
-
-    def __post_init__(self):
-        actions = protocol()['actions']
-        if self.name not in actions:
-            raise ValueError('only fixed long/short/cash references allowed')
-        object.__setattr__(self, 'action', tuple(actions[self.name]))
-
-    def predict(self, observation, deterministic=True):
-        if not deterministic:
-            raise ValueError('deterministic reference required')
-        return np.array(self.action, dtype=np.float32), None
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

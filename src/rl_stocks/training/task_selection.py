@@ -1,30 +1,17 @@
-"""Fixed training-only checkpoint selection; never grants development access."""
-from copy import deepcopy
-import math
-import re
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.training.task_conditioning import protocol
+_TARGET = 'rl_stocks.legacy_studies.training.task_selection'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def select_training_checkpoint(history):
-    spec = protocol()
-    expected = spec['selection']['checkpoints']
-    if (not isinstance(history, list) or len(history) != len(expected)
-            or [point.get('steps') for point in history] != expected):
-        raise ValueError('complete ordered fixed training checkpoints required')
-    holding = None
-    best = None
-    for point in history:
-        score = point.get('score')
-        if (point.get('phase') != 'training-window'
-                or type(score) not in (int, float) or not math.isfinite(score)
-                or not re.fullmatch(r'[a-f0-9]{64}', point.get('holding_path_sha256', ''))):
-            raise ValueError('finite training-only matched holding scores required')
-        if holding is not None and point['holding_path_sha256'] != holding:
-            raise ValueError('checkpoint holding paths must match')
-        holding = point['holding_path_sha256']
-        if best is None or score > best['score']:
-            best = point
-    return {'selected': deepcopy(best), 'final': deepcopy(history[-1]),
-            'selection_period': 'training-window', 'development_allowed': False,
-            'selection_rule': 'earliest strict maximum; final100k retained separately'}
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
+
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

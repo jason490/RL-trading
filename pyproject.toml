@@ -12,11 +12,18 @@ alpaca = ["alpaca-py==0.42.0"]
 dev = ["pytest==8.4.2", "ruff==0.13.0"]
 trees = ["scikit-learn==1.9.1", "scipy==1.17.1"]
 [project.scripts]
-rl-stocks = "rl_stocks.runtime.local:main"
+rl-stocks = "rl_stocks.runtime.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
+[tool.setuptools.package-data]
+rl_stocks = ["legacy_studies/catalog.json"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+markers = [
+    "unit: fast unit tests for the rewritten platform",
+    "integration: panel, CLI and save/load checks",
+    "legacy: closed-study reproduction tests",
+]
 [tool.ruff]
 line-length = 100

@@ -1,22 +1,17 @@
-"""Identities for paired multinomial payoff forecasts."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.distribution_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised import downside_spec
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = Path(__file__).resolve().parents[4]
-PROTOCOL = "c714cf2faffa2018d25e0bd1f91cb8b8e5eabd72c5ea35470ae0acd481d3c9cd"
-PAYLOAD = "5c606032351f78df38fba22e64bd2197c9c569e8a7c51ebc2c57800f4f282368"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/payoff_distribution.json").read_bytes())
-    ref = downside_spec.protocol()
-    paired = ("dataset", "parent", "years", "seeds", "arms", "replicates", "params",
-              "minimum_skill", "minimum_years", "minimum_seeds", "tolerance")
-    if (digest(spec) != PROTOCOL or spec["reference"] != downside_spec.PROTOCOL
-            or any(spec[k] != ref[k] for k in paired) or spec["tail"] != ref["loss"]):
-        raise ValueError("fixed distribution and paired downside protocols required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

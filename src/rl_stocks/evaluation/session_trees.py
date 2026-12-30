@@ -1,38 +1,17 @@
-"""Compare the probability trees to matched logistic, historical and volatility forecasts."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.evaluation.session_trees'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.evaluation.risk_calibration import STUDY
-from rl_stocks.evaluation.session_risk import score_panel
-from rl_stocks.evaluation.supervised_session import evaluate_session
-from rl_stocks.inference.bundle import checksum
-from rl_stocks.runtime.colab.session_trees import verify
-from rl_stocks.training.supervised import session_trees_spec as study
-from rl_stocks.training.supervised.session_risk_runner import check_record as check_logistic
-from rl_stocks.training.supervised.session_trees_runner import check_record
+def __getattr__(name):
+    return getattr(_mod, name)
 
-
-def reference():
-    source = STUDY / "evaluation.json"
-    if checksum(source) != study.protocol()["reference"]:
-        raise ValueError("unmodified logistic control required")
-    report = json.loads(source.read_bytes())
-    root = study.ROOT / "artifacts/colab" / report["session"] / "retrieved/artifacts/session_risk"
-
-    def logistic(name, meta, xp):
-        path = root / (name + ".json")
-        if checksum(path) != report["model_files"][path.name]:
-            raise ValueError("changed logistic control")
-        return check_logistic(json.loads(path.read_bytes()), meta, xp)
-
-    return logistic
-
-
-def evaluate(data, payload, folder):
-    result = score_panel(data, payload, folder, check_record, logistic=reference())
-    result["reference"] = study.protocol()["reference"]
-    return result
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    evaluate_session(evaluate=evaluate, verify=verify, spec=study, directory="session_trees", description=__doc__)
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

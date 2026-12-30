@@ -1,17 +1,17 @@
-"""Compare lagged VIX with frozen realized-volatility and price trees."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.evaluation.breadth_risk import evaluate_features
-from rl_stocks.evaluation.supervised_session import evaluate_session
-from rl_stocks.runtime.colab.vix_risk import verify
-from rl_stocks.training.supervised import vix_risk_spec as study
-from rl_stocks.training.supervised.vix_risk_data import folds
+_TARGET = 'rl_stocks.legacy_studies.evaluation.vix_risk'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def evaluate(data, payload, folder):
-    spec = study.protocol()
-    result = evaluate_features(data, payload, folder, spec, folds, "vix")
-    return dict(result, vix_source=spec["source"], historical_publication_verified=False)
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    evaluate_session(evaluate=evaluate, verify=verify, spec=study, directory="vix_risk", description=__doc__)
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

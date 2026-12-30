@@ -1,32 +1,17 @@
-"""Metered Colab evaluation of cross-sector predictors on completed observations."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.runtime.colab.supervised import ExpiringSupervisedJob, launch, verify_matrix
-from rl_stocks.training.supervised.sector_leads_data import folds, validate
-from rl_stocks.training.supervised.sector_leads_runner import check_record
-from rl_stocks.training.supervised.sector_leads_spec import PAYLOAD, PROTOCOL, protocol
+_TARGET = 'rl_stocks.legacy_studies.runtime.colab.sector_leads'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def cells(data):
-    for key, meta, (x, y), (xp, yp), _ in folds(data):
-        if len(x) != len(y) or len(xp) != len(yp):
-            raise ValueError("complete dates required")
-        yield key, meta, xp
-
-
-def verify(folder, dataset, source, source_hash):
-    return verify_matrix(folder, dataset, source, source_hash, payload_id=PAYLOAD,
-                         protocol_id=PROTOCOL, cells=cells, check=check_record,
-                         directory="sector_leads", count=12)
-
-
-class SectorLeadsJob(ExpiringSupervisedJob):
-    verify = staticmethod(verify)
-    cells = staticmethod(cells)
-    runtime_sha256 = PROTOCOL
-    kind = "sector-leads"
-    validate_input = staticmethod(validate)
-    configuration = staticmethod(protocol)
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    launch(SectorLeadsJob, PAYLOAD)
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

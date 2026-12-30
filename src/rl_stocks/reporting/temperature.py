@@ -1,17 +1,17 @@
-"""Two-arm temperature gate and exact default-control reproduction checks."""
-import torch
-from rl_stocks.reporting.history import screen_gate
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
+_TARGET = 'rl_stocks.legacy_studies.reporting.temperature'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-def gate(cells,protocol):
-    spec={**protocol,'screen_gate':dict(protocol['screen_gate'])}
-    for key in ('minimum_selected_and_final_gain_pp','minimum_final_stock_and_etf_gain_pp','maximum_final_mean_drawdown_worsening_pp'):
-        spec['screen_gate'][key+'_vs_each_control']=spec['screen_gate'][key+'_vs_control']
-    return screen_gate(cells,spec)
+def __getattr__(name):
+    return getattr(_mod, name)
 
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-def model_equal(first,second):
-    a=first.policy.state_dict();b=second.policy.state_dict()
-    return (set(a)==set(b) and all(torch.equal(a[k].cpu(),b[k].cpu()) for k in a)
-        and torch.equal(first.log_ent_coef.detach().cpu(),second.log_ent_coef.detach().cpu())
-        and first._n_updates==second._n_updates)
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

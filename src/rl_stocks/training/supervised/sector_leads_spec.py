@@ -1,16 +1,17 @@
-"""Single registered prediction study on liquid sector proxies."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.sector_leads_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised.carry_spec import ROOT
+def __getattr__(name):
+    return getattr(_mod, name)
 
-PROTOCOL = "cb333a7945a4ecc5124308fbc3e02bcd22c7ef784a3fa32807a4bd7ec2369156"
-PAYLOAD = "6e7df45acc37a55012c96759a8be8140d4afea02427be7499fb54bf3377264d0"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/sector_leads.json").read_bytes())
-    if digest(spec) != PROTOCOL:
-        raise ValueError("registered sector lead study required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

@@ -1,31 +1,17 @@
-"""Bounded local subprocess entry: physical inference-only verification and retrieval."""
-import argparse
-import json
-from pathlib import Path
-import tarfile
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.core.files import write_once
-from rl_stocks.core.contracts import canonical
-from rl_stocks.runtime.colab.recurrent_screen_artifacts import validate_screen_archive
+_TARGET = 'rl_stocks.legacy_studies.runtime.colab.verify_screen_export'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--archive',type=Path,required=True)
-    parser.add_argument('--plan',type=Path,required=True)
-    parser.add_argument('--dataset-id',required=True)
-    parser.add_argument('--output',type=Path,required=True)
-    parser.add_argument('--retrieved',type=Path,required=True)
-    args=parser.parse_args()
-    proof=validate_screen_archive(args.archive,json.loads(args.plan.read_text()),args.dataset_id)
-    if args.retrieved.exists():
-        raise FileExistsError('fresh retrieved scientific directory required')
-    args.retrieved.mkdir(parents=True)
-    with tarfile.open(args.archive) as archive:
-        archive.extractall(args.retrieved,filter='data')
-    write_once(args.output,canonical(proof))
-    print('Complete physical screen cell verified; no training performed locally.')
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-if __name__=='__main__':
-    main()
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

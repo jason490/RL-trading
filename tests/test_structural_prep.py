@@ -6,6 +6,7 @@ from rl_stocks.environment.execution.simulator import SimulationConfig
 from rl_stocks.evaluation.structural_prep import (
     REGISTRY_PATH, ROOT, freeze, study_rows, verify_freeze)
 from rl_stocks.inference.bundle import checksum
+from rl_stocks.legacy_studies.catalog import resolve
 from rl_stocks.models.policy_trees import fit_tree
 from rl_stocks.runtime.colab.guard import require_colab_cpu
 
@@ -83,7 +84,8 @@ class StructuralPrepTests(unittest.TestCase):
         self.assertIn("rl_stocks.runtime.colab.guard", policy_trees)
         self.assertNotIn("recurrent_sac_learner", policy_trees)
         for path in UNPINNED:
-            text = (ROOT / path).read_text()
+            current = resolve(path)["new_path"] if path != "src/rl_stocks/models/policy_trees.py" else path
+            text = (ROOT / current).read_text()
             self.assertIn("rl_stocks.runtime.colab.guard", text)
             self.assertNotIn("from rl_stocks.training.recurrent_sac_learner import require_colab_cpu",
                              text)

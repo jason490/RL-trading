@@ -1,44 +1,17 @@
-"""Validate a completed owned snapshot before promoting its unique local name."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import gzip
-from pathlib import Path, PurePosixPath
-import tarfile
+_TARGET = 'rl_stocks.legacy_studies.runtime.colab.task_reference_snapshots'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.training.task_reference_runtime import checksum
+def __getattr__(name):
+    return getattr(_mod, name)
 
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-def retain(candidate, target, previous):
-    candidate, target = Path(candidate), Path(target)
-    if target.exists():
-        raise ValueError("retained checkpoint snapshot cannot be overwritten")
-    total = 0
-    with gzip.open(candidate, "rb") as stream:
-        while chunk := stream.read(4 * 1024 * 1024):
-            total += len(chunk)
-            if total > 1024 * 1024 * 1024:
-                raise ValueError("bounded checkpoint snapshot required")
-    with tarfile.open(candidate) as stream:
-        members = stream.getmembers()
-        if len(members) > 64 or not members:
-            raise ValueError("bounded nonempty checkpoint archive required")
-        names = set()
-        for member in members:
-            name = PurePosixPath(member.name)
-            if (
-                member.name in names
-                or name.is_absolute()
-                or ".." in name.parts
-                or "\\" in member.name
-                or not name.parts
-                or name.parts[0] != "artifacts"
-                or not (member.isfile() or member.isdir())
-            ):
-                raise ValueError("ordinary owned checkpoint members required")
-            names.add(member.name)
-    sha = checksum(candidate)
-    if sha in {r["sha256"] for r in previous}:
-        candidate.unlink()  # Exact newly downloaded duplicate; prior bytes stay intact.
-        return None
-    size = candidate.stat().st_size
-    candidate.rename(target)
-    return {"path": str(target), "sha256": sha, "bytes": size}
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

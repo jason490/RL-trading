@@ -1,22 +1,17 @@
-"""Load the single retained selected/final report pair for an owned task."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.reporting.retained_reports'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def run_reports(root):
-    paths = list((root / "runs").glob("*/metadata.json"))
-    if len(paths) != 1:
-        raise ValueError("one retained run per owned task required")
-    run = paths[0].parent
-    return (
-        run,
-        json.loads(paths[0].read_text()),
-        {
-            phase: json.loads((run / name).read_text())
-            for phase, name in (
-                ("selected", "selected-validation.json"),
-                ("final", "validation.json"),
-            )
-        },
-    )
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

@@ -1,0 +1,2282 @@
+{
+  "schema": "legacy-studies-catalog-v1",
+  "moved": [
+    {
+      "old_path": "src/rl_stocks/evaluation/breadth_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/breadth_risk.py",
+      "old_module": "rl_stocks.evaluation.breadth_risk",
+      "new_module": "rl_stocks.legacy_studies.evaluation.breadth_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/canonical_diagnostic.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/canonical_diagnostic.py",
+      "old_module": "rl_stocks.evaluation.canonical_diagnostic",
+      "new_module": "rl_stocks.legacy_studies.evaluation.canonical_diagnostic",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/canonical_task.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/canonical_task.py",
+      "old_module": "rl_stocks.evaluation.canonical_task",
+      "new_module": "rl_stocks.legacy_studies.evaluation.canonical_task",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/canonical_window.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/canonical_window.py",
+      "old_module": "rl_stocks.evaluation.canonical_window",
+      "new_module": "rl_stocks.legacy_studies.evaluation.canonical_window",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/carry.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/carry.py",
+      "old_module": "rl_stocks.evaluation.carry",
+      "new_module": "rl_stocks.legacy_studies.evaluation.carry",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/carry_concentration.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/carry_concentration.py",
+      "old_module": "rl_stocks.evaluation.carry_concentration",
+      "new_module": "rl_stocks.legacy_studies.evaluation.carry_concentration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/carry_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/carry_errors.py",
+      "old_module": "rl_stocks.evaluation.carry_errors",
+      "new_module": "rl_stocks.legacy_studies.evaluation.carry_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/direction_classifiers.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/direction_classifiers.py",
+      "old_module": "rl_stocks.evaluation.direction_classifiers",
+      "new_module": "rl_stocks.legacy_studies.evaluation.direction_classifiers",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/directional_choice.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/directional_choice.py",
+      "old_module": "rl_stocks.evaluation.directional_choice",
+      "new_module": "rl_stocks.legacy_studies.evaluation.directional_choice",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/directional_transfer.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/directional_transfer.py",
+      "old_module": "rl_stocks.evaluation.directional_transfer",
+      "new_module": "rl_stocks.legacy_studies.evaluation.directional_transfer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/downside.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/downside.py",
+      "old_module": "rl_stocks.evaluation.downside",
+      "new_module": "rl_stocks.legacy_studies.evaluation.downside",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/downside_audit.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/downside_audit.py",
+      "old_module": "rl_stocks.evaluation.downside_audit",
+      "new_module": "rl_stocks.legacy_studies.evaluation.downside_audit",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/drawdown_windows.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/drawdown_windows.py",
+      "old_module": "rl_stocks.evaluation.drawdown_windows",
+      "new_module": "rl_stocks.legacy_studies.evaluation.drawdown_windows",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/entry_schedule.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/entry_schedule.py",
+      "old_module": "rl_stocks.evaluation.entry_schedule",
+      "new_module": "rl_stocks.legacy_studies.evaluation.entry_schedule",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/execution_gap.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/execution_gap.py",
+      "old_module": "rl_stocks.evaluation.execution_gap",
+      "new_module": "rl_stocks.legacy_studies.evaluation.execution_gap",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/expanded_transfer.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/expanded_transfer.py",
+      "old_module": "rl_stocks.evaluation.expanded_transfer",
+      "new_module": "rl_stocks.legacy_studies.evaluation.expanded_transfer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/exposure_attribution.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/exposure_attribution.py",
+      "old_module": "rl_stocks.evaluation.exposure_attribution",
+      "new_module": "rl_stocks.legacy_studies.evaluation.exposure_attribution",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/exposure_timing.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/exposure_timing.py",
+      "old_module": "rl_stocks.evaluation.exposure_timing",
+      "new_module": "rl_stocks.legacy_studies.evaluation.exposure_timing",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/feasible_references.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/feasible_references.py",
+      "old_module": "rl_stocks.evaluation.feasible_references",
+      "new_module": "rl_stocks.legacy_studies.evaluation.feasible_references",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/flat_entry.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/flat_entry.py",
+      "old_module": "rl_stocks.evaluation.flat_entry",
+      "new_module": "rl_stocks.legacy_studies.evaluation.flat_entry",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/forecast_reliability.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/forecast_reliability.py",
+      "old_module": "rl_stocks.evaluation.forecast_reliability",
+      "new_module": "rl_stocks.legacy_studies.evaluation.forecast_reliability",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/horizon.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/horizon.py",
+      "old_module": "rl_stocks.evaluation.horizon",
+      "new_module": "rl_stocks.legacy_studies.evaluation.horizon",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/horizon_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/horizon_errors.py",
+      "old_module": "rl_stocks.evaluation.horizon_errors",
+      "new_module": "rl_stocks.legacy_studies.evaluation.horizon_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/horizon_requests.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/horizon_requests.py",
+      "old_module": "rl_stocks.evaluation.horizon_requests",
+      "new_module": "rl_stocks.legacy_studies.evaluation.horizon_requests",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/indicator_overlap.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/indicator_overlap.py",
+      "old_module": "rl_stocks.evaluation.indicator_overlap",
+      "new_module": "rl_stocks.legacy_studies.evaluation.indicator_overlap",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/inherited_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/inherited_risk.py",
+      "old_module": "rl_stocks.evaluation.inherited_risk",
+      "new_module": "rl_stocks.legacy_studies.evaluation.inherited_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/inventory_replay.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/inventory_replay.py",
+      "old_module": "rl_stocks.evaluation.inventory_replay",
+      "new_module": "rl_stocks.legacy_studies.evaluation.inventory_replay",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/june_excess.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/june_excess.py",
+      "old_module": "rl_stocks.evaluation.june_excess",
+      "new_module": "rl_stocks.legacy_studies.evaluation.june_excess",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/momentum.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/momentum.py",
+      "old_module": "rl_stocks.evaluation.momentum",
+      "new_module": "rl_stocks.legacy_studies.evaluation.momentum",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/monthly_excess.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/monthly_excess.py",
+      "old_module": "rl_stocks.evaluation.monthly_excess",
+      "new_module": "rl_stocks.legacy_studies.evaluation.monthly_excess",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/open_hold_compare.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/open_hold_compare.py",
+      "old_module": "rl_stocks.evaluation.open_hold_compare",
+      "new_module": "rl_stocks.legacy_studies.evaluation.open_hold_compare",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/open_hold_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/open_hold_spec.py",
+      "old_module": "rl_stocks.evaluation.open_hold_spec",
+      "new_module": "rl_stocks.legacy_studies.evaluation.open_hold_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/panel.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/panel.py",
+      "old_module": "rl_stocks.evaluation.panel",
+      "new_module": "rl_stocks.legacy_studies.evaluation.panel",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/panel_overlap.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/panel_overlap.py",
+      "old_module": "rl_stocks.evaluation.panel_overlap",
+      "new_module": "rl_stocks.legacy_studies.evaluation.panel_overlap",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/payoff_distribution.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/payoff_distribution.py",
+      "old_module": "rl_stocks.evaluation.payoff_distribution",
+      "new_module": "rl_stocks.legacy_studies.evaluation.payoff_distribution",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/payoff_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/payoff_errors.py",
+      "old_module": "rl_stocks.evaluation.payoff_errors",
+      "new_module": "rl_stocks.legacy_studies.evaluation.payoff_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/payoff_tree_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/payoff_tree_errors.py",
+      "old_module": "rl_stocks.evaluation.payoff_tree_errors",
+      "new_module": "rl_stocks.legacy_studies.evaluation.payoff_tree_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/payoff_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/payoff_trees.py",
+      "old_module": "rl_stocks.evaluation.payoff_trees",
+      "new_module": "rl_stocks.legacy_studies.evaluation.payoff_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/peer.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/peer.py",
+      "old_module": "rl_stocks.evaluation.peer",
+      "new_module": "rl_stocks.legacy_studies.evaluation.peer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/peer_inventory.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/peer_inventory.py",
+      "old_module": "rl_stocks.evaluation.peer_inventory",
+      "new_module": "rl_stocks.legacy_studies.evaluation.peer_inventory",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/peer_requests.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/peer_requests.py",
+      "old_module": "rl_stocks.evaluation.peer_requests",
+      "new_module": "rl_stocks.legacy_studies.evaluation.peer_requests",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/policy_breadth.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/policy_breadth.py",
+      "old_module": "rl_stocks.evaluation.policy_breadth",
+      "new_module": "rl_stocks.legacy_studies.evaluation.policy_breadth",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/policy_gates.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/policy_gates.py",
+      "old_module": "rl_stocks.evaluation.policy_gates",
+      "new_module": "rl_stocks.legacy_studies.evaluation.policy_gates",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/policy_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/policy_trees.py",
+      "old_module": "rl_stocks.evaluation.policy_trees",
+      "new_module": "rl_stocks.legacy_studies.evaluation.policy_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/position_payoffs.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/position_payoffs.py",
+      "old_module": "rl_stocks.evaluation.position_payoffs",
+      "new_module": "rl_stocks.legacy_studies.evaluation.position_payoffs",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/risk_calibration.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/risk_calibration.py",
+      "old_module": "rl_stocks.evaluation.risk_calibration",
+      "new_module": "rl_stocks.legacy_studies.evaluation.risk_calibration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/sector_breadth.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/sector_breadth.py",
+      "old_module": "rl_stocks.evaluation.sector_breadth",
+      "new_module": "rl_stocks.legacy_studies.evaluation.sector_breadth",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/sector_diagnostics.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/sector_diagnostics.py",
+      "old_module": "rl_stocks.evaluation.sector_diagnostics",
+      "new_module": "rl_stocks.legacy_studies.evaluation.sector_diagnostics",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/sector_leads.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/sector_leads.py",
+      "old_module": "rl_stocks.evaluation.sector_leads",
+      "new_module": "rl_stocks.legacy_studies.evaluation.sector_leads",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/sector_probe.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/sector_probe.py",
+      "old_module": "rl_stocks.evaluation.sector_probe",
+      "new_module": "rl_stocks.legacy_studies.evaluation.sector_probe",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/session_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/session_risk.py",
+      "old_module": "rl_stocks.evaluation.session_risk",
+      "new_module": "rl_stocks.legacy_studies.evaluation.session_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/session_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/session_trees.py",
+      "old_module": "rl_stocks.evaluation.session_trees",
+      "new_module": "rl_stocks.legacy_studies.evaluation.session_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/shared_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/shared_risk.py",
+      "old_module": "rl_stocks.evaluation.shared_risk",
+      "new_module": "rl_stocks.legacy_studies.evaluation.shared_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/short_clusters.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/short_clusters.py",
+      "old_module": "rl_stocks.evaluation.short_clusters",
+      "new_module": "rl_stocks.legacy_studies.evaluation.short_clusters",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/stock_transfer.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/stock_transfer.py",
+      "old_module": "rl_stocks.evaluation.stock_transfer",
+      "new_module": "rl_stocks.legacy_studies.evaluation.stock_transfer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/tanh_path_acceptance.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/tanh_path_acceptance.py",
+      "old_module": "rl_stocks.evaluation.tanh_path_acceptance",
+      "new_module": "rl_stocks.legacy_studies.evaluation.tanh_path_acceptance",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/task_conditioning.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/task_conditioning.py",
+      "old_module": "rl_stocks.evaluation.task_conditioning",
+      "new_module": "rl_stocks.legacy_studies.evaluation.task_conditioning",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/task_gates.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/task_gates.py",
+      "old_module": "rl_stocks.evaluation.task_gates",
+      "new_module": "rl_stocks.legacy_studies.evaluation.task_gates",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/task_reference_controls.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/task_reference_controls.py",
+      "old_module": "rl_stocks.evaluation.task_reference_controls",
+      "new_module": "rl_stocks.legacy_studies.evaluation.task_reference_controls",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/trpo_smoke.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/trpo_smoke.py",
+      "old_module": "rl_stocks.evaluation.trpo_smoke",
+      "new_module": "rl_stocks.legacy_studies.evaluation.trpo_smoke",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/trpo_updates.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/trpo_updates.py",
+      "old_module": "rl_stocks.evaluation.trpo_updates",
+      "new_module": "rl_stocks.legacy_studies.evaluation.trpo_updates",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/vix_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/evaluation/vix_risk.py",
+      "old_module": "rl_stocks.evaluation.vix_risk",
+      "new_module": "rl_stocks.legacy_studies.evaluation.vix_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/action_boundaries.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/action_boundaries.py",
+      "old_module": "rl_stocks.reporting.action_boundaries",
+      "new_module": "rl_stocks.legacy_studies.reporting.action_boundaries",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/action_execution.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/action_execution.py",
+      "old_module": "rl_stocks.reporting.action_execution",
+      "new_module": "rl_stocks.legacy_studies.reporting.action_execution",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/benchmark_variance.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/benchmark_variance.py",
+      "old_module": "rl_stocks.reporting.benchmark_variance",
+      "new_module": "rl_stocks.legacy_studies.reporting.benchmark_variance",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/crossq_comparison.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/crossq_comparison.py",
+      "old_module": "rl_stocks.reporting.crossq_comparison",
+      "new_module": "rl_stocks.legacy_studies.reporting.crossq_comparison",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/crossq_public.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/crossq_public.py",
+      "old_module": "rl_stocks.reporting.crossq_public",
+      "new_module": "rl_stocks.legacy_studies.reporting.crossq_public",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/deterioration.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/deterioration.py",
+      "old_module": "rl_stocks.reporting.deterioration",
+      "new_module": "rl_stocks.legacy_studies.reporting.deterioration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/distributional_critics.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/distributional_critics.py",
+      "old_module": "rl_stocks.reporting.distributional_critics",
+      "new_module": "rl_stocks.legacy_studies.reporting.distributional_critics",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/execution_gap.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/execution_gap.py",
+      "old_module": "rl_stocks.reporting.execution_gap",
+      "new_module": "rl_stocks.legacy_studies.reporting.execution_gap",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/expanded_transfer.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/expanded_transfer.py",
+      "old_module": "rl_stocks.reporting.expanded_transfer",
+      "new_module": "rl_stocks.legacy_studies.reporting.expanded_transfer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/feature_scale.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/feature_scale.py",
+      "old_module": "rl_stocks.reporting.feature_scale",
+      "new_module": "rl_stocks.legacy_studies.reporting.feature_scale",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/forecast_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/forecast_errors.py",
+      "old_module": "rl_stocks.reporting.forecast_errors",
+      "new_module": "rl_stocks.legacy_studies.reporting.forecast_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/gae_public.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/gae_public.py",
+      "old_module": "rl_stocks.reporting.gae_public",
+      "new_module": "rl_stocks.legacy_studies.reporting.gae_public",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/gae_traces.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/gae_traces.py",
+      "old_module": "rl_stocks.reporting.gae_traces",
+      "new_module": "rl_stocks.legacy_studies.reporting.gae_traces",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/gae_variance.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/gae_variance.py",
+      "old_module": "rl_stocks.reporting.gae_variance",
+      "new_module": "rl_stocks.legacy_studies.reporting.gae_variance",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/historical.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/historical.py",
+      "old_module": "rl_stocks.reporting.historical",
+      "new_module": "rl_stocks.legacy_studies.reporting.historical",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/historical_control.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/historical_control.py",
+      "old_module": "rl_stocks.reporting.historical_control",
+      "new_module": "rl_stocks.legacy_studies.reporting.historical_control",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/history_coverage.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/history_coverage.py",
+      "old_module": "rl_stocks.reporting.history_coverage",
+      "new_module": "rl_stocks.legacy_studies.reporting.history_coverage",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/indicators.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/indicators.py",
+      "old_module": "rl_stocks.reporting.indicators",
+      "new_module": "rl_stocks.legacy_studies.reporting.indicators",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/learning.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/learning.py",
+      "old_module": "rl_stocks.reporting.learning",
+      "new_module": "rl_stocks.legacy_studies.reporting.learning",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/offpolicy.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/offpolicy.py",
+      "old_module": "rl_stocks.reporting.offpolicy",
+      "new_module": "rl_stocks.legacy_studies.reporting.offpolicy",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/open_hold_compare.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/open_hold_compare.py",
+      "old_module": "rl_stocks.reporting.open_hold_compare",
+      "new_module": "rl_stocks.legacy_studies.reporting.open_hold_compare",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/participation.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/participation.py",
+      "old_module": "rl_stocks.reporting.participation",
+      "new_module": "rl_stocks.legacy_studies.reporting.participation",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/path_divergence.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/path_divergence.py",
+      "old_module": "rl_stocks.reporting.path_divergence",
+      "new_module": "rl_stocks.legacy_studies.reporting.path_divergence",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/pnl_bridge.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/pnl_bridge.py",
+      "old_module": "rl_stocks.reporting.pnl_bridge",
+      "new_module": "rl_stocks.legacy_studies.reporting.pnl_bridge",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/policy_comparison.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/policy_comparison.py",
+      "old_module": "rl_stocks.reporting.policy_comparison",
+      "new_module": "rl_stocks.legacy_studies.reporting.policy_comparison",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/recurrent_comparison_report.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/recurrent_comparison_report.py",
+      "old_module": "rl_stocks.reporting.recurrent_comparison_report",
+      "new_module": "rl_stocks.legacy_studies.reporting.recurrent_comparison_report",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/regimes.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/regimes.py",
+      "old_module": "rl_stocks.reporting.regimes",
+      "new_module": "rl_stocks.legacy_studies.reporting.regimes",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/residual_errors.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/residual_errors.py",
+      "old_module": "rl_stocks.reporting.residual_errors",
+      "new_module": "rl_stocks.legacy_studies.reporting.residual_errors",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/retained_reports.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/retained_reports.py",
+      "old_module": "rl_stocks.reporting.retained_reports",
+      "new_module": "rl_stocks.legacy_studies.reporting.retained_reports",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/sac_learning.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/sac_learning.py",
+      "old_module": "rl_stocks.reporting.sac_learning",
+      "new_module": "rl_stocks.legacy_studies.reporting.sac_learning",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/sector_explorer.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/sector_explorer.py",
+      "old_module": "rl_stocks.reporting.sector_explorer",
+      "new_module": "rl_stocks.legacy_studies.reporting.sector_explorer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/sector_leads.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/sector_leads.py",
+      "old_module": "rl_stocks.reporting.sector_leads",
+      "new_module": "rl_stocks.legacy_studies.reporting.sector_leads",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/stability.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/stability.py",
+      "old_module": "rl_stocks.reporting.stability",
+      "new_module": "rl_stocks.legacy_studies.reporting.stability",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/temperature.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/temperature.py",
+      "old_module": "rl_stocks.reporting.temperature",
+      "new_module": "rl_stocks.legacy_studies.reporting.temperature",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/training_regimes.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/training_regimes.py",
+      "old_module": "rl_stocks.reporting.training_regimes",
+      "new_module": "rl_stocks.legacy_studies.reporting.training_regimes",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/treasury_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/treasury_context.py",
+      "old_module": "rl_stocks.reporting.treasury_context",
+      "new_module": "rl_stocks.legacy_studies.reporting.treasury_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/universe.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/universe.py",
+      "old_module": "rl_stocks.reporting.universe",
+      "new_module": "rl_stocks.legacy_studies.reporting.universe",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/vix_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/reporting/vix_context.py",
+      "old_module": "rl_stocks.reporting.vix_context",
+      "new_module": "rl_stocks.legacy_studies.reporting.vix_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_context.py",
+      "old_module": "rl_stocks.training.crossq_context",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_forward_audit.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_forward_audit.py",
+      "old_module": "rl_stocks.training.crossq_forward_audit",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_forward_audit",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_initialization.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_initialization.py",
+      "old_module": "rl_stocks.training.crossq_initialization",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_initialization",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_replay.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_replay.py",
+      "old_module": "rl_stocks.training.crossq_replay",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_replay",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_restoration.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_restoration.py",
+      "old_module": "rl_stocks.training.crossq_restoration",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_restoration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/crossq_runtime.py",
+      "old_module": "rl_stocks.training.crossq_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.crossq_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/distributional_records.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/distributional_records.py",
+      "old_module": "rl_stocks.training.distributional_records",
+      "new_module": "rl_stocks.legacy_studies.training.distributional_records",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/distributional_restoration.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/distributional_restoration.py",
+      "old_module": "rl_stocks.training.distributional_restoration",
+      "new_module": "rl_stocks.legacy_studies.training.distributional_restoration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/distributional_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/distributional_runtime.py",
+      "old_module": "rl_stocks.training.distributional_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.distributional_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/diversity.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/diversity.py",
+      "old_module": "rl_stocks.training.diversity",
+      "new_module": "rl_stocks.legacy_studies.training.diversity",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_context.py",
+      "old_module": "rl_stocks.training.gae_context",
+      "new_module": "rl_stocks.legacy_studies.training.gae_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_initialization.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_initialization.py",
+      "old_module": "rl_stocks.training.gae_initialization",
+      "new_module": "rl_stocks.legacy_studies.training.gae_initialization",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_restoration.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_restoration.py",
+      "old_module": "rl_stocks.training.gae_restoration",
+      "new_module": "rl_stocks.legacy_studies.training.gae_restoration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_rollouts.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_rollouts.py",
+      "old_module": "rl_stocks.training.gae_rollouts",
+      "new_module": "rl_stocks.legacy_studies.training.gae_rollouts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_runtime.py",
+      "old_module": "rl_stocks.training.gae_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.gae_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/gae_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/gae_spec.py",
+      "old_module": "rl_stocks.training.gae_spec",
+      "new_module": "rl_stocks.legacy_studies.training.gae_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/input_clipping.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/input_clipping.py",
+      "old_module": "rl_stocks.training.input_clipping",
+      "new_module": "rl_stocks.legacy_studies.training.input_clipping",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/market_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/market_context.py",
+      "old_module": "rl_stocks.training.market_context",
+      "new_module": "rl_stocks.legacy_studies.training.market_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/open_hold_ppo.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/open_hold_ppo.py",
+      "old_module": "rl_stocks.training.open_hold_ppo",
+      "new_module": "rl_stocks.legacy_studies.training.open_hold_ppo",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_alignment.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_alignment.py",
+      "old_module": "rl_stocks.training.recurrent_alignment",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_alignment",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_capacity.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_capacity.py",
+      "old_module": "rl_stocks.training.recurrent_capacity",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_capacity",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_cash.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_cash.py",
+      "old_module": "rl_stocks.training.recurrent_cash",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_cash",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_comparison_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_comparison_runtime.py",
+      "old_module": "rl_stocks.training.recurrent_comparison_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_comparison_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_environment_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_environment_runtime.py",
+      "old_module": "rl_stocks.training.recurrent_environment_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_environment_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_environment_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_environment_spec.py",
+      "old_module": "rl_stocks.training.recurrent_environment_spec",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_environment_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_environment_verify.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_environment_verify.py",
+      "old_module": "rl_stocks.training.recurrent_environment_verify",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_environment_verify",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_environment_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_environment_worker.py",
+      "old_module": "rl_stocks.training.recurrent_environment_worker",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_environment_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_execution_review.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_execution_review.py",
+      "old_module": "rl_stocks.training.recurrent_execution_review",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_execution_review",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_guard.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_guard.py",
+      "old_module": "rl_stocks.training.recurrent_guard",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_guard",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_record.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_record.py",
+      "old_module": "rl_stocks.training.recurrent_record",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_record",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_regularization.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_regularization.py",
+      "old_module": "rl_stocks.training.recurrent_regularization",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_regularization",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_restore.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_restore.py",
+      "old_module": "rl_stocks.training.recurrent_restore",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_restore",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_smoke.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_sac_smoke.py",
+      "old_module": "rl_stocks.training.recurrent_sac_smoke",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_sac_smoke",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_smoke_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_sac_smoke_runtime.py",
+      "old_module": "rl_stocks.training.recurrent_sac_smoke_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_sac_smoke_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_smoke_verify.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_sac_smoke_verify.py",
+      "old_module": "rl_stocks.training.recurrent_sac_smoke_verify",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_sac_smoke_verify",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_smoke_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_sac_smoke_worker.py",
+      "old_module": "rl_stocks.training.recurrent_sac_smoke_worker",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_sac_smoke_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_screen_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_screen_runtime.py",
+      "old_module": "rl_stocks.training.recurrent_screen_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_screen_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_screen_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_screen_spec.py",
+      "old_module": "rl_stocks.training.recurrent_screen_spec",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_screen_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_state.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/recurrent_state.py",
+      "old_module": "rl_stocks.training.recurrent_state",
+      "new_module": "rl_stocks.legacy_studies.training.recurrent_state",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_discount.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/sac_discount.py",
+      "old_module": "rl_stocks.training.sac_discount",
+      "new_module": "rl_stocks.legacy_studies.training.sac_discount",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_regularization.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/sac_regularization.py",
+      "old_module": "rl_stocks.training.sac_regularization",
+      "new_module": "rl_stocks.legacy_studies.training.sac_regularization",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_state.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/sac_state.py",
+      "old_module": "rl_stocks.training.sac_state",
+      "new_module": "rl_stocks.legacy_studies.training.sac_state",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_update_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/sac_update_runtime.py",
+      "old_module": "rl_stocks.training.sac_update_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.sac_update_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_update_verify.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/sac_update_verify.py",
+      "old_module": "rl_stocks.training.sac_update_verify",
+      "new_module": "rl_stocks.legacy_studies.training.sac_update_verify",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/session_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/session_context.py",
+      "old_module": "rl_stocks.training.session_context",
+      "new_module": "rl_stocks.legacy_studies.training.session_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/squashed_actions.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/squashed_actions.py",
+      "old_module": "rl_stocks.training.squashed_actions",
+      "new_module": "rl_stocks.legacy_studies.training.squashed_actions",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_conditioning.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_conditioning.py",
+      "old_module": "rl_stocks.training.task_conditioning",
+      "new_module": "rl_stocks.legacy_studies.training.task_conditioning",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_environment.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_environment.py",
+      "old_module": "rl_stocks.training.task_environment",
+      "new_module": "rl_stocks.legacy_studies.training.task_environment",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_execution.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_execution.py",
+      "old_module": "rl_stocks.training.task_execution",
+      "new_module": "rl_stocks.legacy_studies.training.task_execution",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_optimizer.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_optimizer.py",
+      "old_module": "rl_stocks.training.task_optimizer",
+      "new_module": "rl_stocks.legacy_studies.training.task_optimizer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_profile_sources.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_profile_sources.py",
+      "old_module": "rl_stocks.training.task_profile_sources",
+      "new_module": "rl_stocks.legacy_studies.training.task_profile_sources",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_profile_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_profile_worker.py",
+      "old_module": "rl_stocks.training.task_profile_worker",
+      "new_module": "rl_stocks.legacy_studies.training.task_profile_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_projection.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_projection.py",
+      "old_module": "rl_stocks.training.task_projection",
+      "new_module": "rl_stocks.legacy_studies.training.task_projection",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_reference_assets.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_reference_assets.py",
+      "old_module": "rl_stocks.training.task_reference_assets",
+      "new_module": "rl_stocks.legacy_studies.training.task_reference_assets",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_reference_candidate_acceptance.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_reference_candidate_acceptance.py",
+      "old_module": "rl_stocks.training.task_reference_candidate_acceptance",
+      "new_module": "rl_stocks.legacy_studies.training.task_reference_candidate_acceptance",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_reference_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_reference_runtime.py",
+      "old_module": "rl_stocks.training.task_reference_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.task_reference_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_reference_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_reference_worker.py",
+      "old_module": "rl_stocks.training.task_reference_worker",
+      "new_module": "rl_stocks.legacy_studies.training.task_reference_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_runtime.py",
+      "old_module": "rl_stocks.training.task_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.task_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_screen_acceptance.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_screen_acceptance.py",
+      "old_module": "rl_stocks.training.task_screen_acceptance",
+      "new_module": "rl_stocks.legacy_studies.training.task_screen_acceptance",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_screen_verify.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_screen_verify.py",
+      "old_module": "rl_stocks.training.task_screen_verify",
+      "new_module": "rl_stocks.legacy_studies.training.task_screen_verify",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_screen_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_screen_worker.py",
+      "old_module": "rl_stocks.training.task_screen_worker",
+      "new_module": "rl_stocks.legacy_studies.training.task_screen_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_selection.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_selection.py",
+      "old_module": "rl_stocks.training.task_selection",
+      "new_module": "rl_stocks.legacy_studies.training.task_selection",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_smoke_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/task_smoke_worker.py",
+      "old_module": "rl_stocks.training.task_smoke_worker",
+      "new_module": "rl_stocks.legacy_studies.training.task_smoke_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/td3_state.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/td3_state.py",
+      "old_module": "rl_stocks.training.td3_state",
+      "new_module": "rl_stocks.legacy_studies.training.td3_state",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/training_history.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/training_history.py",
+      "old_module": "rl_stocks.training.training_history",
+      "new_module": "rl_stocks.legacy_studies.training.training_history",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_context.py",
+      "old_module": "rl_stocks.training.treasury_context",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_guard.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_guard.py",
+      "old_module": "rl_stocks.training.treasury_guard",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_guard",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_initialization.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_initialization.py",
+      "old_module": "rl_stocks.training.treasury_initialization",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_initialization",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_restoration.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_restoration.py",
+      "old_module": "rl_stocks.training.treasury_restoration",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_restoration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_runtime.py",
+      "old_module": "rl_stocks.training.treasury_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_sampling.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_sampling.py",
+      "old_module": "rl_stocks.training.treasury_sampling",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_sampling",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/treasury_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/treasury_spec.py",
+      "old_module": "rl_stocks.training.treasury_spec",
+      "new_module": "rl_stocks.legacy_studies.training.treasury_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_assets.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/vix_assets.py",
+      "old_module": "rl_stocks.training.vix_assets",
+      "new_module": "rl_stocks.legacy_studies.training.vix_assets",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_context.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/vix_context.py",
+      "old_module": "rl_stocks.training.vix_context",
+      "new_module": "rl_stocks.legacy_studies.training.vix_context",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_restoration.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/vix_restoration.py",
+      "old_module": "rl_stocks.training.vix_restoration",
+      "new_module": "rl_stocks.legacy_studies.training.vix_restoration",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/vix_runtime.py",
+      "old_module": "rl_stocks.training.vix_runtime",
+      "new_module": "rl_stocks.legacy_studies.training.vix_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/breadth_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/breadth_data.py",
+      "old_module": "rl_stocks.training.supervised.breadth_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.breadth_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/breadth_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/breadth_runner.py",
+      "old_module": "rl_stocks.training.supervised.breadth_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.breadth_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/breadth_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/breadth_spec.py",
+      "old_module": "rl_stocks.training.supervised.breadth_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.breadth_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/carry_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/carry_data.py",
+      "old_module": "rl_stocks.training.supervised.carry_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.carry_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/carry_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/carry_runner.py",
+      "old_module": "rl_stocks.training.supervised.carry_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.carry_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/carry_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/carry_spec.py",
+      "old_module": "rl_stocks.training.supervised.carry_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.carry_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/direction_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/direction_data.py",
+      "old_module": "rl_stocks.training.supervised.direction_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.direction_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/direction_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/direction_runner.py",
+      "old_module": "rl_stocks.training.supervised.direction_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.direction_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/distribution_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/distribution_data.py",
+      "old_module": "rl_stocks.training.supervised.distribution_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.distribution_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/distribution_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/distribution_runner.py",
+      "old_module": "rl_stocks.training.supervised.distribution_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.distribution_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/distribution_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/distribution_spec.py",
+      "old_module": "rl_stocks.training.supervised.distribution_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.distribution_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/downside_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/downside_data.py",
+      "old_module": "rl_stocks.training.supervised.downside_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.downside_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/downside_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/downside_runner.py",
+      "old_module": "rl_stocks.training.supervised.downside_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.downside_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/downside_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/downside_spec.py",
+      "old_module": "rl_stocks.training.supervised.downside_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.downside_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/horizon.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/horizon.py",
+      "old_module": "rl_stocks.training.supervised.horizon",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.horizon",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/horizon_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/horizon_spec.py",
+      "old_module": "rl_stocks.training.supervised.horizon_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.horizon_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/logistic_worker.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/logistic_worker.py",
+      "old_module": "rl_stocks.training.supervised.logistic_worker",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.logistic_worker",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/momentum_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/momentum_data.py",
+      "old_module": "rl_stocks.training.supervised.momentum_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.momentum_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/momentum_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/momentum_spec.py",
+      "old_module": "rl_stocks.training.supervised.momentum_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.momentum_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/open_hold.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/open_hold.py",
+      "old_module": "rl_stocks.training.supervised.open_hold",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.open_hold",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/panel.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/panel.py",
+      "old_module": "rl_stocks.training.supervised.panel",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.panel",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/panel_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/panel_spec.py",
+      "old_module": "rl_stocks.training.supervised.panel_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.panel_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/payoff_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/payoff_data.py",
+      "old_module": "rl_stocks.training.supervised.payoff_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.payoff_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/payoff_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/payoff_runner.py",
+      "old_module": "rl_stocks.training.supervised.payoff_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.payoff_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/payoff_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/payoff_spec.py",
+      "old_module": "rl_stocks.training.supervised.payoff_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.payoff_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/payoff_trees_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/payoff_trees_runner.py",
+      "old_module": "rl_stocks.training.supervised.payoff_trees_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.payoff_trees_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/payoff_trees_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/payoff_trees_spec.py",
+      "old_module": "rl_stocks.training.supervised.payoff_trees_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.payoff_trees_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/peer.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/peer.py",
+      "old_module": "rl_stocks.training.supervised.peer",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.peer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/peer_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/peer_spec.py",
+      "old_module": "rl_stocks.training.supervised.peer_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.peer_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/policy_trees_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/policy_trees_data.py",
+      "old_module": "rl_stocks.training.supervised.policy_trees_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.policy_trees_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/policy_trees_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/policy_trees_runner.py",
+      "old_module": "rl_stocks.training.supervised.policy_trees_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.policy_trees_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/policy_trees_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/policy_trees_spec.py",
+      "old_module": "rl_stocks.training.supervised.policy_trees_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.policy_trees_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/robust.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/robust.py",
+      "old_module": "rl_stocks.training.supervised.robust",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.robust",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/robust_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/robust_spec.py",
+      "old_module": "rl_stocks.training.supervised.robust_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.robust_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/sector_leads_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/sector_leads_data.py",
+      "old_module": "rl_stocks.training.supervised.sector_leads_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.sector_leads_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/sector_leads_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/sector_leads_runner.py",
+      "old_module": "rl_stocks.training.supervised.sector_leads_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.sector_leads_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/sector_leads_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/sector_leads_spec.py",
+      "old_module": "rl_stocks.training.supervised.sector_leads_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.sector_leads_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/session_risk_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/session_risk_data.py",
+      "old_module": "rl_stocks.training.supervised.session_risk_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.session_risk_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/session_risk_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/session_risk_runner.py",
+      "old_module": "rl_stocks.training.supervised.session_risk_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.session_risk_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/session_risk_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/session_risk_spec.py",
+      "old_module": "rl_stocks.training.supervised.session_risk_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.session_risk_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/session_trees_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/session_trees_runner.py",
+      "old_module": "rl_stocks.training.supervised.session_trees_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.session_trees_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/session_trees_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/session_trees_spec.py",
+      "old_module": "rl_stocks.training.supervised.session_trees_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.session_trees_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/swing_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/swing_data.py",
+      "old_module": "rl_stocks.training.supervised.swing_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.swing_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/swing_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/swing_spec.py",
+      "old_module": "rl_stocks.training.supervised.swing_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.swing_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/vix_risk_data.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/vix_risk_data.py",
+      "old_module": "rl_stocks.training.supervised.vix_risk_data",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.vix_risk_data",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/vix_risk_runner.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/vix_risk_runner.py",
+      "old_module": "rl_stocks.training.supervised.vix_risk_runner",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.vix_risk_runner",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/supervised/vix_risk_spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/supervised/vix_risk_spec.py",
+      "old_module": "rl_stocks.training.supervised.vix_risk_spec",
+      "new_module": "rl_stocks.legacy_studies.training.supervised.vix_risk_spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/history/__init__.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/history/__init__.py",
+      "old_module": "rl_stocks.training.history.__init__",
+      "new_module": "rl_stocks.legacy_studies.training.history.__init__",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/training/history/spec.py",
+      "new_path": "src/rl_stocks/legacy_studies/training/history/spec.py",
+      "old_module": "rl_stocks.training.history.spec",
+      "new_module": "rl_stocks.legacy_studies.training.history.spec",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/boosting_review.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/boosting_review.py",
+      "old_module": "rl_stocks.runtime.colab.boosting_review",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.boosting_review",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/boosting_runtime.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/boosting_runtime.py",
+      "old_module": "rl_stocks.runtime.colab.boosting_runtime",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.boosting_runtime",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/breadth.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/breadth.py",
+      "old_module": "rl_stocks.runtime.colab.breadth",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.breadth",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/canonical_market_probe.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/canonical_market_probe.py",
+      "old_module": "rl_stocks.runtime.colab.canonical_market_probe",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.canonical_market_probe",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/canonical_market_review.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/canonical_market_review.py",
+      "old_module": "rl_stocks.runtime.colab.canonical_market_review",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.canonical_market_review",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/capacity_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/capacity_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.capacity_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.capacity_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/carry.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/carry.py",
+      "old_module": "rl_stocks.runtime.colab.carry",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.carry",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/clipping_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/clipping_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.clipping_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.clipping_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/crossq_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/crossq_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.crossq_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.crossq_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/direction.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/direction.py",
+      "old_module": "rl_stocks.runtime.colab.direction",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.direction",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/distribution.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/distribution.py",
+      "old_module": "rl_stocks.runtime.colab.distribution",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.distribution",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/distributional_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/distributional_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.distributional_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.distributional_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/downside.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/downside.py",
+      "old_module": "rl_stocks.runtime.colab.downside",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.downside",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/execution_gap.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/execution_gap.py",
+      "old_module": "rl_stocks.runtime.colab.execution_gap",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.execution_gap",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/expanded_transfer.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/expanded_transfer.py",
+      "old_module": "rl_stocks.runtime.colab.expanded_transfer",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.expanded_transfer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/gae_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/gae_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.gae_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.gae_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/gae_rollout_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/gae_rollout_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.gae_rollout_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.gae_rollout_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/horizon.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/horizon.py",
+      "old_module": "rl_stocks.runtime.colab.horizon",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.horizon",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/inference_setup.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/inference_setup.py",
+      "old_module": "rl_stocks.runtime.colab.inference_setup",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.inference_setup",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/l2_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/l2_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.l2_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.l2_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/market_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/market_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.market_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.market_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/momentum.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/momentum.py",
+      "old_module": "rl_stocks.runtime.colab.momentum",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.momentum",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/open_hold_compare.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/open_hold_compare.py",
+      "old_module": "rl_stocks.runtime.colab.open_hold_compare",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.open_hold_compare",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/panel.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/panel.py",
+      "old_module": "rl_stocks.runtime.colab.panel",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.panel",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/payoff_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/payoff_trees.py",
+      "old_module": "rl_stocks.runtime.colab.payoff_trees",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.payoff_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/payoffs.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/payoffs.py",
+      "old_module": "rl_stocks.runtime.colab.payoffs",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.payoffs",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/peer.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/peer.py",
+      "old_module": "rl_stocks.runtime.colab.peer",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.peer",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/policy_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/policy_trees.py",
+      "old_module": "rl_stocks.runtime.colab.policy_trees",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.policy_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recency_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recency_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.recency_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recency_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recurrent_comparison_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recurrent_comparison_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.recurrent_comparison_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recurrent_comparison_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recurrent_environment_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recurrent_environment_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.recurrent_environment_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recurrent_environment_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recurrent_sac_smoke_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recurrent_sac_smoke_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.recurrent_sac_smoke_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recurrent_sac_smoke_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recurrent_screen_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recurrent_screen_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.recurrent_screen_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recurrent_screen_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/recurrent_screen_status.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/recurrent_screen_status.py",
+      "old_module": "rl_stocks.runtime.colab.recurrent_screen_status",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.recurrent_screen_status",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/reference_probe.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/reference_probe.py",
+      "old_module": "rl_stocks.runtime.colab.reference_probe",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.reference_probe",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/robust.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/robust.py",
+      "old_module": "rl_stocks.runtime.colab.robust",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.robust",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/sac_update_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/sac_update_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.sac_update_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.sac_update_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/sector_leads.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/sector_leads.py",
+      "old_module": "rl_stocks.runtime.colab.sector_leads",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.sector_leads",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/session_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/session_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.session_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.session_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/session_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/session_risk.py",
+      "old_module": "rl_stocks.runtime.colab.session_risk",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.session_risk",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/session_trees.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/session_trees.py",
+      "old_module": "rl_stocks.runtime.colab.session_trees",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.session_trees",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/squashed_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/squashed_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.squashed_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.squashed_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/swing.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/swing.py",
+      "old_module": "rl_stocks.runtime.colab.swing",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.swing",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/tanh_path_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/tanh_path_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.tanh_path_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.tanh_path_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/tanh_path_inputs.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/tanh_path_inputs.py",
+      "old_module": "rl_stocks.runtime.colab.tanh_path_inputs",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.tanh_path_inputs",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/tanh_paths.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/tanh_paths.py",
+      "old_module": "rl_stocks.runtime.colab.tanh_paths",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.tanh_paths",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/tanh_probe.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/tanh_probe.py",
+      "old_module": "rl_stocks.runtime.colab.tanh_probe",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.tanh_probe",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/task_profile_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/task_profile_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.task_profile_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.task_profile_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/task_reference_snapshots.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/task_reference_snapshots.py",
+      "old_module": "rl_stocks.runtime.colab.task_reference_snapshots",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.task_reference_snapshots",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/task_screen_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/task_screen_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.task_screen_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.task_screen_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/task_smoke_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/task_smoke_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.task_smoke_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.task_smoke_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/treasury_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/treasury_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.treasury_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.treasury_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/trpo_smoke_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/trpo_smoke_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.trpo_smoke_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.trpo_smoke_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/trpo_smoke_review.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/trpo_smoke_review.py",
+      "old_module": "rl_stocks.runtime.colab.trpo_smoke_review",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.trpo_smoke_review",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/verify_screen_export.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/verify_screen_export.py",
+      "old_module": "rl_stocks.runtime.colab.verify_screen_export",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.verify_screen_export",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/verify_task_screen_export.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/verify_task_screen_export.py",
+      "old_module": "rl_stocks.runtime.colab.verify_task_screen_export",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.verify_task_screen_export",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/vix_artifacts.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/vix_artifacts.py",
+      "old_module": "rl_stocks.runtime.colab.vix_artifacts",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.vix_artifacts",
+      "status": "moved"
+    },
+    {
+      "old_path": "src/rl_stocks/runtime/colab/vix_risk.py",
+      "new_path": "src/rl_stocks/legacy_studies/runtime/colab/vix_risk.py",
+      "old_module": "rl_stocks.runtime.colab.vix_risk",
+      "new_module": "rl_stocks.legacy_studies.runtime.colab.vix_risk",
+      "status": "moved"
+    }
+  ],
+  "retained": [
+    {
+      "old_path": "src/rl_stocks/evaluation/critic_sensitivity.py",
+      "new_path": "src/rl_stocks/evaluation/critic_sensitivity.py",
+      "old_module": "rl_stocks.evaluation.critic_sensitivity",
+      "new_module": "rl_stocks.evaluation.critic_sensitivity",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/offpolicy_fit.py",
+      "new_path": "src/rl_stocks/evaluation/offpolicy_fit.py",
+      "old_module": "rl_stocks.evaluation.offpolicy_fit",
+      "new_module": "rl_stocks.evaluation.offpolicy_fit",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/recorded_economics.py",
+      "new_path": "src/rl_stocks/evaluation/recorded_economics.py",
+      "old_module": "rl_stocks.evaluation.recorded_economics",
+      "new_module": "rl_stocks.evaluation.recorded_economics",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/recurrent_comparison_acceptance.py",
+      "new_path": "src/rl_stocks/evaluation/recurrent_comparison_acceptance.py",
+      "old_module": "rl_stocks.evaluation.recurrent_comparison_acceptance",
+      "new_module": "rl_stocks.evaluation.recurrent_comparison_acceptance",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/recurrent_sac.py",
+      "new_path": "src/rl_stocks/evaluation/recurrent_sac.py",
+      "old_module": "rl_stocks.evaluation.recurrent_sac",
+      "new_module": "rl_stocks.evaluation.recurrent_sac",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/soft_consistency.py",
+      "new_path": "src/rl_stocks/evaluation/soft_consistency.py",
+      "old_module": "rl_stocks.evaluation.soft_consistency",
+      "new_module": "rl_stocks.evaluation.soft_consistency",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/evaluation/tanh_paths.py",
+      "new_path": "src/rl_stocks/evaluation/tanh_paths.py",
+      "old_module": "rl_stocks.evaluation.tanh_paths",
+      "new_module": "rl_stocks.evaluation.tanh_paths",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/history.py",
+      "new_path": "src/rl_stocks/reporting/history.py",
+      "old_module": "rl_stocks.reporting.history",
+      "new_module": "rl_stocks.reporting.history",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/initialization.py",
+      "new_path": "src/rl_stocks/reporting/initialization.py",
+      "old_module": "rl_stocks.reporting.initialization",
+      "new_module": "rl_stocks.reporting.initialization",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/offline.py",
+      "new_path": "src/rl_stocks/reporting/offline.py",
+      "old_module": "rl_stocks.reporting.offline",
+      "new_module": "rl_stocks.reporting.offline",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/optimizer.py",
+      "new_path": "src/rl_stocks/reporting/optimizer.py",
+      "old_module": "rl_stocks.reporting.optimizer",
+      "new_module": "rl_stocks.reporting.optimizer",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/recurrent_sac_comparison.py",
+      "new_path": "src/rl_stocks/reporting/recurrent_sac_comparison.py",
+      "old_module": "rl_stocks.reporting.recurrent_sac_comparison",
+      "new_module": "rl_stocks.reporting.recurrent_sac_comparison",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/reporting/recurrent_values.py",
+      "new_path": "src/rl_stocks/reporting/recurrent_values.py",
+      "old_module": "rl_stocks.reporting.recurrent_values",
+      "new_module": "rl_stocks.reporting.recurrent_values",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_archives.py",
+      "new_path": "src/rl_stocks/training/crossq_archives.py",
+      "old_module": "rl_stocks.training.crossq_archives",
+      "new_module": "rl_stocks.training.crossq_archives",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_assets.py",
+      "new_path": "src/rl_stocks/training/crossq_assets.py",
+      "old_module": "rl_stocks.training.crossq_assets",
+      "new_module": "rl_stocks.training.crossq_assets",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_inspection.py",
+      "new_path": "src/rl_stocks/training/crossq_inspection.py",
+      "old_module": "rl_stocks.training.crossq_inspection",
+      "new_module": "rl_stocks.training.crossq_inspection",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_mapping.py",
+      "new_path": "src/rl_stocks/training/crossq_mapping.py",
+      "old_module": "rl_stocks.training.crossq_mapping",
+      "new_module": "rl_stocks.training.crossq_mapping",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_spec.py",
+      "new_path": "src/rl_stocks/training/crossq_spec.py",
+      "old_module": "rl_stocks.training.crossq_spec",
+      "new_module": "rl_stocks.training.crossq_spec",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/crossq_state.py",
+      "new_path": "src/rl_stocks/training/crossq_state.py",
+      "old_module": "rl_stocks.training.crossq_state",
+      "new_module": "rl_stocks.training.crossq_state",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/distributional_assets.py",
+      "new_path": "src/rl_stocks/training/distributional_assets.py",
+      "old_module": "rl_stocks.training.distributional_assets",
+      "new_module": "rl_stocks.training.distributional_assets",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/distributional_critics.py",
+      "new_path": "src/rl_stocks/training/distributional_critics.py",
+      "old_module": "rl_stocks.training.distributional_critics",
+      "new_module": "rl_stocks.training.distributional_critics",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/market_initialization.py",
+      "new_path": "src/rl_stocks/training/market_initialization.py",
+      "old_module": "rl_stocks.training.market_initialization",
+      "new_module": "rl_stocks.training.market_initialization",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/native_post_updates.py",
+      "new_path": "src/rl_stocks/training/native_post_updates.py",
+      "old_module": "rl_stocks.training.native_post_updates",
+      "new_module": "rl_stocks.training.native_post_updates",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_collector.py",
+      "new_path": "src/rl_stocks/training/recurrent_collector.py",
+      "old_module": "rl_stocks.training.recurrent_collector",
+      "new_module": "rl_stocks.training.recurrent_collector",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_comparison.py",
+      "new_path": "src/rl_stocks/training/recurrent_comparison.py",
+      "old_module": "rl_stocks.training.recurrent_comparison",
+      "new_module": "rl_stocks.training.recurrent_comparison",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_comparison_profile.py",
+      "new_path": "src/rl_stocks/training/recurrent_comparison_profile.py",
+      "old_module": "rl_stocks.training.recurrent_comparison_profile",
+      "new_module": "rl_stocks.training.recurrent_comparison_profile",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_comparison_starts.py",
+      "new_path": "src/rl_stocks/training/recurrent_comparison_starts.py",
+      "old_module": "rl_stocks.training.recurrent_comparison_starts",
+      "new_module": "rl_stocks.training.recurrent_comparison_starts",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_comparison_verify.py",
+      "new_path": "src/rl_stocks/training/recurrent_comparison_verify.py",
+      "old_module": "rl_stocks.training.recurrent_comparison_verify",
+      "new_module": "rl_stocks.training.recurrent_comparison_verify",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_history.py",
+      "new_path": "src/rl_stocks/training/recurrent_history.py",
+      "old_module": "rl_stocks.training.recurrent_history",
+      "new_module": "rl_stocks.training.recurrent_history",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_payload.py",
+      "new_path": "src/rl_stocks/training/recurrent_payload.py",
+      "old_module": "rl_stocks.training.recurrent_payload",
+      "new_module": "rl_stocks.training.recurrent_payload",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_replay.py",
+      "new_path": "src/rl_stocks/training/recurrent_replay.py",
+      "old_module": "rl_stocks.training.recurrent_replay",
+      "new_module": "rl_stocks.training.recurrent_replay",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_checkpoint.py",
+      "new_path": "src/rl_stocks/training/recurrent_sac_checkpoint.py",
+      "old_module": "rl_stocks.training.recurrent_sac_checkpoint",
+      "new_module": "rl_stocks.training.recurrent_sac_checkpoint",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/recurrent_sac_losses.py",
+      "new_path": "src/rl_stocks/training/recurrent_sac_losses.py",
+      "old_module": "rl_stocks.training.recurrent_sac_losses",
+      "new_module": "rl_stocks.training.recurrent_sac_losses",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_temperature.py",
+      "new_path": "src/rl_stocks/training/sac_temperature.py",
+      "old_module": "rl_stocks.training.sac_temperature",
+      "new_module": "rl_stocks.training.sac_temperature",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_update_input.py",
+      "new_path": "src/rl_stocks/training/sac_update_input.py",
+      "old_module": "rl_stocks.training.sac_update_input",
+      "new_module": "rl_stocks.training.sac_update_input",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/sac_update_worker.py",
+      "new_path": "src/rl_stocks/training/sac_update_worker.py",
+      "old_module": "rl_stocks.training.sac_update_worker",
+      "new_module": "rl_stocks.training.sac_update_worker",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/task_backend.py",
+      "new_path": "src/rl_stocks/training/task_backend.py",
+      "old_module": "rl_stocks.training.task_backend",
+      "new_module": "rl_stocks.training.task_backend",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/trpo_audit.py",
+      "new_path": "src/rl_stocks/training/trpo_audit.py",
+      "old_module": "rl_stocks.training.trpo_audit",
+      "new_module": "rl_stocks.training.trpo_audit",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/trpo_feasibility.py",
+      "new_path": "src/rl_stocks/training/trpo_feasibility.py",
+      "old_module": "rl_stocks.training.trpo_feasibility",
+      "new_module": "rl_stocks.training.trpo_feasibility",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/trpo_smoke.py",
+      "new_path": "src/rl_stocks/training/trpo_smoke.py",
+      "old_module": "rl_stocks.training.trpo_smoke",
+      "new_module": "rl_stocks.training.trpo_smoke",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_initialization.py",
+      "new_path": "src/rl_stocks/training/vix_initialization.py",
+      "old_module": "rl_stocks.training.vix_initialization",
+      "new_module": "rl_stocks.training.vix_initialization",
+      "status": "retained_for_closed_study_hash"
+    },
+    {
+      "old_path": "src/rl_stocks/training/vix_spec.py",
+      "new_path": "src/rl_stocks/training/vix_spec.py",
+      "old_module": "rl_stocks.training.vix_spec",
+      "new_module": "rl_stocks.training.vix_spec",
+      "status": "retained_for_closed_study_hash"
+    }
+  ]
+}

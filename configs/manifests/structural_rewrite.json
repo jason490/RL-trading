@@ -1,0 +1,18 @@
+{
+  "schema": "structural-rewrite-manifest-v1",
+  "purpose": "Compatibility-preserving Section 8 rewrite. Engineering evidence, not a new trading result.",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "simulator": "src/rl_stocks/environment/execution/simulator.py",
+  "panel_store": "data/panels",
+  "legacy_catalog": "src/rl_stocks/legacy_studies/catalog.json",
+  "cli": "rl_stocks.runtime.cli:main",
+  "compatibility_cli": "rl_stocks.runtime.local:main",
+  "out_of_scope": [
+    "multi-asset execution",
+    "volatility targeting",
+    "rebalance deadband",
+    "T-bill cash",
+    "DPO",
+    "Sections 9-10"
+  ]
+}

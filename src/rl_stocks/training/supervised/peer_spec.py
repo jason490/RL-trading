@@ -1,19 +1,17 @@
-"""Protocol and content identities importable before Colab dependency setup."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.peer_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised import carry_spec
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = carry_spec.ROOT
-PROTOCOL = "9c80c545ec72181c493f2afc2e30f3d03cb356f52fb82f5433225fc78acc5394"
-PAYLOAD = "992fe911fce30c9699f1047f815f092b8805522994424397119c366d07caf7ac"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/peer_payoffs.json").read_bytes())
-    shared = carry_spec.protocol()
-    if digest(spec) != PROTOCOL or spec["input"] != carry_spec.PAYLOAD or any(
-            spec[k] != shared[k] for k in ("dataset", "years", "seeds", "replicates", "block", "margin", "ridge")):
-        raise ValueError("fixed peer comparison required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

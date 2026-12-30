@@ -1,33 +1,17 @@
-"""Single CPU job for matched long-minus-short regression."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.runtime.colab.supervised import ExpiringSupervisedJob, launch, verify_matrix
-from rl_stocks.training.supervised.carry_data import validate
-from rl_stocks.training.supervised.payoff_trees_runner import check_record, folds
-from rl_stocks.training.supervised.payoff_trees_spec import PAYLOAD, PROTOCOL, protocol
+_TARGET = 'rl_stocks.legacy_studies.runtime.colab.payoff_trees'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def cells(data):
-    for key, meta, (x, y), (xp, yp), _ in folds(data):
-        if len(x) != len(y) or len(xp) - len(yp) != (26 if meta["year"] == 2020 else 0):
-            raise ValueError("unmatched payoff rows")
-        yield key, meta, xp
-
-
-def verify(folder, dataset, source, source_hash):
-    return verify_matrix(folder, dataset, source, source_hash, payload_id=PAYLOAD,
-                         protocol_id=PROTOCOL, cells=cells, check=check_record,
-                         directory="payoff_trees", count=9)
-
-
-class PayoffTreesJob(ExpiringSupervisedJob):
-    verify = staticmethod(verify)
-    cells = staticmethod(cells)
-    runtime_sha256 = PROTOCOL
-    kind = "payoff-trees"
-    worker_options = ("--env", "RL_PAYOFF_TREES=" + PROTOCOL)
-    validate_input = staticmethod(validate)
-    configuration = staticmethod(protocol)
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    launch(PayoffTreesJob, PAYLOAD)
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

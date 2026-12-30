@@ -1,24 +1,17 @@
-"""Preserve every risk fold and bootstrap while changing only price features."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from rl_stocks.features.market.breadth import NAMES, breadth
-from rl_stocks.training.supervised.breadth_spec import protocol
-from rl_stocks.training.supervised.peer import groups
-from rl_stocks.training.supervised.session_risk_data import paired_folds, validate
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.breadth_data'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
+def __getattr__(name):
+    return getattr(_mod, name)
 
-def transform(rows):
-    funds = groups(rows)
-    output = []
-    for start in range(0, len(rows), 26):
-        batch = rows[start:start+26]
-        stocks = [(row[1], *row[4][:2]) for row, etf in zip(batch, funds, strict=True) if not etf]
-        values = breadth(stocks, batch[0][1])
-        output.extend(r[:4]+[[r[4][1], *values], r[5]] for r in batch)
-    return output
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def folds(data):
-    spec = protocol()
-    if list(NAMES) != spec["features"]:
-        raise ValueError("breadth schema changed")
-    yield from paired_folds(transform(validate(data)["rows"]), spec, NAMES)
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

@@ -1,18 +1,17 @@
-"""Immutable identities for the daily tree forecast using lagged implied volatility."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.vix_risk_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised import session_trees_spec as parent
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = parent.ROOT
-PAYLOAD = "70f1f2518f3a90aee336548dca28ecfb3a8f3c55215a1c79bfa7b449c5e79fd9"
-PROTOCOL = "532077542db9e125f11c852bc7e8aa92655840738e25478e75052112882bf716"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/vix_risk.json").read_bytes())
-    if (digest(spec) != PROTOCOL or spec["parent_protocol"] != parent.PROTOCOL
-            or spec["risk_payload"] != parent.PAYLOAD):
-        raise ValueError("registered VIX risk study required")
-    return {**parent.protocol(), **spec}
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

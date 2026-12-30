@@ -1,65 +1,17 @@
-"""Gated one-claim full economic-path inference on a metered Colab CPU runtime."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import argparse
-import fcntl
-import json
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.runtime.colab.tanh_paths'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.evaluation.tanh_paths import PROTOCOL_SHA256
-from rl_stocks.runtime.colab.tanh_path_artifacts import accept_remote
-from rl_stocks.runtime.colab.tanh_path_inputs import (
-    admit_local, prepare_path_upload, reviewed_numerical_sources,
-)
-from rl_stocks.runtime.colab.trpo_smoke import TrpoSmokeJob
+def __getattr__(name):
+    return getattr(_mod, name)
 
-RUNTIME_SHA256 = "0682ddded6921b4bea243f0e952cd8a3cdc0285ce9435a625504cd9336765be8"
-
-
-def runtime_spec(root):
-    value = json.loads((Path(root) / "configs/experiments/tanh_paths_runtime.json").read_text())
-    if digest(value) != RUNTIME_SHA256 or value["full_path_protocol_sha256"] != PROTOCOL_SHA256:
-        raise ValueError("fixed full-path inference runtime contract required")
-    return value
-
-
-class TanhPathJob(TrpoSmokeJob):
-    worker_script = "scripts/remote_tanh_paths.py"
-    runtime_sha256 = RUNTIME_SHA256
-    kind = "tanh-full-path-inference"
-    training_performed = False
-
-    def configuration(self):
-        return runtime_spec(self.root)
-
-    def preflight(self, payload):
-        self.local_admission = admit_local(self.root, payload)
-
-    def admission_record(self):
-        return self.local_admission
-
-    def prepare_input(self, dataset, output, source):
-        return prepare_path_upload(self.root, dataset, output, source, self.local_admission)
-
-    def accept_artifacts(self, archive, destination, *, source, source_hash, dataset):
-        if reviewed_numerical_sources(self.root) != self.local_admission["numerical_sources"]:
-            raise ValueError("admitted calculation sources changed during remote replay")
-        return accept_remote(archive, destination, source=source, source_hash=source_hash,
-                             dataset=dataset, local=self.root / "artifacts/trpo-full-path-local-v1",
-                             admission=self.local_admission, session_record=self.ledger.active,
-                             limits=self.spec)
-
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("dataset", type=Path)
-    parser.add_argument("--cli-python", required=True)
-    args = parser.parse_args()
-    root = Path.cwd()
-    with (root / ".runtime/allocation.lock").open("w") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        TanhPathJob(root, args.cli_python, "CPU").run_smoke(args.dataset)
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    main()
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

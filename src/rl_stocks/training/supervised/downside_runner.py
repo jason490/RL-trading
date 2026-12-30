@@ -1,35 +1,17 @@
-"""Train paired binary risk models on a verified Colab CPU."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.downside_runner'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-import numpy as np
+def __getattr__(name):
+    return getattr(_mod, name)
 
-from rl_stocks.core.contracts import canonical
-from rl_stocks.models.downside import positions, predict
-from rl_stocks.training.supervised import downside_spec
-from rl_stocks.training.supervised.downside_data import folds
-from rl_stocks.training.supervised.logistic_worker import train
-
-
-def check_record(record, meta, xp):
-    if canonical(record["metadata"]) != canonical(meta):
-        raise ValueError("risk fold identity or preprocessing mismatch")
-    p = predict(record["weights"], xp)
-    native = np.asarray(record["predictions"])
-    np.testing.assert_allclose(p, native, rtol=0, atol=1e-12)
-    np.testing.assert_array_equal(positions(p), positions(native))
-    return p
-
-
-def encode(meta, weights, native):
-    return dict(metadata=meta, weights=weights[:, :, 0, :].tolist(),
-                predictions=native[..., 1].mean(axis=0).tolist())
-
-
-def run(root):
-    train(root, study=downside_spec, folds=folds, directory="downside",
-          encode=encode, check_record=check_record, classes=2)
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    run(Path.cwd())
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

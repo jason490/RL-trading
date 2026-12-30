@@ -1,27 +1,17 @@
-"""Colab-only logistic training and portable probability parity for session risk."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.session_risk_runner'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-import numpy as np
+def __getattr__(name):
+    return getattr(_mod, name)
 
-from rl_stocks.core.contracts import canonical
-from rl_stocks.models.downside import logistic_probabilities
-from rl_stocks.training.supervised import session_risk_spec
-from rl_stocks.training.supervised.downside_runner import encode
-from rl_stocks.training.supervised.logistic_worker import train
-from rl_stocks.training.supervised.session_risk_data import folds
-
-
-def check_record(record, meta, xp):
-    if canonical(record["metadata"]) != canonical(meta):
-        raise ValueError("changed risk fold or preprocessing")
-    widths = {"volatility": (1,), "separated": (19,)}
-    p = logistic_probabilities(record["weights"], xp, session_risk_spec.protocol()["replicates"],
-                               widths[meta["arm"]])
-    np.testing.assert_allclose(p, np.asarray(record["predictions"]), atol=1e-12, rtol=0, strict=True)
-    return p
-
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
 if __name__ == "__main__":
-    train(Path.cwd(), study=session_risk_spec, folds=folds, directory="session_risk",
-          encode=encode, check_record=check_record, classes=2)
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

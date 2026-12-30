@@ -1,37 +1,17 @@
-"""Outcome-free eligibility and expected year mass for full-window sampling."""
-from collections import Counter
-from datetime import date
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
+_TARGET = 'rl_stocks.legacy_studies.reporting.history_coverage'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-def window_coverage(sessions, steps=512):
-    """Uniform starts; assign each transition to its execution (next-bar) date.
+def __getattr__(name):
+    return getattr(_mod, name)
 
-    This is the expectation for a complete sampled window, not measured training
-    visitation. The final incomplete rollout window need not have this mass.
-    """
-    if type(steps) is not int or steps < 1:
-        raise ValueError('positive integer steps required')
-    sessions=list(sessions)
-    if len(sessions)<=steps:
-        raise ValueError('complete transition window required')
-    for value in sessions:
-        if not isinstance(value,str) or date.fromisoformat(value).isoformat()!=value:
-            raise ValueError('ISO session dates required')
-    if any(a>=b for a,b in zip(sessions,sessions[1:])):
-        raise ValueError('strictly ordered unique sessions required')
-    if sessions[-1]>'2020-12-31':
-        raise ValueError('training-only sessions required')
-    starts=len(sessions)-steps
-    bar_counts=Counter(s[:4] for s in sessions)
-    start_counts=Counter(s[:4] for s in sessions[:starts])
-    mass=Counter()
-    # Transition t executes on bar t+1, for starts in [0, starts-1].
-    for t in range(len(sessions)-1):
-        multiplicity=max(0,min(t,starts-1)-max(0,t-steps+1)+1)
-        mass[sessions[t+1][:4]]+=multiplicity
-    assert sum(mass.values())==starts*steps
-    return dict(first_session=sessions[0],last_session=sessions[-1],bars=len(sessions),
-        window_transitions=steps,eligible_starts=starts,bars_by_year=dict(sorted(bar_counts.items())),
-        starts_by_year=dict(sorted(start_counts.items())),
-        expected_execution_year_fraction={y:n/(starts*steps) for y,n in sorted(mass.items())},
-        actual_year_visitation_measured=False)
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
+
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

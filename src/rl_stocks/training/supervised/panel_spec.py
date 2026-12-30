@@ -1,20 +1,17 @@
-"""Immutable daily panel experiment identities for the dependency-free bootstrap."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.panel_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
-from rl_stocks.training.supervised import horizon_spec
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = horizon_spec.ROOT
-PROTOCOL = "47864abe991d09a808d9cbcde13b2f2144b3a6121f95d040c26dba47f82d4bad"
-PAYLOAD = "0bad98a8e45b49e182b922ebc0844364796c1adc7e178e496688d4895fb035ca"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/panel_payoffs.json").read_bytes())
-    shared = horizon_spec.protocol()
-    if digest(spec) != PROTOCOL or spec["input"] != horizon_spec.PAYLOAD or any(
-            spec[k] != shared[k] for k in ("dataset", "period", "years", "seeds", "replicates", "block",
-                                         "ridge", "margin", "minimum_seeds", "minimum_years", "tolerance")):
-        raise ValueError("fixed panel comparison required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

@@ -1,18 +1,17 @@
-"""Locked identities, also available to the pre-install Colab bootstrap."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.training.supervised.payoff_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = Path(__file__).resolve().parents[4]
-PROTOCOL = "cd8eb27d18ca9624c05787bd261aa509cf57ea6c3abd405c432e75b55bc43b72"
-PAYLOAD = "f3103eeef303e1fc29df311c5b0ae6b2b284f1185aeef18111e69b3573b2f109"
-HORIZON = 5
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/position_payoffs.json").read_text())
-    if digest(spec) != PROTOCOL or spec["sessions"] != HORIZON:
-        raise ValueError("fixed payoff study required")
-    return spec
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

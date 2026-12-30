@@ -1,36 +1,17 @@
-"""One fixed GAE trace comparison; no allocations, fitting or source requests."""
+"""Compatibility import path for closed-study reproduction."""
+from importlib import import_module as _import_module
 
-import json
-from pathlib import Path
+_TARGET = 'rl_stocks.legacy_studies.training.gae_spec'
+_mod = _import_module(_TARGET)
+_SKIP = {"__name__", "__loader__", "__package__", "__spec__", "__cached__", "__builtins__", "__path__"}
+globals().update({k: v for k, v in _mod.__dict__.items() if k not in _SKIP})
 
-from rl_stocks.core.contracts import digest
+def __getattr__(name):
+    return getattr(_mod, name)
 
-ROOT = Path(__file__).resolve().parents[3]
-PROTOCOL_SHA256 = "e8995cc951ffb4884b18d7b5e270f74b4ee987e54200be5494f7b00d40112a59"
+def __dir__():
+    return sorted(set(globals()) | set(dir(_mod)))
 
-
-def protocol():
-    spec = json.loads((ROOT / "configs/experiments/gae_trace_preregistration.json").read_text())
-    if digest(spec) != PROTOCOL_SHA256:
-        raise ValueError("fixed GAE trace protocol required")
-    return spec
-
-
-def parameters(arm, smoke=False):
-    spec = protocol()
-    if arm not in spec["arms"] or type(smoke) is not bool:
-        raise ValueError("fixed GAE arm/boolean phase required")
-    settings = dict(spec["parameters"])
-    net_arch = settings.pop("net_arch")
-    settings.update(
-        gae_lambda=spec["gae_lambda"][arm],
-        target_kl=spec["target_kl"],
-        policy_kwargs=dict(
-            spec["recurrent_parameters"],
-            net_arch=net_arch,
-            optimizer_kwargs=spec["optimizer_kwargs"],
-        ),
-    )
-    if smoke:
-        settings.update(spec["smoke_parameters"])
-    return settings
+if __name__ == "__main__":
+    import runpy as _runpy
+    _runpy.run_module(_TARGET, run_name="__main__")

@@ -1,0 +1,15 @@
+{
+  "schema": "daily-indicators-v1",
+  "pipeline": "rl_stocks.features.pipeline.FeaturePipeline",
+  "assemble": "rl_stocks.features.registry.assemble.assemble",
+  "names": [
+    "return_1",
+    "volatility_20",
+    "ema_20_ratio",
+    "ema_50_ratio",
+    "rsi_14",
+    "atr_14_ratio",
+    "relative_volume_20"
+  ],
+  "closed_study_schemas_unchanged": true
+}

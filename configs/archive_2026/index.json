@@ -1,0 +1,7 @@
+{
+  "schema": "closed-study-archive-index-v1",
+  "pinned_protocols": "configs/experiments",
+  "initializers": "configs/initializations",
+  "registry": "results/registry.jsonl",
+  "note": "Indexes only. Pinned files are not moved."
+}
