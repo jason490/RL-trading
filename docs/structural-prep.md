@@ -1,6 +1,6 @@
 # Structural preparation
 
-This freeze prepares a later repository rewrite. It does not change the
+This freeze prepared the repository rewrite. It does not change the
 simulator, datasets, research protocol, or any closed study result. It is
 reproduction evidence, not a new hypothesis.
 
@@ -55,12 +55,13 @@ These hash-pinned files keep the older import from
 `runtime/colab/jobs.py` still dispatches plan versions 2–51. Recent studies
 already use dedicated `ExpiringSupervisedJob` modules. Both paths stay.
 
-## Later rewrite boundary
+## Rewrite boundary
 
-A later structural rewrite may quarantine legacy studies, change storage,
-or consolidate the CLI. That work must keep this freeze, the registry, and
-closed-study reproduction intact. This preparation does not start that
-rewrite, fit a model, or open retired-test bars.
+The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
+quarantined unpinned closed-study modules, added a derived panel cache and
+unified CLI, and reproduced closed studies without refitting. Hash-pinned
+files stay at their original paths. The original `dataset.json` identity
+stays unchanged. Fitting still requires an owned Colab CPU worker.
 
 The [December 30 cleanup](../results/pre-rewrite-cleanup-2026-12-30/README.md)
 removed verified duplicate staging and caches while leaving this freeze

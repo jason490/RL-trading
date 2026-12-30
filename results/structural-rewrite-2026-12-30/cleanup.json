@@ -1,0 +1,76 @@
+{
+  "schema": "structural-rewrite-cleanup-v1",
+  "training_performed": false,
+  "orders": false,
+  "colab_sessions_active": 0,
+  "removed_uploads": [
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-d78bc2b1ee36/upload.tar.gz",
+      "sha256": "1e223d1fd318546fcc45c9d03d7be2efacbbda4002457155ca2a8f6fc99e2291",
+      "bytes": 90214049,
+      "members_verified": 1355
+    },
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-ad25b8be9ae4/upload.tar.gz",
+      "sha256": "f257df5e6d5d963f6d63ca4450973aefc0cdb1a9f2d7fbbea8db5a1194aa7a93",
+      "bytes": 147024059,
+      "members_verified": 1425
+    },
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-a5ec7d0b1c8d/upload.tar.gz",
+      "sha256": "9474254ad11523f5a8bf4547f0b20cc77812f43cdc4f694254e4b0a5e4de7a7a",
+      "bytes": 90213635,
+      "members_verified": 1355
+    }
+  ],
+  "removed_worktrees": [
+    ".runtime/section8-gap-src",
+    ".runtime/section8-transfer-src",
+    ".runtime/section8-gap-src-v2"
+  ],
+  "removed_replay_scratch": ".runtime/section8-replay",
+  "retained_sessions": {
+    "rl-stocks-cpu-d78bc2b1ee36": [
+      "kernel.json",
+      "source-git.json",
+      "summary.json"
+    ],
+    "rl-stocks-cpu-ad25b8be9ae4": [
+      "acceptance.json",
+      "artifacts.tar.gz",
+      "kernel.json",
+      "retrieved/artifacts/bootstrap-log.txt",
+      "retrieved/artifacts/completion.json",
+      "retrieved/artifacts/replay.json",
+      "source-git.json",
+      "summary.json"
+    ],
+    "rl-stocks-cpu-a5ec7d0b1c8d": [
+      "acceptance.json",
+      "artifacts.tar.gz",
+      "kernel.json",
+      "retrieved/artifacts/bootstrap-log.txt",
+      "retrieved/artifacts/completion.json",
+      "retrieved/artifacts/replay.json",
+      "source-git.json",
+      "summary.json"
+    ]
+  },
+  "retained_claims": [
+    ".runtime/section8-claims/execution-gap-v2-parallel-claim.json",
+    ".runtime/section8-claims/expanded-transfer-v2-claim.json",
+    ".runtime/section8-claims/execution-gap-v2-retry-claim.json"
+  ],
+  "protected": {
+    "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+    "ledger": ".runtime/usage-ledger.json",
+    "forward_checkout": ".runtime/forward-source-dec30",
+    "forward_revision": "8e2f96de13c120d7ab5cd063f250789ceb0be78b",
+    "panel": "data/panels/b1ba98f453c71351656707bb32f06e170cc7704eb5f7ad0a212237c7864e5e92",
+    "venv": ".venv",
+    "runtime_python": ".runtime/python"
+  },
+  "avail_before_bytes": 293506568192,
+  "avail_after_bytes": 294052057088,
+  "observed_free_space_increase_bytes": 545488896
+}

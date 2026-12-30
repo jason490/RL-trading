@@ -1,0 +1,13 @@
+{
+  "schema": "structural-rewrite-evaluation-v1",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "protocol": "9fde4b10a069e7ec46bbc4b4834f6281ee70e5aadc079ad1973b4bc264fcaf70",
+  "training_performed": false,
+  "development_evaluated": false,
+  "retired_test_access": false,
+  "performance_promotion": false,
+  "execution_gap_replay_sha256": "fb683c143a6b7b329b2098719c0ccea82d01d02ecfeecf9112144e2c19cfc873",
+  "expanded_transfer_replay_sha256": "646bbfe720b34f39fee191071af7e88e5b58c1226ea4b07b79c32965e3fff47a",
+  "rewrite_revision": "46242837e872caedb13cb831744fe947c23326ae",
+  "project_units": 42.49742303475275
+}

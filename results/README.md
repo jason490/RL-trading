@@ -5,6 +5,10 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 30 Section 8 structural rewrite](structural-rewrite-2026-12-30/README.md)
+reorganized closed studies behind compatibility shims and reproduced
+published comparisons without refitting.
+
 [December 30 pre-rewrite cleanup](pre-rewrite-cleanup-2026-12-30/README.md)
 removed verified duplicate staging, uploads and regenerable caches.
 

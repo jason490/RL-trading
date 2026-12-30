@@ -6,6 +6,21 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Section 8 structural rewrite · December 30, 2026
+
+The compatibility-preserving rewrite kept the frozen simulator, original
+dataset identity and research protocol. Unpinned study modules moved
+behind shims. Local no-fit replay matched published comparisons. Colab
+CPU sessions `rl-stocks-cpu-ad25b8be9ae4` and
+`rl-stocks-cpu-a5ec7d0b1c8d` matched the published expanded-transfer and
+execution-gap replay files from clean source `4624283` in Python 3.13.18.
+The first parallel execution-gap session `rl-stocks-cpu-d78bc2b1ee36`
+stopped after isolated metering saw a second assignment. All three owned
+sessions stopped. Focused rewrite tests passed. The 216-test standard
+suite passed. Compileall and the offline audit passed. No fitting,
+promotion or orders.
+[Rewrite record](../results/structural-rewrite-2026-12-30/README.md).
+
 ## Pre-rewrite cleanup · December 30, 2026
 
 Verified staging, upload and cache cleanup completed. Six unique December

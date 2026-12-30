@@ -36,8 +36,11 @@ flowchart LR
 | `data/validation` | Timestamp/OHLC quality and exchange-session coverage | Silently filling absent prices |
 | `data/storage` | Content-addressed snapshots and derived Parquet | Rewriting revisions in place |
 | `data/generation` | Feature assembly, splits, fitted normalizer and manifest | Calling providers during training |
+| `data/panel_store` | Derived content-addressed panel cache from `dataset.json` | Original dataset identity |
 | `features/*` | Individual causal feature families | Future labels or portfolio rewards |
+| `features/pipeline` | Wrapper around the current `assemble()` families | Closed-study feature schemas |
 | `environment/accounting` | Cash, shares, basis, costs and event ledger | Policy learning |
+| `portfolio` | Wrapper around the frozen simulator and current accounting | New execution rules |
 | `environment/execution` | Next-open/protective simulation and risk gate | Broker APIs |
 | `environment/trading` | Gymnasium observations, reset/step and boundary semantics | Market-data retrieval |
 | `environment/rewards` | Net-equity reward | Hard exposure constraints |
@@ -49,7 +52,8 @@ flowchart LR
 | `evaluation` | Deterministic validation/test paths and baselines | Training normalization updates |
 | `inference` | Bundle validation and frozen prediction | Learning or replay-buffer mutation |
 | `reporting` | HTML/JSON views and matched seed comparisons | Replacing evaluation metrics |
-| `runtime` | Local CLI and owned Colab lifecycle | Persistent live trading uptime |
+| `runtime` | Unified CLI, local compatibility entry and owned Colab lifecycle | Persistent live trading uptime |
+| `legacy_studies` | Closed-study modules and the compatibility catalog | Live platform imports |
 
 Imports must remain side-effect free: importing a provider does not authenticate, download data or create a session. Optional Yahoo/Alpaca libraries are imported only inside their adapter calls. No broker SDK is required for the baseline dataset/environment.
 
@@ -78,7 +82,9 @@ Private controller state, logs, ledgers and temporary exports stay in ignored
 `.runtime/`. Preserve retained artifact paths and historical evidence when
 organizing code; move files only with their imports, references and checks.
 The current freeze, closed-study registry and remaining pinned Colab imports
-are recorded in [structural-prep.md](structural-prep.md).
+are recorded in [structural-prep.md](structural-prep.md). The Section 8
+rewrite keeps those contracts and records reproduction in
+[structural-rewrite-2026-12-30](../results/structural-rewrite-2026-12-30/README.md).
 
 ## Why `src/rl_stocks/` exists
 

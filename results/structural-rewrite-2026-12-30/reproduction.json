@@ -1,0 +1,54 @@
+{
+  "schema": "structural-rewrite-reproduction-v1",
+  "purpose": "Compatibility-preserving Section 8 rewrite. Engineering evidence, not a new trading result.",
+  "training_performed": false,
+  "development_evaluated": false,
+  "retired_test_access": false,
+  "performance_promotion": false,
+  "orders": false,
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "simulator_sha256": "276d6367bc098854dc255279cba5f53ab1c0b825576f2ad157db3e659f7063bc",
+  "dataset_generation_sha256": "77bc38e996b42c0e685acfdd01c3abea659537be11e43ea5dd9bfdc39e9cb8eb",
+  "rewrite_revision": "46242837e872caedb13cb831744fe947c23326ae",
+  "source_hash": "e2a8fe5b437697ba58ff01e2d2e0fa21bbf1ab007b7a8d7ae0f223679b2615e6",
+  "legacy_catalog": {
+    "schema": "legacy-studies-catalog-v1",
+    "moved": 283,
+    "retained": 42
+  },
+  "panel_sha256": "b1ba98f453c71351656707bb32f06e170cc7704eb5f7ad0a212237c7864e5e92",
+  "local_replay": {
+    "execution_gap_replay_sha256": "fb683c143a6b7b329b2098719c0ccea82d01d02ecfeecf9112144e2c19cfc873",
+    "expanded_transfer_replay_sha256": "646bbfe720b34f39fee191071af7e88e5b58c1226ea4b07b79c32965e3fff47a",
+    "open_hold_evaluation_sha256": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c",
+    "policy_trees_evaluation_sha256": "93d9f42ead39b5aabb46bb44e6264e35bec6d515e9c9ed8a65cd94f256bcd428",
+    "sector_leads_evaluation_sha256": "27842160f7928838323f92b102fbb96a0946948a02e73faeb53a23dc98b3cabf",
+    "vix_evaluation_sha256": "48b7d00f176a72446c1b8d071bb4d569b44ae32a777069ada9a7d81bae7019d5",
+    "open_hold_ppo_weights_retained": false,
+    "forward_checkout": "8e2f96de13c120d7ab5cd063f250789ceb0be78b"
+  },
+  "colab": {
+    "cli": "0.8.0",
+    "python": [3, 13, 18],
+    "accelerator": "CPU",
+    "parallel_launch": {
+      "execution_gap_session": "rl-stocks-cpu-d78bc2b1ee36",
+      "execution_gap_result": "stopped after isolated metering saw a second assignment",
+      "execution_gap_cleanup_verified": true,
+      "expanded_transfer_session": "rl-stocks-cpu-ad25b8be9ae4",
+      "expanded_transfer_replay_sha256": "646bbfe720b34f39fee191071af7e88e5b58c1226ea4b07b79c32965e3fff47a",
+      "expanded_transfer_matched_published": true
+    },
+    "sequential_retry": {
+      "execution_gap_session": "rl-stocks-cpu-a5ec7d0b1c8d",
+      "execution_gap_replay_sha256": "fb683c143a6b7b329b2098719c0ccea82d01d02ecfeecf9112144e2c19cfc873",
+      "execution_gap_matched_published": true
+    },
+    "owned_sessions_stopped": [
+      "rl-stocks-cpu-d78bc2b1ee36",
+      "rl-stocks-cpu-ad25b8be9ae4",
+      "rl-stocks-cpu-a5ec7d0b1c8d"
+    ],
+    "project_units": 42.49742303475275
+  }
+}

@@ -5,6 +5,18 @@ Last completed comparison on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Section 8 structural rewrite · December 30
+
+Engineering evidence, not a new trading result. Closed studies were
+reproduced without refitting. Local and Colab CPU replays matched the
+published execution-gap and expanded-transfer files. The first parallel
+Colab launch stopped one owned session after isolated metering; the
+sequential execution-gap retry then matched. All three owned sessions
+stopped. Project units 42.49742303475275. No fitting, promotion or orders.
+The last completed comparison remains the failed seed-11 open-hold screen.
+
+[Rewrite record](structural-rewrite-2026-12-30/README.md).
+
 ## Pre-rewrite cleanup · December 30
 
 Removed verified duplicate staging checkouts, upload archives and

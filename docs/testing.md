@@ -10,6 +10,11 @@ PYTHONPATH=src .venv/bin/python scripts/offline_audit.py
 
 The first command discovers both offline and dependency-backed tests. It reports explicit skips when NumPy/Gymnasium/torch/SB3/Plotly are absent. A skipped integration test is not a passing RL smoke. See [verification.md](verification.md) for the exact latest result.
 
+Default discovery still covers the historical flat `tests/test_*.py` files.
+The rewrite also adds `tests/unit/`, `tests/integration/` and
+`tests/legacy_studies/`, with pytest markers `unit`, `integration` and
+`legacy`. See [tests/README.md](../tests/README.md).
+
 ## Offline coverage
 
 | Area | Exercised behavior |
