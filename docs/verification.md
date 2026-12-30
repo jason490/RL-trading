@@ -6,6 +6,15 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Learned protection and sector comparison · December 30, 2026
+
+[Nine Colab models](../results/policy-trees-2026-12-30/README.md) verified
+in Python 3.13.18. Two replays matched byte for byte. A further replay
+reconciled each symbol's result, drawdown and short contribution. All
+395 focused tests passed. Chromium verified the six-model explorer,
+filters and best-month sensitivity on desktop and mobile without network
+requests. Colab returned to zero assignments. No candidate advanced.
+
 ## Sector and execution audit · December 30, 2026
 
 [December 29 results](../results/sector-diagnostics-2026-12-29/README.md)

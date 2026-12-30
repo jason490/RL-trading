@@ -54,7 +54,7 @@ td.pick{background:#ebf2fa;font-weight:670}td button{border:0;background:transpa
 <label>Focus model<select id="focus"></select></label>
 <label id="sectorLabel">Sector<select id="sector"></select></label>
 <label>Find a ticker<input type="search" id="ticker" autocomplete="off" placeholder="e.g. MSFT"></label>
-<label>Order by<select id="sort"><option value="excess">Lead over holding</option><option value="without_june">Lead without June</option><option value="net">Net return</option><option value="ticker">Ticker A–Z</option></select></label>
+<label>Order by<select id="sort"><option value="excess">Lead over holding</option><option value="without_best_month">Lead without best month</option><option value="without_june">Lead without June</option><option value="net">Net return</option><option value="ticker">Ticker A–Z</option></select></label>
 </div>
 <section id="sectorView">
 <div class="title"><h2>Sector averages</h2><small>Choose a sector to filter the stocks below</small></div>
@@ -62,10 +62,11 @@ td.pick{background:#ebf2fa;font-weight:670}td button{border:0;background:transpa
 </section>
 <div class="title"><h2 id="stockTitle">Stock comparison</h2><small id="count" aria-live="polite"></small></div>
 <div class="frame" id="assetTable"></div>
-<p class="note">Green shading marks the highest net return in each row, including holding. The last two columns show the focus model's lead in percentage points. The June check removes that month's contribution to excess and leaves later trades unchanged.</p>
+<p class="note">Green marks the highest return in each row, including holding. The last two columns show the focus model's lead in percentage points and what remains after removing its strongest month. Choose “Lead without June” to remove June 2020 across all rows. Later trades stay fixed.</p>
 <div class="title"><h2 id="detailTitle">Account detail</h2><small>Select a ticker above</small></div>
 <div class="frame" id="details"></div>
 <p id="detailNote" class="note"></p>
+<p id="policyNote" class="note" hidden>Policy trees choose direction and protection every 20 sessions. An early exit leaves the account in cash until the next decision. The five ridge models can update direction daily.</p>
 <p class="foot"><b>How to read this.</b> L/S permits long or short requests. The other variants can also request cash. Separated ridge uses individual and panel overnight and intraday returns. All model variants use the same execution constraints. Every account continues through the three annual folds. Short contribution includes the mark on open positions.</p>
 <p class="note">The additional stocks were excluded from model fitting. All groups share market dates. Sectors are retrospective research categories. Rankings describe this sample and must never be used to switch models by stock. No model passed independent prospective confirmation.</p>
 </main>
@@ -78,6 +79,7 @@ let panel="transfer", selected="DE";
 const title=s=>s.replaceAll("_"," ").replace(/^./,x=>x.toUpperCase());
 const pct=v=>v.toFixed(2)+"%", pp=v=>(v>0?"+":"")+v.toFixed(2), sign=v=>v>=0?"gain":"loss";
 const focus=()=>$("focus").value;
+$("policyNote").hidden=!arms.includes("policy");
 function tag(kind,txt,cls){
   const node=document.createElement(kind);
   if(txt!==undefined)node.textContent=txt;
@@ -109,7 +111,8 @@ function options(){
   $("sectorLabel").hidden=$("sectorView").hidden=panel==="etfs";
 }
 function comparison(id,keys,sectors){
-  const columns=[sectors?"Sector":"Ticker",...Object.values(labels),"Lead","Excl. Jun"];
+  const june=$("sort").value==="without_june";
+  const columns=[sectors?"Sector":"Ticker",...Object.values(labels),"Lead",june?"Excl. Jun":"Excl. best month"];
   const lines=keys.map(key=>{
     const candidates=rows[key], r=candidates[focus()];
     const values=[...arms.map(a=>candidates[a].net),r.holding], best=Math.max(...values);
@@ -117,8 +120,9 @@ function comparison(id,keys,sectors){
       $("sector").value=key;$("ticker").value="";render();
       $("stockTitle").scrollIntoView({block:"start"});
     }):control(key,()=>{selected=key;detail();$("detailTitle").scrollIntoView({block:"center"});});
+    const adjusted=june?r.without_june:r.without_best_month;
     return [button,...values.map(v=>[pct(v),v===best?"high":""]),[pp(r.excess),sign(r.excess)],
-            [pp(r.without_june),sign(r.without_june)]];
+            [pp(adjusted)+(june?"":" · "+r.strongest_month),sign(adjusted)]];
   });
   table(id,columns,lines);
 }
@@ -139,7 +143,8 @@ function detail(){
   table("details",["Model",...seeds.map(s=>"Seed "+s),"Mean","Lead (pp)","Drawdown","Short (pp)","Mean costs"],lines);
   $("detailNote").textContent=labels[focus()]+" beat holding in "+r.seed_net.filter(x=>x>r.holding).length+
     " of 3 seeds. Annual net returns vs holding for 2018, 2019 and partial 2020 were "+
-    Object.values(r.annual).map(x=>pct(x[0])+" vs "+pct(x[1])).join(", ")+".";
+    Object.values(r.annual).map(x=>pct(x[0])+" vs "+pct(x[1])).join(", ")+
+    ". Excluding "+r.strongest_month+", the lead was "+pp(r.without_best_month)+" pp.";
 }
 function render(){
   const arm=focus(), group=$("sector").value||panel, r=rows[group][arm];

@@ -3,6 +3,10 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 policy trees and six-model comparison](policy-trees-2026-12-30/README.md)
+includes [ticker results](policy-trees-2026-12-30/symbols.csv), [sector winners](policy-trees-2026-12-30/sectors.csv)
+and [all nine annual fits](policy-trees-2026-12-30/evaluation.json).
+
 [December 30 frozen campaign](forward-shadow-2026-12-30/README.md)
 retains the nine October policies and reports the failed warmup receipt.
 

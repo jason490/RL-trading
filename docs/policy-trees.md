@@ -1,5 +1,11 @@
 # Learning the whole trade decision
 
+[Completed results and sector comparison](../results/policy-trees-2026-12-30/README.md).
+No seed passed. To verify the additional sector breakdown against local
+frozen fits, run `python -m rl_stocks.evaluation.policy_breadth` with
+`PYTHONPATH=src`. To use only public summaries, see the
+[interactive explorer](sector-diagnostics.md#explore-the-saved-results).
+
 The [registered comparison](../configs/experiments/policy_trees.json)
 asks whether a model can learn a direction and three independent protective
 distances together. The [account audit](../results/sector-diagnostics-2026-12-29/README.md)

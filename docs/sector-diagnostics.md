@@ -1,9 +1,12 @@
 # Comparing sectors and individual instruments
 
-Use the [matched results](../results/sector-diagnostics-2026-12-29/README.md)
-to check where a model earned its lead. The [ticker table](../results/sector-diagnostics-2026-12-29/symbols.csv)
-has one row per symbol. It includes the five models, the same stock or ETF
-held throughout, ties for the highest return and sensitivity to June 2020.
+Use the [six-model comparison](../results/policy-trees-2026-12-30/README.md)
+to check where a model earned its lead. The [ticker table](../results/policy-trees-2026-12-30/symbols.csv)
+includes holding and sensitivity to each model's best month. The
+[sector table](../results/policy-trees-2026-12-30/sectors.csv) compares
+the two original stocks per sector to the additional stocks separately.
+The [earlier ridge-only report](../results/sector-diagnostics-2026-12-29/README.md)
+remains available.
 
 ## Explore the saved results
 
@@ -11,10 +14,10 @@ From the repository root with the [research environment](setup.md) installed,
 generate the offline explorer. This needs only the committed aggregate results.
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.sector_explorer
+PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.policy_comparison
 ```
 
-Open `artifacts/public/sector-diagnostics-2026-12-29/explorer.html`.
+Open `artifacts/public/policy-trees-2026-12-30/explorer.html`.
 The file includes its own data and controls. It makes no network requests.
 
 1. Choose original stocks, additional stocks or broad ETFs. Extra stocks
@@ -22,7 +25,8 @@ The file includes its own data and controls. It makes no network requests.
 2. Choose a model and optional sector. The totals apply to this group.
    The green cell in each row shows the highest return, including holding.
    The two rightmost columns always refer to the focus model.
-3. Sort by the lead over holding or the lead excluding June's contribution.
+3. Sort by the lead over holding, by the lead excluding the strongest month
+   or by the lead excluding June 2020 for all models.
    A ticker search affects the table only. Select a ticker for results
    by seed, annual comparisons, maximum drawdown, short contribution and costs.
 4. Compare the number of symbols ahead on the three-seed mean with the number
@@ -31,7 +35,9 @@ The file includes its own data and controls. It makes no network requests.
 
 ## What the numbers mean
 
-The two input sets for the paired ridge models are daily indicators alone
+The [policy trees](policy-trees.md) use the separated inputs and choose
+direction and protection every twenty sessions. The other five models
+can request changes every day. The two input sets for paired ridge models are daily indicators alone
 and the same indicators plus separate overnight and intraday market and
 individual returns. Each has a variant that can request cash and a version
 that always requests either long or short. A fifth ridge control comes from

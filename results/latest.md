@@ -1,7 +1,7 @@
 # Latest research statistics
 
 **No model has passed multi-seed and prospective confirmation.** No orders.
-Last training and sector replay on December 29, 2026. Reverified December 30.
+Last training and sector replay on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
@@ -12,6 +12,29 @@ at 01:37 UTC from clean source `8e2f96d`. The 234 input and action checks
 passed. Yahoo lacked the December 29 close for all 37 symbols in the warmup
 request. Zero decisions, zero settled sessions, no returns yet. The first
 eligible collection is December 30 at 21:15 UTC. No backfill or orders.
+
+## Policy trees · December 30
+
+**0/3 passed.** Separated ridge still led on mean return across the six
+models. Only four sectors had the same winner on both stock panels.
+Policy trees led real estate and utilities on both. Excluding real estate
+left the trees 0.86 points behind on the other additional stocks. Removing
+March 2020 instead left an 11.56-point deficit.
+
+| Group | Net for seeds 11 / 23 / 37 | Mean | Holding | Drawdown vs hold | Short contribution | Ahead in every seed |
+| --- | --- | ---: | ---: | --- | ---: | ---: |
+| Original 22 stocks | 45.20 / 46.43 / 55.21% | 48.94% | 58.15% | −26.33 / −36.40% | +0.05 pp | 6 |
+| Four ETFs | 27.76 / 29.92 / 42.19% | 33.29% | 47.15% | −25.02 / −34.07% | +0.55 pp | 1 |
+| Other 85 stocks | 29.66 / 32.10 / 35.46% | 32.40% | 30.14% | −34.92 / −43.10% | +0.31 pp | 36 |
+
+One final fit per year and seed. On the 24 declining additional stocks,
+1, 0 and 5 earned positive net and positive short P&L respectively.
+Training-window evidence only. No promotion.
+
+[All six models](policy-trees-2026-12-30/README.md) ·
+[By ticker](policy-trees-2026-12-30/symbols.csv) · [By sector](policy-trees-2026-12-30/sectors.csv) ·
+[Curves](policy-trees-2026-12-30/returns.png) · [All fits and dataset](policy-trees-2026-12-30/evaluation.json) ·
+[Protocol](../configs/experiments/policy_trees.json).
 
 ## Where the lead came from · December 29
 
@@ -125,17 +148,14 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-ba759079bbb8` used an estimated
-0.004691 units with 0.00 measured. The ledger reached 42.396848 units.
-Colab confirmed 199.74 units and zero active sessions.
-[Cleanup](vix-risk-2026-12-29/cleanup.json) removed 9,918,104 bytes
-of redundant staging. All nine models and the archive were retained.
+Colab CPU session `rl-stocks-cpu-a5ac0247bd9c` stopped and verified.
+Estimated charge 0.002909 units with 0.00 measured. The ledger reached
+42.399758 units. Colab confirmed 199.74 units and zero active assignments.
+[Cleanup](policy-trees-2026-12-30/cleanup.json) removed the 9,387,714-byte
+upload after checking all 1,015 members. Retained nine models and archive.
 
-The sector diagnostic added zero Colab units. A December 30 check confirmed
-199.74 units and no assignments. Cleanup removed 66 verified redundant files
-(24,814,516 bytes). All raw archives, models and verified summaries remain.
-
-Check the forward campaign before new observations. Keep the failed risk models
+Check whether other sector ETFs improve forecasts over own-sector and
+market inputs on later training dates. Keep the failed risk models
 out of sizing, sentiment disabled, the interrupted PPO/TRPO replay stopped and
 the retired test closed. Any new model must pass the time concentration and
 drawdown checks before prospective confirmation.

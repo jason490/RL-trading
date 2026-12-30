@@ -13,7 +13,11 @@ can provide independent confirmation.
 The [sector and execution audit](../results/sector-diagnostics-2026-12-29/README.md)
 found 30.68 mandatory exits per additional stock and only 7.63 changes of
 requested direction. Step 3 tests [whole-trade policy trees](policy-trees.md)
-on fixed 20-session cycles. The [forward observation](../results/forward-shadow-2026-12-30/README.md)
+on fixed 20-session cycles. Steps 3 and 4 [closed on December 30](../results/policy-trees-2026-12-30/README.md).
+All seeds failed. Only four of 11 sector winners carried over to other
+stocks. Before placing any weight on sector differences, measure whether
+information across sector ETFs predicts future outcomes beyond a market
+and own-sector model. The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 
 The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)
