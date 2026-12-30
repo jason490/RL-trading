@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 frozen campaign](forward-shadow-2026-12-30/README.md)
+retains the nine October policies and reports the failed warmup receipt.
+
 [December 29 sector and stock comparison](sector-diagnostics-2026-12-29/README.md)
 checks all 111 assets and execution histories, with a [ticker table](sector-diagnostics-2026-12-29/symbols.csv)
 and a separate test of sector information in SAC.

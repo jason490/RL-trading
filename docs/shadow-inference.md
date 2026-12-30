@@ -1,5 +1,10 @@
 # Persistent forward shadow inference
 
+The [December 30 registration and run commands](../results/forward-shadow-2026-12-30/README.md)
+record the active source version. Use its pinned checkout for this campaign
+if the main research checkout has changed. Do not register a new campaign
+merely to continue an existing one.
+
 ## Purpose and limits
 
 This workflow freezes existing research policies and observes their decisions on

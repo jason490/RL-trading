@@ -5,6 +5,14 @@ Last training and sector replay on December 29, 2026. Reverified December 30.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Frozen observation · December 30
+
+[Registered all nine original PPO and SAC checkpoints](forward-shadow-2026-12-30/README.md)
+at 01:37 UTC from clean source `8e2f96d`. The 234 input and action checks
+passed. Yahoo lacked the December 29 close for all 37 symbols in the warmup
+request. Zero decisions, zero settled sessions, no returns yet. The first
+eligible collection is December 30 at 21:15 UTC. No backfill or orders.
+
 ## Where the lead came from · December 29
 
 **Separated ridge with long or short requests had the highest mean return**

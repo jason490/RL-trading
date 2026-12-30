@@ -1,5 +1,8 @@
 # Frozen forward shadow campaign
 
+The [December 30 registration](../forward-shadow-2026-12-30/README.md)
+supersedes this empty campaign after a software update. The original record follows.
+
 The user authorized persistent shadow observation of the saved promising model.
 The [recipe](../../configs/shadow/forward_validation.json) fixes nine selected
 bundles: combined SAC seeds 11/23/37 (including the historical 67.24% validation

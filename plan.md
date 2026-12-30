@@ -7,8 +7,8 @@ Promotion requires robust multi-seed results and independent prospective evidenc
 `plan.html` remains preserved. Earlier status entries below are historical.
 
 Start with the [current research plan](docs/model-roadmap.md#current-plan--december-29)
-for the next comparison and stopping criteria. Verify the original frozen
-shadow campaign independently of new model research. The [sector and execution audit](results/sector-diagnostics-2026-12-29/README.md)
+for the next comparison and stopping criteria. The [original frozen policies](results/forward-shadow-2026-12-30/README.md)
+have a separate registration. The first warmup check failed on missing closes. The [sector and execution audit](results/sector-diagnostics-2026-12-29/README.md)
 verified 1,665 accounts. The main weakness is concentration in June 2020.
 The leading model failed the drawdown limit on the original panel.
 
