@@ -7,6 +7,7 @@ import pytest
 
 from rl_stocks.environment.execution.simulator import SimulationConfig
 from rl_stocks.evaluation.open_hold_spec import PROTOCOL, protocol
+from rl_stocks.reporting.open_hold_compare import ARMS, LABELS
 from rl_stocks.runtime.colab.open_hold_compare import required_files, runtime, verify
 
 
@@ -49,3 +50,8 @@ def test_worker_rejects_a_dirty_evaluation(tmp_path):
     (folder / "completion.json").write_text("{}")
     with pytest.raises(ValueError, match="identity"):
         verify(folder, {}, {"revision": "a" * 40, "dirty": " M file"}, "hash")
+
+
+def test_report_labels_cover_every_declared_arm():
+    assert set(LABELS) == set(ARMS)
+    assert set(ARMS) == {"holding", "always_long", "supervised", "ppo_selected", "ppo_final"}

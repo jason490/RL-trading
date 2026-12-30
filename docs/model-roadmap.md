@@ -21,8 +21,11 @@ closed. The [22-stock transfer](../results/expanded-transfer-2026-12-30/README.m
 is complete: all six frozen models trailed holding on the 20 full-history
 names. The [execution-gap replay](../results/execution-gap-2026-12-30/README.md)
 found that the 20-session exit accounts for most of the always-long
-deficit versus holding. Next freeze a versioned simulation contract and
-compare one matched supervised control with one matched RL arm.
+deficit versus holding. The [open-hold comparison](../results/open-hold-compare-2026-12-30/README.md)
+then versioned a contract without that forced exit. Seed 11 failed the
+declared screen: the supervised ridge beat holding on 2018–2020 net
+return and missed the ETF drawdown gate, and PPO trailed holding. The
+hypothesis is closed without seeds 23 or 37.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 

@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 open-hold supervised and PPO comparison](open-hold-compare-2026-12-30/README.md)
+closed the seed-11 screen after the versioned contract without the forced 20-session exit.
+
 [December 30 always-long execution gap](execution-gap-2026-12-30/README.md)
 measures the 20-session exit and target-zone friction against matched holding.
 

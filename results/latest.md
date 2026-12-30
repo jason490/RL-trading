@@ -1,9 +1,29 @@
 # Latest research statistics
 
 **No model has passed multi-seed and prospective confirmation.** No orders.
-Last diagnostic replay on December 30, 2026.
+Last completed comparison on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
+
+## Open-hold supervised and PPO comparison · December 30
+
+**Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
+The supervised ridge returned 66.39% and beat holding on mean net return,
+but ETF mean drawdown was 2.75 points worse than holding. PPO selected
+and final weights both returned 37.14%. Always-long under the open-hold
+contract returned 54.16%, matching the earlier path without the 20-session
+exit. Reused 2021–2023 holding was 30.60%; supervised 5.06%; PPO 8.74%.
+The hypothesis is closed without seeds 23 or 37. No promotion and no
+default-simulator change. Colab CPU session `rl-stocks-cpu-a351f82bbfe0`
+completed in Python 3.13.18. Three earlier owned sessions stopped after
+engineering failures. All four owned sessions stopped. Project units
+42.471477445455. After publication, cleanup removed the verified
+duplicate upload archive.
+
+[Comparison report](open-hold-compare-2026-12-30/README.md) ·
+[Every ticker](open-hold-compare-2026-12-30/symbols.csv) ·
+[Evaluation](open-hold-compare-2026-12-30/evaluation.json) ·
+[Protocol](../configs/experiments/open_hold_compare.json).
 
 ## Always-long execution gap · December 30
 

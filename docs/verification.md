@@ -6,6 +6,18 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Open-hold supervised and PPO comparison · December 30, 2026
+
+[The seed-11 screen](../results/open-hold-compare-2026-12-30/README.md)
+trained PPO and fitted the matched ridge under the versioned open-hold
+contract. Colab CPU session `rl-stocks-cpu-a351f82bbfe0` completed in
+Python 3.13.18 from clean source `5f395ae`. A local replay matched the
+holding, always-long and supervised 2018–2020 means. Focused open-hold
+tests passed, and the 202-test standard suite passed. Three earlier
+owned sessions stopped after a 2017 fold mapping error and two
+default-kernel Stable-Baselines3 imports. All four sessions stopped.
+Seed 11 failed the declared gates. No candidate advanced.
+
 ## Always-long execution gap · December 30, 2026
 
 [The no-fit diagnostic](../results/execution-gap-2026-12-30/README.md)

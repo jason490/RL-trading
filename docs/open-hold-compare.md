@@ -18,11 +18,28 @@ are exploratory and cannot select checkpoints or pass the screen.
 ```bash
 PYTHONPATH=src .venv/bin/python -m rl_stocks.evaluation.open_hold_compare
 PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.colab.open_hold_compare --cli-python "$COLAB_CLI_PYTHON"
+PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.open_hold_compare
 ```
 
 Seed 11 must meet the declared stock, ETF, median-stock and drawdown
 gates on 2018–2020 for the supervised control and for PPO selected and
 final weights. A failure closes the hypothesis without seeds 23 or 37.
+
+## Result
+
+The [December 30 comparison](../results/open-hold-compare-2026-12-30/README.md)
+failed the seed-11 screen. Holding returned 56.45% on 2018–2020.
+The supervised ridge returned 66.39% and beat holding on stocks and
+ETFs, with median stock excess +10.26 points. ETF mean drawdown was
+−36.83% versus −34.07% for holding, a 2.75-point gap beyond the
+declared 2-point limit. PPO selected the 49,152-step checkpoint and
+returned 37.14%, trailing holding on stocks and ETFs. Always-long
+returned 54.16%, matching the earlier no-holding-limit diagnostic.
+Reused 2021–2023 holding was 30.60%; supervised 5.06%; PPO 8.74%.
+Those later dates stay exploratory. The hypothesis is closed without
+seeds 23 or 37. Colab CPU session `rl-stocks-cpu-a351f82bbfe0` completed
+in Python 3.13.18. Three earlier owned sessions stopped after
+engineering failures. All four owned sessions stopped.
 
 ## Interpretation
 

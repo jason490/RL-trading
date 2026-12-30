@@ -1,0 +1,16 @@
+{
+  "removed": [
+    {
+      "path": ".runtime/open-hold-src-v4/artifacts/colab/rl-stocks-cpu-a351f82bbfe0/upload.tar.gz",
+      "bytes": 49435957
+    }
+  ],
+  "retained": [
+    "results/open-hold-compare-2026-12-30/evaluation.json",
+    "results/open-hold-compare-2026-12-30/completion.json",
+    ".runtime/open-hold-src-v4/artifacts/colab/rl-stocks-cpu-a351f82bbfe0/retrieved/artifacts/evaluation.json",
+    ".runtime/usage-ledger.json"
+  ],
+  "evaluation_sha256": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c",
+  "reason": "Published evaluation matches the retrieved Colab file. The upload archive is a regenerable duplicate of committed source plus the immutable dataset."
+}
