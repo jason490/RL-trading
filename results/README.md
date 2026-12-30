@@ -3,6 +3,9 @@
 Start with [latest statistics, run status and cleanup](latest.md). The dated
 entries below preserve earlier findings and the status at the time of each study.
 
+[December 30 frozen 22-stock transfer](expanded-transfer-2026-12-30/README.md)
+replays the six locked models on the later November histories.
+
 [December 30 cross-sector forecasts](sector-leads-2026-12-30/README.md)
 compares each sector and SPY to all-sector predictions on the same dates.
 

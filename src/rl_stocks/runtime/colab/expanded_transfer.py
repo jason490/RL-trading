@@ -188,7 +188,7 @@ class ExpandedTransferJob(ExpiringSupervisedJob):
     def accept_artifacts(self, archive, destination, *, source, source_hash, dataset):
         if self.ledger.active["status"] != "stopped" or self.ledger.active["session"] != self.session:
             raise ValueError("verified owned shutdown required")
-        folder = extract_artifacts(archive, destination, maximum_bytes=8 << 20, maximum_members=8)
+        folder = extract_artifacts(archive, destination, maximum_bytes=32 << 20, maximum_members=16)
         return dict(completion=verify(folder, dataset, source, source_hash),
                     archive_sha256=checksum(archive), session=self.session, cleanup_verified=True)
 

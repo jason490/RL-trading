@@ -60,7 +60,11 @@ def main():
     finally:
         tmp = Path("/content/research-artifacts.partial.tar.gz")
         with tarfile.open(tmp, "w:gz", compresslevel=1) as archive:
-            archive.add(output, arcname="artifacts")
+            archive.add(output, arcname="artifacts", recursive=False)
+            for name in ("bootstrap-log.txt", "completion.json", "replay.json", "failure.txt"):
+                path = output / name
+                if path.is_file():
+                    archive.add(path, arcname="artifacts/" + name, recursive=False)
         tmp.replace("/content/research-artifacts.tar.gz")
         Path("/content/research-artifacts.ready").touch()
 

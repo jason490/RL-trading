@@ -17,7 +17,9 @@ on fixed 20-session cycles. Steps 3 and 4 [closed on December 30](../results/pol
 All seeds failed. Only four of 11 sector winners carried over to other
 stocks. The [sector forecast comparison](../results/sector-leads-2026-12-30/README.md)
 found 0.82% higher squared error with other sectors. Keep this hypothesis
-closed. Check all six models on the additional 22 stock histories.
+closed. The [22-stock transfer](../results/expanded-transfer-2026-12-30/README.md)
+is complete: all six frozen models trailed holding on the 20 full-history
+names. Next measure the execution gap on the original panel.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate.
 

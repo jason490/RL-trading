@@ -5,6 +5,23 @@ Last training and sector replay on December 30, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Frozen 22-stock transfer · December 30
+
+**All six frozen models trailed holding on the 20 full-history November
+stocks.** Holding returned 66.84%. Policy trees came closest at 65.08%
+with mean drawdown −35.82% versus −45.09% for holding. Separated long/short
+ridge earned 54.73%. The two shorter listings, DOW and FOX, are reported
+separately: holding 6.37%, and every model beat that shorter holding path.
+No fitting, reselection or promotion. Colab CPU session
+`rl-stocks-cpu-b81c4f8901e5` matched the local replay. The first allocation
+stopped after the peer-kernel expiry rejected a 7,200-second deadline.
+Both owned sessions stopped. Project units 42.412564597.
+
+[Transfer report](expanded-transfer-2026-12-30/README.md) ·
+[Every ticker](expanded-transfer-2026-12-30/symbols.csv) ·
+[Replay](expanded-transfer-2026-12-30/replay.json) ·
+[Protocol](../configs/experiments/expanded_transfer.json).
+
 ## Frozen observation · December 30
 
 [Registered all nine original PPO and SAC checkpoints](forward-shadow-2026-12-30/README.md)
