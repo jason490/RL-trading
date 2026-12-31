@@ -1,0 +1,13 @@
+{
+  "schema": "leave-long-interaction-runtime-v1",
+  "protocol": "156bf1347a1abe6a5a6f6d5704b7c380dcb66b831066862016056078efd706f5",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "claim": ".runtime/leave-long-interaction-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}
