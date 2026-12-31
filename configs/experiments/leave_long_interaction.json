@@ -1,0 +1,10 @@
+{
+  "schema": "leave-long-interaction-v1",
+  "status": "registered only",
+  "parent_protocol": "4aa1c41dbb1aea727b46b0bad5d7683bd0b5498034c3dd73e307bab261183f9f",
+  "parent_evaluation": "84ba78b05aeed16ae41ca6a44cb4491f3d4f88f6c474533c178afbfc89aadc1e",
+  "hypothesis": "The slope of five-session net advantage with respect to trend depends on volatility. One interaction could improve stock drawdown and net excess without losing rising-year participation.",
+  "change": "Use the same seven inputs. Append one product of fold-standardized volatility_20 and ema_50_ratio inside the paired ridge design. Center and scale the product on eligible fold rows only, using the same 1e-8 scale floor. Penalize its coefficient at alpha 1 like the seven main effects.",
+  "inherit": "Use the complete parent protocol unchanged except for this model term. Include the frozen parent candidate as an extra comparator. No model search, threshold changes or new data.",
+  "selection": "Only 2018-2020 screening. Do not use development or tail reports to score the model. Stop on seed 11 screen failure. No promotion or orders."
+}

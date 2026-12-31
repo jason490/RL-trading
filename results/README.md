@@ -5,6 +5,10 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 31 leave-long ridge](leave-long-2026-12-31/README.md)
+beat holding overall on 2018–2020 but failed the stock drawdown screen
+and missed the annualized profitability target across groups.
+
 [December 31 short-permission screen](short-permission-2026-12-31/README.md)
 trailed holding on 2018–2020 and failed the stock, ETF, median-stock,
 drawdown and 2019 rising-year gates.

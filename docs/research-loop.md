@@ -55,8 +55,10 @@ kept the frozen simulator, original dataset identity, seeds 11/23/37,
 isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
 prints the freeze identity and the latest snapshot header. Closed studies
 still read the original `dataset.json`. The last completed comparison
-is the failed seed-11 short-permission screen. The frozen 2026
-observations cannot select a model or choose the next hypothesis.
+is the [failed leave-long screen](leave-long-advantage.md). Evaluate
+profitability separately from the historical minimum gates. Target
+positive net returns and five annualized points above holding for stocks
+and ETFs separately. Use no market data after November 2023.
 
 ## Historical engineering notes
 

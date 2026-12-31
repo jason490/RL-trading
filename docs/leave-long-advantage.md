@@ -61,3 +61,26 @@ verified shutdown. The reporting command reads the published artifacts.
 PYTHONPATH=src .venv/bin/python -m rl_stocks.runtime.colab.leave_long --cli-python "$COLAB_CLI_PYTHON"
 PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.leave_long
 ```
+
+## Outcome
+
+[Seed 11 failed](../results/leave-long-2026-12-31/README.md) the stock
+drawdown limit by 0.33 points. The candidate beat holding by 3.04 points
+overall in the screen, but stocks trailed holding by 0.37 points. The
+annualized advantage reached five points only for screening ETFs. The
+exploratory window missed the profitability goal in both groups.
+The linear study is closed. No confirmation repeats or fee sensitivity ran.
+
+The published one-day control retains its original decision-date cutoff
+for reproduction. Only the new candidate applies the five-session
+restoration cutoff. The last eligible annual label dates were December 29,
+2017, December 31, 2018 and December 31, 2019.
+
+Run `PYTHONPATH=src .venv/bin/python scripts/verify_leave_long.py` to
+replay all saved models and audit the worst tenth of five-session long
+returns in the screen. The candidate requested cash or short on just
+98 of 1,900 such occasions. Mean forecast cash advantage was −0.55%
+against a realized +6.86%. These overlapping observations were grouped
+after replay. They cannot establish that a particular model would have
+anticipated the declines. A [separate interaction study](../configs/experiments/leave_long_interaction.json)
+is registered to test one trend and volatility interaction. It has not run.

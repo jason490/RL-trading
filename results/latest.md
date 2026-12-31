@@ -5,6 +5,28 @@ Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Five-session leave-long ridge · December 31
+
+**Seed 11 failed the stock drawdown gate.** The 2018–2020 candidate
+returned 59.49% net versus 56.45% holding, 54.16% always long and
+66.39% for the reproduced one-day control. Stock mean maximum drawdown
+was −38.74% versus −36.40% holding. The gap was 2.33 points against
+a 2-point allowance. Median stock excess was +2.01 points. The annualized
+lead was −0.09 points on stocks and +5.52 points on ETFs. One of two
+declining stocks had both positive total and positive short P&L.
+
+Exploratory 2021–November 2023 net was 30.53% versus 30.60% holding.
+Neither window met the full profitability goal. No newer market data,
+repeats, fee replay, promotion or orders. The linear study is closed.
+A separate interaction hypothesis is registered only. Colab CPU session
+`rl-stocks-cpu-d75f5fbafcd8` stopped after fitting on Python 3.13.18.
+The ledger charged 0.00519436 units, bringing project use to 42.52493914.
+
+[Comparison and robustness](leave-long-2026-12-31/README.md) ·
+[Every ticker](leave-long-2026-12-31/symbols.csv) ·
+[Evaluation](leave-long-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/leave_long.json).
+
 ## Short-permission screen · December 31
 
 **Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.

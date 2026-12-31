@@ -46,8 +46,12 @@ kept the seven-feature ridge and allowed a short only after completed
 short-forecast labels had a negative mean return. Seed 11 trailed
 holding on 2018–2020 and failed the declared gates. The hypothesis is
 closed without seeds 23 or 37.
-The [leave-long study](leave-long-advantage.md) registers five-session
-cash and short advantages and a separate annualized profitability goal.
+The [leave-long study](leave-long-advantage.md) failed on stock drawdown despite
+a 3.04-point total lead. The profitability goal requires positive net
+returns and at least five annualized points over matched holding on both
+stocks and ETFs, with the declared robustness checks. Only the
+[interaction follow-up](../configs/experiments/leave_long_interaction.json)
+is registered for later testing. Keep market data through November 2023 only.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are

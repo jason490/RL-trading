@@ -26,6 +26,11 @@ and cannot choose the next hypothesis. The
 [short-permission screen](results/short-permission-2026-12-31/README.md)
 then failed seed 11.
 
+The [five-session leave-long study](results/leave-long-2026-12-31/README.md)
+failed the stock drawdown gate. Its annualized lead reached five points
+only on screening ETFs. The [single interaction follow-up](configs/experiments/leave_long_interaction.json)
+is registered only. Keep all market data after November 2023 excluded.
+
 ### Recent studies
 
 The [Huber comparison](results/robust-panel-2026-12-26/README.md)

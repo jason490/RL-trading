@@ -41,7 +41,7 @@ def _pct(value):
     return f"{value:.2f}%"
 
 
-def write_symbols(result, path):
+def write_symbols(result, path, *, lineterminator="\r\n"):
     rows = []
     for period, cells in result["results"].items():
         for arm, cell in cells.items():
@@ -49,7 +49,7 @@ def write_symbols(result, path):
                 rows.append(dict(period=period, arm=arm, symbol=symbol, **stats))
     path = Path(path)
     with path.open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator=lineterminator)
         writer.writeheader()
         writer.writerows(rows)
     return path

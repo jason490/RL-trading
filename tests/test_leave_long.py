@@ -86,3 +86,30 @@ def test_owned_cpu_only():
         run()
     with pytest.raises(RuntimeError, match="Colab"):
         fit({})
+
+
+@pytest.mark.parametrize("passed", [False, True])
+def test_gate_controls_repeats_and_fee_replay(monkeypatch, tmp_path, passed):
+    from rl_stocks.evaluation import leave_long as study
+
+    seeds, fees = [], []
+
+    def trial(seed, train, windows, spec):
+        seeds.append(seed)
+        return dict(seed=seed, screen=dict(passed=passed), models={p: {"candidate": {}} for p in windows})
+
+    def replay(episode, models, arm, config):
+        fees.append((config.fee_bps, config.impact_bps))
+        return {}
+
+    # Exercise orchestration with no training or dataset access.
+    monkeypatch.setattr(study, "require_colab_cpu", lambda: None)
+    monkeypatch.setattr(study, "read_dataset", lambda path: {})
+    monkeypatch.setattr(study, "original_episodes", lambda data, split: {})
+    monkeypatch.setattr(study, "panels", lambda data, spec: {"training": {"a": {}}, "development": {"a": {}}})
+    monkeypatch.setattr(study, "trial", trial)
+    monkeypatch.setattr(study, "replay", replay)
+    monkeypatch.setattr(study, "summarize_arm", lambda runs, years: {})
+    assert study.run(tmp_path)["passed"] is passed
+    assert seeds == ([11, 23, 37] if passed else [11])
+    assert fees == ([(0., 2.)] * 2 if passed else [])

@@ -19,6 +19,14 @@ def readme(result):
         "The annualized target is a positive net return and at least five points above holding",
         "in each group. Residuals subtract the strongest contribution from cumulative excess",
         "on unchanged paths. Rolling windows include partial boundary months.", ""]
+    groups = result["results"]["training"]["candidate"]["groups"]
+    for group in ("stocks", "etfs"):
+        row = groups[group]
+        gap = row["holding_drawdown"] - row["drawdown"]
+        limit = result["inputs"]["screen_gates"]["maximum_drawdown_gap_pp"]
+        if gap > limit:
+            lines += [f"Mean maximum drawdown for {group} was {gap:.2f} points worse than holding,"
+                      f" exceeding the {limit:.2f}-point allowance.", ""]
     for period, label in PERIODS.items():
         cells = result["results"][period]
         candidate = cells["candidate"]
@@ -53,7 +61,7 @@ def publish():
             or result["inputs"] != protocol() or result["development_used_for_selection"]
             or result["retired_test_access"] or result["performance_promotion"]):
         raise ValueError("verified historical leave-long results required")
-    write_symbols(result, OUTPUT / "symbols.csv")
+    write_symbols(result, OUTPUT / "symbols.csv", lineterminator="\n")
     (OUTPUT / "README.md").write_text(readme(result))
 
 

@@ -6,6 +6,17 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Five-session leave-long ridge · December 31, 2026
+
+The [leave-long study](../results/leave-long-2026-12-31/README.md)
+ran from clean commit `a183361` on Colab CPU, Python 3.13.18. The runner
+retrieved the artifacts and verified shutdown of `rl-stocks-cpu-d75f5fbafcd8`.
+Offline replay reproduced all four arms in both periods exactly from saved
+coefficients and scaling. The original control returned 66.39%. Seed 11
+failed the stock drawdown gate and the study stopped. No market data after
+November 2023 was used. The 216-test standard suite, 19 focused checks,
+compileall, offline audit and CLI diagnosis passed. No promotion or orders.
+
 ## Short-permission screen · December 31, 2026
 
 The [short-permission screen](../results/short-permission-2026-12-31/README.md)
