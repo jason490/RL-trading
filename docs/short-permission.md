@@ -37,3 +37,10 @@ for later confirmation. Neither outcome places orders.
 
 Study parameters live in the protocol JSON. Fitted ridge weights and the
 evaluation live in the dated results directory.
+
+## Result
+
+[Seed 11 failed](../results/short-permission-2026-12-31/README.md).
+The candidate returned 52.82% versus holding 56.45% on 2018–2020 and
+missed the stock, ETF, median-stock, drawdown and 2019 rising-year
+gates. The hypothesis is closed without seeds 23 or 37.

@@ -6,6 +6,18 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Short-permission screen · December 31, 2026
+
+The [short-permission screen](../results/short-permission-2026-12-31/README.md)
+failed seed 11 on 2018–2020. Colab CPU session
+`rl-stocks-cpu-018b4c3ad7ff` fitted and evaluated the study in Python
+3.13.18 and then stopped. A local replay matched the published holding,
+always-long, control, candidate and year means. Focused checks passed.
+The 216-test standard suite passed. Compileall and the offline audit
+passed. `rl-stocks diagnose` printed the short-permission snapshot
+header. No promotion or orders. Frozen 2026 observations were not used
+to score this screen.
+
 ## Latest-year observation · December 31, 2026
 
 The [latest-year observation](../results/latest-year-observation-2026-12-31/README.md)

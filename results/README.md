@@ -5,6 +5,10 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 31 short-permission screen](short-permission-2026-12-31/README.md)
+trailed holding on 2018–2020 and failed the stock, ETF, median-stock,
+drawdown and 2019 rising-year gates.
+
 [December 31 frozen latest-year observation](latest-year-observation-2026-12-31/README.md)
 replays the frozen development models, including hold-or-switch, on
 completed 2026 sessions through December 30 and cannot select or pass

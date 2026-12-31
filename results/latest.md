@@ -5,6 +5,25 @@ Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Short-permission screen · December 31
+
+**Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
+The seven-feature control returned 66.39%. The short-permission candidate
+returned 52.82%. Candidate stock excess was −3.16 points and ETF excess
+was −6.25 points. Median stock excess was −7.96 points. Candidate stock
+mean drawdown was −39.91% versus −36.40% for holding. The 2019 rising-year
+excess was −2.82 points. Reused 2021–2023 holding was 30.60%; control
+5.06%; candidate 17.36%. The hypothesis is closed without seeds 23 or 37.
+No promotion and no default-simulator change. Frozen 2026 observations
+were not used to choose or score this screen. Colab CPU session
+`rl-stocks-cpu-018b4c3ad7ff` fitted and evaluated seed 11 in Python
+3.13.18. The owned session stopped. Project units 42.51974477568932.
+
+[Comparison report](short-permission-2026-12-31/README.md) ·
+[Every ticker](short-permission-2026-12-31/symbols.csv) ·
+[Evaluation](short-permission-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/short_permission.json).
+
 ## Frozen latest-year observation · December 31
 
 **This diagnostic cannot pass a screen or select a model.** Holding

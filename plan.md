@@ -23,8 +23,8 @@ cannot select a model. The [hold-or-switch screen](results/hold-switch-2026-12-3
 then failed seed 11. The [latest-year observation](results/latest-year-observation-2026-12-31/README.md)
 replays the frozen weights on completed 2026 sessions through December 30
 and cannot choose the next hypothesis. The
-[short-permission screen](docs/short-permission.md) is the declared next
-comparison on the original 2018–2020 window.
+[short-permission screen](results/short-permission-2026-12-31/README.md)
+then failed seed 11.
 
 ### Recent studies
 
