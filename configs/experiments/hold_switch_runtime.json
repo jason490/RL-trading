@@ -1,0 +1,14 @@
+{
+  "schema": "hold-switch-runtime-v1",
+  "protocol": "34f10ab0f0d2ad243b5ff809b03ec63d01a106c6e770047c7a6c2dced99b0593",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/hold-switch-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}

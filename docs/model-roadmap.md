@@ -33,6 +33,11 @@ failed seed 11. Both hypotheses are closed without seeds 23 or 37.
 The [frozen 2026 observation](../results/current-year-observation-2026-12-31/README.md)
 replays those development weights on completed current-year sessions and
 cannot select a model.
+The [hold-or-switch screen](hold-switch.md) is the next declared study.
+It keeps the seven-feature ridge and changes only the action: start long,
+and reverse only when the forecast exceeds the modeled round-trip cost.
+Seed 11 must also stay within 2 points of holding in every rising
+2018–2020 year.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are

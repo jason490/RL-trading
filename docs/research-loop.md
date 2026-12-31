@@ -53,7 +53,8 @@ isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
 prints the freeze identity and the latest snapshot header. Closed studies
 still read the original `dataset.json`. The last completed comparison
 is the failed seed-11 SPY-context screen. The frozen 2026 observation
-cannot select a model.
+cannot select a model. The declared next screen is the cost-aware
+hold-or-switch action on the same seven-feature ridge.
 
 ## Historical engineering notes
 

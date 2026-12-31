@@ -19,7 +19,8 @@ failed across three seeds. [Cross-sector inputs](results/sector-leads-2026-12-30
 also failed. The [drawdown-exposure](results/drawdown-exposure-2026-12-31/README.md)
 and [SPY-context](results/spy-context-2026-12-31/README.md) screens then
 failed seed 11. The [frozen 2026 observation](results/current-year-observation-2026-12-31/README.md)
-cannot select a model.
+cannot select a model. The next declared study is the
+[hold-or-switch screen](docs/hold-switch.md).
 
 ### Recent studies
 

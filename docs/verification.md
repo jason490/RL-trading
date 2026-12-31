@@ -6,6 +6,13 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Hold-or-switch declaration · December 31, 2026
+
+The [hold-or-switch protocol](../configs/experiments/hold_switch.json)
+is declared. Focused protocol and action checks are the acceptance for
+this declaration. Fitting waits for an owned Colab CPU worker. No
+screen result, promotion or orders.
+
 ## Drawdown, SPY-context and frozen 2026 observation · December 31, 2026
 
 The [drawdown-exposure screen](../results/drawdown-exposure-2026-12-31/README.md)
