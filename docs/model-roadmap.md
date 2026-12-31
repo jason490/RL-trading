@@ -46,10 +46,8 @@ kept the seven-feature ridge and allowed a short only after completed
 short-forecast labels had a negative mean return. Seed 11 trailed
 holding on 2018–2020 and failed the declared gates. The hypothesis is
 closed without seeds 23 or 37.
-The [leave-long horizon proposal](leave-long-advantage.md) specifies the
-next candidate supervised learning objective and execution-alignment
-safeguards under the open-hold contract before any new protocol
-registration or Colab allocation.
+The [leave-long study](leave-long-advantage.md) registers five-session
+cash and short advantages and a separate annualized profitability goal.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are

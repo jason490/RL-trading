@@ -1,0 +1,97 @@
+{
+  "schema": "leave-long-v1",
+  "hypothesis": "A paired five-session executable ridge advantage can profitably outperform matched holding across stocks and ETFs without relying on one exceptional period.",
+  "parent_evaluation": "143d7c99b1f9169e56fa54e50f54663bca2d005403496417a757e6dfefe437d5",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "panel": "original-26",
+  "features": [
+    "return_1",
+    "volatility_20",
+    "ema_20_ratio",
+    "ema_50_ratio",
+    "rsi_14",
+    "atr_14_ratio",
+    "relative_volume_20"
+  ],
+  "simulation": {
+    "schema": "open-hold-v1",
+    "holding_limit": false,
+    "max_holding": 20,
+    "age_scale": 20.0,
+    "target_zones": true,
+    "stops": true,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0
+  },
+  "training": [
+    "2018-01-02",
+    "2020-12-02"
+  ],
+  "development": [
+    "2021-01-04",
+    "2023-11-30"
+  ],
+  "control": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "target": "next-session close-to-close return",
+    "folds": "Expanding annual fits for 2018, 2019 and 2020. Each fit uses original-panel training rows whose decision session is strictly before that year. Development uses one fit on original-panel training rows through 2020-12-02.",
+    "action": "Long if the forecast is positive, short if negative, cash if exactly zero. Exposure magnitude stays 1. Protective coordinates stay [1, 1, 1]."
+  },
+  "candidate": {
+    "horizon": 5,
+    "alpha": 1.0,
+    "targets": [
+      "-long - 0.0006",
+      "-2 * long - 0.0012 - borrow"
+    ],
+    "long": "Split-adjusted share value plus cash dividends from entry open t+1 to restoration open t+6, divided by entry price, minus one. Corporate actions precede orders.",
+    "borrow": "3% / 252 on each of five split-adjusted closing notionals divided by entry notional. Cash earns zero.",
+    "folds": "Standardize only eligible training rows. Restoration strictly before January 1 of each scored year, through December 2 2020 inclusive for frozen development.",
+    "action": "Daily fresh forecast. Long when neither advantage is positive, otherwise larger wins with ties to cash. No extra hurdle. Protective coordinates [1,1,1]."
+  },
+  "references": [
+    "holding",
+    "always_long"
+  ],
+  "screen_gates": {
+    "minimum_stock_excess_pp": -2.0,
+    "minimum_etf_excess_pp": -2.0,
+    "minimum_median_stock_excess_pp": -2.0,
+    "maximum_drawdown_gap_pp": 2.0,
+    "minimum_rising_year_excess_pp": -2.0
+  },
+  "year_slices": {
+    "training": [
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "development": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "return": "A year return is the account equity at the last session of that year divided by the equity at the last session of the previous year, or by the initial 100000 on the first scored year, minus 1.",
+    "rising_year": "A training year is rising when matched holding mean net return on that slice is positive. Each rising training year must keep candidate mean excess of at least -2 points. Development years are reported and cannot pass the screen."
+  },
+  "control_reproduction": {
+    "training_supervised_net": 66.39462894766064,
+    "tolerance_pp": 0.01
+  },
+  "decision": "Score the seed-11 screen on 2018-2020 only. The candidate must meet stock and ETF mean excess of at least -2 points, median stock excess of at least -2 points, mean drawdown no worse than holding by more than 2 points, and mean excess of at least -2 points in every rising training year. The control must reproduce the published open-hold supervised 2018-2020 mean net return within 0.01 points. Reused 2021-2023 results are exploratory and cannot pass the screen. Retired 2024+ bars, including the frozen 2026 observations, cannot select this hypothesis, its threshold, or its checkpoint. If seed 11 fails, close without seeds 23 or 37. A pass freezes the candidate for later confirmation. No promotion and no orders.",
+  "closed": "Keep the default SimulationConfig frozen. Do not add a new feature family, reopen PPO, leverage, hold-or-switch, the failed exposure or SPY-context families, the 20-session contract, retune after seeing results, or open retired 2024+ bars for selection.",
+  "profit_goal": {
+    "minimum_annualized_excess_pp": 5.0,
+    "annualization_sessions": 252,
+    "rule": "For stocks and ETFs separately, compound equal-initial-capital equity. Positive annualized net, at least 5 pp annualized excess, mean drawdown gap <= 2 pp, positive residual excess after separately subtracting strongest day, month and year contributions. Positive median stock excess. Report by window without selecting on development."
+  },
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "confirmation": "Repeat deterministic fits for reproducibility only after seed 11 passes. Only after all screens pass replay with zero fee and unchanged impact for reporting only."
+}

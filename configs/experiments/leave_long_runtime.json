@@ -1,0 +1,13 @@
+{
+  "schema": "leave-long-runtime-v1",
+  "protocol": "4aa1c41dbb1aea727b46b0bad5d7683bd0b5498034c3dd73e307bab261183f9f",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "claim": ".runtime/leave-long-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}

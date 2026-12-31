@@ -60,20 +60,20 @@ def prepare_input(root, dataset, output, source):
     return output
 
 
-def verify(folder, dataset, source, source_hash):
+def verify(folder, dataset, source, source_hash, *, study=protocol, protocol_id=PROTOCOL):
     complete = json.loads((folder / "completion.json").read_bytes())
     evaluation = json.loads((folder / "evaluation.json").read_bytes())
-    spec = protocol()
+    spec = study()
     try:
         valid = (complete["source"] == source and complete["source_hash"] == source_hash
                  and not source["dirty"] and complete["python"][:2] == [3, 13]
-                 and complete["execution"] == "Colab CPU" and complete["protocol"] == PROTOCOL
+                 and complete["execution"] == "Colab CPU" and complete["protocol"] == protocol_id
                  and complete["dataset"] == spec["dataset"]
                  and complete["training_performed"] is True
                  and complete["development_evaluated"] is True
                  and complete["retired_test_access"] is False
                  and complete["files"] == {"evaluation.json": checksum(folder / "evaluation.json")}
-                 and evaluation["protocol"] == PROTOCOL and evaluation["seed"] == 11
+                 and evaluation["protocol"] == protocol_id and evaluation["seed"] == 11
                  and evaluation["training_performed"] is True
                  and evaluation["development_evaluated"] is True
                  and evaluation["development_used_for_selection"] is False
@@ -83,11 +83,12 @@ def verify(folder, dataset, source, source_hash):
     except (KeyError, TypeError):
         valid = False
     if not valid:
-        raise ValueError("short-permission worker identity mismatch")
+        raise ValueError("open-hold worker identity mismatch")
     return complete
 
 
 class ShortPermissionJob(ExpiringSupervisedJob):
+    verify = staticmethod(verify)
     worker_script = "scripts/remote_short_permission.py"
     kind = "short-permission"
     training_performed = True
@@ -123,7 +124,7 @@ class ShortPermissionJob(ExpiringSupervisedJob):
         if self.ledger.active["status"] != "stopped" or self.ledger.active["session"] != self.session:
             raise ValueError("verified owned shutdown required")
         folder = extract_artifacts(archive, destination, maximum_bytes=32 << 20, maximum_members=16)
-        return dict(completion=verify(folder, dataset, source, source_hash),
+        return dict(completion=self.verify(folder, dataset, source, source_hash),
                     archive_sha256=checksum(archive), session=self.session, cleanup_verified=True)
 
 

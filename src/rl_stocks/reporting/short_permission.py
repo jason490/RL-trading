@@ -55,7 +55,7 @@ def write_symbols(result, path):
     return path
 
 
-def _table(cell):
+def _table(cell, labels=LABELS):
     lines = [
         "| Arm | Group | Net | Holding | Excess | Drawdown | Hold DD | Costs | Short | Switches | Decliners | Positive with short |",
         "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
@@ -65,7 +65,7 @@ def _table(cell):
             row = cell[arm]["groups"][group]
             short = "—" if arm == "holding" else f"{row['short']:+.2f} pp"
             lines.append(
-                f"| {LABELS[arm]} | {group} | {_pct(row['net'])} | {_pct(row['holding'])} | "
+                f"| {labels[arm]} | {group} | {_pct(row['net'])} | {_pct(row['holding'])} | "
                 f"{row['excess']:+.2f} pp | {row['drawdown']:.2f}% | {row['holding_drawdown']:.2f}% | "
                 f"${row['costs']:.0f} | {short} | {row['switches']:.1f} | {row['decliners']} | "
                 f"{row['positive_and_short']} |")
