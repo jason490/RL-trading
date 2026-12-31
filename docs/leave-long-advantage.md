@@ -96,6 +96,14 @@ Keep the exact 2018–2020 seed-11 screen gates used in [`hold_switch.json`](../
 * **Rising-year gate (2018–2020):** Mean excess $\ge -2.0\text{ pp}$ in every training year with positive holding return (`2019` and `2020`).
 * **Diagnostics (reporting-only):** Report switches, dollar costs, long/short P&L reconciliation, declining-stock joint positive total and short P&L counts, and exploratory 2021–2023 results without using them for selection.
 
+### 3.5 Zero-commission broker context (Alpaca, Fidelity, Schwab)
+
+Target deployment platforms (**Alpaca, Fidelity, and Charles Schwab**) charge **$0 ticket commissions** on standard US stock and ETF orders. That affects cost interpretation and future sensitivity reporting as follows:
+
+* **Zero commission is not zero execution friction:** In [`portfolio.py`](../src/rl_stocks/environment/accounting/portfolio.py) and [`simulation.md`](simulation.md), two-thirds of the modeled per-leg transaction drag is **half-spread plus next-open slippage** (`impact_bps = 2.0`, i.e., `4 bps` round-trip `long -> cash -> long` and `8 bps` round-trip `long -> short -> long`), alongside mandatory US regulatory sell fees (SEC Section 31 / FINRA TAF, `< 0.3 bps` on sells), short borrow (`borrow_rate = 0.03`), and short dividend obligations. Even at `fee_bps = 0.0`, high-turnover 1-day switching and wrong-way rising-year whipsaws remain destructive—so a **cost-aware leave-long horizon target remains essential**.
+* **Keep `open-hold-v1` (`fee_bps = 1.0, impact_bps = 2.0`) frozen for screening:** Do not lower `fee_bps` to `0.0` during candidate screening. Keeping `open-hold-v1` unchanged avoids confounding a looser cost model with the new learning target, preserves exact reproduction of the `66.39%` `open-hold` control, and treats the extra `1 bp/leg` as a conservative buffer against spread widening during volatile opens.
+* **Post-screen zero-commission diagnostic & platform differences:** Only *after* a candidate passes the `open-hold-v1` multi-seed gates, add a reporting-only `fee_bps = 0.0, impact_bps = 2.0` replay (never used to rescue a failed gate). Keep `cash_rate = 0.0` during screening so broker cash-sweep yields (e.g., Fidelity money-market sweep vs. Alpaca/Schwab default cash) cannot mask weak timing. For execution architecture, Alpaca (already targeted via `alpaca-py`) and Schwab offer retail APIs, whereas Fidelity lacks a public retail order API and would consume daily frozen local shadow signals manually if used.
+
 ---
 
 ## 4. Disciplined follow-up queue (do not stack changes)
