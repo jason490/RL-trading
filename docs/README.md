@@ -20,6 +20,7 @@ Read [architecture](architecture.md), [setup](setup.md), [CLI usage](cli.md), [d
 | Latest-year observation | [Frozen 2026 replay through December 30](latest-year-observation.md) | No-fit observation of development weights, including hold-or-switch, on the newest completed sessions |
 | Hold or switch | [Cost-aware hold-or-switch on the open-hold ridge](hold-switch.md) | Same forecast, change side only when the edge exceeds costs |
 | Short permission | [Causal short permission on the open-hold ridge](short-permission.md) | Same forecast, short only after completed short labels have a negative mean return |
+| Leave-long advantage | [Cost-aware leave-long horizon proposal](leave-long-advantage.md) | Proposed next open-hold supervised target, execution alignment and design safeguards |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |
 | Holding horizon | [One-session and ten-session forecasts](holding-horizon.md) | Matched rolling targets, common purge and switching controls |
 | Peer comparison | [Peer-relative payoff regression](peer-payoffs.md) | Same-date inputs and stock-specific forecast checks |
