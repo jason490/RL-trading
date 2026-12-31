@@ -35,4 +35,7 @@ evaluation live in the dated results directory.
 
 ## Result
 
-The seed-11 screen is declared and has not yet been scored.
+[Seed 11 failed](../results/hold-switch-2026-12-31/README.md).
+The candidate beat holding on the 2018–2020 mean and missed the stock
+drawdown gate and the 2019 rising-year gate. The hypothesis is closed
+without seeds 23 or 37.

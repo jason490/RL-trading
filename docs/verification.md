@@ -6,12 +6,14 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
-## Hold-or-switch declaration · December 31, 2026
+## Hold-or-switch screen · December 31, 2026
 
-The [hold-or-switch protocol](../configs/experiments/hold_switch.json)
-is declared. Focused protocol and action checks are the acceptance for
-this declaration. Fitting waits for an owned Colab CPU worker. No
-screen result, promotion or orders.
+The [hold-or-switch screen](../results/hold-switch-2026-12-31/README.md)
+failed seed 11 on 2018–2020. Colab CPU session
+`rl-stocks-cpu-37e2898b88f0` fitted and evaluated the study in Python
+3.13.18 and then stopped. A local replay matched the published holding,
+always-long, control and candidate means. Focused checks passed. No
+promotion or orders.
 
 ## Drawdown, SPY-context and frozen 2026 observation · December 31, 2026
 

@@ -5,6 +5,25 @@ Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Hold-or-switch screen · December 31
+
+**Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
+The seven-feature control returned 66.39%. The hold-or-switch candidate
+returned 62.29%. Candidate stock excess was +2.73 points and ETF excess
+was +22.89 points. Median stock excess was +0.99 points. Candidate stock
+mean drawdown was −38.86% versus −36.40% for holding, a 2.46-point gap.
+The 2019 rising-year excess was −8.71 points. Reused 2021–2023 holding
+was 30.60%; control 5.06%; candidate 12.31%. The hypothesis is closed
+without seeds 23 or 37. No promotion and no default-simulator change.
+Colab CPU session `rl-stocks-cpu-37e2898b88f0` fitted and evaluated seed
+11 in Python 3.13.18. The owned session stopped. Project units
+42.51381389247246.
+
+[Comparison report](hold-switch-2026-12-31/README.md) ·
+[Every ticker](hold-switch-2026-12-31/symbols.csv) ·
+[Evaluation](hold-switch-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/hold_switch.json).
+
 ## Frozen 2026 observation · December 31
 
 **This diagnostic cannot pass a screen or select a model.** Holding
@@ -13,7 +32,7 @@ frozen seven-feature ridge returned 2.83%. Learned exposure returned
 2.61% with smaller drawdown. The SPY-context ridge returned 3.48%.
 December 30 is excluded because Yahoo had not published a finite close.
 No fitting, selection, promotion or orders. The last completed comparison
-remains the failed seed-11 SPY-context screen.
+is the failed seed-11 hold-or-switch screen.
 
 [Observation report](current-year-observation-2026-12-31/README.md) ·
 [Every ticker](current-year-observation-2026-12-31/symbols.csv) ·
