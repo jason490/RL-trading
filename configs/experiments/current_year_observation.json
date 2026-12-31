@@ -1,0 +1,50 @@
+{
+  "schema": "current-year-observation-v1",
+  "purpose": "Frozen no-fit observation of already fitted development models on completed 2026 sessions. This record cannot select checkpoints, pass a screen, retune, promote a model or authorize orders.",
+  "snapshot": "46b59a3199e8f4f3a235b8dddb8de77c031c022cc6354c4b8d581004bd98f42f",
+  "parent_dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "symbols": ["SPY", "QQQ", "IWM", "DIA", "GOOGL", "DIS", "AMZN", "HD", "PG", "KO", "XOM", "CVX", "JPM", "BAC", "JNJ", "UNH", "CAT", "HON", "LIN", "APD", "AMT", "PLD", "AAPL", "MSFT", "NEE", "DUK"],
+  "warmup": ["2024-01-02", "2025-12-31"],
+  "observation": ["2026-01-02", "2026-12-29"],
+  "excluded_incomplete_session": {
+    "session": "2026-12-30",
+    "reason": "Yahoo returned open, high, low and volume with a nonfinite close. The incomplete session is excluded. No imputation or feed substitution is used."
+  },
+  "models": {
+    "open_hold_ridge": {
+      "evaluation": "results/open-hold-compare-2026-12-30/evaluation.json",
+      "sha256": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c",
+      "weights": "development_model"
+    },
+    "drawdown_exposure": {
+      "evaluation": "results/drawdown-exposure-2026-12-31/evaluation.json",
+      "sha256": "856d54b407e4d8e1824d8f02d7423a2abfad320140faf9061b6f312eb2a279d5",
+      "direction": "development_model",
+      "risk": "development_risk_model"
+    },
+    "spy_context": {
+      "evaluation": "results/spy-context-2026-12-31/evaluation.json",
+      "sha256": "138c6552634e58570bf1d89e35b12d4d3797051c09aaa653d426467bb09d2b1f",
+      "weights": "development_candidate_model"
+    }
+  },
+  "features": ["return_1", "volatility_20", "ema_20_ratio", "ema_50_ratio", "rsi_14", "atr_14_ratio", "relative_volume_20"],
+  "simulation": {
+    "schema": "open-hold-v1",
+    "holding_limit": false,
+    "max_holding": 20,
+    "age_scale": 20.0,
+    "target_zones": true,
+    "stops": true,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0
+  },
+  "references": ["holding", "always_long"],
+  "arms": ["holding", "always_long", "ridge", "learned_exposure", "spy_context"],
+  "decision": "Score nothing. Report matched 2026 net return, excess and drawdown for the frozen development weights. Reused 2024+ bars stay closed for selection. A later screen still requires a new declared hypothesis on the original 2018-2020 window.",
+  "training_performed": false,
+  "used_for_selection": false,
+  "performance_promotion": false
+}

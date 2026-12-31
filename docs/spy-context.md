@@ -27,3 +27,9 @@ later confirmation. Neither outcome places orders.
 
 Study parameters live in the protocol JSON. Fitted ridge weights and the
 evaluation live in the dated results directory.
+
+## Result
+
+[Seed 11 failed](../results/spy-context-2026-12-31/README.md).
+The candidate missed the stock and ETF return gates. The hypothesis is
+closed without seeds 23 or 37.

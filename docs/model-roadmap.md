@@ -26,11 +26,17 @@ then versioned a contract without that forced exit. Seed 11 failed the
 declared screen: the supervised ridge beat holding on 2018–2020 net
 return and missed the ETF drawdown gate, and PPO trailed holding. The
 hypothesis is closed without seeds 23 or 37.
+The [drawdown-exposure screen](../results/drawdown-exposure-2026-12-31/README.md)
+cut risk and missed the return gates. The
+[SPY-context screen](../results/spy-context-2026-12-31/README.md) also
+failed seed 11. Both hypotheses are closed without seeds 23 or 37.
+The [frozen 2026 observation](../results/current-year-observation-2026-12-31/README.md)
+replays those development weights on completed current-year sessions and
+cannot select a model.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are
-engineering evidence. They leave this research sequence and the last
-completed open-hold comparison in place. Current commands are in
+engineering evidence. Current commands are in
 [CLI usage](cli.md).
 
 The [separated ridge comparison](../results/directional-choice-2026-12-27/README.md)

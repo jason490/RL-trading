@@ -30,3 +30,9 @@ later confirmation. Neither outcome places orders.
 
 Study parameters live in the protocol JSON. Fitted ridge weights, risk
 scales and the evaluation live in the dated results directory.
+
+## Result
+
+[Seed 11 failed](../results/drawdown-exposure-2026-12-31/README.md).
+The candidate cut ETF drawdown and missed the return gates. The
+hypothesis is closed without seeds 23 or 37.

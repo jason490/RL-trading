@@ -1,0 +1,22 @@
+{
+  "removed": [
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-dc84e0ed67fb/upload.tar.gz",
+      "sha256": "80e1ad3d34ef149baeedf9951f5da8472376e434cdc50611d0b9c5c01332972c",
+      "bytes": 90242418,
+      "members_verified": 1371
+    },
+    {
+      "path": ".runtime/spy-context-src",
+      "reason": "staging worktree after unique session artifacts were retained"
+    }
+  ],
+  "retained": [
+    "results/spy-context-2026-12-31/evaluation.json",
+    "results/spy-context-2026-12-31/completion.json",
+    "artifacts/colab/rl-stocks-cpu-dc84e0ed67fb/retrieved/artifacts/evaluation.json",
+    ".runtime/usage-ledger.json"
+  ],
+  "evaluation_sha256": "138c6552634e58570bf1d89e35b12d4d3797051c09aaa653d426467bb09d2b1f",
+  "reason": "Published evaluation matches the retrieved Colab file. The upload archive is a regenerable duplicate of committed source plus the immutable dataset."
+}

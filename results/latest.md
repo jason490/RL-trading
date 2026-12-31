@@ -1,9 +1,61 @@
 # Latest research statistics
 
 **No model has passed multi-seed and prospective confirmation.** No orders.
-Last completed comparison on December 30, 2026.
+Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
+
+## Frozen 2026 observation · December 31
+
+**This diagnostic cannot pass a screen or select a model.** Holding
+returned 13.35% on completed 2026 sessions through December 29. The
+frozen seven-feature ridge returned 2.83%. Learned exposure returned
+2.61% with smaller drawdown. The SPY-context ridge returned 3.48%.
+December 30 is excluded because Yahoo had not published a finite close.
+No fitting, selection, promotion or orders. The last completed comparison
+remains the failed seed-11 SPY-context screen.
+
+[Observation report](current-year-observation-2026-12-31/README.md) ·
+[Every ticker](current-year-observation-2026-12-31/symbols.csv) ·
+[Evaluation](current-year-observation-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/current_year_observation.json).
+
+## SPY-context screen · December 31
+
+**Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
+The seven-feature control returned 66.39%. The SPY-context candidate
+returned 41.31%. Candidate stock excess was −14.94 points and ETF excess
+was −16.27 points. Median stock excess was +6.98 points. Candidate ETF
+mean drawdown was −34.14% versus −34.07% for holding. Reused 2021–2023
+holding was 30.60%; control 5.06%; candidate 6.47%. The hypothesis is
+closed without seeds 23 or 37. No promotion and no default-simulator
+change. Colab CPU session `rl-stocks-cpu-dc84e0ed67fb` fitted and
+evaluated seed 11 in Python 3.13.18. The owned session stopped. Project
+units 42.50855267767709.
+
+[Comparison report](spy-context-2026-12-31/README.md) ·
+[Every ticker](spy-context-2026-12-31/symbols.csv) ·
+[Evaluation](spy-context-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/spy_context.json).
+
+## Drawdown-exposure screen · December 31
+
+**Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
+The seven-feature control returned 66.39%. The learned-exposure candidate
+returned 25.29% with mean absolute exposure 0.64. Candidate stock excess
+was −36.05 points and ETF excess was −4.34 points. Candidate ETF mean
+drawdown improved to −19.11% versus −34.07% for holding, but the return
+gates failed. The fixed overlay diagnostic returned 34.17% and cannot
+pass. Reused 2021–2023 holding was 30.60%; control 5.06%; candidate
+−0.72%. The hypothesis is closed without seeds 23 or 37. No promotion
+and no default-simulator change. Colab CPU session
+`rl-stocks-cpu-b33938ebe86b` fitted and evaluated seed 11 in Python
+3.13.18. The owned session stopped. Project units 42.503088784063536.
+
+[Comparison report](drawdown-exposure-2026-12-31/README.md) ·
+[Every ticker](drawdown-exposure-2026-12-31/symbols.csv) ·
+[Evaluation](drawdown-exposure-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/drawdown_exposure.json).
 
 ## Post-rewrite usage docs and unused-file cleanup · December 30
 

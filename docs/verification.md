@@ -6,6 +6,20 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Drawdown, SPY-context and frozen 2026 observation · December 31, 2026
+
+The [drawdown-exposure screen](../results/drawdown-exposure-2026-12-31/README.md)
+and [SPY-context screen](../results/spy-context-2026-12-31/README.md)
+both failed seed 11 on 2018–2020. Colab CPU sessions
+`rl-stocks-cpu-b33938ebe86b` and `rl-stocks-cpu-dc84e0ed67fb` fitted
+those studies in Python 3.13.18 and then stopped. The
+[frozen 2026 observation](../results/current-year-observation-2026-12-31/README.md)
+replayed the saved development weights on completed sessions through
+December 29. Focused checks passed. The 216-test standard suite passed.
+Compileall and the offline audit passed. `rl-stocks diagnose` printed
+the December 31 snapshot header. No fitting, selection, promotion or
+orders.
+
 ## Post-rewrite usage docs and unused-file cleanup · December 30, 2026
 
 Getting-started and category guides now document the unified `rl-stocks`

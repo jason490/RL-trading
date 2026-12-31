@@ -5,6 +5,16 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 31 frozen 2026 observation](current-year-observation-2026-12-31/README.md)
+replays the frozen development models on completed 2026 sessions and
+cannot select or pass a screen.
+
+[December 31 SPY-context screen](spy-context-2026-12-31/README.md)
+closed after seed 11 missed the 2018–2020 return gates.
+
+[December 31 drawdown-exposure screen](drawdown-exposure-2026-12-31/README.md)
+cut drawdown and missed the 2018–2020 return gates.
+
 [December 30 post-rewrite usage docs](post-rewrite-docs-2026-12-30/README.md)
 document the unified CLI and remove the unused root audit file.
 

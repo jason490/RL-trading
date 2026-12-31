@@ -16,7 +16,10 @@ verified 1,665 accounts. The main weakness is concentration in June 2020.
 The leading model failed the drawdown limit on the original panel.
 The [direct policy comparison](results/policy-trees-2026-12-30/README.md)
 failed across three seeds. [Cross-sector inputs](results/sector-leads-2026-12-30/README.md)
-also failed. The next comparison checks the frozen models on the 22 November additions.
+also failed. The [drawdown-exposure](results/drawdown-exposure-2026-12-31/README.md)
+and [SPY-context](results/spy-context-2026-12-31/README.md) screens then
+failed seed 11. The [frozen 2026 observation](results/current-year-observation-2026-12-31/README.md)
+cannot select a model.
 
 ### Recent studies
 

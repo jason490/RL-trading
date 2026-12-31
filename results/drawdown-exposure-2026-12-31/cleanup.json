@@ -1,0 +1,22 @@
+{
+  "removed": [
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-b33938ebe86b/upload.tar.gz",
+      "sha256": "1ba5f3d967a9150968988f207c29d351dd91b8bb430871408fe31947592aed22",
+      "bytes": 90227955,
+      "members_verified": 1363
+    },
+    {
+      "path": ".runtime/drawdown-exposure-src",
+      "reason": "staging worktree after unique session artifacts were retained"
+    }
+  ],
+  "retained": [
+    "results/drawdown-exposure-2026-12-31/evaluation.json",
+    "results/drawdown-exposure-2026-12-31/completion.json",
+    "artifacts/colab/rl-stocks-cpu-b33938ebe86b/retrieved/artifacts/evaluation.json",
+    ".runtime/usage-ledger.json"
+  ],
+  "evaluation_sha256": "856d54b407e4d8e1824d8f02d7423a2abfad320140faf9061b6f312eb2a279d5",
+  "reason": "Published evaluation matches the retrieved Colab file. The upload archive is a regenerable duplicate of committed source plus the immutable dataset."
+}
