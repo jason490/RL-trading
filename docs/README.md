@@ -15,6 +15,7 @@ Read [architecture](architecture.md), [setup](setup.md), [CLI usage](cli.md), [d
 | Execution gap | [Always-long versus holding](execution-gap.md) | Current simulator, holding-limit and target-zone diagnostic variants |
 | Open-hold comparison | [Supervised ridge and PPO](open-hold-compare.md) | Versioned contract without the forced 20-session exit |
 | Drawdown exposure | [Learned exposure on the open-hold ridge](drawdown-exposure.md) | Risk-scaled exposure after the ETF drawdown miss |
+| SPY context | [Compact market context on the open-hold ridge](spy-context.md) | Three causal SPY fields after the exposure screen |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |
 | Holding horizon | [One-session and ten-session forecasts](holding-horizon.md) | Matched rolling targets, common purge and switching controls |
 | Peer comparison | [Peer-relative payoff regression](peer-payoffs.md) | Same-date inputs and stock-specific forecast checks |

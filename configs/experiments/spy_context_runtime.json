@@ -1,0 +1,14 @@
+{
+  "schema": "spy-context-runtime-v1",
+  "protocol": "30b4732dd7da7e6aad2d9f45112856fa0c893398bec2b61c2cd18f7aeb04c231",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/spy-context-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}

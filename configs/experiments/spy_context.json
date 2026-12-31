@@ -1,0 +1,52 @@
+{
+  "schema": "spy-context-v1",
+  "hypothesis": "After the learned-exposure screen failed on return, adding three causal SPY context fields to the seven-feature open-hold ridge can improve 2018-2020 comparability with matched holding, including the drawdown gate.",
+  "parent_evaluation": "856d54b407e4d8e1824d8f02d7423a2abfad320140faf9061b6f312eb2a279d5",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "panel": "original-26",
+  "features": ["return_1", "volatility_20", "ema_20_ratio", "ema_50_ratio", "rsi_14", "atr_14_ratio", "relative_volume_20"],
+  "context_features": ["market_return_20", "market_volatility_20", "relative_market_return_20"],
+  "simulation": {
+    "schema": "open-hold-v1",
+    "holding_limit": false,
+    "max_holding": 20,
+    "age_scale": 20.0,
+    "target_zones": true,
+    "stops": true,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0
+  },
+  "training": ["2018-01-02", "2020-12-02"],
+  "development": ["2021-01-04", "2023-11-30"],
+  "control": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "target": "next-session close-to-close return",
+    "folds": "Expanding annual fits for 2018, 2019 and 2020. Each fit uses original-panel training rows whose decision session is strictly before that year. Development uses one fit on original-panel training rows through 2020-12-02.",
+    "action": "Long if the forecast is positive, short if negative, cash if exactly zero. Exposure magnitude stays 1. Protective coordinates stay [1, 1, 1]."
+  },
+  "candidate": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "target": "next-session close-to-close return",
+    "features": "The seven control features plus market_return_20, market_volatility_20 and relative_market_return_20.",
+    "folds": "The same expanding annual and development cutoffs as the control. Candidate rows also require a completed 20-session SPY window on the same session.",
+    "action": "The same sign rule and full exposure as the control.",
+    "context": "market_return_20 is the SPY 20-session log return. market_volatility_20 is the population standard deviation of the 20 SPY log returns ending at the decision session. relative_market_return_20 is the symbol 20-session log return minus the SPY return. Prices are forward-only split-continuous. Validation rows may use earlier bars from the same symbol. No future prices enter the values."
+  },
+  "references": ["holding", "always_long"],
+  "screen_gates": {
+    "minimum_stock_excess_pp": -2.0,
+    "minimum_etf_excess_pp": -2.0,
+    "minimum_median_stock_excess_pp": -2.0,
+    "maximum_drawdown_gap_pp": 2.0
+  },
+  "control_reproduction": {
+    "training_supervised_net": 66.39462894766064,
+    "tolerance_pp": 0.01
+  },
+  "decision": "Score the seed-11 screen on 2018-2020 only. Only the ten-feature candidate must meet stock and ETF mean excess of at least -2 points, median stock excess of at least -2 points, and mean drawdown no worse than holding by more than 2 points. The control must reproduce the published open-hold supervised 2018-2020 mean net return within 0.01 points. Reused 2021-2023 results are exploratory and cannot pass the screen. If seed 11 fails, close without seeds 23 or 37. A pass freezes the candidate for later confirmation. No promotion and no orders.",
+  "closed": "Keep the default SimulationConfig frozen. Do not reopen PPO, leverage, the failed exposure family, the 20-session contract, retune after seeing results, or open retired 2024+ bars for selection."
+}
