@@ -25,7 +25,8 @@ The ledger charged 0.00519436 units, bringing project use to 42.52493914.
 [Comparison and robustness](leave-long-2026-12-31/README.md) ·
 [Every ticker](leave-long-2026-12-31/symbols.csv) ·
 [Evaluation](leave-long-2026-12-31/evaluation.json) ·
-[Protocol](../configs/experiments/leave_long.json).
+[Protocol](../configs/experiments/leave_long.json) ·
+[Verified cleanup](leave-long-2026-12-31/cleanup.json).
 
 ## Short-permission screen · December 31
 
