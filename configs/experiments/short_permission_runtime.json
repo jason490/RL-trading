@@ -1,0 +1,14 @@
+{
+  "schema": "short-permission-runtime-v1",
+  "protocol": "7c6ea07069c013ad956cd62ba9f9b7caa2b9c59c2fe22a9a8058b826b80d6645",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/short-permission-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}

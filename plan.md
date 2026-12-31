@@ -21,7 +21,10 @@ and [SPY-context](results/spy-context-2026-12-31/README.md) screens then
 failed seed 11. The [frozen 2026 observation](results/current-year-observation-2026-12-31/README.md)
 cannot select a model. The [hold-or-switch screen](results/hold-switch-2026-12-31/README.md)
 then failed seed 11. The [latest-year observation](results/latest-year-observation-2026-12-31/README.md)
-replays the frozen weights on completed 2026 sessions through December 30.
+replays the frozen weights on completed 2026 sessions through December 30
+and cannot choose the next hypothesis. The
+[short-permission screen](docs/short-permission.md) is the declared next
+comparison on the original 2018–2020 window.
 
 ### Recent studies
 

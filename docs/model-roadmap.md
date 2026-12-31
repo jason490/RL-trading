@@ -39,7 +39,11 @@ holding on the 2018–2020 mean and failed the stock drawdown and 2019
 rising-year gates. The hypothesis is closed without seeds 23 or 37.
 The [latest-year observation](../results/latest-year-observation-2026-12-31/README.md)
 replays those frozen weights, including hold-or-switch, on completed
-2026 sessions through December 30 and cannot select a model.
+2026 sessions through December 30 and cannot select a model or choose
+the next hypothesis.
+The [short-permission screen](short-permission.md) keeps the seven-feature
+ridge and allows a short only after completed short-forecast labels have
+a negative mean return.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are

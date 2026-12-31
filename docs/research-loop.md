@@ -28,9 +28,12 @@ historical diagnostics and use matched benchmarks to measure performance.
 3. **Require independent evidence.** Apply the [development targets](#development-targets)
    to both phases. Repeated 2021–2023 comparisons are exploratory. Close a failed
    hypothesis without extending runs, changing thresholds or cherry-picking
-   symbols or seeds. Keep the retired test closed. Freeze the candidate,
-   preprocessing, evaluation period and pass criteria before collecting fresh
-   prospective evidence. Any retuning requires a new unseen confirmation period.
+   symbols or seeds. Keep the retired test closed. Frozen 2026 observations may
+   be recorded after a study, but they cannot choose the next hypothesis, retune
+   a threshold, or select a checkpoint. Repeated latest-data checks add selection
+   bias. Freeze the candidate, preprocessing, evaluation period and pass criteria
+   before collecting fresh prospective evidence. Any retuning requires a new
+   unseen confirmation period.
 4. **Clean up after verification.** Follow [artifact retention](artifact-retention.md#cleanup-order).
    After retrieval and shutdown checks, remove verified duplicates, stale staging
    and regenerable outputs no longer needed for audit or recovery. Record removed
@@ -53,7 +56,8 @@ isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
 prints the freeze identity and the latest snapshot header. Closed studies
 still read the original `dataset.json`. The last completed comparison
 is the failed seed-11 hold-or-switch screen. The frozen 2026 observations
-cannot select a model.
+cannot select a model or choose the next hypothesis. The declared next
+screen is a causal short-permission rule on the same seven-feature ridge.
 
 ## Historical engineering notes
 
