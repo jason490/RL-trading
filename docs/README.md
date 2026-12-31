@@ -14,6 +14,7 @@ Read [architecture](architecture.md), [setup](setup.md), [CLI usage](cli.md), [d
 | November transfer | [Frozen replay on 22 later stocks](expanded-transfer.md) | Full-history names separate from shorter listings, locked weights and matched holding |
 | Execution gap | [Always-long versus holding](execution-gap.md) | Current simulator, holding-limit and target-zone diagnostic variants |
 | Open-hold comparison | [Supervised ridge and PPO](open-hold-compare.md) | Versioned contract without the forced 20-session exit |
+| Drawdown exposure | [Learned exposure on the open-hold ridge](drawdown-exposure.md) | Risk-scaled exposure after the ETF drawdown miss |
 | Shared exposure | [Daily panel forecasts](panel-payoffs.md) | One observation per date, linear and shallow tree comparisons |
 | Holding horizon | [One-session and ten-session forecasts](holding-horizon.md) | Matched rolling targets, common purge and switching controls |
 | Peer comparison | [Peer-relative payoff regression](peer-payoffs.md) | Same-date inputs and stock-specific forecast checks |

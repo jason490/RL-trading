@@ -1,0 +1,56 @@
+{
+  "schema": "drawdown-exposure-v1",
+  "hypothesis": "The seven-feature open-hold ridge beat holding on 2018-2020 net return and missed the ETF drawdown gate because every nonzero forecast requested full exposure. A learned risk ridge that sees trailing volatility, ATR ratio and 252-session drawdown, and that scales the same direction forecast by the inverse of predicted next-session absolute return relative to a train-only median, can keep the stock, ETF and median-stock gates and bring mean drawdown within 2 points of holding.",
+  "parent_evaluation": "33041ebe591993607338a004410f09328a54396beb87b27846b9bdee8c320b8c",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "panel": "original-26",
+  "features": ["return_1", "volatility_20", "ema_20_ratio", "ema_50_ratio", "rsi_14", "atr_14_ratio", "relative_volume_20"],
+  "risk_features": ["volatility_20", "atr_14_ratio", "price_drawdown_252"],
+  "simulation": {
+    "schema": "open-hold-v1",
+    "holding_limit": false,
+    "max_holding": 20,
+    "age_scale": 20.0,
+    "target_zones": true,
+    "stops": true,
+    "fee_bps": 1.0,
+    "impact_bps": 2.0,
+    "borrow_rate": 0.03,
+    "exposure_cap": 1.0
+  },
+  "training": ["2018-01-02", "2020-12-02"],
+  "development": ["2021-01-04", "2023-11-30"],
+  "control": {
+    "model": "ridge",
+    "alpha": 1.0,
+    "target": "next-session close-to-close return",
+    "folds": "Expanding annual fits for 2018, 2019 and 2020. Each fit uses original-panel training rows whose decision session is strictly before that year. Development uses one fit on original-panel training rows through 2020-12-02.",
+    "action": "Long if the forecast is positive, short if negative, cash if exactly zero. Exposure magnitude stays 1. Protective coordinates stay [1, 1, 1]."
+  },
+  "candidate": {
+    "direction": "The same seven-feature ridge forecasts and sign rule as the control.",
+    "risk_model": "ridge",
+    "risk_alpha": 1.0,
+    "risk_target": "absolute next-session close-to-close return",
+    "risk_folds": "The same expanding annual and development cutoffs as the control. Risk rows also require a completed 252-session drawdown.",
+    "exposure": "Let scale be the median realized absolute next-session return on the same risk-fit rows. Exposure magnitude is min(1, scale / max(risk_forecast, 1e-8)). Signed exposure is the control direction times that magnitude. Protective coordinates stay [1, 1, 1].",
+    "drawdown_feature": "price_drawdown_252 is close[t] / max(close[t-251:t+1]) - 1 on forward-only split-continuous prices. Validation rows may use earlier bars from the same symbol. No future prices enter the value."
+  },
+  "diagnostic": {
+    "role": "Fixed overlay on the control direction. It cannot pass the screen or become a learned claim.",
+    "rule": "Keep the control sign. Set exposure magnitude to 0.5 when volatility_20 is above the fit-row median or price_drawdown_252 is below the fit-row median; otherwise keep magnitude 1."
+  },
+  "references": ["holding", "always_long"],
+  "screen_gates": {
+    "minimum_stock_excess_pp": -2.0,
+    "minimum_etf_excess_pp": -2.0,
+    "minimum_median_stock_excess_pp": -2.0,
+    "maximum_drawdown_gap_pp": 2.0
+  },
+  "control_reproduction": {
+    "training_supervised_net": 66.39462894766064,
+    "tolerance_pp": 0.01
+  },
+  "decision": "Score the seed-11 screen on 2018-2020 only. Only the learned candidate must meet stock and ETF mean excess of at least -2 points, median stock excess of at least -2 points, and mean drawdown no worse than holding by more than 2 points. The control must reproduce the published open-hold supervised 2018-2020 mean net return within 0.01 points. The diagnostic overlay is reported and cannot pass. Reused 2021-2023 results are exploratory and cannot pass the screen. If seed 11 fails, close without seeds 23 or 37. A pass freezes the candidate for later confirmation. No promotion and no orders.",
+  "closed": "Keep the default SimulationConfig frozen. Do not reopen PPO, leverage, the 20-session contract, retune after seeing results, or open retired 2024+ bars for selection."
+}

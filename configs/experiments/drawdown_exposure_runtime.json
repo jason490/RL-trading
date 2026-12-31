@@ -1,0 +1,14 @@
+{
+  "schema": "drawdown-exposure-runtime-v1",
+  "protocol": "bf13cf6f8755748a77eeb35da75d109e41bbf974a072600f3ba716be6c449d82",
+  "dataset": "cdb93a33cbfd12c85a0d7ea50af8e0e8843356407b1fbcc8124efa0792d2223b",
+  "timeout_seconds": 3600,
+  "reserve_seconds": 900,
+  "preferred_execution_seconds": 1800,
+  "snapshot_seconds": 300,
+  "maximum_units": 0.25,
+  "claim": ".runtime/drawdown-exposure-v1-claim.json",
+  "accelerator": "CPU",
+  "automatic_retry": false,
+  "performance_allocation": false
+}
