@@ -6,6 +6,17 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Latest-year observation · December 31, 2026
+
+The [latest-year observation](../results/latest-year-observation-2026-12-31/README.md)
+replayed the saved development weights, including the closed
+hold-or-switch candidate, on completed 2026 sessions through December 30.
+Yahoo had published a finite close for that session. December 31 was
+not yet a completed session. Focused checks passed. The 216-test
+standard suite passed. Compileall and the offline audit passed.
+`rl-stocks diagnose` printed the latest-year snapshot header. No
+fitting, selection, promotion or orders.
+
 ## Hold-or-switch screen · December 31, 2026
 
 The [hold-or-switch screen](../results/hold-switch-2026-12-31/README.md)

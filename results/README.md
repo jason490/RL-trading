@@ -5,6 +5,11 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 31 frozen latest-year observation](latest-year-observation-2026-12-31/README.md)
+replays the frozen development models, including hold-or-switch, on
+completed 2026 sessions through December 30 and cannot select or pass
+a screen.
+
 [December 31 hold-or-switch screen](hold-switch-2026-12-31/README.md)
 beat holding on the 2018–2020 mean and failed the stock drawdown and
 2019 rising-year gates.

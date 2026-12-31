@@ -55,9 +55,9 @@ class StructuralPrepTests(unittest.TestCase):
         directories = sorted(path.name for path in (ROOT / "results").iterdir() if path.is_dir())
         self.assertEqual([row["id"] for row in recorded], directories)
         self.assertEqual(recorded, expected)
-        self.assertEqual(len(recorded), 154)
+        self.assertEqual(len(recorded), 155)
         ids = {row["id"] for row in recorded}
-        for name in ("hold-switch-2026-12-31", "current-year-observation-2026-12-31", "spy-context-2026-12-31",
+        for name in ("latest-year-observation-2026-12-31", "hold-switch-2026-12-31", "current-year-observation-2026-12-31", "spy-context-2026-12-31",
                      "drawdown-exposure-2026-12-31", "post-rewrite-docs-2026-12-30",
                      "structural-rewrite-2026-12-30", "open-hold-compare-2026-12-30",
                      "execution-gap-2026-12-30", "expanded-transfer-2026-12-30",

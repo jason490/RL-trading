@@ -5,6 +5,23 @@ Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Frozen latest-year observation · December 31
+
+**This diagnostic cannot pass a screen or select a model.** Holding
+returned 12.21% on completed 2026 sessions through December 30. The
+frozen seven-feature ridge returned 1.86%. Learned exposure returned
+1.97% with smaller drawdown. The SPY-context ridge returned 2.54%.
+The frozen hold-or-switch candidate returned 7.99% with mean 43.7
+switches. December 30 is included because Yahoo later published a
+finite close. December 31 is not yet a completed session. No fitting,
+selection, promotion or orders. The last completed comparison is the
+failed seed-11 hold-or-switch screen.
+
+[Observation report](latest-year-observation-2026-12-31/README.md) ·
+[Every ticker](latest-year-observation-2026-12-31/symbols.csv) ·
+[Evaluation](latest-year-observation-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/latest_year_observation.json).
+
 ## Hold-or-switch screen · December 31
 
 **Seed 11 failed the declared 2018–2020 screen.** Holding returned 56.45%.
@@ -30,9 +47,10 @@ Colab CPU session `rl-stocks-cpu-37e2898b88f0` fitted and evaluated seed
 returned 13.35% on completed 2026 sessions through December 29. The
 frozen seven-feature ridge returned 2.83%. Learned exposure returned
 2.61% with smaller drawdown. The SPY-context ridge returned 3.48%.
-December 30 is excluded because Yahoo had not published a finite close.
-No fitting, selection, promotion or orders. The last completed comparison
-is the failed seed-11 hold-or-switch screen.
+December 30 was excluded because Yahoo had not yet published a finite
+close. The later latest-year observation includes that completed
+session. No fitting, selection, promotion or orders. The last completed
+comparison is the failed seed-11 hold-or-switch screen.
 
 [Observation report](current-year-observation-2026-12-31/README.md) ·
 [Every ticker](current-year-observation-2026-12-31/symbols.csv) ·

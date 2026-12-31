@@ -52,7 +52,7 @@ kept the frozen simulator, original dataset identity, seeds 11/23/37,
 isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
 prints the freeze identity and the latest snapshot header. Closed studies
 still read the original `dataset.json`. The last completed comparison
-is the failed seed-11 hold-or-switch screen. The frozen 2026 observation
+is the failed seed-11 hold-or-switch screen. The frozen 2026 observations
 cannot select a model.
 
 ## Historical engineering notes

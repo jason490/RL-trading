@@ -29,3 +29,7 @@ PYTHONPATH=src .venv/bin/python -m rl_stocks.reporting.current_year_observation
 
 A 2026 result cannot promote a model. A later screen still needs a new
 declared hypothesis on the original 2018–2020 window.
+
+The later [latest-year observation](latest-year-observation.md) includes
+the completed December 30 session and the closed hold-or-switch
+candidate. This December 29 record stays frozen.

@@ -20,7 +20,8 @@ also failed. The [drawdown-exposure](results/drawdown-exposure-2026-12-31/README
 and [SPY-context](results/spy-context-2026-12-31/README.md) screens then
 failed seed 11. The [frozen 2026 observation](results/current-year-observation-2026-12-31/README.md)
 cannot select a model. The [hold-or-switch screen](results/hold-switch-2026-12-31/README.md)
-then failed seed 11.
+then failed seed 11. The [latest-year observation](results/latest-year-observation-2026-12-31/README.md)
+replays the frozen weights on completed 2026 sessions through December 30.
 
 ### Recent studies
 

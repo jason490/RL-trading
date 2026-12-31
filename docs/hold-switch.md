@@ -39,3 +39,7 @@ evaluation live in the dated results directory.
 The candidate beat holding on the 2018–2020 mean and missed the stock
 drawdown gate and the 2019 rising-year gate. The hypothesis is closed
 without seeds 23 or 37.
+
+The later [latest-year observation](../results/latest-year-observation-2026-12-31/README.md)
+replays the frozen development weights on completed 2026 sessions
+through December 30. That diagnostic cannot reopen the hypothesis.
