@@ -55,10 +55,13 @@ kept the frozen simulator, original dataset identity, seeds 11/23/37,
 isolation. Current commands are in [CLI usage](cli.md). `rl-stocks diagnose`
 prints the freeze identity and the latest snapshot header. Closed studies
 still read the original `dataset.json`. The last completed comparison
-is the [failed leave-long screen](leave-long-advantage.md). Evaluate
+is the [leave-long interaction screen](../results/leave-long-interaction-2026-12-31/README.md),
+which passed the 2018–2020 historical gates while missing the separate
+five-point annualized profitability goal on stocks. Evaluate
 profitability separately from the historical minimum gates. Target
 positive net returns and five annualized points above holding for stocks
-and ETFs separately. Use no market data after November 2023.
+and ETFs separately, and require fresh prospective confirmation before
+any promotion. Use no market data after November 2023 for selection.
 
 ## Historical engineering notes
 

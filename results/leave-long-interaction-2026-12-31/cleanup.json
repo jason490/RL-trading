@@ -1,0 +1,39 @@
+{
+  "session": "rl-stocks-cpu-8be4697452ef",
+  "verified_shutdown": true,
+  "removed": [
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-8be4697452ef/upload.tar.gz",
+      "bytes": 90315114,
+      "sha256": "7ed12c506781e6d123c97fa251556bc139e124d0aba5c9a4c090336445825c0c",
+      "verified_files": 1412
+    },
+    {
+      "path": "artifacts/colab/rl-stocks-cpu-8be4697452ef/artifacts.tar.gz",
+      "bytes": 115578,
+      "sha256": "ded0aee77ed58f2ba125b41daa67cb3c43bd37b7d5b0b49e86231a47ab014261",
+      "verified_files": 3
+    }
+  ],
+  "removed_staging": "/tmp/rl-stocks-leave-long-interaction-c193718",
+  "removed_archive_bytes": 90430692,
+  "published_sha256": {
+    "results/leave-long-interaction-2026-12-31/README.md": "7cbae8a9c1cf787a422fbd2c24804c82ee3250aad5e25a56f72eb0f976465f2e",
+    "results/leave-long-interaction-2026-12-31/completion.json": "09fcaa9f7a20a6b9f530d3db6ad0d478a1dc3e0901e8955d031e0391b065e30e",
+    "results/leave-long-interaction-2026-12-31/evaluation.json": "82b52f211bf70e4e0b856c378bb7f668fae5dedaaf4016228a1909aeeb5b94c4",
+    "results/leave-long-interaction-2026-12-31/symbols.csv": "47cf5f268259919a76d1aa3567717b0a199848397e7af7db49725c931fdefb65"
+  },
+  "retained": [
+    "artifacts/colab/rl-stocks-cpu-8be4697452ef/retrieved/artifacts",
+    "artifacts/colab/rl-stocks-cpu-8be4697452ef/summary.json",
+    "artifacts/colab/rl-stocks-cpu-8be4697452ef/acceptance.json",
+    ".runtime/usage-ledger.json"
+  ],
+  "reason": "Upload matched committed source, provenance and immutable data. Download matched extracted files. Published evaluation and completion matched the retrieved copies. Only task-specific staging was removed.",
+  "usage": {
+    "measured_units": 0.009999999999990905,
+    "estimated_units": 0.0076625392463472155,
+    "charged_units": 0.009999999999990905,
+    "project_units": 42.53493913866149
+  }
+}

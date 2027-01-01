@@ -5,6 +5,10 @@ entries below preserve earlier findings and the status at the time of each study
 The [closed-study registry](registry.jsonl) inventories every dated directory
 for later reproduction.
 
+[December 31 leave-long interaction ridge](leave-long-interaction-2026-12-31/README.md)
+passed the 2018–2020 screen and beat holding overall on exploratory 2021–2023,
+while missing the separate +5-point annualized profitability goal on stocks.
+
 [December 31 leave-long ridge](leave-long-2026-12-31/README.md)
 beat holding overall on 2018–2020 but failed the stock drawdown screen
 and missed the annualized profitability target across groups.

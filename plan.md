@@ -28,8 +28,12 @@ then failed seed 11.
 
 The [five-session leave-long study](results/leave-long-2026-12-31/README.md)
 failed the stock drawdown gate. Its annualized lead reached five points
-only on screening ETFs. The [single interaction follow-up](configs/experiments/leave_long_interaction.json)
-is registered only. Keep all market data after November 2023 excluded.
+only on screening ETFs. The [interaction follow-up](results/leave-long-interaction-2026-12-31/README.md)
+then passed the 2018–2020 historical screen gates (1.95-point stock drawdown
+gap) and beat holding overall on exploratory 2021–2023 (31.55% versus 30.60%),
+while still missing the separate five-point annualized stock excess goal and
+awaiting fresh prospective confirmation. Keep all market data after November
+2023 excluded from selection.
 
 ### Recent studies
 

@@ -172,3 +172,34 @@ def test_screen_requires_parent_reproduction_and_gates_repeats(monkeypatch, tmp_
         assert study.run(out)["passed"] is passed
         assert seeds == ([11, 23, 37] if passed else [11])
         assert fees == ([(0.0, 2.0)] * 2 if passed else [])
+
+
+def test_published_interaction_artifacts_and_cleanup_receipt():
+    import json
+    from rl_stocks.evaluation.leave_long_interaction_spec import OUTPUT
+    from rl_stocks.inference.bundle import checksum
+
+    cleanup = json.loads((OUTPUT / "cleanup.json").read_bytes())
+    completion = json.loads((OUTPUT / "completion.json").read_bytes())
+    evaluation = json.loads((OUTPUT / "evaluation.json").read_bytes())
+
+    assert cleanup["verified_shutdown"] is True
+    for rel, expected_sha in cleanup["published_sha256"].items():
+        assert checksum(ROOT / rel) == expected_sha
+    assert completion["files"]["evaluation.json"] == checksum(OUTPUT / "evaluation.json")
+    assert evaluation["protocol"] == PROTOCOL
+    assert evaluation["parent_evaluation"] == PARENT_EVALUATION
+    assert evaluation["passed"] is True
+    assert evaluation["screen"] == {
+        "control_reproduced": True,
+        "parent_reproduced": True,
+        "window": True,
+        "rising_years": True,
+        "passed": True,
+    }
+    assert [c["seed"] for c in evaluation["confirmations"]] == [23, 37]
+    assert set(evaluation["zero_fee"]) == {"training", "development"}
+    assert evaluation["development_used_for_selection"] is False
+    assert evaluation["retired_test_access"] is False
+    assert evaluation["performance_promotion"] is False
+

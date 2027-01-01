@@ -6,6 +6,20 @@ reported **3.13.15**; its research environment uses that same interpreter. Patch
 versions can vary by runtime image and are recorded in artifacts. No broker
 orders have been submitted. `plan.html` is preserved.
 
+## Five-session leave-long interaction ridge · December 31, 2026
+
+The [leave-long interaction study](../results/leave-long-interaction-2026-12-31/README.md)
+ran from clean commit `c193718` on Colab CPU, Python 3.13.18. The runner
+retrieved the artifacts and verified shutdown of `rl-stocks-cpu-8be4697452ef`.
+Seed 11 passed all 2018–2020 historical screen gates (stock drawdown gap 1.95
+points within the 2.00-point limit), deterministic repeats 23 and 37 matched,
+and the reporting-only zero-fee replay (`fee_bps = 0.0, impact_bps = 2.0`)
+completed. Offline replay reproduced all five arms (including the frozen
+parent candidate and the 66.39% one-day control) across all trials and both
+periods byte-for-byte. No market data after November 2023 was used. The
+separate +5-point annualized profitability goal remained unmet on stocks, and
+no promotion or broker orders occurred.
+
 ## Five-session leave-long ridge · December 31, 2026
 
 The [leave-long study](../results/leave-long-2026-12-31/README.md)

@@ -115,7 +115,26 @@ def readme(result):
         lines += _table(cells) + [""] + _year_table(cells) + [""]
     for trial in result["confirmations"]:
         lines.append(f"Deterministic repeat {trial['seed']} passed the screen = {trial['screen']['passed']}.")
-    lines.append("Zero-fee replay included." if result["zero_fee"] else "Zero-fee replay stayed closed.")
+    if result["zero_fee"]:
+        lines += [
+            "",
+            "## Zero-fee replay (reporting only)",
+            "",
+            "Replays frozen candidate weights with `fee_bps = 0.0` and `impact_bps = 2.0` after passing the screen.",
+            "",
+            "| Window | Group | Net | Holding | Excess | Drawdown | Hold DD | Costs | Switches |",
+            "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+        ]
+        for period, label in PERIODS.items():
+            for group in GROUPS:
+                row = result["zero_fee"][period]["groups"][group]
+                lines.append(
+                    f"| {label} | {group} | {_pct(row['net'])} | {_pct(row['holding'])} | "
+                    f"{row['excess']:+.2f} pp | {row['drawdown']:.2f}% | {row['holding_drawdown']:.2f}% | "
+                    f"${row['costs']:.0f} | {row['switches']:.1f} |"
+                )
+    else:
+        lines.append("Zero-fee replay stayed inactive.")
     return "\n".join(lines) + "\n"
 
 

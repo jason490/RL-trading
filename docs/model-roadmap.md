@@ -47,11 +47,14 @@ short-forecast labels had a negative mean return. Seed 11 trailed
 holding on 2018–2020 and failed the declared gates. The hypothesis is
 closed without seeds 23 or 37.
 The [leave-long study](leave-long-advantage.md) failed on stock drawdown despite
-a 3.04-point total lead. The profitability goal requires positive net
-returns and at least five annualized points over matched holding on both
-stocks and ETFs, with the declared robustness checks. Only the
-[interaction follow-up](../configs/experiments/leave_long_interaction.json)
-is registered for later testing. Keep market data through November 2023 only.
+a 3.04-point total lead. The registered
+[interaction follow-up](../results/leave-long-interaction-2026-12-31/README.md)
+then passed all 2018–2020 historical screen gates (stock drawdown gap 1.95
+points, +3.04 points overall excess) and beat holding overall on exploratory
+2021–2023 (31.55% versus 30.60%), while still missing the stricter +5-point
+annualized profitability goal on stocks. Prospective confirmation on fresh
+unseen sessions remains required before any promotion. Keep historical
+fitting data through November 2023 only.
 The [forward observation](../results/forward-shadow-2026-12-30/README.md)
 remains separate. The [Section 8 rewrite](../results/structural-rewrite-2026-12-30/README.md)
 and [usage docs](../results/post-rewrite-docs-2026-12-30/README.md) are

@@ -5,6 +5,36 @@ Last completed comparison on December 31, 2026.
 Start with the [current plan](../docs/model-roadmap.md#current-plan--december-29).
 The [dated index](README.md) retains earlier outcomes and failed hypotheses.
 
+## Five-session leave-long interaction ridge · December 31
+
+**Seed 11 passed the declared 2018–2020 historical screen (deterministic repeats 23 and 37 matched).**
+The 2018–2020 candidate returned 59.49% net versus 56.45% holding, 54.16%
+always long, 59.49% for the frozen linear leave-long parent, and 66.39% for
+the reproduced one-day control. Stock mean excess was −1.11 points, ETF mean
+excess was +25.82 points, and median stock excess was +0.24 points. Stock mean
+maximum drawdown improved to −38.35% versus −36.40% holding (a 1.95-point gap,
+within the 2-point allowance) and ETF mean drawdown was −33.74% versus −34.07%
+holding. Rising-year excess was −1.30 points in 2019 and +2.93 points in 2020.
+
+Exploratory 2021–November 2023 net beat holding overall at 31.55% versus 30.60%
+(+0.95 points; stocks 34.08% versus 32.63%, ETFs 17.61% versus 19.47%). Under
+the reporting-only zero-fee replay (`fee_bps = 0.0, impact_bps = 2.0`), net
+returns were 60.51% versus 56.47% holding (+4.04 points) on 2018–2020 and
+32.01% versus 30.61% (+1.40 points) on 2021–2023. Neither window met the
+separate +5-point annualized profitability goal across both stocks and ETFs
+(2018–2020 annualized excess: −0.28 points on stocks, +6.50 points on ETFs).
+Closed-form ridge repeats are deterministic rather than independent stochastic
+seeds, and no prospective confirmation on fresh unseen sessions has run. No
+newer market data, promotion or orders. Colab CPU session
+`rl-stocks-cpu-8be4697452ef` stopped and verified on Python 3.13.18. Measured
+charge 0.01 units (estimated 0.007663), bringing project use to 42.53493914.
+
+[Comparison and robustness](leave-long-interaction-2026-12-31/README.md) ·
+[Every ticker](leave-long-interaction-2026-12-31/symbols.csv) ·
+[Evaluation](leave-long-interaction-2026-12-31/evaluation.json) ·
+[Protocol](../configs/experiments/leave_long_interaction.json) ·
+[Verified cleanup](leave-long-interaction-2026-12-31/cleanup.json).
+
 ## Five-session leave-long ridge · December 31
 
 **Seed 11 failed the stock drawdown gate.** The 2018–2020 candidate
@@ -379,14 +409,16 @@ contains the dataset and protocol hashes, all checkpoint curves and group metric
 
 ## Compute, cleanup and next action
 
-Colab CPU session `rl-stocks-cpu-cf4eae2a65b7` stopped and verified.
-Estimated charge 0.004151 units with 0.00 measured. The ledger reached
-42.403909 units. Colab confirmed 199.74 units and zero active assignments.
-[Cleanup](sector-leads-2026-12-30/cleanup.json) removed the 11,187,673-byte
-duplicate upload. Retained 12 paired exports and archive.
+Colab CPU session `rl-stocks-cpu-8be4697452ef` stopped and verified.
+Measured charge 0.01 units against 0.007663 estimated. The ledger reached
+42.53493914 units. Colab confirmed zero active assignments and 0.00/hr rate.
+[Cleanup](leave-long-interaction-2026-12-31/cleanup.json) removed 90,430,692
+verified duplicate archive bytes and the temporary staging checkout while
+retaining extracted completion/evaluation evidence and the shared ledger.
 
-Check the 22 November stocks with frozen models, separating the two
-shorter histories. Keep the failed risk models
-out of sizing, sentiment disabled, the interrupted PPO/TRPO replay stopped and
-the retired test closed. Any new model must pass the time concentration and
-drawdown checks before prospective confirmation.
+Keep retired 2024+ data out of selection, sentiment and failed risk models
+disabled, and broker orders off. Prospective shadow confirmation on fresh
+unseen sessions is required before any model promotion; addressing the
+risk-neutral `2x` cash-versus-short target collinearity and state-aware exit
+continuation remain separate future hypotheses toward the +5-point annualized
+excess goal.
